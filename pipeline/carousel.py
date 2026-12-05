@@ -1,0 +1,262 @@
+"""Dibuja un carrusel de Instagram (1080x1350) de Pepa Minera a partir de un JSON de post.
+
+Uso: python3 pipeline/carousel.py posts/ID.json out/ID/
+Sale una imagen PNG por lámina (01.png, 02.png...) y una hoja de contacto (sheet.jpg).
+No gasta créditos: usa las poses y fondos que ya están en assets/.
+"""
+import json, os, sys
+import cv2
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+W, H = 1080, 1350
+M = 64                                    # margen lateral
+FONTDIR = '/usr/share/fonts/opentype/inter/'
+INK = (38, 22, 16); CREAM = (250, 238, 210); GOLD = (255, 196, 40); COPPER = (196, 98, 45); RED = (200, 55, 40)
+BROWN = (110, 70, 45); MUTED = (140, 110, 85); PAPER = (255, 246, 226)
+
+def P(p): return os.path.join(ROOT, p)
+def font(w, size): return ImageFont.truetype(FONTDIR + {'black': 'Inter-Black.otf', 'bold': 'Inter-Bold.otf', 'semi': 'Inter-SemiBold.otf'}[w], size)
+def tsize(d, t, f):
+    b = d.textbbox((0, 0), t, font=f); return b[2] - b[0], b[3] - b[1]
+
+def wrap(d, text, f, maxw):
+    lines, cur = [], ''
+    for w in text.split():
+        t = (cur + ' ' + w).strip()
+        if tsize(d, t, f)[0] > maxw and cur: lines.append(cur); cur = w
+        else: cur = t
+    return lines + ([cur] if cur else [])
+
+def fit(d, text, weight, size, maxw):
+    f = font(weight, size)
+    while tsize(d, text, f)[0] > maxw: f = font(weight, f.size - 4)
+    return f
+
+def cutout_alpha(rgb):
+    """Alfa que vuelve transparente el blanco que toca el borde (igual que build_assets)."""
+    white = (rgb.min(axis=2) > 225).astype(np.uint8)
+    n, lab = cv2.connectedComponents(white)
+    border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]])))
+    bg = np.isin(lab, [b for b in border if b != 0 or white[0, 0]]) & white.astype(bool)
+    return cv2.GaussianBlur(np.where(bg, 0, 255).astype(np.uint8), (3, 3), 0)
+
+_poses = {}
+def pepa(name, height):
+    """Pepa recortada (sin fondo blanco) con la altura pedida."""
+    if name not in _poses:
+        rgb = np.array(Image.open(P(f'assets/poses/{name}.png')).convert('RGB'))
+        a = cutout_alpha(rgb)
+        im = Image.fromarray(np.dstack([rgb, a]), 'RGBA')
+        _poses[name] = im.crop(im.getbbox())
+    im = _poses[name]
+    return im.resize((round(im.width * height / im.height), height), Image.LANCZOS)
+
+def shadowed(base, im, xy, blur=14, off=(0, 10), alpha=70):
+    sh = Image.new('RGBA', base.size, (0, 0, 0, 0))
+    m = im.getchannel('A').point(lambda v: v * alpha // 255)
+    sh.paste(Image.new('RGBA', im.size, (0, 0, 0, 255)), (xy[0] + off[0], xy[1] + off[1]), m)
+    base.alpha_composite(sh.filter(ImageFilter.GaussianBlur(blur)))
+    base.alpha_composite(im, xy)
+
+def pill(d, x, y, text, fill, size=36):
+    f = font('black', size); tw, th = tsize(d, text, f)
+    d.rounded_rectangle([x, y, x + tw + 48, y + size + 30], 22, fill=fill, outline=INK, width=5)
+    d.text((x + 24, y + 13), text, font=f, fill=CREAM)
+    return x + tw + 48
+
+def hazard(d, y, h=16):
+    """Franja de seguridad minera (dorado y tinta en diagonal)."""
+    d.rectangle([0, y, W, y + h], fill=GOLD)
+    for x in range(-h, W + h, 36):
+        d.polygon([(x, y + h), (x + 18, y + h), (x + 18 + h, y), (x + h, y)], fill=INK)
+
+def header(d, i, n):
+    hazard(d, 0)
+    f = font('black', 30)
+    d.ellipse([M, 52, M + 26, 78], fill=GOLD, outline=INK, width=4)
+    d.text((M + 40, 48), 'PEPA MINERA', font=f, fill=INK)
+    t = f'{i}/{n}'; fb = font('bold', 30); tw, _ = tsize(d, t, fb)
+    d.text((W - M - tw, 48), t, font=fb, fill=MUTED)
+
+def bubble(base, text, box_right, y, maxw=520):
+    """Globo de diálogo con la cola hacia la derecha (hacia Pepa)."""
+    d = ImageDraw.Draw(base); f = font('bold', 36)
+    lines = wrap(d, text, f, maxw - 64)
+    lh = 46; bw = max(tsize(d, l, f)[0] for l in lines) + 64; bh = len(lines) * lh + 42
+    x0, R = box_right - bw, box_right
+    d.rounded_rectangle([x0 + 6, y + 8, R + 6, y + bh + 8], 30, fill=(0, 0, 0, 40))
+    d.rounded_rectangle([x0, y, R, y + bh], 30, fill='white', outline=INK, width=5)
+    t0, t1 = y + bh * 0.42, y + bh * 0.72
+    d.polygon([(R - 8, t0), (R - 8, t1), (R + 46, y + bh * 0.66)], fill='white', outline=INK, width=5)
+    d.rectangle([R - 12, t0 + 5, R + 1, t1 - 5], fill='white')
+    for k, l in enumerate(lines):
+        d.text((x0 + 32, y + 20 + k * lh), l, font=f, fill=INK)
+    return y + bh
+
+def footer(d, text, maxw=560):
+    f = font('semi', 24); lines = wrap(d, text, f, maxw)
+    for k, l in enumerate(lines):
+        d.text((M, H - 58 - (len(lines) - 1 - k) * 32), l, font=f, fill=MUTED)
+
+def hero(d, text, y, size=230, color=INK, x=None, maxw=W - 2 * M, mark=True):
+    f = fit(d, text, 'black', size, maxw); b = d.textbbox((0, 0), text, font=f)
+    tw, th = b[2] - b[0], b[3] - b[1]
+    x = M if x is None else x
+    # resaltador dorado detrás de la mitad inferior del número
+    if mark: d.rounded_rectangle([x - 14, y + th * 0.52, x + tw + 14, y + th + 18], 16, fill=GOLD)
+    d.text((x - b[0], y - b[1]), text, font=f, fill=color)
+    return y + th
+
+def paper_bg():
+    im = Image.new('RGBA', (W, H), CREAM + (255,))
+    d = ImageDraw.Draw(im)
+    d.ellipse([560, 760, 1240, 1440], fill=(246, 224, 178))   # sol detrás de Pepa
+    return im
+
+def text_block(d, s, y):
+    acc = RED if s.get('style') == 'warning' else COPPER
+    pill(d, M, y, s['kicker'], acc)
+    y += 104
+    f = font('black', 52)
+    for l in wrap(d, s['lead'], f, W - 2 * M):
+        d.text((M, y), l, font=f, fill=INK); y += 64
+    return y + 26
+
+def free_right(p, px, py, y0, y1):
+    """x más a la izquierda que ocupa Pepa entre las filas y0..y1 (para arrimar el globo)."""
+    a = np.array(p.getchannel('A'))[max(0, y0 - py):max(0, y1 - py)] > 40
+    cols = np.where(a.any(axis=0))[0]
+    return px + (int(cols.min()) if len(cols) else p.width)
+
+def say(im, s, px, py, p, dy):
+    """Globo arrimado a la silueta de Pepa, a la altura py+dy."""
+    y = py + dy
+    right = free_right(p, px, py, y, y + 140) - 50
+    bubble(im, s['bubble'], right, y, maxw=min(620, right - 40))
+
+def place_pepa(im, s, height=530, right=W - 30):
+    p = pepa(s['pose'], height)
+    x, y = right - p.width, H - 40 - p.height
+    shadowed(im, p, (x, y))
+    return x, y, p
+
+def slide_cover(s, i, n):
+    bg = Image.open(P(f"assets/backgrounds/{s['background']}.png")).convert('RGB')
+    sc = W / bg.width; bg = bg.resize((W, round(bg.height * sc)), Image.LANCZOS)
+    top = round((bg.height - H) * 0.15); im = bg.crop((0, top, W, top + H)).convert('RGBA')
+    # degradado oscuro arriba para que el título se lea
+    g = np.zeros((H, W, 4), np.uint8); g[..., :3] = INK
+    g[..., 3] = (np.clip(1 - np.arange(H) / 700, 0, 1) ** 1.3 * 215).astype(np.uint8)[:, None]
+    im.alpha_composite(Image.fromarray(g, 'RGBA'))
+    d = ImageDraw.Draw(im)
+    hazard(d, 0)
+    pill(d, M, 70, s['kicker'], COPPER)
+    f = font('black', 104); y = 180
+    for line in s['title']:
+        parts = line.split('*'); x = M
+        for k, part in enumerate(parts):
+            if not part: continue
+            col = GOLD if k % 2 else CREAM
+            d.text((x, y), part, font=f, fill=col, stroke_width=8, stroke_fill=INK)
+            x += tsize(d, part, f)[0] + (12 if part.endswith(' ') else 0)
+        y += 122
+    fs = font('black', 46)
+    t = s['sub'] + '  →'; tw, _ = tsize(d, t, fs)
+    d.rounded_rectangle([M, y + 26, M + tw + 56, y + 26 + 82], 41, fill=GOLD, outline=INK, width=6)
+    d.text((M + 28, y + 40), t, font=fs, fill=INK)
+    p = pepa(s['pose'], 640)
+    shadowed(im, p, ((W - p.width) // 2 + 150, H - p.height - 30), blur=18, alpha=110)
+    return im
+
+def slide_stat(s, i, n):
+    im = paper_bg(); d = ImageDraw.Draw(im); header(d, i, n)
+    y = text_block(d, s, 150)
+    y = hero(d, s['value'], y + 10)
+    f = font('bold', 42)
+    for l in wrap(d, s['sub'], f, W - 2 * M):
+        d.text((M, y + 40), l, font=f, fill=BROWN); y += 54
+    px, py, p = place_pepa(im, s)
+    say(im, s, px, py, p, s.get('bubble_dy', 10))
+    footer(ImageDraw.Draw(im), s['source'], maxw=px - M - 20)
+    return im
+
+def slide_compare(s, i, n):
+    im = paper_bg(); d = ImageDraw.Draw(im); header(d, i, n)
+    y = text_block(d, s, 150) + 10
+    fl = font('bold', 34)
+    a, b = s['from'], s['to']
+    # antes (apagado) → después (resaltado)
+    d.text((M, y), a['label'], font=fl, fill=MUTED)
+    fa = font('black', 150); d.text((M, y + 40), a['value'], font=fa, fill=MUTED)
+    aw, ah = tsize(d, a['value'], fa)
+    ax = M + aw + 40; ay = y + 40 + 95
+    d.line([(ax, ay), (ax + 90, ay)], fill=INK, width=12)
+    d.polygon([(ax + 86, ay - 30), (ax + 128, ay), (ax + 86, ay + 30)], fill=INK)
+    bx = ax + 160
+    d.text((bx, y), b['label'], font=fl, fill=BROWN)
+    nb = hero(d, b['value'], y + 58, size=150, x=bx, maxw=W - M - bx)
+    # sello ×8 sobre la esquina del número resaltado
+    cx, cy, r = W - M - 40, nb + 70, 64
+    d.ellipse([cx - r + 6, cy - r + 8, cx + r + 6, cy + r + 8], fill=(0, 0, 0, 45))
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=COPPER, outline=INK, width=6)
+    fb = font('black', 64); bw, bh = tsize(d, s['badge'], fb); bb = d.textbbox((0, 0), s['badge'], font=fb)
+    d.text((cx - bw / 2 - bb[0], cy - bh / 2 - bb[1]), s['badge'], font=fb, fill=CREAM)
+    px, py, p = place_pepa(im, s, height=540)
+    say(im, s, px, py, p, s.get('bubble_dy', 230))
+    footer(ImageDraw.Draw(im), s['source'], maxw=px - M - 20)
+    return im
+
+def slide_meter(s, i, n):
+    im = paper_bg(); d = ImageDraw.Draw(im); header(d, i, n)
+    y = text_block(d, s, 150)
+    y = hero(d, s['value'], y + 10, color=RED, mark=False)
+    # medidor: pista en un tono claro del mismo color, relleno en el acento
+    y += 56; bh = 48; x0, x1 = M, W - M
+    d.rounded_rectangle([x0, y, x1, y + bh], bh // 2, fill=(242, 200, 188), outline=INK, width=5)
+    fx = x0 + max(bh, (x1 - x0) * s['fill'])
+    d.rounded_rectangle([x0, y, fx, y + bh], bh // 2, fill=RED, outline=INK, width=5)
+    fl = font('bold', 32); y += bh + 18
+    d.text((x0, y), s['left_label'], font=fl, fill=INK)
+    rw, _ = tsize(d, s['right_label'], fl); d.text((x1 - rw, y), s['right_label'], font=fl, fill=BROWN)
+    d.text((x0, y + 48), s['sub'], font=font('semi', 30), fill=MUTED)
+    px, py, p = place_pepa(im, s, height=480)
+    say(im, s, px, py, p, s.get('bubble_dy', 70))
+    footer(ImageDraw.Draw(im), s['source'], maxw=px - M - 20)
+    return im
+
+def slide_cta(s, i, n):
+    im = paper_bg(); d = ImageDraw.Draw(im); header(d, i, n)
+    pill(d, M, 150, s['kicker'], COPPER)
+    f = font('black', 78); y = 260
+    for l in wrap(d, s['title'], f, W - 2 * M):
+        d.text((M, y), l, font=f, fill=INK); y += 92
+    y += 40; fb = font('bold', 40)
+    for k, b in enumerate(s['bullets']):
+        d.rounded_rectangle([M, y, M + 56, y + 56], 14, fill=GOLD, outline=INK, width=5)
+        nb = str(k + 1); nw, nh = tsize(d, nb, font('black', 34)); bb = d.textbbox((0, 0), nb, font=font('black', 34))
+        d.text((M + 28 - nw / 2 - bb[0], y + 28 - nh / 2 - bb[1]), nb, font=font('black', 34), fill=INK)
+        lines = wrap(d, b, fb, 520)
+        for j, l in enumerate(lines):
+            d.text((M + 84, y + 4 + j * 50), l, font=fb, fill=INK)
+        y += max(1, len(lines)) * 50 + 34
+    place_pepa(im, s, height=600, right=W - 10)
+    return im
+
+RENDER = {'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta}
+
+def main(post_path, out_dir):
+    post = json.load(open(post_path)); os.makedirs(out_dir, exist_ok=True)
+    slides = post['slides']; n = len(slides); ims = []
+    for i, s in enumerate(slides, 1):
+        im = RENDER[s['type']](s, i, n).convert('RGB')
+        im.save(os.path.join(out_dir, f'{i:02d}.png')); ims.append(im)
+    th = [im.resize((360, 450), Image.LANCZOS) for im in ims]
+    cols = 3; sheet = Image.new('RGB', (cols * 370 + 10, ((n + cols - 1) // cols) * 460 + 10), 'white')
+    for k, t in enumerate(th): sheet.paste(t, (10 + (k % cols) * 370, 10 + (k // cols) * 460))
+    sheet.save(os.path.join(out_dir, 'sheet.jpg'), quality=88)
+    print(f'{n} láminas en {out_dir}')
+
+if __name__ == '__main__':
+    main(sys.argv[1], sys.argv[2])

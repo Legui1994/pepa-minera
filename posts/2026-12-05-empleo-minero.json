@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-05-empleo-minero",
+  "format": "instagram_carousel",
+  "size": [1080, 1350],
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "sorprendida",
+      "kicker": "EMPLEO MINERO",
+      "title": ["¿Cuánto trabajo", "da la minería", "*de verdad*?"],
+      "sub": "Lo real vs. lo prometido"
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "LO REAL · HOY",
+      "lead": "Empleos directos registrados en la minería argentina",
+      "value": "40.141",
+      "sub": "en marzo de 2026 · +1,2% en un año",
+      "bubble": "Son puestos en blanco y ya ocupados.",
+      "source": "Fuente: Secretaría de Minería (SIACAM)"
+    },
+    {
+      "type": "compare",
+      "pose": "festejando",
+      "kicker": "LITIO · NOA",
+      "lead": "Empleo directo del litio en Catamarca, Jujuy y Salta",
+      "from": {"value": "677", "label": "2013"},
+      "to": {"value": "5.448", "label": "1.er semestre 2026"},
+      "badge": "×8",
+      "bubble": "¡Se multiplicó por 8! Pero en el último año sumó solo ~300.",
+      "source": "Fuente: IERAL"
+    },
+    {
+      "type": "stat",
+      "pose": "pensando",
+      "kicker": "LO PROMETIDO",
+      "lead": "Empleos que prometen los 13 proyectos mineros del RIGI",
+      "value": "73.608",
+      "sub": "directos + indirectos · proyección a futuro",
+      "bubble": "Es una proyección: no son vacantes abiertas.",
+      "source": "Fuente: informe de Paspartú"
+    },
+    {
+      "type": "meter",
+      "pose": "senalando",
+      "kicker": "OJO",
+      "style": "warning",
+      "lead": "De la inversión aprobada para minería en el RIGI, ¿cuánto ya entró?",
+      "value": "11,37%",
+      "fill": 0.1137,
+      "left_label": "USD 854 M desembolsados",
+      "right_label": "USD 7.511 M aprobados",
+      "sub": "Dato al 30 de abril de 2026",
+      "bubble": "Los empleos llegan cuando arrancan las obras.",
+      "source": "Fuente: Secretaría de Minería"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "PEPA TE AVISA",
+      "title": "Cuando abran búsquedas oficiales, te aviso acá.",
+      "bullets": ["Guardá este post", "Compartilo con quien busca laburo en minería", "Seguí a Pepa Minera"]
+    }
+  ],
+  "caption": "¿Cuánto trabajo da la minería de verdad? ⛏️\n\nHoy hay 40.141 empleos directos registrados (marzo 2026). Los proyectos mineros del RIGI prometen 73.608 más, pero ojo: es una proyección, y al 30 de abril solo había entrado el 11,37% de la inversión aprobada.\n\nLo que sí creció fuerte: el litio en el NOA pasó de 677 a 5.448 puestos directos desde 2013 💪\n\nCuando haya búsquedas oficiales, te aviso acá. Guardalo y compartilo con quien busca laburo en minería 🙌\n\nFuentes: Secretaría de Minería (SIACAM), IERAL, Paspartú.\n\n#mineria #mineriaargentina #empleominero #trabajoenmineria #RIGI #litio #cobre #SanJuan #Catamarca #Salta #Jujuy #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sorprendida frente a una mina a cielo abierto. Texto: ¿Cuánto trabajo da la minería de verdad? Lo real vs. lo prometido.",
+    "40.141 empleos directos registrados en la minería argentina en marzo de 2026, 1,2% más que un año antes.",
+    "El empleo directo del litio en Catamarca, Jujuy y Salta pasó de 677 puestos en 2013 a 5.448 en el primer semestre de 2026: se multiplicó por 8.",
+    "Los proyectos mineros aprobados en el RIGI proyectan 73.608 empleos directos e indirectos en 13 proyectos. Es una proyección, no vacantes abiertas.",
+    "Al 30 de abril de 2026 se había desembolsado el 11,37% de la inversión minera aprobada en el RIGI: USD 854 millones de USD 7.511 millones.",
+    "Pepa saluda: cuando abran búsquedas oficiales, te aviso acá. Guardá este post, compartilo y seguí a Pepa Minera."
+  ],
+  "fact_check": [
+    {"claim": "40.141 empleos directos (marzo 2026, +1,2% interanual)", "status": "ok", "sources": ["https://www.iprofesional.com/energia/460493-en-ultimo-ano-subio-empleo-minero-en-argentina-pero-cayo-cantidad-de-empresas", "https://datos.gob.ar/dataset/mineria-empleo-sector-minero-siacam"], "note": "SIACAM da 39.400 de promedio 2025: mismo orden de magnitud."},
+    {"claim": "Litio NOA: 677 (2013) → 5.448 (1.er sem. 2026), ~300 más en el último año", "status": "ok", "sources": ["https://www.elancasti.com.ar/politica-y-economia/el-empleo-directo-del-litio-se-multiplico-ocho-el-noa-n626617", "https://perfil.com/economia/el-litio-crece-en-un-noa-que-pierde-empleo-azTCL7B9RMse", "https://diarioneuquino.com.ar/desde-2013-el-empleo-privado-directo-en-el-litio-crecio-700-estiman-cuantos-puestos-totales-genero-en-3-provincias-del-noa/"]},
+    {"claim": "73.608 empleos proyectados (directos + indirectos) en 13 proyectos mineros del RIGI", "status": "ok", "sources": ["https://www.perfil.com/noticias/amp/economia/el-rigi-generaria-menos-de-dos-empleos-por-cada-millon-de-dolares-invertido-a40-ahrPv3V3jlt5.phtml", "https://www.ellitoral.com/economia/mineria-petroleo-empleoregistrado-rigi-hidrocarburos-mineria-inversiones-trabajo-argentina_0_10Jt1Mz8kt.html"], "note": "El Observatorio del RIGI da 62.608 con otro universo de proyectos; por eso el post dice 'proyectan' y nombra la fuente."},
+    {"claim": "Desembolsado USD 854 M = 11,37% de USD 7.511 M aprobados (30/4/2026)", "status": "ok", "sources": ["https://mase.lmneuquen.com/mineria/rigi-minero-el-ranking-los-megaproyectos-que-concentran-el-futuro-del-empleo-n1241408", "https://aceroyroca.com/2026/11/11/noticias-rigi-empleo-minero-inversiones/"], "note": "Ambas citan el mismo informe de la Secretaría de Minería; el dato tiene 7 meses."}
+  ],
+  "dropped": [
+    {"claim": "116.000 empleos totales / 76.000 indirectos", "why": "Solo aparece en una columna de opinión (Infobae, 5/12); sin segunda fuente."},
+    {"claim": "Josemaría: más de 2.200 empleos en preconstrucción", "why": "No se encontró; el dato de la empresa es 2.676 (mayo 2026) y aparece en una sola fuente."}
+  ]
+}

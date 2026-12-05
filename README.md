@@ -1,6 +1,6 @@
 # Pepa Minera
 
-Pipeline para producir los videos verticales (1080×1920) de **Pepa Minera**, la pepita de oro que cuenta noticias de minería y empleo.
+Pipeline para producir los videos verticales (1080×1920) y los carruseles de Instagram (1080×1350) de **Pepa Minera**, la pepita de oro que cuenta noticias de minería y empleo.
 
 ## Qué hace
 
@@ -23,12 +23,21 @@ python3 pipeline/render.py episodes/EPISODIO.json out/x.mp4 2,10,20   # vista pr
 
 Cada episodio es un JSON en `episodes/` con el audio, los tiempos de las palabras, las escenas (fondo + pose desde un segundo dado) y los carteles con datos. Ver `episodes/vicuna.json`.
 
+## Carruseles de Instagram (sin créditos)
+
+```bash
+python3 pipeline/carousel.py posts/POST.json out/POST/   # una imagen por lámina + sheet.jpg para revisar
+```
+
+Cada post es un JSON en `posts/` con las láminas, el texto para Instagram, los textos alternativos y el chequeo de datos (fuentes y lo descartado). Tipos de lámina: `cover` (fondo + título), `stat` (número grande), `compare` (antes → después), `meter` (barra de avance) y `cta` (cierre). Pepa sale de `assets/poses` recortada al vuelo y el globo se arrima solo a su silueta. Ver `posts/2026-12-05-empleo-minero.json`.
+
 ## Carpetas
 
 - `assets/poses`: poses originales (1280×720) generadas en ElevenLabs.
 - `assets/anim`: cuerpos recortados (ojos abiertos y cerrados) y bocas por forma (`_mA` … `_mX`), más `assets.json` con las posiciones.
 - `assets/backgrounds`: fondos 9:16 en estilo retro (Seedream 5.5).
 - `episodes/`: guion técnico de cada video. `audio/`: voces.
+- `posts/`: contenido de cada carrusel de Instagram.
 - `review/index.html`: página de revisión que se publica como artifact junto al video.
 
 ## Reglas de contenido

@@ -63,7 +63,20 @@ td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .src{columns:2;column-gap:28px;padding-left:18px;margin:0}
 .src li{break-inside:avoid;margin-bottom:6px;font-size:15px}
 .foot{color:var(--mute);font-size:14px}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.player{max-width:380px;margin:0 auto;width:100%}}
+.deck{background:#261610;border-radius:26px;padding:10px;box-shadow:10px 12px 0 rgba(38,22,16,.25)}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:18px;scrollbar-width:none;outline:none}
+.slides::-webkit-scrollbar{display:none}
+.slides img{flex:0 0 100%;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start;display:block;background:#f9eed2}
+.slides:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.deckbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 4px 2px;color:#ffe9a8;font-weight:700}
+.deckbar button{font:900 22px Archivo,sans-serif;width:44px;height:44px;border-radius:50%;border:0;background:#ffc428;color:#261610;cursor:pointer}
+.dots{display:flex;gap:6px}.dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,233,168,.35)}.dots i.on{background:#ffc428}
+.divider{display:flex;align-items:center;gap:14px;font:800 14px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 auto;max-width:1180px}
+.divider::after{content:"";flex:1;height:2px;background:var(--line)}
+.hero.second{border-top:6px solid #261610}
+.hero .wrap.wide{grid-template-columns:minmax(0,440px) minmax(0,1fr)}
+.check li.drop .mark{background:var(--mute)}
+@media(max-width:900px){.hero .wrap,.hero .wrap.wide{grid-template-columns:minmax(0,1fr)}.player,.deck{max-width:420px;margin:0 auto;width:100%}}
 @media(max-width:700px){.grid2{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}.src{columns:1}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:no-preference){.chip i{animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(255,196,40,0)}}}
@@ -72,11 +85,52 @@ td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 </head>
 <body>
 
-<section class="band hero">
+<section class="band hero" id="carrusel">
+  <div class="wrap wide">
+    <div class="deck">
+      <div class="slides" id="slides" tabindex="0" role="region" aria-label="Láminas del carrusel, deslizá para ver las 6"></div>
+      <div class="deckbar"><button type="button" id="prev" aria-label="Lámina anterior">‹</button><span class="dots" id="dots" aria-hidden="true"></span><span id="pos">1 / 6</span><button type="button" id="next" aria-label="Lámina siguiente">›</button></div>
+    </div>
+    <div>
+      <span class="chip"><i></i>Nuevo · esperando tu OK</span>
+      <h1>Carrusel de Instagram: ¿cuánto trabajo da la minería de verdad?</h1>
+      <p class="lede">Seis láminas 1080×1350 que comparan el empleo que ya existe con el que prometen los proyectos del RIGI. Pepa aparece en cada lámina con una pose distinta y un globo de diálogo. Hecho sin gastar créditos: poses y fondos que ya teníamos.</p>
+      <div class="facts">
+        <div class="fact"><b>6</b><span>láminas 4:5</span></div>
+        <div class="fact"><b>0</b><span>créditos usados</span></div>
+        <div class="fact"><b>4 de 4</b><span>datos con 2 fuentes</span></div>
+      </div>
+      <div class="decide">
+        <h3>¿Cómo lo apruebo?</h3>
+        <p>Respondé en el chat <code>carrusel aprobado</code> o decime qué cambiar (un número, el texto de un globo, una pose, el orden). Cada cambio se vuelve a dibujar en segundos y gratis.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap grid2">
+    <div class="card">
+      <h2>Chequeo de datos del carrusel</h2>
+      <ul class="check" id="cchecks"></ul>
+    </div>
+    <div class="card">
+      <h2>Texto para Instagram</h2>
+      <div class="copybox" id="ccopy"></div>
+      <div class="row"><span class="count" id="ccount"></span><button class="btn" id="ccopyBtn" type="button">Copiar texto</button></div>
+      <h3 style="margin-top:22px">Fuentes del carrusel</h3>
+      <ul class="src" id="csrc" style="margin-top:10px;columns:1"></ul>
+    </div>
+  </div>
+</section>
+
+<p class="divider band" style="padding-block:8px 0">Video · Vicuña</p>
+
+<section class="band hero second">
   <div class="wrap">
     <div class="player"><video src="vicuna.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video></div>
     <div>
-      <span class="chip"><i></i>Esperando tu OK</span>
+      <span class="chip"><i></i>Sigue esperando tu OK</span>
       <h1>Vicuña: USD 8.700 M en San Juan, contado por Pepa</h1>
       <p class="lede">Primer episodio con el nuevo sistema: Pepa mueve la boca sincronizada con la voz, parpadea, cambia de pose, aparecen carteles con los datos y subtítulos palabra por palabra. Duración 42 s, formato vertical 1080×1920 para TikTok, Reels y Shorts.</p>
       <div class="facts">
@@ -115,14 +169,14 @@ td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
         <thead><tr><th>Paso</th><th>Herramienta</th><th>Créditos</th></tr></thead>
         <tbody id="prod"></tbody>
       </table>
-      <p class="foot">Quedan unos 527 de 10.000 créditos del plan gratuito de ElevenLabs este mes: no alcanzan para grabar otra voz de este largo.</p>
+      <p class="foot">Quedan unos 527 créditos del plan gratuito de ElevenLabs: no alcanzan para grabar otra voz de este largo. Se recargan el martes 29 de diciembre, a eso de las 04:22 (hora Argentina).</p>
     </div>
     <div class="card">
       <h2>Lo que sigue</h2>
       <ol class="steps">
         <li>Me decís si te gusta o qué cambio. Los carteles, las poses y los subtítulos se cambian gratis en un minuto.</li>
         <li>Si hay que corregir lo que dice la voz (por ejemplo "2027"), hace falta grabar la voz de nuevo, y eso necesita más créditos.</li>
-        <li>Conectás Windsor.ai, vidIQ y GitHub para arrancar el reporte semanal y la carga automática.</li>
+        <li>Conectás Windsor.ai y vidIQ para arrancar el reporte semanal y la carga automática (GitHub ya está listo).</li>
         <li>Armo la tarea diaria que busca tendencias, escribe y produce, y te deja cada video acá para aprobar.</li>
       </ol>
     </div>
@@ -131,14 +185,71 @@ td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 
 <section class="band" style="padding-top:0">
   <div class="wrap card">
-    <h2>Fuentes consultadas</h2>
+    <h2>Fuentes del video de Vicuña</h2>
     <ul class="src" id="src"></ul>
-    <p class="foot">Página de revisión interna de Pepa Minera · episodio 2026-12-05-vicuna.</p>
+    <p class="foot">Página de revisión interna de Pepa Minera · carrusel 2026-12-05-empleo-minero y episodio 2026-12-05-vicuna.</p>
   </div>
 </section>
 
 <script>
 {
+const alts=[
+  'Pepa Minera, una pepita de oro con casco, sorprendida frente a una mina a cielo abierto. Texto: ¿Cuánto trabajo da la minería de verdad? Lo real vs. lo prometido.',
+  '40.141 empleos directos registrados en la minería argentina en marzo de 2026, 1,2% más que un año antes.',
+  'El empleo directo del litio en Catamarca, Jujuy y Salta pasó de 677 puestos en 2013 a 5.448 en el primer semestre de 2026: se multiplicó por 8.',
+  'Los 13 proyectos mineros del RIGI prometen 73.608 empleos directos e indirectos. Es una proyección, no vacantes abiertas.',
+  'Al 30 de abril de 2026 se había desembolsado el 11,37% de la inversión minera aprobada en el RIGI: USD 854 millones de USD 7.511 millones.',
+  'Pepa saluda: cuando abran búsquedas oficiales, te aviso acá. Guardá este post, compartilo y seguí a Pepa Minera.'
+];
+const sl=document.getElementById('slides'),dots=document.getElementById('dots'),pos=document.getElementById('pos');
+sl.innerHTML=alts.map((a,i)=>`<img src="carrusel/0${i+1}.jpg" width="1080" height="1350" alt="${a}" ${i?'loading="lazy"':''}>`).join('');
+dots.innerHTML=alts.map(()=>'<i></i>').join('');
+const idx=()=>Math.round(sl.scrollLeft/sl.clientWidth);
+function mark(){const k=idx();pos.textContent=`${k+1} / ${alts.length}`;[...dots.children].forEach((d,i)=>d.classList.toggle('on',i===k))}
+sl.addEventListener('scroll',()=>requestAnimationFrame(mark));mark();
+const go=d=>sl.scrollTo({left:(Math.max(0,Math.min(alts.length-1,idx()+d)))*sl.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+sl.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+
+const cchecks=[
+  {k:'ok',t:'40.141 empleos directos (marzo 2026, +1,2% en un año)',d:'Secretaría de Minería, vía iProfesional. SIACAM da 39.400 de promedio en 2025: mismo orden.'},
+  {k:'ok',t:'Litio NOA: de 677 (2013) a 5.448 (1.er semestre 2026)',d:'Informe de IERAL, vía El Ancasti, Perfil y Diario Neuquino. Perfil aclara que en el último año sumó solo ~300.'},
+  {k:'ok',t:'73.608 empleos proyectados en 13 proyectos mineros del RIGI',d:'Informe de Paspartú, vía Perfil y El Litoral. El Observatorio del RIGI da 62.608 con otro conjunto de proyectos, por eso la lámina dice "prometen" y nombra la fuente.'},
+  {k:'ok',t:'11,37% desembolsado: USD 854 M de USD 7.511 M (30/4/2026)',d:'Secretaría de Minería, vía LM Neuquén y Acero y Roca. Es el último dato público, tiene 7 meses: la lámina muestra la fecha.'},
+  {k:'drop',t:'Descartado: "116.000 empleos totales"',d:'Solo aparece en una columna de opinión (Infobae, 5/12), sin segunda fuente.'},
+  {k:'drop',t:'Descartado: "Josemaría ya tiene más de 2.200 empleos"',d:'No lo encontré; el dato de la empresa es 2.676 (mayo 2026) y sale de una sola fuente.'}
+];
+document.getElementById('cchecks').innerHTML=cchecks.map(c=>`<li class="${c.k}"><span class="mark ${c.k==='ok'?'ok':''}" aria-hidden="true">${c.k==='ok'?'✓':'–'}</span><div><b>${c.t}</b><small>${c.k==='ok'?'Confirmado':'No se usa'} · ${c.d}</small></div></li>`).join('');
+
+const cap=`¿Cuánto trabajo da la minería de verdad? ⛏️
+
+Hoy hay 40.141 empleos directos registrados (marzo 2026). Los proyectos mineros del RIGI prometen 73.608 más, pero ojo: es una proyección, y al 30 de abril solo había entrado el 11,37% de la inversión aprobada.
+
+Lo que sí creció fuerte: el litio en el NOA pasó de 677 a 5.448 puestos directos desde 2013 💪
+
+Cuando haya búsquedas oficiales, te aviso acá. Guardalo y compartilo con quien busca laburo en minería 🙌
+
+Fuentes: Secretaría de Minería (SIACAM), IERAL, Paspartú.
+
+#mineria #mineriaargentina #empleominero #trabajoenmineria #RIGI #litio #cobre #SanJuan #Catamarca #Salta #Jujuy #PepaMinera`;
+document.getElementById('ccopy').textContent=cap;
+document.getElementById('ccount').textContent=cap.length+' caracteres · 12 hashtags';
+const ccb=document.getElementById('ccopyBtn');
+ccb.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(cap);ccb.textContent='Copiado'}catch(_){ccb.textContent='Seleccioná y copiá a mano'}setTimeout(()=>ccb.textContent='Copiar texto',1800)});
+
+const csrc=[
+  ['iProfesional: empleo minero','https://www.iprofesional.com/energia/460493-en-ultimo-ano-subio-empleo-minero-en-argentina-pero-cayo-cantidad-de-empresas'],
+  ['datos.gob.ar: empleo minero SIACAM','https://datos.gob.ar/dataset/mineria-empleo-sector-minero-siacam'],
+  ['El Ancasti: litio en el NOA','https://www.elancasti.com.ar/politica-y-economia/el-empleo-directo-del-litio-se-multiplico-ocho-el-noa-n626617'],
+  ['Perfil: el litio crece en un NOA que pierde empleo','https://perfil.com/economia/el-litio-crece-en-un-noa-que-pierde-empleo-azTCL7B9RMse'],
+  ['Diario Neuquino: empleo del litio','https://diarioneuquino.com.ar/desde-2013-el-empleo-privado-directo-en-el-litio-crecio-700-estiman-cuantos-puestos-totales-genero-en-3-provincias-del-noa/'],
+  ['Perfil: empleos por millón invertido en el RIGI','https://www.perfil.com/noticias/amp/economia/el-rigi-generaria-menos-de-dos-empleos-por-cada-millon-de-dolares-invertido-a40-ahrPv3V3jlt5.phtml'],
+  ['El Litoral: empleo e inversiones','https://www.ellitoral.com/economia/mineria-petroleo-empleoregistrado-rigi-hidrocarburos-mineria-inversiones-trabajo-argentina_0_10Jt1Mz8kt.html'],
+  ['LM Neuquén: ranking del RIGI minero','https://mase.lmneuquen.com/mineria/rigi-minero-el-ranking-los-megaproyectos-que-concentran-el-futuro-del-empleo-n1241408'],
+  ['Acero y Roca: empleo minero RIGI','https://aceroyroca.com/2026/11/11/noticias-rigi-empleo-minero-inversiones/']
+];
+document.getElementById('csrc').innerHTML=csrc.map(s=>`<li><a href="${s[1]}">${s[0]}</a></li>`).join('');
+
 const checks=[
   {ok:true,t:'USD 8.700 M para la primera etapa',d:'BHP y Lundin Mining aprobaron la decisión final de inversión el 2 y 3 de diciembre.'},
   {ok:true,t:'BHP pone USD 4.300 M',d:'Corresponde a su 50% del proyecto en esta etapa.'},
