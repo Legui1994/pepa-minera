@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pepa Minera · Revisión</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: directa y de taller, como una hoja de turno que te pasan antes de salir al aire.
+   IDEA: la "hoja de turno" de la mina: un parte con el video, los chequeos y la firma de salida.
+   PICTURE: el video vertical de Pepa, grande, como pieza central del parte.
+   COLOUR and TYPE: oro pepita dominante, tinta marrón de los contornos, verde azulado de las botas como acento; Archivo + Inter.
+   LAYOUT: banda dorada con el video y la decisión; abajo chequeo de datos, textos por red y notas de producción. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#fffaf0,#17110c);--ink:light-dark(#261610,#f6ead2);--mute:light-dark(#6b5444,#c7b49a);
+  --gold:#ffc428;--gold-deep:light-dark(#f0ae12,#b7800a);--teal:light-dark(#1f7a75,#5cc2bb);--warn:light-dark(#b8431f,#ff8a62);
+  --card:light-dark(#ffffff,#221911);--line:light-dark(#ead9bb,#3a2c20);--ok:light-dark(#1d7a4a,#5fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,50px);font-weight:900}
+h2{font-size:28px;font-weight:800;margin-bottom:14px}
+h3{font-size:18px;font-weight:800}
+a{color:var(--teal)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--gold);color:#261610;border-bottom:6px solid #261610}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.player{background:#261610;border-radius:26px;padding:10px;box-shadow:10px 12px 0 rgba(38,22,16,.25)}
+.player video{display:block;width:100%;aspect-ratio:9/16;border-radius:18px;background:#000}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#261610;color:#ffe9a8;font-weight:700;font-size:14px;border-radius:999px;padding:6px 14px;margin-bottom:16px}
+.chip i{width:10px;height:10px;border-radius:50%;background:#ffc428;box-shadow:0 0 0 3px rgba(255,196,40,.35)}
+.lede{font-size:18px;max-width:58ch;margin:16px 0 22px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 24px}
+.fact{background:rgba(255,255,255,.55);border:3px solid #261610;border-radius:16px;padding:12px 14px}
+.fact b{display:block;font:900 clamp(22px,3vw,30px)/1.05 Archivo,sans-serif;white-space:nowrap}
+.fact span{font-size:13px;font-weight:600}
+.decide{background:#fff6dc;border:3px solid #261610;border-radius:18px;padding:18px 20px}
+.decide p{margin:6px 0 0}
+.decide code{background:#261610;color:#ffe9a8;padding:2px 8px;border-radius:6px;font-weight:700}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:20px}
+.check{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.check li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start}
+.mark{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#fff;font-size:15px}
+.mark.ok{background:var(--ok)}.mark.warn{background:var(--warn)}
+.check small{display:block;color:var(--mute);font-size:14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tabs button{font:700 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.copybox{white-space:pre-wrap;background:light-dark(#fffaf0,#17110c);border:2px dashed var(--line);border-radius:14px;padding:16px;font-size:15px;min-height:170px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:12px}
+.btn{font:700 15px Inter,sans-serif;min-height:44px;padding:0 20px;border-radius:12px;border:0;background:var(--teal);color:#fff;cursor:pointer}
+.count{color:var(--mute);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.steps{margin:0;padding-left:20px;display:grid;gap:8px}
+.src{columns:2;column-gap:28px;padding-left:18px;margin:0}
+.src li{break-inside:avoid;margin-bottom:6px;font-size:15px}
+.foot{color:var(--mute);font-size:14px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.player{max-width:380px;margin:0 auto;width:100%}}
+@media(max-width:700px){.grid2{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}.src{columns:1}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.chip i{animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(255,196,40,0)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<section class="band hero">
+  <div class="wrap">
+    <div class="player"><video src="vicuna.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video></div>
+    <div>
+      <span class="chip"><i></i>Esperando tu OK</span>
+      <h1>Vicuña: USD 8.700 M en San Juan, contado por Pepa</h1>
+      <p class="lede">Primer episodio con el nuevo sistema: Pepa mueve la boca sincronizada con la voz, parpadea, cambia de pose, aparecen carteles con los datos y subtítulos palabra por palabra. Duración 42 s, formato vertical 1080×1920 para TikTok, Reels y Shorts.</p>
+      <div class="facts">
+        <div class="fact"><b>42 s</b><span>duración</span></div>
+        <div class="fact"><b>146</b><span>créditos usados (2 fondos)</span></div>
+        <div class="fact"><b>2 datos</b><span>a confirmar antes de subir</span></div>
+      </div>
+      <div class="decide">
+        <h3>¿Cómo lo apruebo?</h3>
+        <p>Por ahora respondé en el chat <code>aprobado</code>, o decime qué cambiar (texto de un cartel, pose, fondo, subtítulos). Cuando conectes las redes, esta bandeja va a tener botones y la subida va a ser automática.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap grid2">
+    <div class="card">
+      <h2>Chequeo de datos</h2>
+      <ul class="check" id="checks"></ul>
+    </div>
+    <div class="card">
+      <h2>Textos para cada red</h2>
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="copybox" id="copy" aria-live="polite"></div>
+      <div class="row"><span class="count" id="count"></span><button class="btn" id="copyBtn" type="button">Copiar texto</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap grid2">
+    <div class="card">
+      <h2>Cómo se hizo</h2>
+      <table class="stack">
+        <thead><tr><th>Paso</th><th>Herramienta</th><th>Créditos</th></tr></thead>
+        <tbody id="prod"></tbody>
+      </table>
+      <p class="foot">Quedan unos 527 de 10.000 créditos del plan gratuito de ElevenLabs este mes: no alcanzan para grabar otra voz de este largo.</p>
+    </div>
+    <div class="card">
+      <h2>Lo que sigue</h2>
+      <ol class="steps">
+        <li>Me decís si te gusta o qué cambio. Los carteles, las poses y los subtítulos se cambian gratis en un minuto.</li>
+        <li>Si hay que corregir lo que dice la voz (por ejemplo "2027"), hace falta grabar la voz de nuevo, y eso necesita más créditos.</li>
+        <li>Conectás Windsor.ai, vidIQ y GitHub para arrancar el reporte semanal y la carga automática.</li>
+        <li>Armo la tarea diaria que busca tendencias, escribe y produce, y te deja cada video acá para aprobar.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap card">
+    <h2>Fuentes consultadas</h2>
+    <ul class="src" id="src"></ul>
+    <p class="foot">Página de revisión interna de Pepa Minera · episodio 2026-12-05-vicuna.</p>
+  </div>
+</section>
+
+<script>
+{
+const checks=[
+  {ok:true,t:'USD 8.700 M para la primera etapa',d:'BHP y Lundin Mining aprobaron la decisión final de inversión el 2 y 3 de diciembre.'},
+  {ok:true,t:'BHP pone USD 4.300 M',d:'Corresponde a su 50% del proyecto en esta etapa.'},
+  {ok:true,t:'Más de 30.000 empleos (estimación)',d:'La resolución oficial estima 31.700 puestos directos e indirectos. El video aclara que no son vacantes abiertas.'},
+  {ok:false,t:'"La mayor inversión minera de la historia argentina"',d:'No lo encontré dicho así en las fuentes. Más seguro: "una de las mayores inversiones mineras del país". Lo dice la voz y el primer cartel.'},
+  {ok:false,t:'"Las primeras obras apuntan a empezar en 2027"',d:'No lo encontré confirmado. Las fuentes ubican el inicio de la producción en el segundo semestre de 2030. Lo dice la voz y un cartel.'}
+];
+document.getElementById('checks').innerHTML=checks.map(c=>`<li><span class="mark ${c.ok?'ok':'warn'}" aria-hidden="true">${c.ok?'✓':'!'}</span><div><b>${c.t}</b><small>${c.ok?'Confirmado':'A confirmar'} · ${c.d}</small></div></li>`).join('');
+
+const texts={
+  'TikTok':`¡Es oficial! Vicuña ya tiene luz verde: BHP y Lundin Mining aprobaron USD 8.700 millones para la primera etapa en San Juan 🟡⛏️
+¿Y los empleos? Mirá hasta el final 👇
+
+#mineria #sanjuan #vicuña #cobre #trabajoenmineria #argentina #pepaminera`,
+  'Instagram':`¡Es oficial! Se aprobó Vicuña, el megaproyecto de cobre de BHP y Lundin Mining en San Juan 🟡
+
+📌 USD 8.700 M para la primera etapa
+📌 Solo BHP pone USD 4.300 M
+📌 El Gobierno estima unos 31.700 empleos directos e indirectos (ojo: estimación, todavía no son vacantes abiertas)
+
+Guardá este video y seguime: cuando haya búsquedas reales, te aviso acá.
+
+#mineria #sanjuan #vicuña #cobre #empleo #trabajoenmineria #argentina #pepaminera`,
+  'YouTube':`Título:
+Vicuña: USD 8.700 M en San Juan ¿cuántos empleos? | Pepa Minera
+
+Descripción:
+BHP y Lundin Mining aprobaron la decisión final de inversión de la primera etapa de Vicuña, en San Juan: USD 8.700 millones. El Gobierno estima unos 31.700 empleos directos e indirectos (es una estimación oficial, todavía no son puestos abiertos). Suscribite para enterarte cuando haya vacantes reales.
+
+#Shorts #mineria #SanJuan #Vicuña`
+};
+const tabs=document.getElementById('tabs'),box=document.getElementById('copy'),cnt=document.getElementById('count');
+let cur='TikTok';
+function show(k){cur=k;box.textContent=texts[k];cnt.textContent=texts[k].length+' caracteres';
+  for(const b of tabs.children)b.setAttribute('aria-selected',b.dataset.k===k)}
+tabs.innerHTML=Object.keys(texts).map(k=>`<button type="button" role="tab" data-k="${k}">${k}</button>`).join('');
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
+show(cur);
+const cb=document.getElementById('copyBtn');
+cb.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(texts[cur]);cb.textContent='Copiado'}catch(_){cb.textContent='Seleccioná y copiá a mano'}setTimeout(()=>cb.textContent='Copiar texto',1800)});
+
+const prod=[
+  ['Voz de Pepa','ElevenLabs v4 (ya grabada)','0'],
+  ['Subtítulos con tiempos','ElevenLabs Scribe','0'],
+  ['Fondo: estudio de noticias','Seedream 5.5 (reutilizable)','73'],
+  ['Fondo: mina en San Juan','Seedream 5.5 (reutilizable)','73'],
+  ['Bocas, parpadeo y poses','Rhubarb Lip Sync + recortes propios','0'],
+  ['Montaje, carteles y subtítulos','Renderizador propio (ffmpeg)','0']
+];
+document.getElementById('prod').innerHTML=prod.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td class="n">${r[2]}</td></tr>`).join('');
+
+const src=[
+  ['Ámbito','https://www.ambito.com/energia/bhp-y-lundin-confirmaron-una-inversion-us8700-millones-desarrollar-el-proyecto-cobre-vicuna-san-juan-n6352006'],
+  ['Canal 26','https://www.canal26.com/economia/2026/12/03/bhp-y-lundin-mining-anunciaron-la-decision-final-de-inversion-por-us-8700-millones-para-construir-la-primera-etapa-del-proyecto-vicuna-en-san-juan/'],
+  ['Perfil','https://www.perfil.com/economia/rigi-vicuna-confirmo-una-inversion-de-us-8.700-millones-y-caputo-celebro-el-avance-del-megaproyecto-minero-ahn2n9i1MH6h'],
+  ['El Inversor Energético','https://www.elinversorenergetico.com/bhp-y-lundin-mining-aprobaron-usd-8-700-millones-para-vicuna-en-san-juan/'],
+  ['Eduardo German','https://eduardogerman.com/2026/12/03/vicuna-bhp-lundin-decision-final-inversion-8700-millones-primera-etapa/'],
+  ['La Cuarta Online','https://lacuartaonline.com/economia/vicuna-confirmo-una-inversion-de-us-8-700-millones-y-proyecta-convertir-a-san-juan-en-un-polo-minero-mundial-38428'],
+  ['Chile País Minero','https://chilepaisminero.com/vicuna-aprueba-us8-700-millones-y-sacara-su-cobre-por-chile/'],
+  ['REDIMIN','https://www.redimin.cl/bhp-y-lundin-aprueban-inversion-de-us-8-700-millones-para-desarrollar-el-megaproyecto-de-cobre-y-oro-vicuna-en-argentina']
+];
+document.getElementById('src').innerHTML=src.map(s=>`<li><a href="${s[1]}">${s[0]}</a></li>`).join('');
+}
+</script>
+</body>
+</html>

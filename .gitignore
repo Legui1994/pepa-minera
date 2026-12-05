@@ -1,0 +1,9 @@
+# Herramientas que instala setup.sh
+tools/
+# Archivos intermedios y renders (se regeneran)
+build/
+out/
+review/*.mp4
+review/*.jpg
+__pycache__/
+*.pyc

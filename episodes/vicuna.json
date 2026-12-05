@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-05-vicuna",
+  "title": "Vicuña: se aprobó la mayor inversión minera de la historia argentina",
+  "audio": "audio/vicuna.mp3",
+  "words": "build/vicuna_words.json",
+  "visemes": "build/vicuna_visemes.json",
+  "scenes": [
+    {"start": 0.0,   "bg": "estudio_noticias", "pose": "festejando"},
+    {"start": 4.5,   "bg": "estudio_noticias", "pose": "explicando"},
+    {"start": 7.86,  "bg": "estudio_noticias", "pose": "saludo"},
+    {"start": 10.15, "bg": "mina_sanjuan",     "pose": "explicando"},
+    {"start": 20.5,  "bg": "mina_sanjuan",     "pose": "explicando"},
+    {"start": 23.94, "bg": "estudio_noticias", "pose": "festejando"},
+    {"start": 28.28, "bg": "estudio_noticias", "pose": "explicando"},
+    {"start": 32.28, "bg": "mina_sanjuan",     "pose": "explicando"},
+    {"start": 35.3,  "bg": "mina_sanjuan",     "pose": "senalando"},
+    {"start": 37.64, "bg": "estudio_noticias", "pose": "saludo"}
+  ],
+  "cards": [
+    {"start": 0.0,   "end": 4.5,   "kicker": "ES OFICIAL", "value": "Récord minero", "sub": "La mayor inversión de la historia argentina"},
+    {"start": 4.56,  "end": 7.86,  "kicker": "INVERSIÓN", "value": "USD 8.700 M", "sub": "en San Juan"},
+    {"start": 11.2,  "end": 15.4,  "kicker": "PROYECTO", "value": "VICUÑA", "sub": "BHP + Lundin Mining · 50/50"},
+    {"start": 15.5,  "end": 20.45, "kicker": "3 DE DICIEMBRE", "value": "Decisión final", "sub": "de inversión · primera etapa"},
+    {"start": 20.56, "end": 23.94, "kicker": "SOLO BHP", "value": "USD 4.300 M", "sub": ""},
+    {"start": 25.3,  "end": 28.28, "kicker": "EMPLEO", "value": "+30.000", "sub": "directos e indirectos (estimación oficial)"},
+    {"start": 28.32, "end": 32.26, "kicker": "OJO", "value": "Todavía no", "sub": "son puestos abiertos", "style": "warning"},
+    {"start": 32.8,  "end": 35.3,  "kicker": "OBRAS", "value": "Desde 2027", "sub": "primeras obras (previsto)"},
+    {"start": 35.32, "end": 37.62, "kicker": "VACANTES", "value": "Te aviso acá", "sub": "cuando sean reales"},
+    {"start": 37.68, "end": 42.4,  "kicker": "SEGUÍ A", "value": "Pepa Minera", "sub": "TikTok · Instagram · YouTube"}
+  ]
+}
