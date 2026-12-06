@@ -166,18 +166,39 @@ def slide_cover(s, i, n):
     t = s['sub'] + '  →'; tw, _ = tsize(d, t, fs)
     d.rounded_rectangle([M, y + 26, M + tw + 56, y + 26 + 82], 41, fill=GOLD, outline=INK, width=6)
     d.text((M + 28, y + 40), t, font=fs, fill=INK)
-    p = pepa(s['pose'], 640)
+    p = pepa(s['pose'], s.get('pose_height', 640))
     shadowed(im, p, ((W - p.width) // 2 + 150, H - p.height - 30), blur=18, alpha=110)
+    if 'sticker' in s: sticker(im, s['sticker'], *s.get('sticker_at', (220, 1060)), r=s.get('sticker_r', 175))
     return im
+
+def sticker(im, lines, cx, cy, r=175, angle=10):
+    """Sello tipo estrella, girado, para el gancho de la tapa. lines: [(texto, tamaño), ...]"""
+    S = 2 * r + 60; lay = Image.new('RGBA', (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(lay); c = S / 2
+    pts = []
+    for k in range(48):
+        rr = r if k % 2 == 0 else r * 0.88
+        a = np.pi * 2 * k / 48
+        pts.append((c + rr * np.cos(a), c + rr * np.sin(a)))
+    d.polygon([(x + 8, y + 10) for x, y in pts], fill=(0, 0, 0, 90))
+    d.polygon(pts, fill=RED, outline=INK, width=7)
+    d.ellipse([c - r * 0.74, c - r * 0.74, c + r * 0.74, c + r * 0.74], outline=CREAM, width=4)
+    fs = [(t, font('black', z)) for t, z in lines]
+    hs = [d.textbbox((0, 0), t, font=f) for t, f in fs]
+    gap = 6; tot = sum(b[3] - b[1] for b in hs) + gap * (len(fs) - 1); y = c - tot / 2
+    for (t, f), b in zip(fs, hs):
+        w = b[2] - b[0]; d.text((c - w / 2 - b[0], y - b[1]), t, font=f, fill=CREAM, stroke_width=3, stroke_fill=INK)
+        y += b[3] - b[1] + gap
+    lay = lay.rotate(angle, resample=Image.BICUBIC)
+    im.alpha_composite(lay, (int(cx - S / 2), int(cy - S / 2)))
 
 def slide_stat(s, i, n):
     im = paper_bg(); d = ImageDraw.Draw(im); header(d, i, n)
     y = text_block(d, s, 150)
-    y = hero(d, s['value'], y + 10)
+    y = hero(d, s['value'], y + 10, size=s.get('value_size', 230))
     f = font('bold', 42)
     for l in wrap(d, s['sub'], f, W - 2 * M):
         d.text((M, y + 40), l, font=f, fill=BROWN); y += 54
-    px, py, p = place_pepa(im, s)
+    px, py, p = place_pepa(im, s, height=s.get('pose_height', 530))
     say(im, s, px, py, p, s.get('bubble_dy', 10))
     footer(ImageDraw.Draw(im), s['source'], maxw=px - M - 20)
     return im
@@ -211,17 +232,19 @@ def slide_compare(s, i, n):
 def slide_meter(s, i, n):
     im = paper_bg(); d = ImageDraw.Draw(im); header(d, i, n)
     y = text_block(d, s, 150)
-    y = hero(d, s['value'], y + 10, color=RED, mark=False)
+    warn = s.get('style') == 'warning'
+    fill_c, track_c = (RED, (242, 200, 188)) if warn else (COPPER, (240, 214, 190))
+    y = hero(d, s['value'], y + 10, color=RED if warn else INK, mark=not warn, size=s.get('value_size', 230))
     # medidor: pista en un tono claro del mismo color, relleno en el acento
     y += 56; bh = 48; x0, x1 = M, W - M
-    d.rounded_rectangle([x0, y, x1, y + bh], bh // 2, fill=(242, 200, 188), outline=INK, width=5)
+    d.rounded_rectangle([x0, y, x1, y + bh], bh // 2, fill=track_c, outline=INK, width=5)
     fx = x0 + max(bh, (x1 - x0) * s['fill'])
-    d.rounded_rectangle([x0, y, fx, y + bh], bh // 2, fill=RED, outline=INK, width=5)
+    d.rounded_rectangle([x0, y, fx, y + bh], bh // 2, fill=fill_c, outline=INK, width=5)
     fl = font('bold', 32); y += bh + 18
     d.text((x0, y), s['left_label'], font=fl, fill=INK)
     rw, _ = tsize(d, s['right_label'], fl); d.text((x1 - rw, y), s['right_label'], font=fl, fill=BROWN)
     d.text((x0, y + 48), s['sub'], font=font('semi', 30), fill=MUTED)
-    px, py, p = place_pepa(im, s, height=480)
+    px, py, p = place_pepa(im, s, height=s.get('pose_height', 480))
     say(im, s, px, py, p, s.get('bubble_dy', 70))
     footer(ImageDraw.Draw(im), s['source'], maxw=px - M - 20)
     return im
@@ -237,14 +260,43 @@ def slide_cta(s, i, n):
         d.rounded_rectangle([M, y, M + 56, y + 56], 14, fill=GOLD, outline=INK, width=5)
         nb = str(k + 1); nw, nh = tsize(d, nb, font('black', 34)); bb = d.textbbox((0, 0), nb, font=font('black', 34))
         d.text((M + 28 - nw / 2 - bb[0], y + 28 - nh / 2 - bb[1]), nb, font=font('black', 34), fill=INK)
-        lines = wrap(d, b, fb, 520)
+        lines = wrap(d, b, fb, s.get('wrap', 520))
         for j, l in enumerate(lines):
             d.text((M + 84, y + 4 + j * 50), l, font=fb, fill=INK)
         y += max(1, len(lines)) * 50 + 34
-    place_pepa(im, s, height=600, right=W - 10)
+    px, py, p = place_pepa(im, s, height=s.get('pose_height', 600), right=W - 10)
+    if s.get('bubble'): say(im, s, px, py, p, s.get('bubble_dy', 40))
     return im
 
-RENDER = {'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta}
+def slide_points(s, i, n):
+    """Título + puntos numerados; un punto con warn=true va en recuadro rojo de advertencia."""
+    im = paper_bg(); d = ImageDraw.Draw(im); header(d, i, n)
+    pill(d, M, 150, s['kicker'], COPPER)
+    f = font('black', 60); y = 254
+    for l in wrap(d, s['title'], f, W - 2 * M):
+        d.text((M, y), l, font=f, fill=INK); y += 72
+    y += 26; fb = font('bold', s.get('bullet_size', 37)); lh = round(fb.size * 1.24); k = 0
+    for b in s['bullets']:
+        lines = wrap(d, b['text'], fb, W - 2 * M - 120)
+        hh = len(lines) * lh
+        if b.get('warn'):
+            d.rounded_rectangle([M - 8, y - 18, W - M + 8, y + hh + 14], 22, fill=(255, 228, 205), outline=RED, width=5)
+            d.ellipse([M + 8, y - 2, M + 64, y + 54], fill=RED, outline=INK, width=5)
+            mk = '!'
+        else:
+            k += 1; mk = str(k)
+            d.rounded_rectangle([M + 8, y - 2, M + 64, y + 54], 14, fill=GOLD, outline=INK, width=5)
+        fm = font('black', 34); bb = d.textbbox((0, 0), mk, font=fm)
+        d.text((M + 36 - (bb[2] - bb[0]) / 2 - bb[0], y + 26 - (bb[3] - bb[1]) / 2 - bb[1]), mk, font=fm, fill=CREAM if b.get('warn') else INK)
+        for j, l in enumerate(lines):
+            d.text((M + 92, y + 2 + j * lh), l, font=fb, fill=INK)
+        y += hh + (44 if b.get('warn') else 26)
+    px, py, p = place_pepa(im, s, height=s.get('pose_height', 400))
+    if s.get('bubble'): say(im, s, px, py, p, s.get('bubble_dy', 20))
+    footer(ImageDraw.Draw(im), s['source'], maxw=px - M - 20)
+    return im
+
+RENDER = {'points': slide_points, 'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta}
 
 def main(post_path, out_dir):
     post = json.load(open(post_path)); os.makedirs(out_dir, exist_ok=True)

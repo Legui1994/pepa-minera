@@ -1,0 +1,199 @@
+{
+  "id": "2026-12-06-ley-local-sanjuan",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "festejando",
+      "kicker": "NUEVA LEY · SAN JUAN",
+      "title": [
+        "San Juan",
+        "*cambió las reglas*",
+        "del empleo minero"
+      ],
+      "sub": "Lo que cambia para vos",
+      "sticker": [
+        [
+          "META",
+          34
+        ],
+        [
+          "8 de",
+          76
+        ],
+        [
+          "cada 10",
+          64
+        ],
+        [
+          "trabajadores",
+          30
+        ],
+        [
+          "de San Juan",
+          30
+        ]
+      ],
+      "sticker_at": [
+        235,
+        1045
+      ],
+      "sticker_r": 200
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "LA META · EMPLEO",
+      "lead": "Trabajadores de cada proyecto que deberían vivir en San Juan",
+      "value": "80%",
+      "value_size": 280,
+      "sub": "meta máxima · prioridad para los departamentos cercanos",
+      "bubble": "¡8 de cada 10 puestos para gente de acá!",
+      "source": "Fuente: Ley 2827-M y Decreto 10/2026",
+      "pose_height": 470
+    },
+    {
+      "type": "meter",
+      "pose": "senalando",
+      "kicker": "LA META · PROVEEDORES",
+      "lead": "De las compras mineras, ¿cuánto debería quedar en San Juan?",
+      "value": "60%",
+      "value_size": 260,
+      "fill": 0.6,
+      "left_label": "Proveedores sanjuaninos",
+      "right_label": "Resto",
+      "sub": "Para contar como local: estar en el RE.PRO.MIN.",
+      "bubble": "Más laburo para las empresas de acá.",
+      "source": "Fuente: Ley 2827-M y Decreto 10/2026",
+      "pose_height": 430,
+      "bubble_dy": 40
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "CÓMO FUNCIONA",
+      "title": "Qué tienen que hacer las mineras",
+      "bullets": [
+        {
+          "text": "Presentar, por proyecto, un plan de empleo local y otro de proveedores locales"
+        },
+        {
+          "text": "Informar los avances todos los años; controla el Ministerio de Minería"
+        },
+        {
+          "text": "Las que lleguen a las metas máximas reciben un beneficio fiscal"
+        },
+        {
+          "text": "Ojo: no es un cupo fijo. Se mide según cuántos trabajadores y empresas locales haya",
+          "warn": true
+        }
+      ],
+      "source": "Fuente: Decreto 10/2026, vía Minería y Desarrollo y Ámbito",
+      "bullet_size": 35,
+      "pose_height": 400,
+      "bubble": "¡Por eso hay que capacitarse!",
+      "bubble_dy": 60
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿Y AHORA QUÉ?",
+      "title": "Lo que podés hacer hoy",
+      "bullets": [
+        "¿Tenés una empresa? Preparate para el RE.PRO.MIN.",
+        "¿Buscás trabajo? Capacitate en un oficio minero",
+        "Seguí a Pepa: te aviso cuando haya búsquedas oficiales"
+      ],
+      "wrap": 860,
+      "pose_height": 500,
+      "bubble": "¡Guardalo y compartilo con alguien de San Juan!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "🚨 San Juan cambió las reglas del empleo minero\n\nSe reglamentó la Ley de Desarrollo Local Minero (Ley 2827-M, Decreto 10/2026, publicado el 1 de diciembre). Esto es lo que cambia:\n\n✅ Meta de hasta 80% de trabajadores con residencia en San Juan, con prioridad para los departamentos cercanos a cada proyecto\n✅ Meta de hasta 60% de compras a proveedores sanjuaninos\n✅ Cada proyecto presenta un plan de empleo local y otro de proveedores, e informa sus avances todos los años\n✅ Las mineras que lleguen a las metas máximas reciben un beneficio fiscal\n\n⚠️ Ojo: no es un cupo fijo. Las metas se miden según cuántos trabajadores y empresas locales haya disponibles. Por eso capacitarse es clave.\n\n👉 Si tenés una empresa, preparate para inscribirte en el RE.PRO.MIN. (Registro de Proveedores Mineros de San Juan).\n👉 Si buscás trabajo, seguime: te aviso acá cuando haya búsquedas oficiales.\n\nGuardalo y compartilo con alguien de San Juan 💛\n\nFuentes: Ley 2827-M y Decreto 10/2026 de San Juan; Tiempo de San Juan, Ámbito, Minería y Desarrollo.\n\n#mineria #SanJuan #mineriasanjuan #empleominero #trabajoenmineria #proveedoresmineros #empleolocal #cobre #mineriaargentina #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, festeja frente a una mina de San Juan. Texto: San Juan cambió las reglas del empleo minero. Un sello rojo dice: meta, 8 de cada 10 empleos, sanjuaninos.",
+    "La meta: hasta 80% de los trabajadores de cada proyecto minero con residencia en San Juan, con prioridad para los departamentos cercanos al proyecto.",
+    "La meta: hasta 60% de las compras de las mineras a proveedores sanjuaninos. Para contar como local hay que estar en el RE.PRO.MIN.",
+    "Cómo funciona: cada proyecto presenta un plan de empleo local y otro de proveedores, informa sus avances cada año al Ministerio de Minería, y las que lleguen a las metas máximas reciben un beneficio fiscal. Ojo: no es un cupo fijo, se mide según la oferta local disponible.",
+    "Lo que podés hacer hoy: si tenés una empresa, preparate para el RE.PRO.MIN.; si buscás trabajo, capacitate en un oficio minero; y seguí a Pepa Minera."
+  ],
+  "fact_check": [
+    {
+      "claim": "Ley 2827-M reglamentada por el Decreto 10/2026 (000010-MM-2026), publicado el 1/12/2026",
+      "status": "ok",
+      "sources": [
+        "https://www.mineriaydesarrollo.com/noticias/2026/12/01/28215-san-juan-reglamento-la-ley-de-proveedores-mineros-y-fijo-metas-de-hasta-80por_ciento-de-empleo-local",
+        "https://www.elinversorenergetico.com/san-juan-reglamenta-la-ley-de-desarrollo-local-minero-con-decreto/",
+        "https://aceroyroca.com/2026/12/01/noticias-reglamentacion-ley-desarrollo-local-proveedores-mineros-san-juan/"
+      ]
+    },
+    {
+      "claim": "Meta máxima de 80% de empleo local (residentes en San Juan, prioridad departamentos del área de influencia)",
+      "status": "ok",
+      "sources": [
+        "https://www.mineriaydesarrollo.com/noticias/2026/12/01/28215-san-juan-reglamento-la-ley-de-proveedores-mineros-y-fijo-metas-de-hasta-80por_ciento-de-empleo-local",
+        "https://www.shale24.com/mineria/san-juan-reglamento-su-ley-compre-minero-metas-80-empleo-local-n2192/amp",
+        "https://www.tiempodesanjuan.com/politica/el-gobierno-de-san-juan-envio-el-proyecto-de-ley-de-proveedores-mineros-a-la-camara-de-diputados-local_1781034526/amp"
+      ]
+    },
+    {
+      "claim": "Meta máxima de 60% de compras a proveedores sanjuaninos",
+      "status": "ok",
+      "sources": [
+        "https://www.mineriaydesarrollo.com/noticias/2026/12/01/28215-san-juan-reglamento-la-ley-de-proveedores-mineros-y-fijo-metas-de-hasta-80por_ciento-de-empleo-local",
+        "https://www.tiempodesanjuan.com/mineria/ley-de-desarrollo-local-minero-el-plan-de-san-juan-para-reglamentarla-y-tener-todo-operativo-antes-de-fin-de-ano_1783098834/amp",
+        "https://www.redimin.cl/san-juan-envia-ley-minera-para-elevar-a-80-el-empleo-local-y-60-las-compras-a-proveedores-provinciales"
+      ]
+    },
+    {
+      "claim": "Planes de empleo y proveedores por proyecto, informe anual, control del Ministerio de Minería",
+      "status": "ok",
+      "sources": [
+        "https://www.mineriaydesarrollo.com/noticias/2026/12/01/28215-san-juan-reglamento-la-ley-de-proveedores-mineros-y-fijo-metas-de-hasta-80por_ciento-de-empleo-local",
+        "https://www.tiempodesanjuan.com/mineria/ley-de-desarrollo-local-minero-los-10-puntos-clave-de-un-proyecto-que-blindo-el-consenso-en-san-juan_1781103949/amp"
+      ]
+    },
+    {
+      "claim": "Beneficio fiscal para las que alcancen las metas máximas",
+      "status": "ok",
+      "sources": [
+        "https://www.losandes.com.ar/economia/ley-proveedores-mineros-san-juan-los-requisitos-las-empresas-y-como-acceder-al-credito-fiscal-n6016248",
+        "https://blogdelcontador.com.ar/?p=47137",
+        "https://www.mineriaydesarrollo.com/noticias/2026/12/01/28215-san-juan-reglamento-la-ley-de-proveedores-mineros-y-fijo-metas-de-hasta-80por_ciento-de-empleo-local"
+      ]
+    },
+    {
+      "claim": "No es un cupo fijo: metas medidas según la oferta disponible",
+      "status": "ok",
+      "sources": [
+        "https://www.ambito.com/energia/san-juan-endurece-el-compre-local-minero-nueva-ley-y-vicuna-acelera-la-incorporacion-proveedores-n6297090",
+        "https://www.mineriaydesarrollo.com/noticias/2026/12/01/28215-san-juan-reglamento-la-ley-de-proveedores-mineros-y-fijo-metas-de-hasta-80por_ciento-de-empleo-local"
+      ]
+    },
+    {
+      "claim": "RE.PRO.MIN.: registro de proveedores con arraigo en la provincia",
+      "status": "ok",
+      "sources": [
+        "https://www.ambito.com/energia/san-juan-endurece-el-compre-local-minero-nueva-ley-y-vicuna-acelera-la-incorporacion-proveedores-n6297090",
+        "https://aceroyroca.com/2026/12/01/noticias-reglamentacion-ley-desarrollo-local-proveedores-mineros-san-juan/"
+      ],
+      "note": "No se confirmó si la plataforma ya está abierta: por eso el post dice 'preparate'."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Residencia mínima de 12 o 24 meses",
+      "why": "Una sola fuente (iProfesional) y no queda claro a qué grupo corresponde cada plazo."
+    },
+    {
+      "claim": "Hoy solo 15–20% de las compras mineras van a empresas sanjuaninas",
+      "why": "Una sola fuente, citando a contratistas locales."
+    }
+  ]
+}
