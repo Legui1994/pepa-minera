@@ -1,0 +1,227 @@
+{
+  "id": "2026-12-07-aguinaldo",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "background": "estudio_noticias",
+      "pose": "festejando",
+      "kicker": "TU PLATA · DICIEMBRE",
+      "title": [
+        "¿Cuándo cobrás",
+        "*el aguinaldo?*"
+      ],
+      "title_size": 112,
+      "sub": "Fecha límite y cuánto te toca",
+      "sticker": [
+        [
+          "VENCE EL",
+          30
+        ],
+        [
+          "18",
+          110
+        ],
+        [
+          "de diciembre",
+          34
+        ]
+      ],
+      "sticker_at": [
+        235,
+        1045
+      ],
+      "sticker_r": 200
+    },
+    {
+      "type": "stat",
+      "pose": "senalando",
+      "kicker": "LA FECHA",
+      "lead": "Último día para pagarte la segunda cuota del aguinaldo",
+      "value": "18/12",
+      "value_size": 260,
+      "sub": "viernes · con margen de 4 días hábiles, hasta el jueves 24",
+      "bubble": "¡Agendalo!",
+      "pose_height": 470,
+      "source": "Fuente: Ley de Contrato de Trabajo (art. 122), vía La Nación y El Destape"
+    },
+    {
+      "type": "points",
+      "pose": "explicando",
+      "kicker": "LA CUENTA",
+      "title": "Cómo se calcula",
+      "bullets": [
+        {
+          "text": "Buscá tu mejor sueldo bruto entre julio y diciembre"
+        },
+        {
+          "text": "Dividilo por 2: ese es tu aguinaldo"
+        },
+        {
+          "text": "No es un promedio: se toma el mes más alto, con horas extra y adicionales"
+        },
+        {
+          "text": "Si no trabajaste el semestre completo, cobrás la parte proporcional",
+          "warn": true
+        }
+      ],
+      "bubble": "¡Es más fácil de lo que parece!",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: La Nación, Uno Santa Fe y Tiempo de San Juan"
+    },
+    {
+      "type": "stat",
+      "pose": "sorprendida",
+      "kicker": "EJEMPLO",
+      "lead": "Si tu mejor sueldo bruto del semestre fue de $800.000, te corresponden",
+      "value": "$400.000",
+      "value_size": 190,
+      "sub": "brutos · llevan los mismos descuentos que el sueldo",
+      "bubble": "¡La mitad de tu mejor sueldo!",
+      "pose_height": 450,
+      "source": "Cálculo de ejemplo con la regla de la ley"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "QUIÉN COBRA Y CUÁNDO",
+      "title": "Fechas según tu caso",
+      "bullets": [
+        {
+          "text": "Trabajo en blanco (privado): hasta el 18/12, con margen hasta el 24"
+        },
+        {
+          "text": "Jubilados y pensionados: ANSES paga del 9 al 23/12, según tu DNI"
+        },
+        {
+          "text": "Estatales de San Juan: la Provincia todavía no anunció la fecha",
+          "warn": true
+        }
+      ],
+      "bubble": "Te aviso cuando salga.",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: ANSES, vía Perfil y Diario Mendoza"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "TUS DERECHOS",
+      "title": "¿Y si no te pagan?",
+      "bullets": [
+        "Después del 24/12, la empresa ya está en mora",
+        "Mandá un telegrama laboral: es gratis",
+        "Denunciá en la Subsecretaría de Trabajo: tu gremio te puede acompañar"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Guardalo y compartilo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "💰 ¿Cuándo cobrás el aguinaldo? Todo lo que tenés que saber\n\n📅 Fecha límite: viernes 18 de diciembre. La ley le da a la empresa un margen de 4 días hábiles, así que como tarde tiene que estar depositado el jueves 24.\n\n🧮 Cómo se calcula:\n✅ Buscá tu mejor sueldo bruto entre julio y diciembre\n✅ Dividilo por 2: ese es tu aguinaldo\n✅ No es un promedio: se toma el mes más alto, con horas extra y adicionales\n✅ Si no trabajaste el semestre completo, cobrás la parte proporcional\n\n👉 Ejemplo: si tu mejor sueldo bruto fue de $800.000, te corresponden $400.000 brutos (llevan los mismos descuentos que el sueldo).\n\n👵 Jubilados y pensionados: ANSES lo paga junto con el haber, del 9 al 23 de diciembre según la terminación del DNI.\n🏛️ Estatales de San Juan: la Provincia todavía no anunció la fecha. Te aviso apenas salga.\n\n⚠️ ¿Y si no te pagan? Después del 24/12 la empresa ya está en mora. Primero reclamá en la empresa; si no responden, mandá un telegrama laboral (es gratis) y denunciá en la Subsecretaría de Trabajo. Tu gremio te puede acompañar.\n\nGuardalo para no olvidarte la fecha y compartilo con alguien que está esperando el aguinaldo 💛\n\nFuentes: Ley de Contrato de Trabajo (art. 122); La Nación, El Destape, Tiempo de San Juan, Uno Santa Fe; ANSES vía Perfil y Diario Mendoza; iProfesional y LM Neuquén.\n\n#aguinaldo #aguinaldo2026 #SanJuan #sueldo #trabajo #derechoslaborales #ANSES #jubilados #empleo #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, festeja en un estudio de noticias. Texto: ¿Cuándo cobrás el aguinaldo? Fecha límite, cuánto te toca y qué hacer si no llega. Un sello rojo dice: vence el 18 de diciembre.",
+    "La fecha: el último día para pagar la segunda cuota del aguinaldo es el viernes 18 de diciembre, con un margen de 4 días hábiles, hasta el jueves 24.",
+    "Cómo se calcula: buscá tu mejor sueldo bruto entre julio y diciembre y dividilo por 2. No es un promedio: se toma el mes más alto, con horas extra y adicionales. Si no trabajaste el semestre completo, cobrás la parte proporcional.",
+    "Ejemplo: si tu mejor sueldo bruto del semestre fue de 800.000 pesos, te corresponden 400.000 pesos brutos, con los mismos descuentos que el sueldo.",
+    "Fechas según tu caso: trabajo privado en blanco, hasta el 18 de diciembre con margen hasta el 24; jubilados y pensionados, ANSES paga del 9 al 23 de diciembre según el DNI; estatales de San Juan, la Provincia todavía no anunció la fecha.",
+    "¿Y si no te pagan? Después del 24 de diciembre la empresa ya está en mora. Mandá un telegrama laboral, que es gratis, y denunciá en la Subsecretaría de Trabajo; tu gremio te puede acompañar."
+  ],
+  "fact_check": [
+    {
+      "claim": "La segunda cuota vence el viernes 18/12/2026 (art. 122 de la Ley 20.744)",
+      "status": "ok",
+      "sources": [
+        "https://www.lanacion.com.ar/economia/calendario-del-aguinaldo-2026-cuando-se-cobra-y-como-se-calcula-nid24112026/",
+        "https://www.unosantafe.com.ar/informacion-general/aguinaldo-diciembre-2026-como-calcular-cuanto-se-cobra-y-cual-es-la-fecha-limite-pago-n10295897.html",
+        "https://www.tiempodesanjuan.com/el-pais/aguinaldo-de-diciembre-2026-cual-es-la-fecha-limite-para-cobrarlo-y-como-calcular-cuanto-te-corresponde_1796382882"
+      ]
+    },
+    {
+      "claim": "Margen de 4 días hábiles: hasta el jueves 24/12",
+      "status": "ok",
+      "sources": [
+        "https://www.eldestapeweb.com/economia/cuando-puede-cobrar-aguinaldo-diciembre-2026-fecha-limite-2026124141251",
+        "https://www.tiempodesanjuan.com/el-pais/aguinaldo-de-diciembre-2026-cual-es-la-fecha-limite-para-cobrarlo-y-como-calcular-cuanto-te-corresponde_1796382882"
+      ]
+    },
+    {
+      "claim": "Se calcula como el 50% de la mejor remuneración bruta mensual del semestre (no promedio), con conceptos remunerativos",
+      "status": "ok",
+      "sources": [
+        "https://www.lanacion.com.ar/economia/paso-a-paso-como-calcular-tu-aguinaldo-de-diciembre-2026-nid02122026/",
+        "https://www.unosantafe.com.ar/informacion-general/aguinaldo-diciembre-2026-como-calcular-cuanto-se-cobra-y-cual-es-la-fecha-limite-pago-n10295897.html",
+        "https://www.elobservador.com/argentina/economia/aguinaldo-diciembre-2026-como-se-calcula-cual-es-la-fecha-limite-pago-y-que-descuentos-se-aplica-el-monto-n6064429"
+      ]
+    },
+    {
+      "claim": "Si no se trabajó el semestre completo, se cobra proporcional",
+      "status": "ok",
+      "sources": [
+        "https://www.lanacion.com.ar/economia/paso-a-paso-como-calcular-tu-aguinaldo-de-diciembre-2026-nid02122026/",
+        "https://www.contextotucuman.com/nota/430482/aguinaldo-de-diciembre-2026-cuando-se-cobra-quienes-lo-reciben-fecha-limite-y-como-calcular-el-monto-.html"
+      ]
+    },
+    {
+      "claim": "Ejemplo: $800.000 de mejor sueldo → $400.000 brutos",
+      "status": "ok",
+      "sources": [],
+      "note": "Cuenta propia con la regla del 50%; no es un dato de prensa."
+    },
+    {
+      "claim": "ANSES paga el aguinaldo a jubilados y pensionados del 9 al 23/12 según DNI",
+      "status": "ok",
+      "sources": [
+        "https://www.perfil.com/economia/anses-confirmo-el-calendario-de-pagos-de-diciembre-con-el-aguinaldo-cuando-cobran-jubilados-pensionados-y-beneficiarios-de-la-auh-aFyqe6Y795F1",
+        "https://www.diariomendoza.com.ar/economia/aguinaldo-jubilados-anses-confirmo-calendario-pagos-diciembre-n187601",
+        "https://www.c5n.com/economia/aguinaldo-jubilados-anses-diciembre-2026-las-fechas-cobro-segun-la-terminacion-del-dni-n256007"
+      ],
+      "note": "La Gaceta publicó un orden distinto por DNI; por eso el post no detalla día por DNI."
+    },
+    {
+      "claim": "Estatales de San Juan: la Provincia todavía no anunció la fecha",
+      "status": "revisar",
+      "sources": [
+        "https://noticiasd.com/argentina/san-juan/aguinaldo-de-diciembre-2026-cuando-cobran-los-estatales-de-san-juan-201347019",
+        "https://diariolaprovinciasj.com/el-pais/aguinaldo-de-diciembre-2026-cuando-se-cobra-y-cual-es-la-fecha-limite-para-pagarlo-403481/"
+      ],
+      "note": "Al 3/12 no había fecha oficial y no se encontró anuncio posterior. Revisar sisanjuan.gob.ar antes de publicar."
+    },
+    {
+      "claim": "Si no pagan: reclamo interno, telegrama laboral gratuito, denuncia ante Trabajo; el gremio puede acompañar",
+      "status": "ok",
+      "sources": [
+        "https://www.iprofesional.com/legales/455606-no-me-depositaron-aguinaldo-hasta-cuando-hay-tiempo-como-reclamar",
+        "https://www.lmneuquen.com/pais/que-pasa-si-todavia-no-te-pagaron-el-aguinaldo-y-como-hacer-un-reclamo-legal-n1197915"
+      ]
+    },
+    {
+      "claim": "En San Juan los reclamos se presentan en la Subsecretaría de Trabajo",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/economia/en-san-juan-hay-empresas-que-no-pagan-el-aguinaldo-y-hay-presentaciones-trabajo-n330110",
+        "https://www.tiempodesanjuan.com/san-juan/la-situacion-es-insostenible-la-respuesta-del-sec-la-denuncia-contra-un-mayorista-san-juan-n408432"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Fórmula proporcional exacta (mitad del mejor sueldo ÷ 180 × días trabajados)",
+      "why": "Las fuentes usan métodos distintos (por días o por meses); se dice solo 'parte proporcional'."
+    },
+    {
+      "claim": "Bono de $70.000 para jubilados con haber mínimo",
+      "why": "No hace al tema central; se puede hacer un post aparte."
+    },
+    {
+      "claim": "Fecha de cobro de cada terminación de DNI en ANSES",
+      "why": "La Gaceta publica un orden distinto al del resto."
+    }
+  ]
+}
