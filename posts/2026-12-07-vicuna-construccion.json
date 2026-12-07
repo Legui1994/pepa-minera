@@ -1,0 +1,242 @@
+{
+  "id": "2026-12-07-vicuna-construccion",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inspired_by": "Post de @diariodecuyoweb del 6/12 (solo la idea; imágenes y textos propios)",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "estudio_noticias",
+      "pose": "sorprendida",
+      "kicker": "ES OFICIAL · SAN JUAN",
+      "title": [
+        "Vicuña",
+        "*ya empezó*",
+        "*a construir*"
+      ],
+      "title_size": 118,
+      "sub": "Empleo, contratos y fechas",
+      "sticker": [
+        [
+          "PICO DE OBRA",
+          24
+        ],
+        [
+          "+10.000",
+          56
+        ],
+        [
+          "empleos",
+          40
+        ]
+      ],
+      "sticker_at": [
+        235,
+        1045
+      ],
+      "sticker_r": 200
+    },
+    {
+      "type": "compare",
+      "pose": "festejando",
+      "kicker": "EMPLEO",
+      "lead": "Trabajadores directos e indirectos en Vicuña",
+      "from": {
+        "value": "1.881",
+        "label": "Hoy"
+      },
+      "to": {
+        "value": "+10.000",
+        "label": "Pico 2028–2030"
+      },
+      "badge": "×5",
+      "bubble": "¡Y la DIA permite llegar hasta 16.000!",
+      "source": "Fuente: Vicuña, vía Diario de Cuyo y El Monterizo"
+    },
+    {
+      "type": "timeline",
+      "pose": "explicando",
+      "kicker": "LOS TIEMPOS",
+      "title": "De la obra al primer cobre",
+      "events": [
+        {
+          "year": "2026",
+          "title": "USD 800 M invertidos",
+          "sub": "obras tempranas"
+        },
+        {
+          "year": "2027",
+          "title": "Más de USD 2.000 M",
+          "sub": "84 contratos y obra a pleno"
+        },
+        {
+          "year": "2028–2030",
+          "title": "Pico de obra",
+          "sub": "más de 10.000 empleos"
+        },
+        {
+          "year": "2.º sem. 2030",
+          "title": "Primer cobre",
+          "sub": "también oro y plata",
+          "highlight": true
+        }
+      ],
+      "bubble": "¡Anotá las fechas!",
+      "pose_height": 390,
+      "source": "Fuente: Vicuña, vía Diario de Cuyo, Forbes y Bloomberg Línea"
+    },
+    {
+      "type": "stat",
+      "pose": "senalando",
+      "kicker": "PROVEEDORES",
+      "lead": "Contratos de bienes y servicios que Vicuña prevé para 2027",
+      "value": "84",
+      "value_size": 300,
+      "sub": "de menos de USD 500 mil a más de USD 50 M",
+      "bubble": "¡Oportunidad para empresas de acá!",
+      "pose_height": 480,
+      "source": "Fuente: Vicuña, vía Diario de Cuyo y Examedia"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "QUÉ VAN A NECESITAR",
+      "title": "Rubros de esos contratos",
+      "bullets": [
+        {
+          "text": "Equipos eléctricos, transformadores y cables"
+        },
+        {
+          "text": "Estructuras metálicas, bombas y tuberías"
+        },
+        {
+          "text": "Ingeniería, mantenimiento y gestión de residuos"
+        },
+        {
+          "text": "Recordá: la nueva ley de San Juan fija una meta de 60% de compras a proveedores sanjuaninos",
+          "warn": true
+        }
+      ],
+      "bubble": "¿Tu empresa hace alguno?",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Vicuña, vía Diario de Cuyo · Ley 2827-M"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿QUERÉS TRABAJAR AHÍ?",
+      "title": "Cómo prepararte",
+      "bullets": [
+        "Postulate solo en la web oficial de Vicuña: vicunacorp.com",
+        "Nunca pagues por un puesto: las búsquedas reales son gratis",
+        "Seguí a Pepa: te aviso cuando abran búsquedas"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Guardalo y compartilo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "🏗️ ¡Vicuña ya empezó a construir en San Juan!\n\nEl proyecto de cobre de BHP y Lundin Mining arrancó la construcción de Josemaría. Lo que tenés que saber:\n\n👷 Hoy trabajan 1.881 personas (directos e indirectos). En el pico de obra, entre 2028 y 2030, proyectan más de 10.000\n💰 En 2026 invirtieron USD 800 millones y para 2027 prevén más de USD 2.000 millones\n📋 Prevén 84 contratos de bienes y servicios para 2027: equipos eléctricos, transformadores, cables, estructuras metálicas, bombas, tuberías, ingeniería, mantenimiento y gestión de residuos\n🛣️ Entre las obras: fundaciones para los molinos, conexiones eléctricas, agua y el Corredor Norte, un camino de 220 km desde Angualasto\n⛏️ Primer cobre, oro y plata: segundo semestre de 2030\n\n📌 Recordá: la nueva ley de San Juan fija metas de hasta 80% de empleo local y 60% de compras a proveedores sanjuaninos.\n\n¿Querés trabajar ahí? Postulate solo en la web oficial de Vicuña y nunca pagues por un puesto. Seguime y te aviso cuando abran búsquedas 🙌\n\nFuentes: Vicuña, vía Diario de Cuyo, Canal 13 San Juan, Forbes Argentina y Bloomberg Línea.\n\n#mineria #SanJuan #Vicuña #Josemaria #cobre #empleominero #trabajoenmineria #proveedoresmineros #mineriaargentina #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sorprendida en un estudio de noticias. Texto: Vicuña ya empezó a construir. Empleo, contratos y fechas. Un sello rojo dice: pico de obra, más de 10.000 empleos.",
+    "Trabajadores directos e indirectos en Vicuña: hoy 1.881, en el pico de obra entre 2028 y 2030 más de 10.000, unas 5 veces más. La declaración de impacto ambiental permite llegar a 16.000.",
+    "Línea de tiempo de Vicuña: 2026, 800 millones de dólares invertidos en obras tempranas; 2027, más de 2.000 millones, 84 contratos y obra a pleno; 2028 a 2030, pico de obra con más de 10.000 empleos; segundo semestre de 2030, primer cobre, también oro y plata.",
+    "Vicuña prevé 84 contratos de bienes y servicios para 2027, de menos de 500 mil a más de 50 millones de dólares.",
+    "Rubros de esos contratos: equipos eléctricos, transformadores y cables; estructuras metálicas, bombas y tuberías; ingeniería, mantenimiento y gestión de residuos. La nueva ley de San Juan fija una meta de 60% de compras a proveedores sanjuaninos.",
+    "Cómo prepararte: postulate solo en la web oficial de Vicuña, vicunacorp.com; nunca pagues por un puesto; seguí a Pepa Minera."
+  ],
+  "fact_check": [
+    {
+      "claim": "Vicuña empezó la construcción de Josemaría",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/cuyo-minero/vicuna-empezo-construir-los-tiempos-previstos-84-contratos-y-2000-millones-dolares-2027-n6590482",
+        "https://www.canal13sanjuan.com/san-juan/vicuna-puso-en-marcha-la-construccion-de-josemaria-en-san-juan-y-acelera-las-licitaciones-de-obra_a6b11b50959d8ba7b5a4c573e",
+        "https://www.forbesargentina.com/negocios/empieza-construccion-mayor-proyecto-cobre-argentino-us-8700-millones-inversion-n103834"
+      ]
+    },
+    {
+      "claim": "1.881 trabajadores directos e indirectos hoy",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/cuyo-minero/vicuna-empezo-construir-los-tiempos-previstos-84-contratos-y-2000-millones-dolares-2027-n6590482",
+        "https://elmonterizo.com/vicuna-ya-mueve-tierra-los-84-contratos-y-los-2000-millones-que-se-vienen-en-2027"
+      ],
+      "note": "En mayo se habían informado 2.676: el número varía según el momento de la obra."
+    },
+    {
+      "claim": "Pico de más de 10.000 empleos (2028–2030); la DIA contempla hasta 16.000",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/cuyo-minero/vicuna-empezo-construir-los-tiempos-previstos-84-contratos-y-2000-millones-dolares-2027-n6590482",
+        "https://www.0264noticias.com.ar/noticias/2026/12/03/119477-tras-el-anuncio-vicuna-proyecta-10000-empleos-en-el-pico-de-construccion-de-josemaria-donde-mandar-el-curriculum-y-los-tiempos-que-manejan-para-la-contratacion-de-mano-de-obra",
+        "https://elmonterizo.com/vicuna-ya-mueve-tierra-los-84-contratos-y-los-2000-millones-que-se-vienen-en-2027"
+      ]
+    },
+    {
+      "claim": "84 contratos para 2027, de menos de USD 500 mil a más de USD 50 M",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/cuyo-minero/vicuna-empezo-construir-los-tiempos-previstos-84-contratos-y-2000-millones-dolares-2027-n6590482",
+        "https://elmonterizo.com/vicuna-ya-mueve-tierra-los-84-contratos-y-los-2000-millones-que-se-vienen-en-2027",
+        "https://www.examedia.com.ar/portada/post/88369036"
+      ]
+    },
+    {
+      "claim": "USD 800 M invertidos en 2026",
+      "status": "ok",
+      "sources": [
+        "https://www.losandes.com.ar/economia/vicuna-activa-inversiones-mas-us-800-millones-y-adjudica-una-obra-clave-su-campamento-n5993817",
+        "https://www.bloomberglinea.com/latinoamerica/argentina/vicuna-acelera-proyecto-de-cobre-con-inversiones-por-us800-millones-en-2026-y-espera-por-el-rigi/"
+      ]
+    },
+    {
+      "claim": "Más de USD 2.000 M en 2027",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/cuyo-minero/vicuna-empezo-construir-los-tiempos-previstos-84-contratos-y-2000-millones-dolares-2027-n6590482",
+        "https://elmonterizo.com/vicuna-ya-mueve-tierra-los-84-contratos-y-los-2000-millones-que-se-vienen-en-2027"
+      ]
+    },
+    {
+      "claim": "Primer cobre, oro y plata en el 2.º semestre de 2030",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/cuyo-minero/vicuna-empezo-construir-los-tiempos-previstos-84-contratos-y-2000-millones-dolares-2027-n6590482",
+        "https://bardeo.news/futuro/dos-gigantes-mineros-invertiran-us-8-700-millones-para-extraer-cobre_a6b15a19221b373160b74756c"
+      ]
+    },
+    {
+      "claim": "Corredor Norte de 220 km desde Angualasto",
+      "status": "ok",
+      "sources": [
+        "https://www.forbesargentina.com/negocios/vicuna-pone-marcha-primeras-obras-infraestructura-caminos-n97738",
+        "https://www.parlamentario.com/?p=467854"
+      ],
+      "note": "Una nota anterior de Tiempo de San Juan hablaba de más de 170 km."
+    },
+    {
+      "claim": "Web oficial de empleo: vicunacorp.com (Careers)",
+      "status": "ok",
+      "sources": [
+        "https://vicuna.hiringroom.com/jobs/get_vacancy/680f9e44b99dab3a5f3142a2"
+      ],
+      "note": "No se pudo abrir desde la sesión (red bloqueada); conviene que la persona revise el link antes de publicar."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "USD 3.200 M en 2028",
+      "why": "Solo aparece en Diario de Cuyo."
+    },
+    {
+      "claim": "'En verano aceleramos las contrataciones' (José Morea)",
+      "why": "Cita de una sola nota; se deja para cuando haya búsquedas concretas."
+    }
+  ]
+}

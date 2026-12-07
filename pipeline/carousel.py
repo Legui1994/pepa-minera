@@ -153,7 +153,7 @@ def slide_cover(s, i, n):
     d = ImageDraw.Draw(im)
     hazard(d, 0)
     pill(d, M, 70, s['kicker'], COPPER)
-    f = font('black', 104); y = 180
+    f = font('black', s.get('title_size', 104)); y = 180
     for line in s['title']:
         parts = line.split('*'); x = M
         for k, part in enumerate(parts):
@@ -161,7 +161,7 @@ def slide_cover(s, i, n):
             col = GOLD if k % 2 else CREAM
             d.text((x, y), part, font=f, fill=col, stroke_width=8, stroke_fill=INK)
             x += tsize(d, part, f)[0] + (12 if part.endswith(' ') else 0)
-        y += 122
+        y += round(f.size * 1.17)
     fs = font('black', 46)
     t = s['sub'] + '  →'; tw, _ = tsize(d, t, fs)
     d.rounded_rectangle([M, y + 26, M + tw + 56, y + 26 + 82], 41, fill=GOLD, outline=INK, width=6)
@@ -296,7 +296,37 @@ def slide_points(s, i, n):
     footer(ImageDraw.Draw(im), s['source'], maxw=px - M - 20)
     return im
 
-RENDER = {'points': slide_points, 'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta}
+def slide_timeline(s, i, n):
+    """Línea de tiempo: año en una ficha a la izquierda, hito y detalle a la derecha."""
+    im = paper_bg(); d = ImageDraw.Draw(im); header(d, i, n)
+    pill(d, M, 150, s['kicker'], COPPER)
+    f = font('black', 60); y = 254
+    for l in wrap(d, s['title'], f, W - 2 * M):
+        d.text((M, y), l, font=f, fill=INK); y += 72
+    y += 34
+    fy, ft, fs = font('black', 32), font('black', 48), font('bold', 35)
+    cw = 250; tx = M + cw + 34; tw = W - M - tx
+    rows = []
+    for e in s['events']:
+        tl = wrap(d, e['title'], ft, tw); sl = wrap(d, e['sub'], fs, tw) if e.get('sub') else []
+        rows.append((e, tl, sl, max(66, len(tl) * 58 + len(sl) * 44) + 42))
+    cx = M + cw // 2
+    d.line([(cx, y + 30), (cx, y + sum(r[3] for r in rows[:-1]) + 30)], fill=INK, width=8)
+    for e, tl, sl, h in rows:
+        hl = e.get('highlight')
+        d.rounded_rectangle([M, y, M + cw, y + 62], 31, fill=COPPER if hl else GOLD, outline=INK, width=5)
+        bb = d.textbbox((0, 0), e['year'], font=fy)
+        d.text((cx - (bb[2] - bb[0]) / 2 - bb[0], y + 31 - (bb[3] - bb[1]) / 2 - bb[1]), e['year'], font=fy, fill=CREAM if hl else INK)
+        yy = y + 4
+        for l in tl: d.text((tx, yy), l, font=ft, fill=INK); yy += 58
+        for l in sl: d.text((tx, yy), l, font=fs, fill=BROWN); yy += 44
+        y += h
+    px, py, p = place_pepa(im, s, height=s.get('pose_height', 400))
+    if s.get('bubble'): say(im, s, px, py, p, s.get('bubble_dy', 40))
+    footer(ImageDraw.Draw(im), s['source'], maxw=px - M - 20)
+    return im
+
+RENDER = {'timeline': slide_timeline, 'points': slide_points, 'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta}
 
 def main(post_path, out_dir):
     post = json.load(open(post_path)); os.makedirs(out_dir, exist_ok=True)
