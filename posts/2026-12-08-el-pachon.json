@@ -1,0 +1,258 @@
+{
+  "id": "2026-12-08-el-pachon",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "pensando",
+      "kicker": "SAN JUAN · CHILE",
+      "title": [
+        "El gigante",
+        "*dormido*",
+        "del cobre"
+      ],
+      "title_size": 120,
+      "sub": "El Pachón: más de 60 años esperando",
+      "sticker": [
+        [
+          "A",
+          30
+        ],
+        [
+          "5 km",
+          84
+        ],
+        [
+          "de Chile",
+          36
+        ]
+      ],
+      "sticker_at": [
+        235,
+        1045
+      ],
+      "sticker_r": 200
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "EL TAMAÑO",
+      "lead": "Lo que Glencore calcula invertir en la primera etapa de El Pachón",
+      "value": "USD 9.500 M",
+      "value_size": 170,
+      "sub": "Pidió entrar al RIGI en agosto de 2025",
+      "bubble": "¡Es una cifra gigante!",
+      "pose_height": 470,
+      "source": "Fuente: Glencore, vía Bloomberg Línea, Forbes Argentina y Los Andes"
+    },
+    {
+      "type": "timeline",
+      "pose": "senalando",
+      "kicker": "60 AÑOS DE ESPERA",
+      "title": "¿Ahora sí despierta?",
+      "events": [
+        {
+          "year": "AÑOS 60",
+          "title": "Se descubre",
+          "sub": "en Calingasta, en plena cordillera"
+        },
+        {
+          "year": "2013",
+          "title": "Pasa a Glencore",
+          "sub": "cuando compra la minera Xstrata"
+        },
+        {
+          "year": "2027",
+          "title": "Estudio ambiental",
+          "sub": "lo presentaría en el primer trimestre",
+          "highlight": true
+        },
+        {
+          "year": "2027-28",
+          "title": "Primeras obras",
+          "sub": "caminos y campamentos, si se aprueban"
+        }
+      ],
+      "bubble": "¡Paciencia de minero!",
+      "pose_height": 330,
+      "source": "Fuente: Tiempo de San Juan, Diario de Cuyo, Panorama Minero y BNamericas"
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "EL LAZO CON CHILE",
+      "title": "¿Agua del Pacífico?",
+      "bullets": [
+        {
+          "text": "Está entre 3.600 y 4.200 metros, a unos 5 km de la frontera"
+        },
+        {
+          "text": "Glencore estudia traer agua de mar desalada desde Chile"
+        },
+        {
+          "text": "Por ahora es solo un estudio: «no hay ningún compromiso de financiamiento», aclaró Glencore",
+          "warn": true
+        }
+      ],
+      "bubble": "¿Te suena? ¡Como Collahuasi!",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Panorama Minero, BNamericas, Parlamentario y Diario de Cuyo"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "LAS DOS CAMPANAS",
+      "title": "Ojo con esto",
+      "bullets": [
+        {
+          "text": "Glencore dice que ahora lo va a acelerar"
+        },
+        {
+          "text": "Todavía tiene que presentar el estudio ambiental y que se lo aprueben"
+        },
+        {
+          "text": "Lleva más de 60 años de anuncios que no se cumplieron",
+          "warn": true
+        }
+      ],
+      "bubble": "Ilusión sí, pero con datos.",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Diario de Cuyo, Examedia, Tiempo de San Juan y Panorama Minero"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿QUÉ OPINÁS?",
+      "title": "¿Esta vez despierta?",
+      "bullets": [
+        "Contame en los comentarios",
+        "Compartilo con alguien de Calingasta",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "⛰️ El Pachón: el gigante dormido del cobre, a 5 km de Chile\n\nEstá en Calingasta, San Juan, entre 3.600 y 4.200 metros de altura y a unos 5 km de la frontera con Chile. Se conoce hace más de 60 años y todavía no es una mina.\n\n💰 Glencore calcula invertir unos USD 9.500 millones en la primera etapa. En agosto de 2025 pidió entrar al RIGI.\n\n📅 Lo que viene:\n✅ Primer trimestre de 2027: presentaría el estudio de impacto ambiental\n✅ 2027-2028: primeras obras (caminos y campamentos), si se aprueban\n\n🌊 El lazo con Chile: Glencore estudia traer agua de mar desalada desde Chile, como hace Collahuasi en Tarapacá. Pero aclaró que es solo un estudio y que «no hay ningún compromiso de financiamiento».\n\n⚖️ Las dos campanas: Glencore dice que ahora lo va a acelerar, pero todavía tiene que presentar el estudio ambiental y que se lo aprueben. Y El Pachón lleva más de 60 años de anuncios que no se cumplieron.\n\n¿Esta vez despierta? Te leo en los comentarios 👇\n\nFuentes: Panorama Minero, BNamericas, Diario Huarpe, Diario de Cuyo, Tiempo de San Juan, Parlamentario, Examedia, Bloomberg Línea, Forbes Argentina y Los Andes.\n\n#ElPachon #Calingasta #SanJuan #cobre #mineria #Glencore #Chile #mineriaargentina #mineriachilena #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, pensativa frente a una mina en la cordillera. Texto: El gigante dormido del cobre. El Pachón: más de 60 años esperando. Un sello rojo dice: a 5 kilómetros de Chile.",
+    "Glencore calcula invertir 9.500 millones de dólares en la primera etapa de El Pachón. Pidió entrar al RIGI en agosto de 2025.",
+    "Línea de tiempo: en los años 60 se descubre el yacimiento en Calingasta; en 2013 pasa a Glencore cuando compra la minera Xstrata; en el primer trimestre de 2027 presentaría el estudio ambiental; en 2027 y 2028, primeras obras, caminos y campamentos, si se aprueban.",
+    "El lazo con Chile: El Pachón está entre 3.600 y 4.200 metros, a unos 5 kilómetros de la frontera. Glencore estudia traer agua de mar desalada desde Chile, pero aclaró que no hay ningún compromiso de financiamiento.",
+    "Ojo con esto: Glencore dice que ahora lo va a acelerar, pero todavía tiene que presentar el estudio ambiental y que se lo aprueben. Lleva más de 60 años de anuncios que no se cumplieron.",
+    "¿Esta vez despierta? Contame en los comentarios, compartilo con alguien de Calingasta y seguí a Pepa Minera para minería de Chile y Argentina."
+  ],
+  "fact_check": [
+    {
+      "claim": "USD 9.500 M para la primera etapa; pidió el RIGI en agosto de 2025",
+      "status": "ok",
+      "sources": [
+        "https://www.bloomberglinea.com/latinoamerica/argentina/gigante-minero-presento-dos-proyectos-de-adhesion-al-rigi-en-argentina-por-us13000-millones/",
+        "https://www.forbesargentina.com/negocios/otro-gigante-mundial-mineria-presenta-rigi-us-13500-millones-dos-proyectos-cobre-n76884/amp",
+        "https://www.losandes.com.ar/economia/una-multinacional-impulsa-dos-grandes-proyectos-cobre-argentina-us13500-millones-n5959602",
+        "https://www.redimin.cl/glencore-apunta-a-2027-para-presentar-evaluacion-ambiental-de-el-pachon-y-avanzar-con-inversion-por-us-9-500-millones"
+      ]
+    },
+    {
+      "claim": "Estudio de impacto ambiental en el primer trimestre de 2027",
+      "status": "ok",
+      "sources": [
+        "https://www.panorama-minero.com/es/news/el-pachon-glencore-apunta-a-presentar-el-estudio-ambiental-en-el-primer-trimestre-de-2027-e-iniciar-obras-tempranas-en-2027-y-2028",
+        "https://www.bnamericas.com/en/news/glencore-to-file-environmental-study-for-argentinas-el-pachon-copper-in-2027",
+        "https://www.diariohuarpe.com/nota/glencore-confirmo-que-el-pachon-presentara-su-estudio-ambiental-en-2027-202612219390"
+      ]
+    },
+    {
+      "claim": "Obras tempranas (caminos y campamentos) en 2027-2028",
+      "status": "ok",
+      "sources": [
+        "https://www.panorama-minero.com/es/news/el-pachon-glencore-apunta-a-presentar-el-estudio-ambiental-en-el-primer-trimestre-de-2027-e-iniciar-obras-tempranas-en-2027-y-2028",
+        "https://aceroyroca.com/2026/11/26/noticias-el-pachon-inversion-2027-obras-tempranas-calingasta/"
+      ]
+    },
+    {
+      "claim": "Glencore estudia traer agua desalada del Pacífico; no hay compromiso de financiamiento",
+      "status": "ok",
+      "sources": [
+        "https://www.panorama-minero.com/es/news/el-pachon-glencore-apunta-a-presentar-el-estudio-ambiental-en-el-primer-trimestre-de-2027-e-iniciar-obras-tempranas-en-2027-y-2028",
+        "https://www.bnamericas.com/en/news/glencore-to-file-environmental-study-for-argentinas-el-pachon-copper-in-2027",
+        "https://www.parlamentario.com/2026/11/30/glencore-evalua-traer-agua-del-pacifico-para-el-pachon/",
+        "https://infomineria.info/nota-principal-2/glencore-evalua-construir-un-acueducto-de-200-kilometros-desde-chile-para-abastecer-a-el-pachon"
+      ],
+      "note": "Todas las notas salen de las mismas declaraciones de Martín Pérez de Solay (Glencore Argentina). Por eso se dice 'estudia' y se aclara que no hay compromiso."
+    },
+    {
+      "claim": "Entre 3.600 y 4.200 m de altura, a unos 5 km de la frontera con Chile",
+      "status": "ok",
+      "sources": [
+        "https://elinversorenergetico.com/?p=9439",
+        "https://www.diariodecuyo.com.ar/noticias/el-gigante-dormido-de-calingasta-611174.html"
+      ],
+      "note": "Otra fuente dice hasta 4.220 m."
+    },
+    {
+      "claim": "Se conoce hace más de 60 años (descubierto en los años 60) y lleva décadas de anuncios incumplidos",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/mineria/el-gigante-del-cobre-sanjuanino-que-no-despierta-medio-siglo-anuncios-fallidos-n419643/amp",
+        "https://www.diariodecuyo.com.ar/suplementos/Un-yacimiento-con-mas-de-50-anos-de-iniciativas-exploratorias-20150507-0152.html"
+      ],
+      "note": "Tiempo de San Juan da 1964; Diario de Cuyo hablaba en 2015 de 'más de 50 años'. Se usa 'años 60' por prudencia."
+    },
+    {
+      "claim": "Pasa a Glencore en 2013 con la compra de Xstrata",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/mineria/el-gigante-del-cobre-sanjuanino-que-no-despierta-medio-siglo-anuncios-fallidos-n419643/amp",
+        "https://www.diariodecuyo.com.ar/suplementos/La-trayectoria-completa-del-proyecto-20130507-0149.html"
+      ]
+    },
+    {
+      "claim": "Glencore dice que acelerará el proyecto",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/cuyo-minero/glencore-adelanto-que-acelerara-el-proyecto-pachon-san-juan-y-preve-presentar-el-rigi-2027-n6590235",
+        "https://www.examedia.com.ar/portada/post/88354201"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Acueducto de unos 200 km desde Chile",
+      "why": "Una sola fuente (Infominería)."
+    },
+    {
+      "claim": "Producción de 280.000 a 350.000 toneladas de cobre por año y vida útil de 25 a 30+ años",
+      "why": "Las fuentes no coinciden."
+    },
+    {
+      "claim": "Empleos (7.500 o 'más de 10.000' junto con MARA)",
+      "why": "Las cifras no coinciden y algunas suman dos proyectos."
+    },
+    {
+      "claim": "Revisión del estudio ambiental de 12 a 18 meses",
+      "why": "Una sola fuente."
+    },
+    {
+      "claim": "Campaña 2025-2026 de 21.246 metros de perforación en 53 pozos",
+      "why": "Una sola fuente."
+    },
+    {
+      "claim": "Decisión final de inversión en 2029",
+      "why": "No aparece confirmada en las notas de diciembre."
+    },
+    {
+      "claim": "Limita con Los Pelambres (Chile)",
+      "why": "Una sola fuente reciente; queda para otro post."
+    }
+  ]
+}
