@@ -27,7 +27,10 @@ Cada episodio es un JSON en `episodes/` con el audio, los tiempos de las palabra
 
 ```bash
 python3 pipeline/carousel.py posts/POST.json out/POST/   # una imagen por lámina + sheet.jpg para revisar
+python3 pipeline/reel.py posts/POST.json publish/POST/    # el mismo carrusel como reel vertical (reel.mp4)
 ```
+
+Los reels llegan a gente que no sigue la cuenta; los carruseles, casi solo a seguidores. El reel no trae música: se elige una en Instagram al subirlo.
 
 Cada post es un JSON en `posts/` con las láminas, el texto para Instagram, los textos alternativos y el chequeo de datos (fuentes y lo descartado). Tipos de lámina: `cover` (fondo + título), `stat` (número grande), `compare` (antes → después), `meter` (barra de avance) y `cta` (cierre). Pepa sale de `assets/poses` recortada al vuelo y el globo se arrima solo a su silueta. Ver `posts/2026-12-05-empleo-minero.json`.
 
