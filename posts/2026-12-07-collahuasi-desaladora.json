@@ -1,0 +1,245 @@
+{
+  "id": "2026-12-07-collahuasi-desaladora",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "sorprendida",
+      "kicker": "CHILE · TARAPACÁ",
+      "title": [
+        "Van a subir",
+        "*agua de mar*",
+        "a una mina"
+      ],
+      "title_size": 112,
+      "sub": "La desaladora de Collahuasi",
+      "sticker": [
+        [
+          "HASTA",
+          30
+        ],
+        [
+          "4.400",
+          70
+        ],
+        [
+          "metros",
+          36
+        ]
+      ],
+      "sticker_at": [
+        235,
+        1045
+      ],
+      "sticker_r": 200
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "LUZ VERDE",
+      "lead": "Chile volvió a aprobar la desaladora del proyecto de Collahuasi, que invierte",
+      "value": "USD 3.500 M",
+      "value_size": 170,
+      "sub": "para seguir operando hasta 2041",
+      "bubble": "¡Es la tercera aprobación!",
+      "pose_height": 470,
+      "source": "Fuente: SEA, vía Diario Financiero, Cooperativa y The Clinic"
+    },
+    {
+      "type": "timeline",
+      "pose": "senalando",
+      "kicker": "EL VIAJE DEL AGUA",
+      "title": "Del mar a la cordillera",
+      "events": [
+        {
+          "year": "MAR",
+          "title": "Se desala en Patache",
+          "sub": "hasta 1.050 litros por segundo"
+        },
+        {
+          "year": "DESIERTO",
+          "title": "Unos 195 km de caño",
+          "sub": "cruzando el desierto de Tarapacá"
+        },
+        {
+          "year": "MINA",
+          "title": "Más de 4.400 m",
+          "sub": "sin usar agua de ríos ni napas",
+          "highlight": true
+        }
+      ],
+      "bubble": "¡Qué viaje!",
+      "pose_height": 380,
+      "source": "Fuente: Reporte Minero, Sustentable.cl y El Cronista"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "LAS DOS CAMPANAS",
+      "title": "Por qué la habían frenado",
+      "bullets": [
+        {
+          "text": "En mayo, el Segundo Tribunal Ambiental anuló en parte el permiso"
+        },
+        {
+          "text": "Lo reclamaron pescadores indígenas de Caleta Chanavaya"
+        },
+        {
+          "text": "Dudas sobre el mar: la succión de agua y la descarga de sal al fondo",
+          "warn": true
+        },
+        {
+          "text": "Chile la volvió a evaluar y la aprobó de nuevo el 3 de diciembre"
+        }
+      ],
+      "bubble": "Siempre te muestro las dos campanas.",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Diario Constitucional, Emol, CNN Chile y The Clinic"
+    },
+    {
+      "type": "stat",
+      "pose": "festejando",
+      "kicker": "LO QUE SIGUE",
+      "lead": "La planta ya supera el 95% de obra y empezaría a funcionar en",
+      "value": "2027",
+      "value_size": 280,
+      "sub": "primer semestre",
+      "bubble": "¡Ya falta poco!",
+      "pose_height": 470,
+      "source": "Fuente: Collahuasi, vía Cooperativa y El Sol de Iquique"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿QUÉ OPINÁS?",
+      "title": "¿Desalar el mar es la solución?",
+      "bullets": [
+        "Contame en los comentarios",
+        "Compartilo con alguien que trabaje en minería",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "🌊⛏️ Chile va a subir agua de mar hasta una mina a más de 4.400 metros\n\nEl Servicio de Evaluación Ambiental (SEA) volvió a aprobar la planta desaladora de Collahuasi, en Tarapacá. Es parte de un proyecto de USD 3.500 millones para que la mina siga operando hasta 2041.\n\n🚰 El viaje del agua:\n✅ Se desala en Patache, en la costa: hasta 1.050 litros por segundo\n✅ Recorre unos 195 km de caño por el desierto\n✅ Llega a la mina, a más de 4.400 metros de altura, sin usar agua de ríos ni napas\n\n⚖️ Las dos campanas: en mayo, el Segundo Tribunal Ambiental anuló en parte el permiso por un reclamo de pescadores indígenas de Caleta Chanavaya. Las dudas eran sobre el mar: la succión de agua y la descarga de sal al fondo. El SEA la volvió a evaluar y la aprobó de nuevo el 3 de diciembre: es la tercera aprobación.\n\n📅 La obra ya supera el 95% y la planta empezaría a funcionar en el primer semestre de 2027.\n\n¿Desalar el mar es la solución para la minería en el desierto? Te leo en los comentarios 👇\n\nCollahuasi es de Anglo American (44%), Glencore (44%) y un consorcio japonés liderado por Mitsui (12%).\n\nFuentes: SEA, vía Diario Financiero, Cooperativa, The Clinic y El Sol de Iquique; Reporte Minero, Sustentable.cl, El Cronista; Diario Constitucional, Emol, CNN Chile; Mining Weekly y Mining.com.\n\n#mineria #Chile #Tarapaca #Iquique #Collahuasi #cobre #desaladora #agua #mineriachilena #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sorprendida frente a una mina en la cordillera. Texto: Van a subir agua de mar a una mina. La desaladora de Collahuasi. Un sello rojo dice: hasta 4.400 metros.",
+    "Chile volvió a aprobar la desaladora del proyecto de Collahuasi, que invierte 3.500 millones de dólares para seguir operando hasta 2041. Es la tercera aprobación.",
+    "El viaje del agua: en el mar, se desala en Patache, hasta 1.050 litros por segundo; en el desierto, recorre unos 195 kilómetros de caño; en la mina, llega a más de 4.400 metros, sin usar agua de ríos ni napas.",
+    "Por qué la habían frenado: en mayo, el Segundo Tribunal Ambiental anuló en parte el permiso por un reclamo de pescadores indígenas de Caleta Chanavaya, con dudas sobre la succión de agua de mar y la descarga de sal al fondo. Chile la volvió a evaluar y la aprobó de nuevo el 3 de diciembre.",
+    "La planta ya supera el 95% de obra y empezaría a funcionar en el primer semestre de 2027.",
+    "¿Desalar el mar es la solución? Contame en los comentarios, compartilo y seguí a Pepa Minera para minería de Chile y Argentina."
+  ],
+  "fact_check": [
+    {
+      "claim": "El SEA ratificó la aprobación ambiental de la desaladora el 3/12/2026",
+      "status": "ok",
+      "sources": [
+        "https://www.df.cl/empresas/mineria/sea-ratifica-la-aprobacion-ambiental-de-planta-desaladora-de-collahuasi-que",
+        "https://www.cooperativa.cl/noticias/economia/sectores-productivos/mineria/collahuasi-logro-aprobacion-de-su-planta-desaladora/2026-12-03/183222.html",
+        "https://www.theclinic.cl/2026/12/03/sea-ratifica-aprobacion-ambiental-a-desaladora-de-collahuasi-que-habia-sido-impugnada-por-el-tribunal-ambiental"
+      ]
+    },
+    {
+      "claim": "Proyecto de USD 3.500 M; continuidad operacional hasta 2041",
+      "status": "ok",
+      "sources": [
+        "https://www.df.cl/empresas/mineria/sea-ratifica-la-aprobacion-ambiental-de-planta-desaladora-de-collahuasi-que",
+        "https://revistacrisol.cl/sea-ratifico-la-aprobacion-ambiental-de-planta-desaladora-de-minera-collahuasi-con-una-inversion-de-us-3-500-millones/"
+      ],
+      "note": "Fichas anteriores hablaban de USD 3.200 M."
+    },
+    {
+      "claim": "Tercera aprobación favorable (RCA 2021, Comité de Ministros 2023, SEA 2026)",
+      "status": "ok",
+      "sources": [
+        "https://www.theclinic.cl/2026/12/03/sea-ratifica-aprobacion-ambiental-a-desaladora-de-collahuasi-que-habia-sido-impugnada-por-el-tribunal-ambiental",
+        "https://www.reporteminero.cl/noticia/noticias/2026/12/sea-ratifica-aprobacion-ambiental-desaladora-collahuasi"
+      ]
+    },
+    {
+      "claim": "Desaladora en Patache, capacidad de 1.050 l/s",
+      "status": "ok",
+      "sources": [
+        "https://www.reporteminero.cl/noticia/noticias/2026/01/c20-collahuasi-desaladora-1050-ls-impulsion-195-km-cobre-sin-agua-continental",
+        "https://www.redimin.cl/collahuasi-avanza-en-proyecto-para-llevar-agua-desalada-desde-patache-a-su-operacion-en-tarapaca"
+      ],
+      "note": "Es la capacidad nominal; la RCA prevé incorporarla de forma gradual. Por eso dice 'hasta'."
+    },
+    {
+      "claim": "Unos 195 km de tubería hasta la mina, a más de 4.400 m",
+      "status": "ok",
+      "sources": [
+        "https://www.reporteminero.cl/noticia/noticias/2026/01/c20-collahuasi-desaladora-1050-ls-impulsion-195-km-cobre-sin-agua-continental",
+        "https://sustentable.cl/2026/11/17/collahuasi-llevara-agua-desalada-a-mas-de-4-400-metros-de-altura-mediante-un-acueducto-de-casi-200-kilometros/",
+        "https://www.cronista.com/mexico/actualidad-mx/la-megaobra-que-desafia-a-los-andes-construyeron-195-kilometros-de-tuberias-para-llevar-agua-del-oceano-hasta-una-mina-ubicada-a-4400-metros-de-altura/"
+      ],
+      "note": "Algunas fuentes dicen 194 km; una dice 4.600 m."
+    },
+    {
+      "claim": "Sin usar agua continental",
+      "status": "ok",
+      "sources": [
+        "https://www.reporteminero.cl/noticia/noticias/2026/01/c20-collahuasi-desaladora-1050-ls-impulsion-195-km-cobre-sin-agua-continental",
+        "https://vilasradio.cl/c20-la-autopista-del-agua-que-sube-desde-el-mar-para-salvar-el-cobre-de-tarapaca/"
+      ]
+    },
+    {
+      "claim": "En mayo de 2026 el Segundo Tribunal Ambiental anuló en parte la RCA (medio humano y medio marino)",
+      "status": "ok",
+      "sources": [
+        "https://www.diarioconstitucional.cl/2026/05/16/segundo-tribunal-ambiental-acoge-reclamacion-contra-collahuasi-y-ordena-nuevo-analisis-acotado-a-medio-humano-y-medio-marino/",
+        "https://www.emol.com/noticias/Economia/2026/05/15/1200135/tribunal-proyecto-collahuasi.html",
+        "https://www.cnnchile.com/negocios/collahuasi-anulacion-ambiental-proyecto/"
+      ]
+    },
+    {
+      "claim": "Reclamaron asociaciones indígenas de pescadores de Caleta Chanavaya; dudas por succión de agua y descarga hipersalina",
+      "status": "ok",
+      "sources": [
+        "https://www.diarioconstitucional.cl/2026/05/16/segundo-tribunal-ambiental-acoge-reclamacion-contra-collahuasi-y-ordena-nuevo-analisis-acotado-a-medio-humano-y-medio-marino/",
+        "https://www.redimin.cl/por-que-el-tribunal-ambiental-anulo-el-permiso-de-collahuasi-las-fallas-que-debera-corregir-el-proyecto-c20"
+      ],
+      "note": "Diario Constitucional publica la sentencia."
+    },
+    {
+      "claim": "Obra de la planta supera el 95%; puesta en marcha en el primer semestre de 2027",
+      "status": "ok",
+      "sources": [
+        "https://www.cooperativa.cl/noticias/economia/sectores-productivos/mineria/collahuasi-logro-aprobacion-de-su-planta-desaladora/2026-12-03/183222.html",
+        "https://elsoldeiquique.cl/sea-ratifica-la-aprobacion-ambiental-de-planta-desaladora-de-collahuasi/"
+      ]
+    },
+    {
+      "claim": "Propiedad: Anglo American 44%, Glencore 44%, consorcio japonés liderado por Mitsui 12%",
+      "status": "ok",
+      "sources": [
+        "https://www.miningweekly.com/article/collahuasi-copper-mine-debottlenecking-project-chile-update-2026-05-22",
+        "https://www.mining.com/web/anglo-sees-chile-copper-mine-returning-to-full-output-in-2027"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Cinco estaciones de bombeo y caño de 44 pulgadas",
+      "why": "Una sola fuente."
+    },
+    {
+      "claim": "Avance de 99,5%",
+      "why": "Una nota de DF habla de 99,5% pero no queda claro si es la desaladora o todo el proyecto; se usa 'más del 95%'."
+    },
+    {
+      "claim": "Empleo de la obra (pico de 11.000 personas)",
+      "why": "Dato viejo y de una sola fuente."
+    }
+  ]
+}
