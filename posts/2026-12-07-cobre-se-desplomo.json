@@ -1,0 +1,230 @@
+{
+  "id": "2026-12-07-cobre-se-desplomo",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "background": "estudio_noticias",
+      "pose": "sorprendida",
+      "kicker": "CHILE · ARGENTINA",
+      "title": [
+        "El cobre",
+        "*se desplomó*"
+      ],
+      "title_size": 124,
+      "sub": "Llegó a caer 21% desde su récord",
+      "sticker": [
+        [
+          "CAYÓ",
+          30
+        ],
+        [
+          "12",
+          110
+        ],
+        [
+          "días seguidos",
+          30
+        ]
+      ],
+      "sticker_at": [
+        235,
+        1045
+      ],
+      "sticker_r": 200
+    },
+    {
+      "type": "compare",
+      "pose": "senalando",
+      "kicker": "DE RÉCORD A PISO",
+      "lead": "Precio de una libra de cobre, en dólares",
+      "from": {
+        "value": "6,74",
+        "label": "17/8: récord"
+      },
+      "to": {
+        "value": "5,31",
+        "label": "25/11: piso"
+      },
+      "badge": "−21%",
+      "bubble": "En diciembre repuntó un poco: ronda los USD 5,5.",
+      "source": "Fuente: Cochilco, vía La Tercera, Reporte Minero y BioBioChile"
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "RACHA NEGRA",
+      "lead": "En noviembre, el cobre bajó",
+      "value": "12 días",
+      "value_size": 230,
+      "sub": "seguidos: la racha más larga desde 2005",
+      "bubble": "¡No se veía en 20 años!",
+      "pose_height": 470,
+      "source": "Fuente: Cochilco, vía BioBioChile, La Tercera y REDIMIN"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "POR QUÉ BAJÓ",
+      "title": "Lo que dicen los analistas",
+      "bullets": [
+        {
+          "text": "Datos de inflación en Estados Unidos: temen más subas de tasas"
+        },
+        {
+          "text": "Los nuevos aranceles que propuso Estados Unidos"
+        },
+        {
+          "text": "Un dólar más fuerte"
+        },
+        {
+          "text": "Dudas sobre la inteligencia artificial, que necesita mucho cobre"
+        }
+      ],
+      "bubble": "Todo pasa en otro lado y pega acá.",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: BioBioChile y Guía Minera"
+    },
+    {
+      "type": "points",
+      "pose": "explicando",
+      "kicker": "LAS DOS CAMPANAS",
+      "title": "¿Hay que preocuparse?",
+      "bullets": [
+        {
+          "text": "Chile: con el cobre más barato, entra menos plata al Estado",
+          "warn": true
+        },
+        {
+          "text": "San Juan: Vicuña, Los Azules y El Pachón son proyectos de cobre"
+        },
+        {
+          "text": "El ministro de Hacienda de Chile dice que USD 5,30 «sigue siendo atractivo»"
+        },
+        {
+          "text": "El promedio de 2026 sigue arriba de USD 6 la libra"
+        }
+      ],
+      "bubble": "Ni pánico ni fiesta.",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: La Tercera, REDIMIN y Reporte Minero"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿QUÉ OPINÁS?",
+      "title": "¿El cobre vuelve a subir?",
+      "bullets": [
+        "Contame en los comentarios",
+        "Compartilo con alguien que trabaje en minería",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "📉 El cobre se desplomó: llegó a caer 21% desde su récord\n\nEl 17 de agosto, la libra de cobre tocó su máximo histórico: USD 6,74. El 25 de noviembre cayó a USD 5,31, lo más bajo en casi un año, después de 12 días seguidos en baja. Es la racha más larga desde 2005, según Cochilco.\n\nEn diciembre repuntó un poco y ronda los USD 5,5 la libra.\n\n🔎 Por qué bajó, según los analistas: datos de inflación en Estados Unidos (temen más subas de tasas), los nuevos aranceles que propuso Washington, un dólar más fuerte y dudas sobre la inteligencia artificial, que necesita mucho cobre.\n\n⚖️ Las dos campanas:\n🇨🇱 En Chile, con el cobre más barato entra menos plata al Estado. Pero el ministro de Hacienda, Jorge Quiroz, dijo que USD 5,30 «sigue siendo un precio atractivo» y que las cuentas fiscales se calculan con precios de largo plazo.\n🇦🇷 En San Juan, Vicuña, Los Azules y El Pachón son proyectos de cobre: el precio pesa en sus números.\n📊 Igual, el promedio de 2026 sigue arriba de USD 6 la libra, mucho más que en 2025.\n\n¿Vos qué creés: el cobre vuelve a subir? Te leo en los comentarios 👇\n\nPrecios en dólares por libra, de la Bolsa de Metales de Londres (datos de Cochilco).\n\nFuentes: La Tercera, BioBioChile, REDIMIN, Reporte Minero, Guía Minera y Emol.\n\n#cobre #mineria #Chile #Argentina #SanJuan #Cochilco #Codelco #mineriachilena #economia #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sorprendida en un estudio de noticias. Texto: El cobre se desplomó. Llegó a caer 21% desde su récord. Un sello rojo dice: cayó 12 días seguidos.",
+    "Precio de una libra de cobre, en dólares: 6,74 el 17 de agosto, su récord, y 5,31 el 25 de noviembre. Una caída de 21%. En diciembre repuntó un poco y ronda los 5,5 dólares.",
+    "En noviembre, el cobre bajó 12 días seguidos: la racha más larga desde 2005.",
+    "Por qué bajó, según los analistas: datos de inflación en Estados Unidos, que hacen temer más subas de tasas; los nuevos aranceles que propuso Estados Unidos; un dólar más fuerte; y dudas sobre la inteligencia artificial, que necesita mucho cobre.",
+    "¿Hay que preocuparse? En Chile, con el cobre más barato entra menos plata al Estado. En San Juan, Vicuña, Los Azules y El Pachón son proyectos de cobre. El ministro de Hacienda de Chile dice que 5,30 dólares sigue siendo atractivo. Y el promedio de 2026 sigue arriba de 6 dólares la libra.",
+    "¿El cobre vuelve a subir? Contame en los comentarios, compartilo y seguí a Pepa Minera para minería de Chile y Argentina."
+  ],
+  "fact_check": [
+    {
+      "claim": "Máximo histórico de USD 6,74 la libra el 17 de agosto de 2026",
+      "status": "ok",
+      "sources": [
+        "https://www.latercera.com/pulso/noticia/precio-cobre-mas-bajo-2026-impacto-cifras-fiscales/",
+        "https://www.reporteminero.cl/noticia/noticias/2026/08/cobre-maximo-historico-us-673-libra-cochilco-londres-bml",
+        "https://www.emol.com/noticias/Economia/2026/08/17/1208694/cobre-nuevo-record.html"
+      ],
+      "note": "Cochilco da 673,585 ¢/lb de cierre (Emol redondea a 6,73); La Tercera y el informe semanal que cita Reporte Minero dicen 6,74."
+    },
+    {
+      "claim": "25/11: cierre de USD 5,31, 12 caídas seguidas, racha más larga desde 2005, 21,2% abajo del récord",
+      "status": "ok",
+      "sources": [
+        "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/25/cobre-se-desploma-a-su-menor-precio-en-casi-un-ano-y-acumula-12-sesiones-consecutivas-a-la-baja.shtml",
+        "https://www.latercera.com/pulso/noticia/precio-cobre-mas-bajo-2026-impacto-cifras-fiscales/",
+        "https://www.redimin.cl/ministro-quiroz-llama-a-la-cautela-tras-12-caidas-consecutivas-del-cobre-y-sostiene-que-us-5-30-por-libra-sigue-siendo-un-precio-atractivo-para-chile"
+      ],
+      "note": "REDIMIN redondea a 5,30. 5,31 / 6,74 = −21,2%. La serie de Cochilco arranca en 2005."
+    },
+    {
+      "claim": "En diciembre repuntó y ronda los USD 5,5",
+      "status": "ok",
+      "sources": [
+        "https://www.redimin.cl/precio-del-cobre-retrocede-1-09-y-cierra-noviembre-en-us-5-52-la-libra",
+        "https://www.guiaminera.cl/cobre-cede-terreno-y-cierra-en-us-549-la-libra-presionado-por-la-fortaleza-del-dolar-y-las-dudas-en-torno-a-la-ia/"
+      ],
+      "note": "Cierre de noviembre 5,52; 3/12 unos 5,57; semana al 4/12 5,49. No se usa el 5,49 exacto: no queda claro si es cierre o promedio semanal. Hoy está ~18% abajo del récord, por eso el título dice 'llegó a caer 21%'."
+    },
+    {
+      "claim": "Causas: inflación en EE. UU. y temor a subas de tasas, aranceles, dólar fuerte, dudas sobre la IA",
+      "status": "ok",
+      "sources": [
+        "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/25/cobre-se-desploma-a-su-menor-precio-en-casi-un-ano-y-acumula-12-sesiones-consecutivas-a-la-baja.shtml",
+        "https://www.guiaminera.cl/cobre-cede-terreno-y-cierra-en-us-549-la-libra-presionado-por-la-fortaleza-del-dolar-y-las-dudas-en-torno-a-la-ia/"
+      ],
+      "note": "Atribuido a los analistas, no afirmado por Pepa."
+    },
+    {
+      "claim": "Impacto en las cuentas fiscales de Chile",
+      "status": "ok",
+      "sources": [
+        "https://www.latercera.com/pulso/noticia/precio-cobre-mas-bajo-2026-impacto-cifras-fiscales/",
+        "https://www.redimin.cl/cobre-cae-a-su-menor-precio-de-2026-y-amenaza-los-ingresos-fiscales-de-chile-deuda-publica-alcanza-el-44-7-del-pib"
+      ]
+    },
+    {
+      "claim": "El ministro de Hacienda, Jorge Quiroz: USD 5,30 sigue siendo atractivo; cuentas fiscales con precios de largo plazo",
+      "status": "ok",
+      "sources": [
+        "https://www.redimin.cl/ministro-quiroz-llama-a-la-cautela-tras-12-caidas-consecutivas-del-cobre-y-sostiene-que-us-5-30-por-libra-sigue-siendo-un-precio-atractivo-para-chile",
+        "https://reporteminero.cl/noticia/noticias/2026/11/quiroz-cobre-5-30-libra-atractivo-mineria-chile-produccion"
+      ]
+    },
+    {
+      "claim": "Promedio de 2026 arriba de USD 6 la libra, muy por encima de 2025",
+      "status": "ok",
+      "sources": [
+        "https://reporteminero.cl/noticia/noticias/2026/11/precio-cobre-cae-5-52-libra-promedio-anual-2026-39-interanual",
+        "https://www.redimin.cl/precio-del-cobre-retrocede-1-09-y-cierra-noviembre-en-us-5-52-la-libra"
+      ],
+      "note": "Reporte Minero: 6,14 al 23/11, +38,9% interanual. REDIMIN: 6,12."
+    },
+    {
+      "claim": "Vicuña, Los Azules y El Pachón son proyectos de cobre en San Juan",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/mineria/en-que-estado-se-encuentran-cinco-los-principales-activos-oro-y-cobre-san-juan-n401467/amp",
+        "https://www.iprofesional.com/negocios/457427-inversion-minera-san-juan-promete-31-mil-millones-dolares-auge-cobre-junio-2026"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Cierre exacto de USD 5,49 el 4/12",
+      "why": "Una sola fuente y no queda claro si es cierre o promedio semanal."
+    },
+    {
+      "claim": "Las fábricas de cables de China subieron 16% su actividad por el cobre más barato",
+      "why": "Una sola fuente."
+    },
+    {
+      "claim": "Deuda pública de Chile en 44,7% del PIB",
+      "why": "No hace falta para el post y es de una sola fuente."
+    }
+  ]
+}

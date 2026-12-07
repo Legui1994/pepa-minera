@@ -222,7 +222,10 @@ def slide_compare(s, i, n):
     cx, cy, r = W - M - 40, nb + 70, 64
     d.ellipse([cx - r + 6, cy - r + 8, cx + r + 6, cy + r + 8], fill=(0, 0, 0, 45))
     d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=COPPER, outline=INK, width=6)
-    fb = font('black', 64); bw, bh = tsize(d, s['badge'], fb); bb = d.textbbox((0, 0), s['badge'], font=fb)
+    sz = 64  # achicar si el texto no entra en el sello ("−21%")
+    while tsize(d, s['badge'], font('black', sz))[0] > 2 * r - 26 and sz > 30:
+        sz -= 2
+    fb = font('black', sz); bw, bh = tsize(d, s['badge'], fb); bb = d.textbbox((0, 0), s['badge'], font=fb)
     d.text((cx - bw / 2 - bb[0], cy - bh / 2 - bb[1]), s['badge'], font=fb, fill=CREAM)
     px, py, p = place_pepa(im, s, height=540)
     say(im, s, px, py, p, s.get('bubble_dy', 230))
