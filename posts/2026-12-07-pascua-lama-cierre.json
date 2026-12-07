@@ -1,0 +1,209 @@
+{
+  "id": "2026-12-07-pascua-lama-cierre",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inspired_by": "Post de @aceroyroca del 4/12 (solo la idea; imágenes y textos propios)",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "pensando",
+      "kicker": "CHILE · SAN JUAN",
+      "title": [
+        "La mina que",
+        "*nunca produjo*",
+        "ahora se cierra"
+      ],
+      "title_size": 108,
+      "sub": "El cierre de Pascua Lama",
+      "sticker": [
+        [
+          "CIERRE",
+          28
+        ],
+        [
+          "USD 136 M",
+          50
+        ],
+        [
+          "11 años",
+          40
+        ]
+      ],
+      "sticker_at": [
+        235,
+        1045
+      ],
+      "sticker_r": 200
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "EL PLAN",
+      "lead": "Lo que costará cerrar Pascua Lama del lado chileno",
+      "value": "USD 136 M",
+      "value_size": 200,
+      "sub": "11 años de trabajos · unos 300 empleos",
+      "bubble": "¡Cerrar una mina también da trabajo!",
+      "pose_height": 480,
+      "source": "Fuente: Coeva de Atacama y Barrick, vía La Tercera y Acero y Roca"
+    },
+    {
+      "type": "meter",
+      "pose": "sorprendida",
+      "style": "warning",
+      "kicker": "NUNCA PRODUJO",
+      "lead": "Del rajo (el gran pozo) proyectado, ¿cuánto se llegó a construir?",
+      "value": "13%",
+      "value_size": 230,
+      "fill": 0.13,
+      "left_label": "Construido",
+      "right_label": "Proyectado",
+      "sub": "La obra se frenó y la mina nunca entró en producción",
+      "bubble": "¡Quedó lejísimos de terminarse!",
+      "pose_height": 440,
+      "source": "Fuente: Barrick, vía Reporte Minero y MCH"
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "PASO A PASO",
+      "title": "Cómo se cierra una mina",
+      "bullets": [
+        {
+          "text": "Desmontar instalaciones: en Pascua ya sacaron el 99%, según Barrick"
+        },
+        {
+          "text": "Devolver el agua a su curso natural en la parte alta del río Estrecho"
+        },
+        {
+          "text": "Dejar la planta de tratamiento de respaldo hasta probar que el agua cumple"
+        },
+        {
+          "text": "Monitorear el agua con participación de los vecinos"
+        }
+      ],
+      "bubble": "Cerrar bien también es minería.",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Barrick, vía MCH y Portal Minero"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "LO QUE FALTA SABER",
+      "title": "Ojo con esto",
+      "bullets": [
+        {
+          "text": "Todavía falta la resolución ambiental formal (RCA) para arrancar"
+        },
+        {
+          "text": "Es el cierre del lado chileno. Lama, la parte argentina, está en Iglesia, San Juan"
+        },
+        {
+          "text": "Comunidades del Valle del Huasco rechazan el plan: «eliminar los monitoreos no elimina la contaminación»",
+          "warn": true
+        }
+      ],
+      "bubble": "Siempre te muestro las dos campanas.",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: La Tercera, Radio Universidad de Chile"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿QUÉ OPINÁS?",
+      "title": "Te leo en los comentarios",
+      "bullets": [
+        "Guardalo para entender cómo se cierra una mina",
+        "Compartilo con alguien que trabaje en minería",
+        "Seguí a Pepa para más noticias mineras"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Contame qué pensás!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "⛏️ Pascua Lama: la mina que nunca produjo ahora se cierra para siempre\n\nLa comisión ambiental de Atacama (Chile) aprobó por unanimidad el plan de cierre definitivo del lado chileno del proyecto de Barrick:\n\n💰 Costo: USD 136 millones\n📅 Plazo: 11 años de trabajos\n👷 Empleo: unos 300 puestos\n🏗️ Del rajo proyectado se llegó a construir solo el 13%: nunca entró en producción\n\n¿Cómo se cierra una mina?\n✅ Desmontar instalaciones: en Pascua ya sacaron el 99%, según Barrick\n✅ Devolver el agua a su curso natural en la parte alta del río Estrecho\n✅ Dejar la planta de tratamiento de respaldo hasta probar que el agua cumple\n✅ Monitorear el agua con participación de los vecinos\n\n⚠️ Todavía falta la resolución ambiental formal para arrancar. Y las comunidades del Valle del Huasco rechazan el plan: dicen que \"eliminar los monitoreos no elimina la contaminación\".\n\n🇦🇷 Pascua Lama es binacional: Lama, la parte argentina, está en Iglesia, San Juan. Lo aprobado es el cierre del lado chileno.\n\n¿Qué opinás? Te leo en los comentarios 👇 Guardalo y seguime para más noticias mineras.\n\nFuentes: Coeva de Atacama y Barrick, vía La Tercera, Acero y Roca, Reporte Minero, MCH y Radio Universidad de Chile.\n\n#mineria #PascuaLama #Chile #SanJuan #Atacama #cierredemina #Barrick #oro #mineriaargentina #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, pensativa frente a una mina en la cordillera. Texto: La mina que nunca produjo ahora se cierra. El cierre de Pascua Lama. Un sello rojo dice: cierre, 136 millones de dólares, 11 años.",
+    "Cerrar Pascua Lama del lado chileno costará 136 millones de dólares: 11 años de trabajos y unos 300 empleos.",
+    "Del rajo proyectado de Pascua Lama, el gran pozo de la mina, se construyó solo el 13%. La obra se frenó y la mina nunca entró en producción.",
+    "Cómo se cierra una mina: desmontar instalaciones (en Pascua ya sacaron el 99%, según Barrick), devolver el agua a su curso natural en la parte alta del río Estrecho, dejar la planta de tratamiento de respaldo hasta probar que el agua cumple, y monitorear el agua con participación de los vecinos.",
+    "Ojo con esto: todavía falta la resolución ambiental formal; es el cierre del lado chileno, Lama, la parte argentina, está en Iglesia, San Juan; y comunidades del Valle del Huasco rechazan el plan.",
+    "¿Qué opinás? Te leo en los comentarios. Guardalo, compartilo y seguí a Pepa Minera."
+  ],
+  "fact_check": [
+    {
+      "claim": "Coeva de Atacama aprobó por unanimidad el plan de cierre",
+      "status": "ok",
+      "sources": [
+        "https://www.radioatacama.cl/regional/coeva-atacama-aprueba-unanimidad-plan-cierre-definitivo-pascua-lama",
+        "https://radio.uchile.cl/2026/12/05/eliminar-los-monitoreos-no-elimina-la-contaminacion-comunidades-del-valle-del-huasco-rechazan-plan-de-cierre-de-pascua-lama/",
+        "https://www.latercera.com/pulso/noticia/instancia-ambiental-aprueba-la-fase-de-cierre-de-pascua-lama-de-barrick/"
+      ]
+    },
+    {
+      "claim": "USD 136 M",
+      "status": "ok",
+      "sources": [
+        "https://electromineria.cl/coeva-atacama-aprueba-cierre-definitivo-pascua-lama-136-millones/",
+        "https://www.nuevopoder.cl/comision-ambiental-atacama-aprueba-plan-de-cierre-de-pascua-lama-costo-de-us136-mills/",
+        "https://aceroyroca.com/2026/12/04/noticias-barrick-aprobacion-ambiental-cierre-pascua-lama-atacama/"
+      ]
+    },
+    {
+      "claim": "11 años y unos 300 empleos",
+      "status": "ok",
+      "sources": [
+        "https://www.latercera.com/pulso/noticia/instancia-ambiental-aprueba-la-fase-de-cierre-de-pascua-lama-de-barrick/",
+        "https://aceroyroca.com/2026/12/04/noticias-barrick-aprobacion-ambiental-cierre-pascua-lama-atacama/"
+      ],
+      "note": "Diario Financiero habla de unos 10 años; La Tercera y Acero y Roca, 11."
+    },
+    {
+      "claim": "Se construyó solo el 13% del rajo; nunca entró en producción",
+      "status": "ok",
+      "sources": [
+        "https://www.reporteminero.cl/noticia/noticias/2026/12/barrick-aprobacion-ambiental-cierre-pascua-lama-atacama",
+        "https://www.mch.cl/barrick-recibe-aprobacion-ambiental-para-completar-cierre-definitivo-del-proyecto-pascua/"
+      ]
+    },
+    {
+      "claim": "99% de la infraestructura de Pascua desmontada; manejo de aguas del río Estrecho; planta de respaldo; monitoreo participativo",
+      "status": "ok",
+      "sources": [
+        "https://www.mch.cl/barrick-recibe-aprobacion-ambiental-para-completar-cierre-definitivo-del-proyecto-pascua/",
+        "https://www.portalminero.com/barrick-recibe-aprobacion-ambiental-para-completar-el-cierre-definitivo-del-proyecto-pascua-lama"
+      ],
+      "note": "Datos de Barrick: el post lo aclara."
+    },
+    {
+      "claim": "Falta la RCA formal",
+      "status": "ok",
+      "sources": [
+        "https://www.reporteminero.cl/noticia/noticias/2026/12/barrick-aprobacion-ambiental-cierre-pascua-lama-atacama",
+        "https://www.maray.cl/atacama/03/12/2026/barrick-recibe-aprobacion-ambiental-para-completar-el-cierre-definitivo-del-proyecto-pascua/"
+      ]
+    },
+    {
+      "claim": "Rechazo de comunidades del Valle del Huasco (cita)",
+      "status": "ok",
+      "sources": [
+        "https://radio.uchile.cl/2026/12/05/eliminar-los-monitoreos-no-elimina-la-contaminacion-comunidades-del-valle-del-huasco-rechazan-plan-de-cierre-de-pascua-lama/"
+      ],
+      "note": "Es una cita atribuida, no una cifra."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Situación actual de Lama (lado argentino)",
+      "why": "No hay información 2026 confirmada; el post solo dice dónde está."
+    }
+  ]
+}
