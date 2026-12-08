@@ -34,6 +34,8 @@ Los reels llegan a gente que no sigue la cuenta; los carruseles, casi solo a seg
 
 Cada post es un JSON en `posts/` con las láminas, el texto para Instagram, los textos alternativos y el chequeo de datos (fuentes y lo descartado). Tipos de lámina: `cover` (fondo + título), `stat` (número grande), `compare` (antes → después), `meter` (barra de avance) y `cta` (cierre). Pepa sale de `assets/poses` recortada al vuelo y el globo se arrima solo a su silueta. Ver `posts/2026-12-05-empleo-minero.json`.
 
+**Empleos:** el informe diario también junta avisos de trabajo de San Juan en `empleos/registro.json` y, cuando hay 10, arma el carrusel con `pipeline/empleos.py`. Las reglas están en `empleos/README.md`.
+
 **Fondos temáticos:** con `"inner_bg": "nombre"` en el post, las láminas interiores llevan de fondo una ilustración del tema (río, ruta, mina…): el texto va en un panel crema arriba y Pepa queda parada sobre el fondo. Una lámina puede cambiarlo con `"bg"` (o `"bg": null` para dejarla lisa). Conviene reusar los fondos que ya hay; cada fondo nuevo cuesta unos 73 créditos de ElevenLabs (Seedream 5.5, 3:4, 1K).
 
 ## Carpetas

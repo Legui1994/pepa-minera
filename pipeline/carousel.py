@@ -362,7 +362,48 @@ def slide_timeline(s, i, n):
     footer(ImageDraw.Draw(im), s['source'], maxw=px - M - 20)
     return im
 
-RENDER = {'timeline': slide_timeline, 'points': slide_points, 'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta}
+def slide_job(s, i, n):
+    """Aviso de empleo: puesto, empresa, lugar/jornada, qué piden y cómo postularse."""
+    im = paper_bg(); d = ImageDraw.Draw(im); header(d, i, n)
+    pill(d, M, 150, s['kicker'], COPPER)
+    f = font('black', s.get('title_size', 64)); y = 252
+    for l in wrap(d, s['puesto'], f, W - 2 * M):
+        d.text((M, y), l, font=f, fill=INK); y += round(f.size * 1.16)
+    y += 8; fe = font('bold', 38)
+    for l in wrap(d, s['empresa'], fe, W - 2 * M):
+        d.text((M, y), l, font=fe, fill=BROWN); y += 48
+    y += 18; x = M; fc = font('bold', 32)
+    for c in [c for c in (s.get('lugar'), s.get('jornada')) if c]:
+        tw, _ = tsize(d, c, fc)
+        if x + tw + 44 > W - M: x = M; y += 70
+        d.rounded_rectangle([x, y, x + tw + 44, y + 56], 28, fill=PAPER, outline=INK, width=4)
+        d.text((x + 22, y + 10), c, font=fc, fill=INK); x += tw + 60
+    y += 86
+    if s.get('requisitos'):
+        d.text((M, y), 'QUÉ PIDEN', font=font('black', 30), fill=COPPER); y += 46
+        fr = font('bold', 35)
+        for r in s['requisitos']:
+            lines = wrap(d, r, fr, W - 2 * M - 48)
+            d.ellipse([M + 4, y + 14, M + 22, y + 32], fill=GOLD, outline=INK, width=3)
+            for l in lines:
+                d.text((M + 40, y), l, font=fr, fill=INK); y += 44
+            y += 8
+        y += 16
+    fp = font('bold', 34); bw = s.get('postular_w', W - 2 * M)
+    lines = wrap(d, s['postular'], fp, bw - 56)
+    bh = 60 + len(lines) * 44 + 58
+    d.rounded_rectangle([M, y, M + bw, y + bh], 24, fill=(255, 226, 150), outline=INK, width=5)
+    d.text((M + 28, y + 18), 'CÓMO POSTULARTE', font=font('black', 30), fill=INK)
+    yy = y + 62
+    for l in lines:
+        d.text((M + 28, yy), l, font=fp, fill=INK); yy += 44
+    d.text((M + 28, yy + 4), 'Link completo en la descripción', font=font('semi', 28), fill=BROWN)
+    px, py, p = place_pepa(im, s, height=s.get('pose_height', 300))
+    if s.get('bubble'): say(im, s, px, py, p, s.get('bubble_dy', 20))
+    footer(ImageDraw.Draw(im), s['source'], maxw=px - M - 20)
+    return im
+
+RENDER = {'job': slide_job, 'timeline': slide_timeline, 'points': slide_points, 'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta}
 
 def main(post_path, out_dir):
     post = json.load(open(post_path)); os.makedirs(out_dir, exist_ok=True)
