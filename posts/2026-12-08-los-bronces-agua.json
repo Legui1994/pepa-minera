@@ -1,0 +1,288 @@
+{
+  "id": "2026-12-08-los-bronces-agua",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "background": "estudio_noticias",
+      "pose": "sorprendida",
+      "kicker": "CHILE · SANTIAGO",
+      "title": [
+        "¿Qué pasó",
+        "con el *agua*",
+        "de Santiago?"
+      ],
+      "title_size": 108,
+      "sub": "La mina Los Bronces y el río Mapocho",
+      "sticker": [
+        [
+          "PARARON",
+          28
+        ],
+        [
+          "6 de 8",
+          62
+        ],
+        [
+          "plantas",
+          34
+        ]
+      ],
+      "sticker_at": [
+        235,
+        1045
+      ],
+      "sticker_r": 200
+    },
+    {
+      "type": "timeline",
+      "pose": "senalando",
+      "kicker": "QUÉ PASÓ",
+      "title": "Dos fallas en una semana",
+      "events": [
+        {
+          "year": "25/11",
+          "title": "Falla eléctrica en la mina",
+          "sub": "rebalsó solución ácida al río San Francisco"
+        },
+        {
+          "year": "DESPUÉS",
+          "title": "Falla en la neutralizadora",
+          "sub": "más descargas al mismo río"
+        },
+        {
+          "year": "2/12",
+          "title": "La SMA ordena frenarlas",
+          "sub": "y cita a declarar a 3 ejecutivos"
+        },
+        {
+          "year": "7/12",
+          "title": "Medidas por el deshielo",
+          "sub": "y más control del río",
+          "highlight": true
+        }
+      ],
+      "bubble": "¡Ese río baja al Mapocho!",
+      "pose_height": 300,
+      "source": "Fuente: SMA, Reporte Minero, CNN Chile, BioBioChile y Radio Agricultura"
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "EL AGUA POTABLE",
+      "lead": "Por prevención, Aguas Andinas frenó",
+      "value": "6 de 8",
+      "value_size": 240,
+      "sub": "plantas de Aguas Cordillera",
+      "bubble": "¡Manganeso de más en el río!",
+      "pose_height": 470,
+      "source": "Fuente: CNN Chile, La Tercera, T13 y BioBioChile"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "¿Y EN LA CASA?",
+      "title": "El sector oriente, en la mira",
+      "bullets": [
+        {
+          "text": "Lo Barnechea, Vitacura y Las Condes son las comunas en el foco"
+        },
+        {
+          "text": "Aguas Andinas dice que el agua que entrega cumple la norma"
+        },
+        {
+          "text": "Suspendió la toma del Mapocho y trae agua del río Maipo"
+        },
+        {
+          "text": "La SMA advirtió que, si seguían las descargas, podía faltar agua",
+          "warn": true
+        }
+      ],
+      "bubble": "Fijate siempre en la info oficial.",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: La Tercera, Extranoticias, CNN Chile, 24 Horas y Emol"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "LAS DOS CAMPANAS",
+      "title": "Qué dice cada uno",
+      "bullets": [
+        {
+          "text": "Anglo American: hubo una acumulación extraordinaria de agua por el deshielo"
+        },
+        {
+          "text": "Dice que esas descargas están en su permiso para emergencias"
+        },
+        {
+          "text": "La SMA abrió una investigación por posibles responsabilidades",
+          "warn": true
+        },
+        {
+          "text": "Al 8/12, la SMA dice que las descargas se frenaron casi por completo"
+        }
+      ],
+      "bubble": "Siempre te muestro las dos campanas.",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Emol, REDIMIN, T13, Radio Agricultura y The Clinic"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿QUÉ OPINÁS?",
+      "title": "¿Minería y agua pueden convivir?",
+      "bullets": [
+        "Contame en los comentarios",
+        "Compartilo con alguien que trabaje en minería",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "💧⛏️ ¿Qué pasó con el agua de Santiago?\n\nLas descargas de la mina Los Bronces, de Anglo American, en la cordillera de la Región Metropolitana, llegaron al río San Francisco, que baja al Mapocho. Aguas Andinas detuvo por prevención 6 de las 8 plantas de Aguas Cordillera.\n\n🗓️ Qué pasó:\n✅ 25/11: una falla eléctrica hizo rebalsar solución ácida al río San Francisco\n✅ Días después, otra falla en la planta que neutraliza el agua: más descargas al mismo río\n✅ 2/12: la SMA ordenó medidas urgentes para frenarlas y citó a declarar a 3 ejecutivos\n✅ 7/12: nuevas medidas por el deshielo y más control del río\n\n🚰 ¿Y el agua de la llave? El foco está en el sector oriente: Lo Barnechea, Vitacura y Las Condes. Aguas Andinas suspendió la toma del Mapocho, abastece con agua del río Maipo y asegura que el agua que entrega cumple la norma. El problema en el río: manganeso por encima de lo que las plantas pueden tratar.\n\n⚖️ Las dos campanas: Anglo American dice que hubo una acumulación extraordinaria de agua por el deshielo y que esas descargas están en su permiso para emergencias. La SMA abrió una investigación y, al 8 de diciembre, asegura que las descargas se frenaron casi por completo.\n\n¿Minería y agua pueden convivir? Te leo en los comentarios 👇\n\nFuentes: SMA; CNN Chile, La Tercera, Emol, BioBioChile, T13, Reporte Minero, Radio Agricultura, 24 Horas, Extranoticias, REDIMIN y The Clinic.\n\n#mineria #Chile #Santiago #RegionMetropolitana #LosBronces #AngloAmerican #Mapocho #agua #mineriachilena #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sorprendida en un estudio de noticias. Texto: ¿Qué pasó con el agua de Santiago? La mina Los Bronces y el río Mapocho. Un sello rojo dice: pararon 6 de 8 plantas.",
+    "Qué pasó, dos fallas en una semana: el 25 de noviembre, una falla eléctrica en la mina hizo rebalsar solución ácida al río San Francisco; días después, una falla en la planta que neutraliza sumó más descargas; el 2 de diciembre la SMA ordenó frenarlas y citó a declarar a 3 ejecutivos; el 7 de diciembre dictó nuevas medidas por el deshielo. Pepa dice: ese río baja al Mapocho.",
+    "Por prevención, Aguas Andinas frenó 6 de las 8 plantas de Aguas Cordillera. Pepa dice: manganeso de más en el río.",
+    "El sector oriente, en la mira: Lo Barnechea, Vitacura y Las Condes son las comunas en el foco. Aguas Andinas dice que el agua que entrega cumple la norma, suspendió la toma del Mapocho y trae agua del río Maipo. La SMA advirtió que, si seguían las descargas, podía faltar agua.",
+    "Las dos campanas: Anglo American dice que hubo una acumulación extraordinaria de agua por el deshielo y que esas descargas están en su permiso para emergencias. La SMA abrió una investigación y, al 8 de diciembre, dice que las descargas se frenaron casi por completo.",
+    "¿Minería y agua pueden convivir? Contame en los comentarios, compartilo y seguí a Pepa Minera para minería de Chile y Argentina."
+  ],
+  "fact_check": [
+    {
+      "claim": "Aguas Andinas paralizó preventivamente 6 de las 8 plantas de Aguas Cordillera y lo atribuye a Los Bronces",
+      "status": "ok",
+      "sources": [
+        "https://www.cnnchile.com/pais/por-problemas-en-la-calidad-del-agua-aguas-andinas-paraliza-seis-de-las-ocho-plantas-de-aguas-cordillera/",
+        "https://www.latercera.com/nacional/noticia/aguas-andinas-informa-paralizacion-de-seis-plantas-de-agua-potable-en-la-cuenca-del-mapocho-por-anomalias-que-atribuye-a-faena-de-mina-los-bronces/"
+      ]
+    },
+    {
+      "claim": "25/11: falla eléctrica en Los Bronces; la solución ácida rebalsó al río San Francisco",
+      "status": "ok",
+      "sources": [
+        "https://reporteminero.cl/noticia/noticias/2026/11/falla-electrica-los-bronces-descarga-cobre-estero-san-francisco",
+        "https://portalinnova.cl/?p=263183",
+        "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/08/manganeso-12-veces-sobre-lo-tratable-y-acido-al-rio-como-los-bronces-termino-contaminando-el-mapocho.shtml"
+      ],
+      "note": "La duración varía entre fuentes (2 o 3 horas); no se pone en el post."
+    },
+    {
+      "claim": "Hubo un segundo incidente, en la planta de neutralización, la misma semana",
+      "status": "ok",
+      "sources": [
+        "https://www.cnnchile.com/pais/sma-ordena-anglo-american-reducir-descargas-al-rio-san-francisco-y-cita-a-declarar-a-tres-ejecutivostras-dos-incidentes-en-una-semana/",
+        "https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/"
+      ],
+      "note": "Fecha exacta (27/11) en una sola nota; el slide dice 'días después'."
+    },
+    {
+      "claim": "2/12: la SMA ordenó medidas urgentes y transitorias y citó a declarar a 3 ejecutivos",
+      "status": "ok",
+      "sources": [
+        "https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/",
+        "https://www.emol.com/noticias/Economia/2026/12/02/1218896/sma-anglo-american-aguas.html",
+        "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/02/sma-golpea-la-mesa-cita-a-tres-ejecutivos-de-anglo-american-y-ordena-reducir-descargas-en-los-bronces.shtml",
+        "https://www.eldinamo.cl/sociedad/medio-ambiente/2026/12/02/descargas-de-los-bronces-al-rio-mapocho-sma-exige-medidas-urgentes-y-apunta-a-tres-ejecutivos-de-anglo-american/"
+      ]
+    },
+    {
+      "claim": "7/12: la SMA dictó nuevas medidas urgentes por el deshielo y amplió el monitoreo del río San Francisco",
+      "status": "ok",
+      "sources": [
+        "https://www.radioagricultura.cl/noticias/nacional/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-descargas-en-los-bronces-y-avanza-en-investigacion_20261207/",
+        "https://www.cnnchile.com/pais/descargas-rio-san-francisco-sma-nuevas-medidas-urgentes-transitorias-anglo-american-los-bronces/"
+      ]
+    },
+    {
+      "claim": "Manganeso por encima de lo que pueden tratar las plantas",
+      "status": "ok",
+      "sources": [
+        "https://www.t13.cl/noticia/nacional/anglo-american-explica-material-esta-descargando-al-rio-san-francisco-medio-gra-3-12-2026",
+        "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/08/manganeso-12-veces-sobre-lo-tratable-y-acido-al-rio-como-los-bronces-termino-contaminando-el-mapocho.shtml"
+      ],
+      "note": "T13 habla de 6 veces la capacidad de tratamiento; BioBio de 12 veces. Por eso no se pone el número."
+    },
+    {
+      "claim": "Comunas en foco: Lo Barnechea, Vitacura y Las Condes; abastecimiento con agua del Maipo",
+      "status": "ok",
+      "sources": [
+        "https://www.latercera.com/nacional/noticia/aguas-andinas-asegura-continuidad-del-servicio-en-sector-oriente-y-alcaldes-evaluan-acciones-legales-por-contaminacion-del-rio-mapocho/",
+        "https://latercera.com/nacional/noticia/vitacura-dispone-cierre-preventivo-de-accesos-al-mapocho-por-descarga-que-ha-alterado-la-calidad-de-las-aguas"
+      ]
+    },
+    {
+      "claim": "Aguas Andinas mantiene suspendida la captación del Mapocho y dice que el agua entregada cumple la norma",
+      "status": "ok",
+      "sources": [
+        "https://www.extranoticias.cl/aguas-andinas-mantiene-suspendida-captacion-del-mapocho-mientras-sma-exige-nuevas-medidas-a-anglo-american/",
+        "https://www.latercera.com/nacional/noticia/aguas-andinas-asegura-continuidad-del-servicio-en-sector-oriente-y-alcaldes-evaluan-acciones-legales-por-contaminacion-del-rio-mapocho/"
+      ]
+    },
+    {
+      "claim": "La SMA advirtió riesgo para el agua potable del sector oriente si seguían las descargas",
+      "status": "ok",
+      "sources": [
+        "https://www.24horas.cl/actualidad/nacional/sma-advierte-posible-racionamiento-en-el-sector-oriente-tras-descargas",
+        "https://www.emol.com/noticias/Economia/2026/12/02/1218896/sma-anglo-american-aguas.html"
+      ]
+    },
+    {
+      "claim": "Anglo American atribuye el episodio a una acumulación extraordinaria de agua por el deshielo",
+      "status": "ok",
+      "sources": [
+        "https://www.emol.com/noticias/Economia/2026/12/02/1218914/anglo-american-acumulacion-agua-sma.html",
+        "https://www.t13.cl/noticia/nacional/anglo-american-explica-material-esta-descargando-al-rio-san-francisco-medio-gra-3-12-2026",
+        "https://www.redimin.cl/anglo-american-reporta-una-reduccion-de-las-descargas-de-los-bronces-pero-la-emergencia-en-el-rio-mapocho-continua"
+      ]
+    },
+    {
+      "claim": "Anglo American dice que las descargas están contempladas en su permiso para emergencias",
+      "status": "ok",
+      "sources": [
+        "https://www.mineriaydesarrollo.com/noticias/2026/12/02/28229-mina-los-bronces-anglo-american-descarga-agua-al-estero-san-francisco-en-chile-sin-confirmacion-publica-de-su-calidad",
+        "https://www.t13.cl/noticia/nacional/anglo-american-explica-material-esta-descargando-al-rio-san-francisco-medio-gra-3-12-2026"
+      ]
+    },
+    {
+      "claim": "La SMA investiga posibles responsabilidades",
+      "status": "ok",
+      "sources": [
+        "https://www.radioagricultura.cl/noticias/nacional/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-descargas-en-los-bronces-y-avanza-en-investigacion_20261207/",
+        "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/08/manganeso-12-veces-sobre-lo-tratable-y-acido-al-rio-como-los-bronces-termino-contaminando-el-mapocho.shtml"
+      ]
+    },
+    {
+      "claim": "Al 8/12 la SMA dice que las descargas se detuvieron casi por completo",
+      "status": "ok",
+      "sources": [
+        "https://www.theclinic.cl/2026/12/08/superintendencia-del-medio-ambiente-asegura-que-los-bronces-detuvo-su-descarga-de-aguas-contaminadas-al-rio-mapocho",
+        "https://www.redimin.cl/anglo-american-reporta-una-reduccion-de-las-descargas-de-los-bronces-pero-la-emergencia-en-el-rio-mapocho-continua"
+      ],
+      "note": "Anglo advierte que podría haber inestabilidades puntuales mientras siga el deshielo."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Descargas de 150 litros por segundo",
+      "why": "Una sola fuente."
+    },
+    {
+      "claim": "Manganeso '6 veces' o '12 veces' sobre lo tratable",
+      "why": "Las fuentes no coinciden en el número."
+    },
+    {
+      "claim": "Alcaldes evalúan acciones legales; Vitacura cerró accesos al Mapocho",
+      "why": "Una sola fuente cada uno; no hace falta para la historia."
+    }
+  ]
+}

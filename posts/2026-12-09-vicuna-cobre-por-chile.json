@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-09-vicuna-cobre-por-chile",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "senalando",
+      "kicker": "ARGENTINA · CHILE",
+      "title": [
+        "El cobre de",
+        "San Juan va a",
+        "*salir por Chile*"
+      ],
+      "title_size": 100,
+      "sub": "La ruta de Vicuña hasta el Pacífico",
+      "sticker": [
+        [
+          "DESDE",
+          30
+        ],
+        [
+          "2030",
+          72
+        ],
+        [
+          "en camión",
+          32
+        ]
+      ],
+      "sticker_at": [
+        235,
+        1045
+      ],
+      "sticker_r": 200
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "EL PROYECTO",
+      "lead": "Vicuña, de BHP y Lundin, largó su primera etapa en Iglesia con",
+      "value": "USD 8.700 M",
+      "value_size": 170,
+      "sub": "primer cobre: segunda mitad de 2030",
+      "bubble": "¡Y quieren acelerarlo!",
+      "pose_height": 470,
+      "source": "Fuente: Vicuña, vía Diario Huarpe, Tiempo de San Juan e iProfesional"
+    },
+    {
+      "type": "timeline",
+      "pose": "senalando",
+      "kicker": "LA RUTA",
+      "title": "De la cordillera al Pacífico",
+      "events": [
+        {
+          "year": "IGLESIA",
+          "title": "Sale de la mina en camión",
+          "sub": "en el norte de San Juan"
+        },
+        {
+          "year": "MENDOZA",
+          "title": "Baja hacia Mendoza",
+          "sub": "y cruza a Chile por Los Libertadores"
+        },
+        {
+          "year": "CHILE",
+          "title": "Puerto Ventanas, el más probable",
+          "sub": "cerca de Quintero, Valparaíso (a confirmar)",
+          "highlight": true
+        }
+      ],
+      "bubble": "¡Rumbo al Pacífico!",
+      "pose_height": 380,
+      "source": "Fuente: Tiempo de San Juan, 0264Noticias, El Zonda y BHP"
+    },
+    {
+      "type": "points",
+      "pose": "explicando",
+      "kicker": "EL TRATADO CON CHILE",
+      "title": "¿Y el tratado minero?",
+      "bullets": [
+        {
+          "text": "Para la etapa 1 no hace falta el protocolo del tratado binacional"
+        },
+        {
+          "text": "Porque ese cobre sale 100% del lado argentino"
+        },
+        {
+          "text": "En las etapas 2 y 3 sí: una parte menor de Filo del Sol está en Chile"
+        }
+      ],
+      "bubble": "¡Argentina y Chile, socios en el cobre!",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Vicuña, vía Tiempo de San Juan y Acero y Roca"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "LAS DOS CAMPANAS",
+      "title": "Lo bueno y lo que preocupa",
+      "bullets": [
+        {
+          "text": "La salida al mar no va a ser por un puerto argentino"
+        },
+        {
+          "text": "Más camiones en las rutas: prometen control de fatiga y GPS",
+          "warn": true
+        },
+        {
+          "text": "El CEO promete priorizar empleo y compras de San Juan, más allá del RIGI"
+        },
+        {
+          "text": "En Ecuador, su mina superó el 90% de empleo nacional"
+        }
+      ],
+      "bubble": "Siempre te muestro las dos campanas.",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Tiempo de San Juan, Diario Huarpe, 0264Noticias y El Zonda"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿QUÉ OPINÁS?",
+      "title": "¿Te parece bien que salga por Chile?",
+      "bullets": [
+        "Contame en los comentarios",
+        "Compartilo con alguien que trabaje en minería",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "🚚⛏️ El cobre de San Juan va a salir al mundo por Chile\n\nVicuña, el proyecto de BHP y Lundin en Iglesia, largó su primera etapa con una inversión de USD 8.700 millones. El primer concentrado de cobre está previsto para la segunda mitad de 2030, y la empresa dice que intenta acelerarlo.\n\n🗺️ La ruta, según el CEO Ron Hochstein:\n✅ Sale de la mina, en el norte de San Juan, en camión\n✅ Baja hacia Mendoza y cruza a Chile por el paso Los Libertadores\n✅ Llega a un puerto chileno: Puerto Ventanas, cerca de Quintero (Región de Valparaíso), es la opción más probable, a confirmar\n\n🇦🇷🤝🇨🇱 ¿Y el tratado minero? Para la etapa 1 no hace falta activar el protocolo del tratado binacional, porque ese cobre sale 100% del lado argentino. En las etapas 2 y 3 sí: una parte menor de Filo del Sol está en Chile.\n\n⚖️ Las dos campanas: la salida al mar no va a ser por un puerto argentino y van a circular más camiones (prometen control de fatiga y GPS). Del otro lado, el CEO promete priorizar empleo y compras de San Juan \"más allá del RIGI\", y recuerda que en Ecuador su mina superó el 90% de empleo nacional.\n\n¿Te parece bien que el cobre sanjuanino salga por Chile? Te leo en los comentarios 👇\n\nFuentes: Vicuña y BHP; Tiempo de San Juan, Diario Huarpe, 0264Noticias, Acero y Roca, El Zonda e iProfesional.\n\n#mineria #SanJuan #Argentina #Chile #Vicuna #cobre #Iglesia #Valparaiso #mineriachilena #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, señalando frente a una mina en la cordillera. Texto: El cobre de San Juan va a salir por Chile. La ruta de Vicuña hasta el Pacífico. Un sello rojo dice: desde 2030 en camión.",
+    "Vicuña, de BHP y Lundin, largó su primera etapa en Iglesia con 8.700 millones de dólares. Primer cobre: segunda mitad de 2030. Pepa dice: y quieren acelerarlo.",
+    "La ruta, de la cordillera al Pacífico: en Iglesia sale de la mina en camión; baja hacia Mendoza y cruza a Chile por Los Libertadores; en Chile, Puerto Ventanas, cerca de Quintero, Valparaíso, es el más probable, a confirmar.",
+    "¿Y el tratado minero? Para la etapa 1 no hace falta el protocolo del tratado binacional, porque ese cobre sale 100% del lado argentino. En las etapas 2 y 3 sí, porque una parte menor de Filo del Sol está en Chile.",
+    "Las dos campanas: la salida al mar no va a ser por un puerto argentino; más camiones en las rutas, con control de fatiga y GPS prometidos; el CEO promete priorizar empleo y compras de San Juan más allá del RIGI; en Ecuador su mina superó el 90% de empleo nacional.",
+    "¿Te parece bien que salga por Chile? Contame en los comentarios, compartilo y seguí a Pepa Minera para minería de Chile y Argentina."
+  ],
+  "fact_check": [
+    {
+      "claim": "Primera etapa de Vicuña: inversión de USD 8.700 M",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/vicuna-presento-a-marcelo-orrego-un-plan-de-inversion-minera-por-usd-8-700-millones-202612715300",
+        "https://www.tiempodesanjuan.com/mineria/el-ceo-de-vicuna-a-fondo-ruta-del-cobre-por-mendoza-linea-electrica-y-el-desafio-de-los-500-permisos-en-plena-carrera-electoral_1796691157",
+        "https://www.iprofesional.com/comex/470913-vicuna-aprobo-primera-etapa-megaproyecto-minero-8700-millones-dolares"
+      ]
+    },
+    {
+      "claim": "Primer concentrado en la segunda mitad de 2030; intentan acelerarlo",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/vicuna-presento-a-marcelo-orrego-un-plan-de-inversion-minera-por-usd-8-700-millones-202612715300",
+        "https://www.tiempodesanjuan.com/mineria/el-ceo-de-vicuna-a-fondo-ruta-del-cobre-por-mendoza-linea-electrica-y-el-desafio-de-los-500-permisos-en-plena-carrera-electoral_1796691157"
+      ]
+    },
+    {
+      "claim": "El concentrado de la etapa 1 saldrá en camión por Mendoza hacia Chile",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/mineria/el-ceo-de-vicuna-a-fondo-ruta-del-cobre-por-mendoza-linea-electrica-y-el-desafio-de-los-500-permisos-en-plena-carrera-electoral_1796691157",
+        "https://www.0264noticias.com.ar/noticias/2026/12/07/119951-un-cambio-radical-de-san-juan-el-desafio-de-construir-una-mina-en-3-anos-y-el-uso-de-camiones-para-exportar-por-mendoza-las-principales-definiciones-del-ceo-de-vicuna",
+        "https://www.diarioelzondasj.com.ar/nacionales/santa-fe-busca-captar-cargas-mineras-pero-vicuna-saldra-por-chile",
+        "https://www.sec.gov/Archives/edgar/data/0000811809/000119312526485855/d191362d6k.htm"
+      ],
+      "note": "El 6-K de BHP dice 'transported by road to a designated port in Chile'."
+    },
+    {
+      "claim": "Cruce por el paso Los Libertadores",
+      "status": "ok",
+      "sources": [
+        "https://www.0264noticias.com.ar/noticias/2026/12/07/119951-un-cambio-radical-de-san-juan-el-desafio-de-construir-una-mina-en-3-anos-y-el-uso-de-camiones-para-exportar-por-mendoza-las-principales-definiciones-del-ceo-de-vicuna",
+        "https://www.tiempodesanjuan.com/mineria/el-ceo-de-vicuna-a-fondo-ruta-del-cobre-por-mendoza-linea-electrica-y-el-desafio-de-los-500-permisos-en-plena-carrera-electoral_1796691157"
+      ],
+      "note": "Tiempo dice 'hacia Mendoza, cruzará a Chile'; 0264 nombra el paso."
+    },
+    {
+      "claim": "Puerto Ventanas, cerca de Quintero, como alternativa más probable",
+      "status": "a confirmar",
+      "sources": [
+        "https://www.tiempodesanjuan.com/mineria/el-ceo-de-vicuna-a-fondo-ruta-del-cobre-por-mendoza-linea-electrica-y-el-desafio-de-los-500-permisos-en-plena-carrera-electoral_1796691157"
+      ],
+      "note": "Una sola fuente: por eso el slide dice 'a confirmar'."
+    },
+    {
+      "claim": "Etapa 1 no necesita el protocolo adicional del tratado; etapas 2 y 3 sí, por la porción chilena de Filo del Sol",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/mineria/el-ceo-de-vicuna-a-fondo-ruta-del-cobre-por-mendoza-linea-electrica-y-el-desafio-de-los-500-permisos-en-plena-carrera-electoral_1796691157",
+        "https://aceroyroca.com/2026/12/07/noticias-construccion-de-vicuna-plazos-exportacion-chile-proveedores-san-juan/"
+      ]
+    },
+    {
+      "claim": "Más camiones, con control de fatiga y GPS",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/mineria/el-ceo-de-vicuna-a-fondo-ruta-del-cobre-por-mendoza-linea-electrica-y-el-desafio-de-los-500-permisos-en-plena-carrera-electoral_1796691157",
+        "https://www.0264noticias.com.ar/noticias/2026/12/07/119951-un-cambio-radical-de-san-juan-el-desafio-de-construir-una-mina-en-3-anos-y-el-uso-de-camiones-para-exportar-por-mendoza-las-principales-definiciones-del-ceo-de-vicuna"
+      ]
+    },
+    {
+      "claim": "El CEO promete maximizar empleo y contenido local más allá del RIGI",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/mineria/el-ceo-de-vicuna-a-fondo-ruta-del-cobre-por-mendoza-linea-electrica-y-el-desafio-de-los-500-permisos-en-plena-carrera-electoral_1796691157",
+        "https://www.diariohuarpe.com/nota/el-ceo-de-vicuna-garantizo-prioridad-total-al-compre-y-empleo-sanjuanino-202612718280"
+      ]
+    },
+    {
+      "claim": "En Ecuador (Fruta del Norte) más del 90% del empleo fue nacional",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/mineria/el-ceo-de-vicuna-a-fondo-ruta-del-cobre-por-mendoza-linea-electrica-y-el-desafio-de-los-500-permisos-en-plena-carrera-electoral_1796691157",
+        "https://www.diariohuarpe.com/nota/el-ceo-de-vicuna-garantizo-prioridad-total-al-compre-y-empleo-sanjuanino-202612718280"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Fruta del Norte: ~40% de compras locales",
+      "why": "Tiempo dice compras a proveedores locales y Huarpe dice contratación en comunidades: no coinciden."
+    },
+    {
+      "claim": "Desvíos en Angualasto y Guandacol",
+      "why": "Una sola fuente."
+    },
+    {
+      "claim": "USD 5.200 M en 2027-28",
+      "why": "Una sola fuente."
+    },
+    {
+      "claim": "115 camiones mineros por más de USD 600 M",
+      "why": "Una sola fuente."
+    }
+  ]
+}
