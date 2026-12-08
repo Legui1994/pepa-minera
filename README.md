@@ -34,11 +34,18 @@ Los reels llegan a gente que no sigue la cuenta; los carruseles, casi solo a seg
 
 Cada post es un JSON en `posts/` con las láminas, el texto para Instagram, los textos alternativos y el chequeo de datos (fuentes y lo descartado). Tipos de lámina: `cover` (fondo + título), `stat` (número grande), `compare` (antes → después), `meter` (barra de avance) y `cta` (cierre). Pepa sale de `assets/poses` recortada al vuelo y el globo se arrima solo a su silueta. Ver `posts/2026-12-05-empleo-minero.json`.
 
+**Fondos temáticos:** con `"inner_bg": "nombre"` en el post, las láminas interiores llevan de fondo una ilustración del tema (río, ruta, mina…): el texto va en un panel crema arriba y Pepa queda parada sobre el fondo. Una lámina puede cambiarlo con `"bg"` (o `"bg": null` para dejarla lisa). Conviene reusar los fondos que ya hay; cada fondo nuevo cuesta unos 73 créditos de ElevenLabs (Seedream 5.5, 3:4, 1K).
+
 ## Carpetas
 
 - `assets/poses`: poses originales (1280×720) generadas en ElevenLabs.
 - `assets/anim`: cuerpos recortados (ojos abiertos y cerrados) y bocas por forma (`_mA` … `_mX`), más `assets.json` con las posiciones.
-- `assets/backgrounds`: fondos 9:16 en estilo retro (Seedream 5.5).
+- `assets/backgrounds`: fondos en estilo retro (Seedream 5.5):
+  - `mina_sanjuan`: mina de cobre a cielo abierto en la cordillera (9:16)
+  - `estudio_noticias`: estudio de noticias retro (9:16)
+  - `agua_cordillera`: río de montaña con planta de agua y mina a lo lejos (3:4)
+  - `ruta_camiones_pacifico`: ruta de cordillera con camiones y puerto en el Pacífico (3:4)
+  - `mina_oro_sanjuan`: mina de oro con pilas de lixiviación en zona árida (3:4)
 - `episodes/`: guion técnico de cada video. `audio/`: voces.
 - `posts/`: contenido de cada carrusel de Instagram.
 - `review/index.html`: página de revisión que se publica como artifact junto al video.

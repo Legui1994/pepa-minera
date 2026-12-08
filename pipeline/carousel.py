@@ -3,6 +3,8 @@
 Uso: python3 pipeline/carousel.py posts/ID.json out/ID/
 Sale una imagen PNG por lámina (01.png, 02.png...) y una hoja de contacto (sheet.jpg).
 No gasta créditos: usa las poses y fondos que ya están en assets/.
+Fondo temático en láminas interiores: "bg": "nombre" en la lámina, o "inner_bg" en el post
+(una lámina con "bg": null queda lisa).
 """
 import json, os, sys
 import cv2
@@ -96,7 +98,12 @@ def bubble(base, text, box_right, y, maxw=520):
     return y + bh
 
 def footer(d, text, maxw=560):
+    if CTX['measure']: return
     f = font('semi', 24); lines = wrap(d, text, f, maxw)
+    if CTX['bg']:   # sobre el fondo, la fuente va en una etiqueta crema para que se lea
+        tw = max(tsize(d, l, f)[0] for l in lines)
+        y0 = H - 58 - (len(lines) - 1) * 32 - 12
+        d.rounded_rectangle([M - 16, y0, M + tw + 16, H - 58 + 24 + 14], 14, fill=CREAM, outline=INK, width=3)
     for k, l in enumerate(lines):
         d.text((M, H - 58 - (len(lines) - 1 - k) * 32), l, font=f, fill=MUTED)
 
@@ -109,7 +116,32 @@ def hero(d, text, y, size=230, color=INK, x=None, maxw=W - 2 * M, mark=True):
     d.text((x - b[0], y - b[1]), text, font=f, fill=color)
     return y + th
 
+# Fondo temático en las láminas interiores ("bg" en la lámina o "inner_bg" en el post).
+# Se dibuja en dos pasadas: la primera mide hasta dónde llega el texto (CTX['measure']) y la
+# segunda pone la imagen, un panel crema detrás del texto y a Pepa parada sobre el fondo.
+CTX = {'measure': False, 'bg': None, 'panel': None}
+
+def scene_bg(name):
+    bg = Image.open(P(f"assets/backgrounds/{name}.png")).convert('RGB')
+    sc = max(W / bg.width, H / bg.height)
+    bg = bg.resize((round(bg.width * sc), round(bg.height * sc)), Image.LANCZOS)
+    x0 = (bg.width - W) // 2; y0 = bg.height - H          # anclado abajo: ahí está el piso para Pepa
+    im = bg.crop((x0, y0, x0 + W, y0 + H)).convert('RGBA')
+    im.alpha_composite(Image.new('RGBA', (W, H), CREAM + (40,)))   # lo entona con la paleta
+    bottom = CTX['panel']
+    sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([-40, -60, W + 40, bottom + 14], 56, fill=(0, 0, 0, 90))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+    pn = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(pn).rounded_rectangle([-40, -60, W + 40, bottom], 56, fill=CREAM + (238,), outline=INK, width=6)
+    im.alpha_composite(pn)
+    return im
+
 def paper_bg():
+    if CTX['measure']:
+        return Image.new('RGBA', (W, H), CREAM + (255,))
+    if CTX['bg']:
+        return scene_bg(CTX['bg'])
     im = Image.new('RGBA', (W, H), CREAM + (255,))
     d = ImageDraw.Draw(im)
     d.ellipse([560, 760, 1240, 1440], fill=(246, 224, 178))   # sol detrás de Pepa
@@ -132,6 +164,7 @@ def free_right(p, px, py, y0, y1):
 
 def say(im, s, px, py, p, dy):
     """Globo arrimado a la silueta de Pepa, a la altura py+dy."""
+    if CTX['measure']: return
     y = py + dy
     right = free_right(p, px, py, y, y + 140) - 50
     bubble(im, s['bubble'], right, y, maxw=min(620, right - 40))
@@ -139,7 +172,7 @@ def say(im, s, px, py, p, dy):
 def place_pepa(im, s, height=530, right=W - 30):
     p = pepa(s['pose'], height)
     x, y = right - p.width, H - 40 - p.height
-    shadowed(im, p, (x, y))
+    if not CTX['measure']: shadowed(im, p, (x, y))
     return x, y, p
 
 def slide_cover(s, i, n):
@@ -335,6 +368,13 @@ def main(post_path, out_dir):
     post = json.load(open(post_path)); os.makedirs(out_dir, exist_ok=True)
     slides = post['slides']; n = len(slides); ims = []
     for i, s in enumerate(slides, 1):
+        bg = None if s['type'] == 'cover' else s.get('bg', post.get('inner_bg'))
+        CTX.update(measure=False, bg=None, panel=None)
+        if bg:   # primera pasada: hasta dónde llega el texto
+            CTX['measure'] = True
+            a = np.array(RENDER[s['type']](s, i, n).convert('RGB')).astype(int)
+            rows = np.where((np.abs(a - np.array(CREAM)).sum(axis=2) > 30).any(axis=1))[0]
+            CTX.update(measure=False, bg=bg, panel=int(rows.max()) + 44 if len(rows) else 300)
         im = RENDER[s['type']](s, i, n).convert('RGB')
         im.save(os.path.join(out_dir, f'{i:02d}.png')); ims.append(im)
     th = [im.resize((360, 450), Image.LANCZOS) for im in ims]

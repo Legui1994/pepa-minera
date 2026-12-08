@@ -5,10 +5,11 @@
     1080,
     1350
   ],
+  "inner_bg": "mina_oro_sanjuan",
   "slides": [
     {
       "type": "cover",
-      "background": "mina_sanjuan",
+      "background": "mina_oro_sanjuan",
       "pose": "festejando",
       "kicker": "ARGENTINA · SAN JUAN",
       "title": [

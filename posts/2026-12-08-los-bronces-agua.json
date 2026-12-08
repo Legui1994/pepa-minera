@@ -5,10 +5,11 @@
     1080,
     1350
   ],
+  "inner_bg": "agua_cordillera",
   "slides": [
     {
       "type": "cover",
-      "background": "estudio_noticias",
+      "background": "agua_cordillera",
       "pose": "sorprendida",
       "kicker": "CHILE · SANTIAGO",
       "title": [

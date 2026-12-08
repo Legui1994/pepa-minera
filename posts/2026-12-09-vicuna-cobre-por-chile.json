@@ -5,10 +5,11 @@
     1080,
     1350
   ],
+  "inner_bg": "ruta_camiones_pacifico",
   "slides": [
     {
       "type": "cover",
-      "background": "mina_sanjuan",
+      "background": "ruta_camiones_pacifico",
       "pose": "senalando",
       "kicker": "ARGENTINA · CHILE",
       "title": [
