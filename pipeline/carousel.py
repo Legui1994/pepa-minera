@@ -177,8 +177,10 @@ def place_pepa(im, s, height=530, right=W - 30):
 
 def slide_cover(s, i, n):
     bg = Image.open(P(f"assets/backgrounds/{s['background']}.png")).convert('RGB')
-    sc = W / bg.width; bg = bg.resize((W, round(bg.height * sc)), Image.LANCZOS)
-    top = round((bg.height - H) * 0.15); im = bg.crop((0, top, W, top + H)).convert('RGBA')
+    sc = max(W / bg.width, H / bg.height)   # cubre toda la lámina, también con fondos apaisados
+    bg = bg.resize((round(bg.width * sc), round(bg.height * sc)), Image.LANCZOS)
+    x0 = round((bg.width - W) * s.get('bg_fx', 0.5)); top = round((bg.height - H) * 0.15)
+    im = bg.crop((x0, top, x0 + W, top + H)).convert('RGBA')
     # degradado oscuro arriba para que el título se lea
     g = np.zeros((H, W, 4), np.uint8); g[..., :3] = INK
     g[..., 3] = (np.clip(1 - np.arange(H) / 700, 0, 1) ** 1.3 * 215).astype(np.uint8)[:, None]
@@ -255,11 +257,15 @@ def slide_compare(s, i, n):
     cx, cy, r = W - M - 40, nb + 70, 64
     d.ellipse([cx - r + 6, cy - r + 8, cx + r + 6, cy + r + 8], fill=(0, 0, 0, 45))
     d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=COPPER, outline=INK, width=6)
+    lines = s['badge'].split('\n')   # "1 de\ncobre" va en dos renglones
     sz = 64  # achicar si el texto no entra en el sello ("−21%")
-    while tsize(d, s['badge'], font('black', sz))[0] > 2 * r - 26 and sz > 30:
+    while max(tsize(d, t, font('black', sz))[0] for t in lines) > 2 * r - 26 and sz > 30:
         sz -= 2
-    fb = font('black', sz); bw, bh = tsize(d, s['badge'], fb); bb = d.textbbox((0, 0), s['badge'], font=fb)
-    d.text((cx - bw / 2 - bb[0], cy - bh / 2 - bb[1]), s['badge'], font=fb, fill=CREAM)
+    fb = font('black', sz); lh = round(sz * 1.0)
+    for k, t in enumerate(lines):
+        bw, bh = tsize(d, t, fb); bb = d.textbbox((0, 0), t, font=fb)
+        ty = cy - lh * len(lines) / 2 + lh * k + (lh - bh) / 2
+        d.text((cx - bw / 2 - bb[0], ty - bb[1]), t, font=fb, fill=CREAM)
     px, py, p = place_pepa(im, s, height=540)
     say(im, s, px, py, p, s.get('bubble_dy', 230))
     footer(ImageDraw.Draw(im), s['source'], maxw=px - M - 20)

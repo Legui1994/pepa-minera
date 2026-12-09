@@ -1,0 +1,169 @@
+{
+  "id": "2026-12-09-creditos-pymes-mineras",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "oficina_contable",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "deposito",
+      "pose": "festejando",
+      "kicker": "HOY · SAN JUAN",
+      "title": [
+        "Créditos",
+        "para *pymes*",
+        "mineras"
+      ],
+      "title_size": 122,
+      "sub": "Lo anunció hoy el gobernador Orrego",
+      "sticker": [
+        [
+          "HASTA",
+          32
+        ],
+        [
+          "$30",
+          96
+        ],
+        [
+          "MILLONES",
+          28
+        ]
+      ],
+      "sticker_r": 190
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "EL CRÉDITO",
+      "lead": "Hasta cuánto prestan a pymes y productores vinculados a la minería",
+      "value": "$30 M",
+      "value_size": 190,
+      "sub": "Y suman aportes que no se devuelven",
+      "bubble": "¡Para crecer con la minería!",
+      "pose_height": 470,
+      "source": "Fuente: Diario de Cuyo y San Juan 8"
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "LA LETRA DEL ANUNCIO",
+      "title": "¿Cómo sería?",
+      "bullets": [
+        {
+          "text": "Tasa: la mitad de la tasa de referencia"
+        },
+        {
+          "text": "33 meses para devolverlo, con 3 meses de gracia"
+        },
+        {
+          "text": "$8 millones en aportes no reembolsables para reequipar productores de Iglesia, Calingasta, Valle Fértil, Jáchal, Angaco y Sarmiento"
+        },
+        {
+          "text": "Son los datos del anuncio: falta la letra chica oficial",
+          "warn": true
+        }
+      ],
+      "bubble": "Datos a confirmar",
+      "pose_height": 380,
+      "bubble_dy": 60,
+      "source": "Fuente: Diario de Cuyo (a confirmar con el Gobierno)"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "NO ES SOLO PLATA",
+      "title": "¿Para quién es?",
+      "bullets": [
+        {
+          "text": "Pymes y productores vinculados a la minería, también la pequeña minería"
+        },
+        {
+          "text": "Suma ayuda para formalizarse, vender mejor y buscar nuevos mercados"
+        },
+        {
+          "text": "Todavía no salieron los requisitos ni cómo anotarse",
+          "warn": true
+        }
+      ],
+      "bubble": "¡Te aviso cuando salga!",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Diario de Cuyo y San Juan 8"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿TENÉS UNA PYME?",
+      "title": "Guardalo para cuando abra",
+      "bullets": [
+        "Pasáselo a quien le vende a la minería",
+        "Nadie te puede cobrar por anotarte",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te aviso!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "💰 Créditos de hasta $30 millones para pymes mineras de San Juan\n\nLo anunció hoy el gobernador Marcelo Orrego en Casa de Gobierno, junto al ministro de Producción, Gustavo Fernández. Es para pymes y productores vinculados a la minería, también la pequeña minería, para que puedan crecer junto con los grandes proyectos que se vienen.\n\n📋 Lo que se anunció:\n✅ Créditos de hasta $30 millones\n✅ Tasa: la mitad de la tasa de referencia*\n✅ 33 meses para devolver, con 3 de gracia*\n✅ $8 millones en aportes no reembolsables para reequipar productores de Iglesia, Calingasta, Valle Fértil, Jáchal, Angaco y Sarmiento*\n✅ Ayuda para formalizarse, vender mejor y buscar nuevos mercados\n\n*Son los datos del anuncio: los confirmamos cuando salga la letra chica oficial.\n\n⏳ Lo que falta: los requisitos, dónde se pide y desde cuándo. Apenas salga, te avisamos.\n\n⚠️ Nadie te puede cobrar por anotarte. Desconfiá de intermediarios.\n\nGuardalo y pasáselo a quien le vende a la minería 👇\n\nFuentes: Diario de Cuyo, San Juan 8 y Examedia.\n\n#SanJuan #mineria #pymes #proveedoresmineros #creditos #Iglesia #Calingasta #Jachal #ValleFertil #mineriaargentina #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, festejando frente a un depósito con estanterías y un camión. Texto: Créditos para pymes mineras. Lo anunció hoy el gobernador Orrego. Un sello rojo dice: hasta 30 millones de pesos.",
+    "El crédito: hasta 30 millones de pesos para pymes y productores vinculados a la minería, y suman aportes que no se devuelven.",
+    "Cómo sería, según el anuncio: tasa de la mitad de la tasa de referencia; 33 meses para devolverlo, con 3 de gracia; 8 millones de pesos en aportes no reembolsables para reequipar productores de Iglesia, Calingasta, Valle Fértil, Jáchal, Angaco y Sarmiento. Aviso: falta la letra chica oficial.",
+    "Para quién es: pymes y productores vinculados a la minería, también la pequeña minería. Suma ayuda para formalizarse, vender mejor y buscar nuevos mercados. Todavía no salieron los requisitos ni cómo anotarse.",
+    "¿Tenés una pyme? Guardalo para cuando abra. Pasáselo a quien le vende a la minería. Nadie te puede cobrar por anotarte. Seguí a Pepa Minera para minería de Chile y Argentina."
+  ],
+  "fact_check": [
+    {
+      "claim": "Orrego anunció hoy (9/12) créditos de hasta $30 millones y aportes no reembolsables para pymes vinculadas a la minería",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/politica/orrego-anuncio-creditos-30-millones-y-aportes-no-reembolsables-las-pymes-mineras-n6590741",
+        "https://www.sanjuan8.com/san-juan/anunciaron-creditos-30-millones-y-aportes-pymes-vinculadas-la-mineria-n1624195",
+        "https://www.examedia.com.ar/portada/post/88392299"
+      ]
+    },
+    {
+      "claim": "Participan Producción, Minería, Agencia Calidad San Juan e IPEEM; incluye formalización, comercialización y nuevos mercados; mira a la pequeña minería",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/politica/orrego-anuncio-creditos-30-millones-y-aportes-no-reembolsables-las-pymes-mineras-n6590741",
+        "https://www.examedia.com.ar/portada/post/88392299"
+      ],
+      "note": "Examedia parece reproducir el texto de Diario de Cuyo."
+    },
+    {
+      "claim": "Tasa del 50% de la tasa de referencia; 33 meses con 3 de gracia",
+      "status": "a_confirmar",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/politica/orrego-anuncio-creditos-30-millones-y-aportes-no-reembolsables-las-pymes-mineras-n6590741",
+        "https://www.examedia.com.ar/portada/post/88392299"
+      ],
+      "note": "Solo se pudo leer en Diario de Cuyo (Examedia repite el mismo texto). Va marcado como dato del anuncio."
+    },
+    {
+      "claim": "$8 millones en aportes no reembolsables para reequipar productores de Iglesia, Calingasta, Valle Fértil, Jáchal, Angaco y Sarmiento",
+      "status": "a_confirmar",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/politica/orrego-anuncio-creditos-30-millones-y-aportes-no-reembolsables-las-pymes-mineras-n6590741",
+        "https://www.examedia.com.ar/portada/post/88392299"
+      ],
+      "note": "No está claro si es por productor o en total; por eso no se dice."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Ministro de Minería Juan Pablo Perea en el anuncio",
+      "why": "Solo aparece en un resumen de búsqueda; no se pudo leer la nota."
+    },
+    {
+      "claim": "Tasa de referencia concreta",
+      "why": "El anuncio no la precisa."
+    }
+  ]
+}

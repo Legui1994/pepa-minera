@@ -1,0 +1,224 @@
+{
+  "id": "2026-12-09-los-azules-europa",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "mina_sanjuan",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "sorprendida",
+      "kicker": "CALINGASTA · EUROPA",
+      "title": [
+        "Europa",
+        "eligió a",
+        "*Los Azules*"
+      ],
+      "title_size": 118,
+      "sub": "El único proyecto de cobre de la lista",
+      "sticker": [
+        [
+          "1 DE",
+          34
+        ],
+        [
+          "19",
+          100
+        ],
+        [
+          "FUERA DE LA UE",
+          21
+        ]
+      ],
+      "sticker_r": 190
+    },
+    {
+      "type": "compare",
+      "pose": "explicando",
+      "kicker": "LA SELECCIÓN",
+      "lead": "Proyectos de fuera de la Unión Europea que se postularon y que eligieron",
+      "from": {
+        "value": "68",
+        "label": "se postularon"
+      },
+      "to": {
+        "value": "19",
+        "label": "elegidos"
+      },
+      "badge": "1 de\ncobre",
+      "bubble": "¡Y el de cobre es sanjuanino!",
+      "source": "Fuente: Comisión Europea, vía Diario Huarpe, Diario de Cuyo y Tiempo de San Juan"
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "QUÉ LE DA",
+      "title": "¿Qué gana?",
+      "bullets": [
+        {
+          "text": "Ayuda para conseguir financiamiento, por ejemplo del Banco Europeo de Inversiones"
+        },
+        {
+          "text": "Contactos con empresas europeas que quieran comprar su cobre"
+        },
+        {
+          "text": "Más visibilidad ante bancos e inversores"
+        }
+      ],
+      "bubble": "Una vidriera en Europa",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Diario Huarpe, Diario de Cuyo, Tiempo de San Juan y 0264Noticias"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "LAS DOS CAMPANAS",
+      "title": "Ojo con esto",
+      "bullets": [
+        {
+          "text": "No es plata directa: no trae créditos automáticos"
+        },
+        {
+          "text": "Tampoco asegura que alguien le compre el cobre"
+        },
+        {
+          "text": "Todavía tiene que conseguir la plata para construir la mina",
+          "warn": true
+        }
+      ],
+      "bubble": "Es una puerta, no un cheque.",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Diario Huarpe, Diario de Cuyo y Tiempo de San Juan"
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "QUÉ SIGUE",
+      "title": "¿Y ahora?",
+      "bullets": [
+        {
+          "text": "Los Azules ya tiene el RIGI aprobado"
+        },
+        {
+          "text": "McEwen Copper busca decidir la inversión en 2027"
+        },
+        {
+          "text": "De Argentina también entró Tolillar, un proyecto de litio en Salta"
+        }
+      ],
+      "bubble": "¡A seguirlo de cerca!",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Diario Huarpe, Diario de Cuyo, BNamericas y MiningSEE"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿QUÉ OPINÁS?",
+      "title": "¿Le sirve a San Juan?",
+      "bullets": [
+        "Contame en los comentarios",
+        "Compartilo con alguien de Calingasta",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "🇪🇺⛏️ Europa eligió a Los Azules: el único proyecto de cobre de su nueva lista\n\nLa Comisión Europea sumó a Los Azules, el proyecto de cobre de McEwen Copper en Calingasta, a su lista de Proyectos Estratégicos de materias primas. Lo decidió el martes 8 de diciembre.\n\n📊 Se postularon 68 proyectos de fuera de la Unión Europea y eligieron 19. Los Azules es el único de cobre. De Argentina también entró Tolillar, un proyecto de litio en Salta.\n\n✅ Qué gana: ayuda para conseguir financiamiento (por ejemplo, del Banco Europeo de Inversiones), contactos con empresas europeas que quieran comprar su cobre y más visibilidad ante bancos e inversores.\n\n⚖️ Las dos campanas: no es plata directa. No trae créditos automáticos ni asegura que alguien le compre el cobre. Todavía tiene que conseguir la plata para construir la mina.\n\n🌍 Por qué lo hace Europa: quiere que, para 2030, ningún país de afuera le dé más del 65% de una materia prima clave.\n\n📅 Qué sigue: Los Azules ya tiene el RIGI aprobado, y McEwen Copper busca decidir la inversión en 2027.\n\n¿Le sirve a San Juan? Te leo en los comentarios 👇\n\nFuentes: Comisión Europea, vía Diario Huarpe, Diario de Cuyo, Tiempo de San Juan y 0264Noticias; BNamericas y MiningSEE.\n\n#LosAzules #Calingasta #SanJuan #cobre #mineria #UnionEuropea #McEwenCopper #mineriaargentina #mineriachilena #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sorprendida frente a una mina de cobre en la cordillera. Texto: Europa eligió a Los Azules. El único proyecto de cobre de la lista. Un sello rojo dice: 1 de 19 fuera de la Unión Europea.",
+    "La selección: se postularon 68 proyectos de fuera de la Unión Europea y eligieron 19. Uno solo es de cobre.",
+    "Qué gana Los Azules: ayuda para conseguir financiamiento, por ejemplo del Banco Europeo de Inversiones; contactos con empresas europeas que quieran comprar su cobre; más visibilidad ante bancos e inversores.",
+    "Ojo con esto: no es plata directa ni trae créditos automáticos; tampoco asegura que alguien le compre el cobre; todavía tiene que conseguir la plata para construir la mina.",
+    "Qué sigue: Los Azules ya tiene el RIGI aprobado; McEwen Copper busca decidir la inversión en 2027; de Argentina también entró Tolillar, un proyecto de litio en Salta.",
+    "¿Le sirve a San Juan? Contame en los comentarios, compartilo con alguien de Calingasta y seguí a Pepa Minera para minería de Chile y Argentina."
+  ],
+  "fact_check": [
+    {
+      "claim": "La Comisión Europea eligió a Los Azules el 8/12 como Proyecto Estratégico fuera de la UE",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/la-union-europea-eligio-a-los-azules-como-proyecto-estrategico-de-cobre-20261291050",
+        "https://www.diariodecuyo.com.ar/cuyo-minero/los-azules-fue-elegido-proyecto-estrategico-europa-que-significa-y-que-beneficios-puede-obtener-n6590699",
+        "https://www.tiempodesanjuan.com/mineria/europa-eligio-a-los-azules-entre-19-proyectos-estrategicos-y-le-abrio-una-puerta-al-financiamiento_1796822146",
+        "https://www.0264noticias.com.ar/noticias/2026/12/09/120081-los-azules-quedo-entre-los-19-proyectos-estrategicos-de-europa-que-significa-para-san-juan",
+        "https://www.miningsee.eu/argentinas-los-azules-copper-development-gains-eu-recognition-ahead-of-financing-decision/"
+      ]
+    },
+    {
+      "claim": "68 solicitudes completas, 19 elegidas fuera de la UE; Los Azules, el único de cobre",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/la-union-europea-eligio-a-los-azules-como-proyecto-estrategico-de-cobre-20261291050",
+        "https://www.diariodecuyo.com.ar/cuyo-minero/los-azules-fue-elegido-proyecto-estrategico-europa-que-significa-y-que-beneficios-puede-obtener-n6590699",
+        "https://www.tiempodesanjuan.com/mineria/europa-eligio-a-los-azules-entre-19-proyectos-estrategicos-y-le-abrio-una-puerta-al-financiamiento_1796822146",
+        "https://www.0264noticias.com.ar/noticias/2026/12/09/120081-los-azules-quedo-entre-los-19-proyectos-estrategicos-de-europa-que-significa-para-san-juan",
+        "https://www.miningsee.eu/argentinas-los-azules-copper-development-gains-eu-recognition-ahead-of-financing-decision/"
+      ]
+    },
+    {
+      "claim": "Tolillar (litio, Salta) también fue elegido",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/la-union-europea-eligio-a-los-azules-como-proyecto-estrategico-de-cobre-20261291050",
+        "https://www.bnamericas.com/en/features/los-azules-and-tolillar-why-the-eu-named-two-argentine-mining-projects-as-strategic"
+      ]
+    },
+    {
+      "claim": "Beneficios: financiamiento (BEI), compradores, visibilidad; no implica plata automática ni compras aseguradas",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/la-union-europea-eligio-a-los-azules-como-proyecto-estrategico-de-cobre-20261291050",
+        "https://www.diariodecuyo.com.ar/cuyo-minero/los-azules-fue-elegido-proyecto-estrategico-europa-que-significa-y-que-beneficios-puede-obtener-n6590699",
+        "https://www.tiempodesanjuan.com/mineria/europa-eligio-a-los-azules-entre-19-proyectos-estrategicos-y-le-abrio-una-puerta-al-financiamiento_1796822146",
+        "https://www.0264noticias.com.ar/noticias/2026/12/09/120081-los-azules-quedo-entre-los-19-proyectos-estrategicos-de-europa-que-significa-para-san-juan",
+        "https://www.miningsee.eu/argentinas-los-azules-copper-development-gains-eu-recognition-ahead-of-financing-decision/"
+      ]
+    },
+    {
+      "claim": "Objetivo UE 2030: ningún país de afuera con más del 65% de una materia prima",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/la-union-europea-eligio-a-los-azules-como-proyecto-estrategico-de-cobre-20261291050",
+        "https://www.diariodecuyo.com.ar/cuyo-minero/los-azules-fue-elegido-proyecto-estrategico-europa-que-significa-y-que-beneficios-puede-obtener-n6590699",
+        "https://www.tiempodesanjuan.com/mineria/europa-eligio-a-los-azules-entre-19-proyectos-estrategicos-y-le-abrio-una-puerta-al-financiamiento_1796822146",
+        "https://www.0264noticias.com.ar/noticias/2026/12/09/120081-los-azules-quedo-entre-los-19-proyectos-estrategicos-de-europa-que-significa-para-san-juan"
+      ]
+    },
+    {
+      "claim": "Los Azules tiene el RIGI aprobado",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/cuyo-minero/los-azules-fue-elegido-proyecto-estrategico-europa-que-significa-y-que-beneficios-puede-obtener-n6590699",
+        "https://www.miningsee.eu/argentinas-los-azules-copper-development-gains-eu-recognition-ahead-of-financing-decision/"
+      ]
+    },
+    {
+      "claim": "McEwen busca la decisión final de inversión en 2027",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/la-union-europea-eligio-a-los-azules-como-proyecto-estrategico-de-cobre-20261291050",
+        "https://www.miningsee.eu/argentinas-los-azules-copper-development-gains-eu-recognition-ahead-of-financing-decision/"
+      ],
+      "note": "MiningSEE dice primer semestre de 2027; se usa solo el año."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Producción de cátodos en 2030, VAN de US$2.900 M y TIR de 19,8%",
+      "why": "Una sola fuente reciente; queda para otro post."
+    },
+    {
+      "claim": "Socios Stellantis (18,2%) y Nuton de Rio Tinto (17,2%)",
+      "why": "Una sola fuente reciente."
+    }
+  ]
+}
