@@ -38,6 +38,12 @@ Cada post es un JSON en `posts/` con las láminas, el texto para Instagram, los 
 
 **Fondos temáticos:** con `"inner_bg": "nombre"` en el post, las láminas interiores llevan de fondo una ilustración del tema (río, ruta, mina…): el texto va en un panel crema arriba y Pepa queda parada sobre el fondo. Una lámina puede cambiarlo con `"bg"` (o `"bg": null` para dejarla lisa). Conviene reusar los fondos que ya hay; cada fondo nuevo cuesta unos 73 créditos de ElevenLabs (Seedream 5.5, 3:4, 1K).
 
+**Avisos de empleo (lámina `job`):** usan su propio diseño de banner. Arriba va la imagen del rubro, nítida; debajo, una tarjeta crema con el aviso y Pepa señalando desde arriba; la misma imagen, desenfocada, completa el fondo. El recorte se centra con `FOCO` en `carousel.py`, o con `"bg_fy"` en la lámina. Si la tarjeta queda muy cargada, el render avisa por consola.
+
+**Fondos sin créditos:** `pipeline/escenas.py` arma fondos ilustrados por código, con íconos Fluent Emoji (MIT, en `assets/icons/fluent`) y recortes de nuestras montañas. Hoy hay `salud_107`, `oficina_contable`, `mantenimiento`, `deposito` y `diseno`. Sirven cuando ElevenLabs llega al tope diario de imágenes del plan gratis.
+
+**Pose `pala`:** la arma `pipeline/pose_pala.py`, que le dibuja una pala a la pose `saludo`. Va en las tapas de empleo.
+
 ## Carpetas
 
 - `assets/poses`: poses originales (1280×720) generadas en ElevenLabs.

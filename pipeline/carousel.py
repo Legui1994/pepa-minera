@@ -200,7 +200,7 @@ def slide_cover(s, i, n):
     d.rounded_rectangle([M, y + 26, M + tw + 56, y + 26 + 82], 41, fill=GOLD, outline=INK, width=6)
     d.text((M + 28, y + 40), t, font=fs, fill=INK)
     p = pepa(s['pose'], s.get('pose_height', 640))
-    shadowed(im, p, ((W - p.width) // 2 + 150, H - p.height - 30), blur=18, alpha=110)
+    shadowed(im, p, ((W - p.width) // 2 + s.get('pose_dx', 150), H - p.height - 30), blur=18, alpha=110)
     if 'sticker' in s: sticker(im, s['sticker'], *s.get('sticker_at', (220, 1060)), r=s.get('sticker_r', 175))
     return im
 
@@ -362,45 +362,93 @@ def slide_timeline(s, i, n):
     footer(ImageDraw.Draw(im), s['source'], maxw=px - M - 20)
     return im
 
-def slide_job(s, i, n):
-    """Aviso de empleo: puesto, empresa, lugar/jornada, qué piden y cómo postularse."""
-    im = paper_bg(); d = ImageDraw.Draw(im); header(d, i, n)
-    pill(d, M, 150, s['kicker'], COPPER)
-    f = font('black', s.get('title_size', 64)); y = 252
+# punto de interés (0 arriba, 1 abajo) de cada fondo, para el recorte del banner
+FOCO = {'mina_sanjuan': 0.56, 'mina_oro_sanjuan': 0.56, 'ruta_camiones_pacifico': 0.64, 'agua_cordillera': 0.5,
+        'salud_107': 0.64, 'oficina_contable': 0.5, 'mantenimiento': 0.62, 'deposito': 0.56, 'diseno': 0.46}
+
+def banner_bg(name, band, fy, vis=None):
+    """Fondo de aviso: la imagen nítida arriba (alto 'band') y la misma, desenfocada y oscura, abajo.
+    El punto fy de la imagen queda centrado en la parte visible (0..vis)."""
+    src = Image.open(P(f"assets/backgrounds/{name}.png")).convert('RGB')
+    k = max(W / src.width, H / src.height)
+    full = src.resize((round(src.width * k) + 1, round(src.height * k) + 1), Image.LANCZOS)
+    x0, y0 = (full.width - W) // 2, (full.height - H) // 2
+    im = full.crop((x0, y0, x0 + W, y0 + H)).filter(ImageFilter.GaussianBlur(16)).convert('RGBA')
+    im.alpha_composite(Image.new('RGBA', (W, H), INK + (120,)))
+    k = max(W / src.width, band / src.height)
+    b = src.resize((round(src.width * k) + 1, round(src.height * k) + 1), Image.LANCZOS)
+    y0 = min(max(0, round(b.height * fy - (vis or band) / 2)), b.height - band); x0 = (b.width - W) // 2
+    im.paste(b.crop((x0, y0, x0 + W, y0 + band)), (0, 0))
+    return im
+
+def job_content(d, s, y):
+    """Texto del aviso desde y; devuelve dónde termina."""
+    pill(d, M, y, s['kicker'], COPPER, size=32); y += 92
+    f = font('black', s.get('title_size', 60))
     for l in wrap(d, s['puesto'], f, W - 2 * M):
         d.text((M, y), l, font=f, fill=INK); y += round(f.size * 1.16)
-    y += 8; fe = font('bold', 38)
+    y += 6; fe = font('bold', 34)
     for l in wrap(d, s['empresa'], fe, W - 2 * M):
-        d.text((M, y), l, font=fe, fill=BROWN); y += 48
-    y += 18; x = M; fc = font('bold', 32)
+        d.text((M, y), l, font=fe, fill=BROWN); y += 44
+    y += 16; x = M; fc = font('bold', 30)
     for c in [c for c in (s.get('lugar'), s.get('jornada')) if c]:
         tw, _ = tsize(d, c, fc)
-        if x + tw + 44 > W - M: x = M; y += 70
-        d.rounded_rectangle([x, y, x + tw + 44, y + 56], 28, fill=PAPER, outline=INK, width=4)
-        d.text((x + 22, y + 10), c, font=fc, fill=INK); x += tw + 60
-    y += 86
+        if x + tw + 44 > W - M: x = M; y += 64
+        d.rounded_rectangle([x, y, x + tw + 44, y + 52], 26, fill=PAPER, outline=INK, width=4)
+        d.text((x + 22, y + 9), c, font=fc, fill=INK); x += tw + 58
+    y += 78
     if s.get('requisitos'):
-        d.text((M, y), 'QUÉ PIDEN', font=font('black', 30), fill=COPPER); y += 46
-        fr = font('bold', 35)
+        d.text((M, y), 'QUÉ PIDEN', font=font('black', 28), fill=COPPER); y += 42
+        fr = font('bold', 32)
         for r in s['requisitos']:
-            lines = wrap(d, r, fr, W - 2 * M - 48)
-            d.ellipse([M + 4, y + 14, M + 22, y + 32], fill=GOLD, outline=INK, width=3)
-            for l in lines:
-                d.text((M + 40, y), l, font=fr, fill=INK); y += 44
+            d.ellipse([M + 4, y + 12, M + 22, y + 30], fill=GOLD, outline=INK, width=3)
+            for l in wrap(d, r, fr, W - 2 * M - 48):
+                d.text((M + 40, y), l, font=fr, fill=INK); y += 40
             y += 8
-        y += 16
-    fp = font('bold', 34); bw = s.get('postular_w', W - 2 * M)
+        y += 14
+    fp = font('bold', 32); bw = W - 2 * M
     lines = wrap(d, s['postular'], fp, bw - 56)
-    bh = 60 + len(lines) * 44 + 58
+    nota = s.get('postular_nota', 'Link completo en la descripción')
+    bh = 58 + len(lines) * 40 + (38 if nota else 0) + 18
     d.rounded_rectangle([M, y, M + bw, y + bh], 24, fill=(255, 226, 150), outline=INK, width=5)
-    d.text((M + 28, y + 18), 'CÓMO POSTULARTE', font=font('black', 30), fill=INK)
-    yy = y + 62
+    d.text((M + 28, y + 16), 'CÓMO POSTULARTE', font=font('black', 28), fill=INK)
+    yy = y + 58
     for l in lines:
-        d.text((M + 28, yy), l, font=fp, fill=INK); yy += 44
-    d.text((M + 28, yy + 4), 'Link completo en la descripción', font=font('semi', 28), fill=BROWN)
-    px, py, p = place_pepa(im, s, height=s.get('pose_height', 300))
-    if s.get('bubble'): say(im, s, px, py, p, s.get('bubble_dy', 20))
-    footer(ImageDraw.Draw(im), s['source'], maxw=px - M - 20)
+        d.text((M + 28, yy), l, font=fp, fill=INK); yy += 40
+    if nota: d.text((M + 28, yy + 2), nota, font=font('semi', 26), fill=BROWN)
+    return y + bh
+
+def slide_job(s, i, n):
+    """Aviso de empleo: imagen del rubro arriba, tarjeta con el aviso y Pepa señalando."""
+    pad = 34
+    scratch = ImageDraw.Draw(Image.new('RGB', (W, H)))
+    hc = job_content(scratch, s, 0)
+    top = min(640, H - 100 - hc - 2 * pad)
+    if top < 300: print(f'  ojo: lámina {i} muy cargada (tarjeta arranca en {top})')
+    name = CTX['bg'] or s.get('bg')
+    if name:
+        im = banner_bg(name, top + 60, s.get('bg_fy', FOCO.get(name, 0.5)), vis=top)
+    else:
+        im = paper_bg()
+    d = ImageDraw.Draw(im)
+    hazard(d, 0)
+    f = font('black', 30); fb = font('bold', 30); t = f'{i}/{n}'; tw, _ = tsize(d, t, fb)
+    d.rounded_rectangle([M - 18, 38, M + 40 + tsize(d, 'PEPA MINERA', f)[0] + 18, 92], 27, fill=CREAM, outline=INK, width=4)
+    d.ellipse([M, 52, M + 26, 78], fill=GOLD, outline=INK, width=4)
+    d.text((M + 40, 48), 'PEPA MINERA', font=f, fill=INK)
+    d.rounded_rectangle([W - M - tw - 18, 38, W - M + 18, 92], 27, fill=CREAM, outline=INK, width=4)
+    d.text((W - M - tw, 48), t, font=fb, fill=BROWN)
+    bottom = top + hc + 2 * pad
+    sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([28, top + 8, W - 28, bottom + 14], 44, fill=(0, 0, 0, 110))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12)))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([28, top, W - 28, bottom], 44, fill=CREAM, outline=INK, width=6)
+    job_content(d, s, top + pad)
+    ph = max(200, min(s.get('pose_height', 330), top - 70))
+    p = pepa(s.get('pose', 'senalando'), ph)
+    shadowed(im, p, (W - 44 - p.width, top + 40 - p.height), blur=12, alpha=90)
+    footer(ImageDraw.Draw(im), s['source'], maxw=W - 2 * M - 40)
     return im
 
 RENDER = {'job': slide_job, 'timeline': slide_timeline, 'points': slide_points, 'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta}
@@ -411,7 +459,9 @@ def main(post_path, out_dir):
     for i, s in enumerate(slides, 1):
         bg = None if s['type'] == 'cover' else s.get('bg', post.get('inner_bg'))
         CTX.update(measure=False, bg=None, panel=None)
-        if bg:   # primera pasada: hasta dónde llega el texto
+        if bg and s['type'] == 'job':
+            CTX['bg'] = bg      # el aviso arma su propio banner
+        elif bg:   # primera pasada: hasta dónde llega el texto
             CTX['measure'] = True
             a = np.array(RENDER[s['type']](s, i, n).convert('RGB')).astype(int)
             rows = np.where((np.abs(a - np.array(CREAM)).sum(axis=2) > 30).any(axis=1))[0]
