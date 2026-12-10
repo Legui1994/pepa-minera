@@ -1,102 +1,115 @@
-# Prueba con Google Flow (Veo)
+# Videos de Pepa en 3D con Google Flow (Veo)
 
-Flow da 50 créditos gratis por día (no se acumulan). Según reseñas de diciembre de 2026, un clip de Veo 3.1 Lite cuesta unos 10 créditos (5 por día) y uno Fast unos 20 (2 por día). Elegir el modelo más barato que aparezca.
+Flow da 50 créditos gratis por día, y no se acumulan. Un clip de Veo 3.1 Lite gasta unos 10 créditos, o sea unos 5 clips por día. Un Short de 4 clips usa 40 y deja 10 para repetir uno si sale mal.
 
-## Pasos
+## Pasos para cada Short
 
-1. Entrar a labs.google/flow con tu cuenta de Google y crear un proyecto nuevo.
-2. Formato vertical **9:16**.
-3. Modo **Ingredientes a video** ("Ingredients to video"): subir `pepa_referencia_1.png` (y en el clip A también `pepa_referencia_2.png`) y pegar el prompt.
-4. Si ese modo no aparece en el plan gratis, usar **Fotogramas a video** ("Frames to video") con `cuadro_inicial_vertical.png` y el prompt C.
-5. Descargar los MP4 y mandarlos al chat para editarlos.
+1. Entrar a labs.google/flow, crear un proyecto nuevo y elegir formato vertical **9:16**.
+2. **Duración:** si Flow deja elegir 6 u 8 segundos, fijarse cuántos créditos marca antes de generar. Si cuesta lo mismo que 4 s, usar la más larga: así la frase entra sobrada. Los prompts de abajo están pensados para 4 s.
+3. **Clip 1:** usar el modo **Ingredientes a video** ("Ingredients to video"), subir las referencias que indica cada Short y pegar el prompt.
+4. **Clips 2 en adelante:**
+   - Si Flow ofrece **Extender** ("Extend") el clip anterior, usarlo: arranca del último cuadro, así que Pepa y el lugar quedan iguales.
+   - Si no aparece, usar Ingredientes con las mismas referencias y el prompt completo.
+5. **Generar de a uno y escuchar cada clip antes de hacer el siguiente.** Si Pepa queda cortada, repetir solo ese clip; no gastar los créditos en los demás hasta tenerlo bien.
+6. Descargar los MP4 y mandarlos al chat.
+   - Claude revisa si alguno quedó cortado con `python3 pipeline/revisar_clips.py clip1.mp4 clip2.mp4 ...`.
+   - Después arma el Short con `python3 pipeline/short3d.py shorts/ID.json`.
 
 Los prompts van en inglés porque Veo los entiende mejor; lo que dice Pepa va en castellano.
 
-## Clip A: Pepa en 3D se presenta (con voz de Veo)
+## Reglas para que salga bien
 
-Referencias: `pepa_referencia_1.png` y `pepa_referencia_2.png`.
+1. **Una frase corta por clip: 12 sílabas como mucho.** Veo deja casi 1 segundo de ambiente antes de que Pepa hable, así que en un clip de 4 s quedan unos 3 s de voz. "¡Llegó a seiscientos metros cúbicos por segundo!" (15 sílabas) entró justo. "Y avisan que la semana que viene puede crecer otra vez" (16) quedó cortada.
+2. **Pedir los tiempos en el prompt.** Que empiece a hablar enseguida y termine un segundo antes del final (está en el bloque de voz).
+3. **Mismo texto para Pepa en todos los clips**, copiado y pegado tal cual. Lo de *cream, not white* va porque en dos clips salió con casco y guantes blancos.
+4. **Mismo texto para el lugar en todos los clips.** Hay que decir que es un valle seco y casi sin árboles: en dos clips del río apareció vegetación de selva.
+5. **Mismo encuadre:** Pepa de cuerpo entero en los dos tercios de abajo y el cielo arriba. Ahí va el cartel con el dato sin taparle el casco.
+6. **Números escritos en palabras** ("seiscientos", no "600") para que los diga bien.
 
-```
-3D animated film style, vertical shot. Pepa, the mascot from the reference images: a shiny, faceted gold nugget with big expressive cartoon eyes with eyelashes, an open happy smile, a cream-colored hard hat, cream cartoon gloves, thin dark brown arms and legs, and teal rubber boots. She stands on a dirt viewpoint above a huge terraced open-pit mine in the Andes of San Juan, Argentina, with snowy peaks and a clear blue sky behind her. She bounces a little, waves at the camera and says cheerfully, in Spanish with an Argentine accent, in a bright, playful young female cartoon voice: "¡Hola! Soy Pepa Minera, y acá te cuento todo lo que pasa en la minería." Warm afternoon sunlight, soft breeze, faint mountain wind. Keep her design and colors exactly like the reference. No on-screen text, no subtitles, no music.
-```
+## Bloques para copiar
 
-## Clip B: Pepa frente a la crecida (sin voz, para el Short del río Los Patos)
+Cada prompt de abajo ya los trae armados. Están sueltos para escribir clips nuevos.
 
-Referencia: `pepa_referencia_1.png`.
-
-```
-3D animated film style, vertical shot. Pepa, the gold-nugget mascot from the reference image (cream hard hat, cream cartoon gloves, teal rubber boots), stands on a rocky riverbank in a wide Andean valley. A fast, swollen, muddy brown mountain river rushes past her, splashing over rocks and carrying branches, with snowy peaks behind. She leans forward, looks at the water in surprise, then puts both hands on her cheeks. Loud sound of rushing water and light wind. No dialogue, no on-screen text, no music. Keep her design exactly like the reference.
-```
-
-## Clip C (plan B): Pepa en su estilo actual, animada
-
-Fotograma inicial: `cuadro_inicial_vertical.png`.
+**Pepa**
 
 ```
-Animate this illustration. The gold-nugget cartoon character waves at the camera with a big smile, bounces gently and blinks; her hard hat wobbles slightly. The camera slowly pushes in. The clouds drift and a little dust rises in the mine behind her. She says cheerfully, in Spanish with an Argentine accent, in a bright, playful young female cartoon voice: "¡Hola! Soy Pepa Minera." Keep the hand-drawn cartoon style and colors exactly. No on-screen text, no subtitles, no music.
+Pepa, the gold-nugget mascot from the reference images: shiny faceted gold body, big cartoon eyes with eyelashes, a CREAM-colored hard hat (not white), CREAM cartoon gloves (not white), thin dark brown arms and legs, teal rubber boots.
 ```
 
-## Qué mirar en el resultado
+**Voz y tiempos** (cambiar FRASE)
 
-- ¿Pepa se parece a Pepa (casco, botas turquesa, guantes, ojos con pestañas)?
-- ¿Cómo suena la voz de Veo? Si no convence, el clip B (sin voz) se usa con la voz de Pepa encima.
-- ¿Sale con marca de agua visible?
+```
+She starts talking within the first half second and says only this short line, in Spanish with an Argentine (Rioplatense) accent, in her bright, playful young female cartoon voice: "FRASE". She finishes the line a full second before the clip ends, then smiles and holds still.
+```
 
-## Resultado de la primera prueba (10/12)
+**Encuadre y final**
 
-Clip A con Veo 3.1 Lite: 4 segundos, 720×1280, con voz y sin marca de agua visible. Pepa salió igual que en los dibujos, pero en 3D. Quedó guardado en `assets/video/flow/intro_saludo.mp4`, y un cuadro de esa Pepa 3D en `flow/pepa3d_referencia.png` para usar de referencia en los próximos clips.
+```
+Medium-wide vertical shot at her eye level: her full body, from hat to boots, in the lower two thirds of the frame, with sky and mountains in the top third. No music, no on-screen text, no subtitles. Keep her design and the place exactly like the references.
+```
 
-## Short 3D: la crecida del río Los Patos (4 clips de unos 4 segundos)
+**Lugares**
 
-Referencias en cada clip: `pepa3d_referencia.png` y `pepa_referencia_1.png`. Mismo lugar en los cuatro para que parezca una sola escena. Las frases son cortas para que entren en 4 segundos.
+- **Río en Calingasta.** Referencia: `referencia_rio_calingasta.png`, un cuadro del clip que salió bien.
+  ```
+  She stands on a rocky gravel riverbank in the dry desert valley of Calingasta, San Juan, Argentina: bare brown hills, almost no trees, only small dry shrubs, snowy Andes peaks in the distance, clear blue sky. Behind her, a wide, swollen, muddy brown mountain river rushes past. Sound of rushing water.
+  ```
+- **Mina a cielo abierto.** Referencia: `pepa3d_referencia.png`.
+  ```
+  She stands on a dirt viewpoint above a huge terraced open-pit mine in the dry Andes of San Juan, Argentina, with snowy peaks and a clear blue sky. Faint mountain wind.
+  ```
+
+## Intro del canal, versión 2
+
+El saludo original ("¡Hola! Soy Pepa Minera, y acá te cuento todo lo que pasa en la minería.") también termina con Pepa hablando. Esta versión entra entera.
+
+Referencias: `pepa3d_referencia.png` y `pepa_referencia_1.png`.
+
+```
+3D animated film style, vertical shot. Pepa, the gold-nugget mascot from the reference images: shiny faceted gold body, big cartoon eyes with eyelashes, a CREAM-colored hard hat (not white), CREAM cartoon gloves (not white), thin dark brown arms and legs, teal rubber boots. She stands on a dirt viewpoint above a huge terraced open-pit mine in the dry Andes of San Juan, Argentina, with snowy peaks and a clear blue sky. Faint mountain wind. She bounces a little and waves at the camera. She starts talking within the first half second and says only this short line, in Spanish with an Argentine (Rioplatense) accent, in her bright, playful young female cartoon voice: "¡Hola! ¡Soy Pepa Minera!". She finishes the line a full second before the clip ends, then smiles and holds still. Medium-wide vertical shot at her eye level: her full body, from hat to boots, in the lower two thirds of the frame, with sky and mountains in the top third. No music, no on-screen text, no subtitles. Keep her design and the place exactly like the references.
+```
+
+## Short de la crecida del río Los Patos, versión 2 (4 clips)
+
+Referencias en los cuatro: `referencia_rio_calingasta.png` y `pepa_referencia_1.png`. Los datos largos (600 m³/s, rutas cortadas, fuentes) van en los carteles del montaje; Pepa dice solo la idea.
+
+| Clip | Frase | Sílabas |
+|---|---|---|
+| 1 | "¡Los Patos, como nunca en treinta años!" | 11 |
+| 2 | "¡Seiscientos metros cúbicos por segundo!" | 12 |
+| 3 | "¡Y puede volver a crecer!" | 8 |
+| 4 | "¡Tené lista la mochila! ¡Cuidate!" | 11 |
 
 ### 1. Sorpresa
 
 ```
-3D animated film style, vertical shot. Pepa, the gold-nugget mascot from the reference images (shiny faceted gold body, big cartoon eyes with eyelashes, cream hard hat, cream cartoon gloves, thin dark brown arms and legs, teal rubber boots), stands on a rocky riverbank in a wide Andean valley in San Juan, Argentina. Behind her, a fast, swollen, muddy brown mountain river rushes past, with snowy peaks in the distance. She turns to the camera, amazed, and says quickly in Spanish with an Argentine accent, in her bright, playful young female cartoon voice: "¡El río Los Patos está como nunca en treinta años!" Loud sound of rushing water. No on-screen text, no subtitles, no music. Keep her design exactly like the references.
+3D animated film style, vertical shot. Pepa, the gold-nugget mascot from the reference images: shiny faceted gold body, big cartoon eyes with eyelashes, a CREAM-colored hard hat (not white), CREAM cartoon gloves (not white), thin dark brown arms and legs, teal rubber boots. She stands on a rocky gravel riverbank in the dry desert valley of Calingasta, San Juan, Argentina: bare brown hills, almost no trees, only small dry shrubs, snowy Andes peaks in the distance, clear blue sky. Behind her, a wide, swollen, muddy brown mountain river rushes past. Sound of rushing water. She looks at the camera, amazed, with wide eyes. She starts talking within the first half second and says only this short line, in Spanish with an Argentine (Rioplatense) accent, in her bright, playful young female cartoon voice: "¡Los Patos, como nunca en treinta años!". She finishes the line a full second before the clip ends, then smiles and holds still. Medium-wide vertical shot at her eye level: her full body, from hat to boots, in the lower two thirds of the frame, with sky and mountains in the top third. No music, no on-screen text, no subtitles. Keep her design and the place exactly like the references.
 ```
 
 ### 2. El dato
 
 ```
-3D animated film style, vertical shot. Same scene: Pepa, the gold-nugget mascot from the reference images, on the rocky riverbank with the swollen muddy brown river behind her. She points at the river with one gloved hand and says in Spanish with an Argentine accent, in her bright, playful young female cartoon voice: "¡Llegó a seiscientos metros cúbicos por segundo!" Sound of rushing water. No on-screen text, no subtitles, no music. Keep her design exactly like the references.
+3D animated film style, vertical shot. Pepa, the gold-nugget mascot from the reference images: shiny faceted gold body, big cartoon eyes with eyelashes, a CREAM-colored hard hat (not white), CREAM cartoon gloves (not white), thin dark brown arms and legs, teal rubber boots. She stands on a rocky gravel riverbank in the dry desert valley of Calingasta, San Juan, Argentina: bare brown hills, almost no trees, only small dry shrubs, snowy Andes peaks in the distance, clear blue sky. Behind her, a wide, swollen, muddy brown mountain river rushes past. Sound of rushing water. She points at the river with one gloved hand. She starts talking within the first half second and says only this short line, in Spanish with an Argentine (Rioplatense) accent, in her bright, playful young female cartoon voice: "¡Seiscientos metros cúbicos por segundo!". She finishes the line a full second before the clip ends, then smiles and holds still. Medium-wide vertical shot at her eye level: her full body, from hat to boots, in the lower two thirds of the frame, with sky and mountains in the top third. No music, no on-screen text, no subtitles. Keep her design and the place exactly like the references.
 ```
 
 ### 3. Lo que viene
 
 ```
-3D animated film style, vertical shot. Same scene: Pepa, the gold-nugget mascot from the reference images, on the rocky riverbank with the swollen muddy brown river behind her. She looks worried, puts both hands on her cheeks and says in Spanish with an Argentine accent, in her bright, playful young female cartoon voice: "Y avisan que la semana que viene puede crecer otra vez." Sound of rushing water and light wind. No on-screen text, no subtitles, no music. Keep her design exactly like the references.
+3D animated film style, vertical shot. Pepa, the gold-nugget mascot from the reference images: shiny faceted gold body, big cartoon eyes with eyelashes, a CREAM-colored hard hat (not white), CREAM cartoon gloves (not white), thin dark brown arms and legs, teal rubber boots. She stands on a rocky gravel riverbank in the dry desert valley of Calingasta, San Juan, Argentina: bare brown hills, almost no trees, only small dry shrubs, snowy Andes peaks in the distance, clear blue sky. Behind her, a wide, swollen, muddy brown mountain river rushes past. Sound of rushing water. She looks worried and puts both hands on her cheeks. She starts talking within the first half second and says only this short line, in Spanish with an Argentine (Rioplatense) accent, in her bright, playful young female cartoon voice: "¡Y puede volver a crecer!". She finishes the line a full second before the clip ends, then holds still with a worried face. Medium-wide vertical shot at her eye level: her full body, from hat to boots, in the lower two thirds of the frame, with sky and mountains in the top third. No music, no on-screen text, no subtitles. Keep her design and the place exactly like the references.
 ```
 
 ### 4. El consejo
 
 ```
-3D animated film style, vertical shot. Same scene: Pepa, the gold-nugget mascot from the reference images, on the rocky riverbank with the swollen muddy brown river behind her. She looks straight at the camera, kind and serious, raises one finger and says in Spanish with an Argentine accent, in her bright, playful young female cartoon voice: "Si vivís cerca del río, tené lista la mochila. ¡Cuidate!" Then she gives a small wave. Sound of rushing water. No on-screen text, no subtitles, no music. Keep her design exactly like the references.
+3D animated film style, vertical shot. Pepa, the gold-nugget mascot from the reference images: shiny faceted gold body, big cartoon eyes with eyelashes, a CREAM-colored hard hat (not white), CREAM cartoon gloves (not white), thin dark brown arms and legs, teal rubber boots. She stands on a rocky gravel riverbank in the dry desert valley of Calingasta, San Juan, Argentina: bare brown hills, almost no trees, only small dry shrubs, snowy Andes peaks in the distance, clear blue sky. Behind her, a wide, swollen, muddy brown mountain river rushes past. Sound of rushing water. She looks straight at the camera, kind and serious, and raises one finger. She starts talking within the first half second and says only this short line, in Spanish with an Argentine (Rioplatense) accent, in her bright, playful young female cartoon voice: "¡Tené lista la mochila! ¡Cuidate!". She finishes the line a full second before the clip ends, then gives a small wave and holds still. Medium-wide vertical shot at her eye level: her full body, from hat to boots, in the lower two thirds of the frame, with sky and mountains in the top third. No music, no on-screen text, no subtitles. Keep her design and the place exactly like the references.
 ```
 
-Con los clips se arma el Short: subtítulos, carteles con los datos (600 m³/s, rutas cortadas) y un cierre con las fuentes.
+## Historial
 
-### Resultado (10/12)
-
-Salieron los clips 1, 2 y 3; el 4 no, porque se terminaron los créditos del día. Están en `assets/video/flow/crecida_*.mp4`. El Short se arma con:
-
-```
-python3 pipeline/short3d.py shorts/2026-12-10-crecida-los-patos.json
-```
-
-Sale en `out/shorts/2026-12-10-crecida-los-patos/short.mp4` (21 s, 1080×1920, −14 LUFS). El consejo del clip 4 va en una placa de cierre, junto con las rutas cortadas y las fuentes.
-
-Lo que pasó y cómo evitarlo la próxima:
-
-- **Frases cortadas.** Veo deja más o menos 1 segundo de río antes de que Pepa hable, así que en un clip de 4 s quedan unos 3 s de voz. Los clips 1 y 3 terminan con Pepa hablando; el 2 entra justo. Regla: **10 a 12 sílabas por clip** como mucho, y agregar al prompt *"She starts talking right away and finishes the line one second before the end."* El saludo del clip A también llega justo al final.
-- **Pepa cambia de un clip a otro.** En el 1 tiene el casco y los guantes crema; en el 2 y el 3, blancos. Agregar *"cream hard hat and cream gloves, not white"*.
-- **El lugar cambia.** El 1 parece Calingasta (valle seco, Andes nevados). El 2 y el 3 tienen árboles verdes, como selva. Agregar *"dry, rocky desert valley with almost no trees, like Calingasta"*.
-- **Aviso de IA.** El río parece filmado de verdad, así que el video lleva la etiqueta "Animación hecha con IA" y hay que marcar la etiqueta de IA al subirlo.
-
-Frases más cortas para repetir alguno:
-
-| Clip | Frase |
-|---|---|
-| 1 | "¡Los Patos, como nunca en treinta años!" |
-| 3 | "¡Y puede volver a crecer!" |
-| 4 | "¡Tené lista la mochila! ¡Cuidate!" |
+- **Primera prueba (10/12).** Clip de saludo con Veo 3.1 Lite: 4 s, 720×1280, con voz y sin marca de agua visible. Pepa salió igual que en los dibujos, pero en 3D. Está en `assets/video/flow/intro_saludo.mp4`.
+- **Short de la crecida, versión 1 (10/12).**
+  - Salieron 3 de 4 clips antes de quedarse sin créditos: `assets/video/flow/crecida_*.mp4`.
+  - El 1 y el 3 terminan con Pepa hablando.
+  - En el 2 y el 3, Pepa tiene casco y guantes blancos y el río está entre árboles verdes.
+  - El montaje de prueba se puede rearmar con `python3 pipeline/short3d.py shorts/2026-12-10-crecida-los-patos.json`; **no se publica**.
+  - De estos problemas salieron las reglas de arriba.
