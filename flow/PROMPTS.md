@@ -41,3 +41,37 @@ Animate this illustration. The gold-nugget cartoon character waves at the camera
 - ¿Pepa se parece a Pepa (casco, botas turquesa, guantes, ojos con pestañas)?
 - ¿Cómo suena la voz de Veo? Si no convence, el clip B (sin voz) se usa con la voz de Pepa encima.
 - ¿Sale con marca de agua visible?
+
+## Resultado de la primera prueba (10/12)
+
+Clip A con Veo 3.1 Lite: 4 segundos, 720×1280, con voz y sin marca de agua visible. Pepa salió igual que en los dibujos, pero en 3D. Quedó guardado en `assets/video/pepa3d_intro_saludo.mp4`, y un cuadro de esa Pepa 3D en `flow/pepa3d_referencia.png` para usar de referencia en los próximos clips.
+
+## Short 3D: la crecida del río Los Patos (4 clips de unos 4 segundos)
+
+Referencias en cada clip: `pepa3d_referencia.png` y `pepa_referencia_1.png`. Mismo lugar en los cuatro para que parezca una sola escena. Las frases son cortas para que entren en 4 segundos.
+
+### 1. Sorpresa
+
+```
+3D animated film style, vertical shot. Pepa, the gold-nugget mascot from the reference images (shiny faceted gold body, big cartoon eyes with eyelashes, cream hard hat, cream cartoon gloves, thin dark brown arms and legs, teal rubber boots), stands on a rocky riverbank in a wide Andean valley in San Juan, Argentina. Behind her, a fast, swollen, muddy brown mountain river rushes past, with snowy peaks in the distance. She turns to the camera, amazed, and says quickly in Spanish with an Argentine accent, in her bright, playful young female cartoon voice: "¡El río Los Patos está como nunca en treinta años!" Loud sound of rushing water. No on-screen text, no subtitles, no music. Keep her design exactly like the references.
+```
+
+### 2. El dato
+
+```
+3D animated film style, vertical shot. Same scene: Pepa, the gold-nugget mascot from the reference images, on the rocky riverbank with the swollen muddy brown river behind her. She points at the river with one gloved hand and says in Spanish with an Argentine accent, in her bright, playful young female cartoon voice: "¡Llegó a seiscientos metros cúbicos por segundo!" Sound of rushing water. No on-screen text, no subtitles, no music. Keep her design exactly like the references.
+```
+
+### 3. Lo que viene
+
+```
+3D animated film style, vertical shot. Same scene: Pepa, the gold-nugget mascot from the reference images, on the rocky riverbank with the swollen muddy brown river behind her. She looks worried, puts both hands on her cheeks and says in Spanish with an Argentine accent, in her bright, playful young female cartoon voice: "Y avisan que la semana que viene puede crecer otra vez." Sound of rushing water and light wind. No on-screen text, no subtitles, no music. Keep her design exactly like the references.
+```
+
+### 4. El consejo
+
+```
+3D animated film style, vertical shot. Same scene: Pepa, the gold-nugget mascot from the reference images, on the rocky riverbank with the swollen muddy brown river behind her. She looks straight at the camera, kind and serious, raises one finger and says in Spanish with an Argentine accent, in her bright, playful young female cartoon voice: "Si vivís cerca del río, tené lista la mochila. ¡Cuidate!" Then she gives a small wave. Sound of rushing water. No on-screen text, no subtitles, no music. Keep her design exactly like the references.
+```
+
+Con los 4 clips armo el Short: subtítulos, carteles con los datos (600 m³/s, rutas cortadas) y un cierre con las fuentes.
