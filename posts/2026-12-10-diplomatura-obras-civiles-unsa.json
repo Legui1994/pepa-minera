@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-10-diplomatura-obras-civiles-unsa",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "diseno",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "explicando",
+      "kicker": "POSGRADO · UNSa",
+      "title": [
+        "Obras civiles",
+        "en *minería*"
+      ],
+      "title_size": 118,
+      "sub": "Nueva diplomatura a distancia",
+      "sticker": [
+        [
+          "INSCRIPCIÓN",
+          30
+        ],
+        [
+          "ABIERTA",
+          58
+        ]
+      ],
+      "sticker_r": 170
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "3 DATOS CLAVE",
+      "title": "Lo que tenés que saber",
+      "bullets": [
+        {
+          "text": "6 módulos de 30 a 40 horas cada uno, durante casi todo el año"
+        },
+        {
+          "text": "A distancia: martes y jueves de 18 a 21"
+        },
+        {
+          "text": "Empieza en marzo de 2027 y la inscripción ya está abierta"
+        }
+      ],
+      "bullet_size": 38,
+      "pose_height": 400,
+      "bubble": "¡Anotalo!",
+      "bubble_dy": 60,
+      "source": "Fuente: Silvana Echazú (UNSa) en Noticias de Minería"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "¿PARA QUIÉN ES?",
+      "title": "Ingeniería e infraestructura",
+      "bullets": [
+        {
+          "text": "Profesionales de la ingeniería civil"
+        },
+        {
+          "text": "Todos los que trabajan en infraestructura ligada a la minería"
+        }
+      ],
+      "bullet_size": 40,
+      "pose_height": 420,
+      "source": "Fuente: Silvana Echazú (UNSa) en Noticias de Minería",
+      "bubble": "¿Sos vos?",
+      "bubble_dy": 60
+    },
+    {
+      "type": "points",
+      "pose": "explicando",
+      "kicker": "¿POR QUÉ AHORA?",
+      "title": "Después de explorar, se construye",
+      "bullets": [
+        {
+          "text": "Primero se explora e investiga el yacimiento"
+        },
+        {
+          "text": "Después viene la obra civil: campamento, infraestructura y servicios"
+        },
+        {
+          "text": "Y la puesta a punto para empezar a producir"
+        },
+        {
+          "text": "En San Juan, Vicuña ya arrancó su construcción"
+        }
+      ],
+      "bullet_size": 37,
+      "pose_height": 380,
+      "bubble": "¡Hay mucha actividad!",
+      "bubble_dy": 60,
+      "source": "Fuente: Silvana Echazú (UNSa) en Noticias de Minería; Vicuña: Diario de Cuyo y 0264Noticias"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿TE INTERESA?",
+      "title": "Informate e inscribite",
+      "bullets": [
+        "Consultá en la Facultad de Ingeniería de la UNSa (Salta)",
+        "Preguntá requisitos y aranceles antes de anotarte",
+        "Pasáselo a un ingeniero civil",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡A estudiar!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "🎓 ¿Sos ingeniero civil y querés trabajar en minería? Hay una diplomatura nueva para vos.\n\nLa Universidad Nacional de Salta (UNSa) lanzó la Diplomatura de Posgrado en Gestión Integral de las Obras Civiles en Minería. La anunció Silvana Echazú, profesora de Geotecnia de la UNSa, en Noticias de Minería.\n\n📌 3 datos clave:\n1️⃣ 6 módulos de 30 a 40 horas, durante casi todo el año\n2️⃣ A distancia: martes y jueves de 18 a 21\n3️⃣ Empieza en marzo de 2027 y la inscripción ya está abierta\n\n👷 Es para profesionales de la ingeniería civil y para quienes trabajan en infraestructura ligada a la minería. Después de la exploración viene la obra civil: campamento, infraestructura, servicios y la puesta a punto para producir. Y hoy, con proyectos como Vicuña en construcción, la demanda es fuerte.\n\n👉 Informate e inscribite en la Facultad de Ingeniería de la UNSa. Preguntá requisitos y aranceles.\n\nPasáselo a un ingeniero civil 👇\n\nFuente: Silvana Echazú (UNSa) en Noticias de Minería.\n\n#mineria #ingenieriacivil #posgrado #UNSa #Salta #SanJuan #obrascivilesmineras #capacitacion #mineriaargentina #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, explicando frente a una mina a cielo abierto. Texto: Obras civiles en minería. Nueva diplomatura a distancia. Un sello dice: inscripción abierta.",
+    "3 datos clave: 6 módulos de 30 a 40 horas cada uno, durante casi todo el año; a distancia, martes y jueves de 18 a 21; empieza en marzo de 2027 y la inscripción ya está abierta.",
+    "Para quién es: profesionales de la ingeniería civil y todos los que trabajan en infraestructura ligada a la minería.",
+    "Por qué ahora: primero se explora el yacimiento; después viene la obra civil, con campamento, infraestructura y servicios; y la puesta a punto para producir. En San Juan, Vicuña ya arrancó su construcción.",
+    "Informate e inscribite: consultá en la Facultad de Ingeniería de la UNSa, en Salta; preguntá requisitos y aranceles; pasáselo a un ingeniero civil; seguí a Pepa."
+  ],
+  "fact_check": [
+    {
+      "claim": "UNSa lanza la Diplomatura de Posgrado en Gestión Integral de las Obras Civiles en Minería; empieza en marzo de 2027; inscripción abierta; 6 módulos de 30 a 40 h; a distancia, martes y jueves de 18 a 21",
+      "status": "una_fuente",
+      "sources": [
+        "Video de Silvana Echazú (UNSa) en Noticias de Minería, aportado por la persona"
+      ],
+      "note": "No se encontró la página oficial de la UNSa con WebSearch. Va atribuido a quien lo anunció; no se publica link de inscripción ni aranceles."
+    },
+    {
+      "claim": "Vicuña empezó su construcción",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/cuyo-minero/la-empresa-que-registra-proveedores-vicuna-cree-que-podria-subir-un-50-la-cantidad-firmas-que-se-postulan-n6590775",
+        "https://www.0264noticias.com.ar/noticias/2026/12/03/119435-vicuna-marca-un-record-sin-precedentes-es-el-mayor-anuncio-de-inversion-minera-confirmada-en-san-juan"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Link de inscripción, mail y aranceles",
+      "why": "No aparecen en el anuncio ni se encontró la página oficial."
+    }
+  ]
+}
