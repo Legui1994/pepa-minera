@@ -1,0 +1,212 @@
+{
+  "id": "2026-12-10-chile-exportaciones-mineras",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "ruta_camiones_pacifico",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "ruta_camiones_pacifico",
+      "pose": "sorprendida",
+      "kicker": "CHILE · ENERO A NOVIEMBRE",
+      "title": [
+        "Chile vende",
+        "*más minería*"
+      ],
+      "title_size": 116,
+      "sub": "Aunque saca menos cobre",
+      "sticker": [
+        [
+          "US$",
+          30
+        ],
+        [
+          "74.150",
+          50
+        ],
+        [
+          "MILLONES",
+          24
+        ]
+      ],
+      "sticker_r": 170
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "EXPORTACIONES MINERAS",
+      "lead": "Lo que vendió Chile en minería entre enero y noviembre de 2026",
+      "value": "US$ 74.150 M",
+      "value_size": 150,
+      "sub": "25,5% más que en el mismo período de 2025",
+      "bubble": "¡En dólares!",
+      "pose_height": 440,
+      "source": "Fuente: Subrei, vía Electromineria, Rumbo Minero y MCH"
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "DE DÓNDE SALE LA PLATA",
+      "title": "Cobre y litio",
+      "bullets": [
+        {
+          "text": "Cobre: US$ 62.342 millones (+19,9%), más de la mitad de todo lo que exporta Chile"
+        },
+        {
+          "text": "Litio: US$ 5.988 millones, casi el triple que en 2025 (+176%)"
+        },
+        {
+          "text": "Solo en noviembre, la minería vendió US$ 6.413 millones (+13,5%)"
+        }
+      ],
+      "bullet_size": 37,
+      "pose_height": 380,
+      "source": "Fuente: Subrei, vía Electromineria, Rumbo Minero y Redimin"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "LA PARADOJA",
+      "title": "Menos cobre, más plata",
+      "bullets": [
+        {
+          "text": "Chile cierra 2026 con la menor producción de cobre desde 2003"
+        },
+        {
+          "text": "Pero en el año la libra promedia US$ 6,12: 37,6% más cara que en 2025"
+        },
+        {
+          "text": "Por eso entra más plata con menos toneladas"
+        },
+        {
+          "text": "En diciembre bajó a US$ 5,49: si no repunta, en 2027 puede entrar menos plata",
+          "warn": true
+        }
+      ],
+      "bullet_size": 35,
+      "pose_height": 360,
+      "bubble": "¡Ojo!",
+      "bubble_dy": 60,
+      "source": "Fuente: Cochilco (precio, semana al 4/12), DF y Emol (producción)"
+    },
+    {
+      "type": "points",
+      "pose": "explicando",
+      "kicker": "Y DE YAPA",
+      "title": "Chile ya superó todo 2025",
+      "bullets": [
+        {
+          "text": "En 11 meses, Chile exportó US$ 116.880 millones de todo tipo: más que en todo 2025 (US$ 107.004 millones)"
+        },
+        {
+          "text": "Del lado argentino, Vicuña va a sacar su cobre por Chile desde 2030"
+        }
+      ],
+      "bullet_size": 38,
+      "pose_height": 400,
+      "bubble": "¡Los dos lados!",
+      "bubble_dy": 60,
+      "source": "Fuente: Subrei, vía BioBioChile y DF; Vicuña: Diario de Cuyo y 0264Noticias"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿SOS DE CHILE O DE SAN JUAN?",
+      "title": "Contame en los comentarios",
+      "bullets": [
+        "¿Se nota la minería en tu región?",
+        "Guardalo y compartilo",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "🇨🇱 Chile vende más minería… aunque saca menos cobre.\n\nEntre enero y noviembre, las exportaciones mineras de Chile sumaron US$ 74.150 millones, 25,5% más que en 2025.\n\n📊 Lo que hay que saber:\n🟠 Cobre: US$ 62.342 millones (+19,9%), más de la mitad de todo lo que vende Chile\n⚪ Litio: US$ 5.988 millones, casi el triple que el año pasado\n📈 En 11 meses, Chile ya exportó más que en todo 2025\n\n🤔 La paradoja: 2026 cierra con la menor producción de cobre desde 2003. Pero la libra promedia US$ 6,12 en el año, 37,6% más cara que en 2025. Menos toneladas, más plata.\n\n⚠️ Ojo: a principios de diciembre el cobre bajó a US$ 5,49. Si sigue así, 2027 puede venir más flojo.\n\nY del lado argentino, Vicuña (San Juan) va a sacar su cobre por Chile desde 2030. La cordillera nos une 🏔️\n\n¿Se nota la minería en tu región? Contame 👇\n\nFuentes: Subrei, vía Electromineria, Rumbo Minero, MCH, Redimin, BioBioChile y DF; precio: Cochilco; producción: DF y Emol. Montos en dólares.\n\n#Chile #mineria #cobre #litio #exportaciones #Codelco #Antofagasta #Atacama #SanJuan #mineriachilena #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sorprendida frente a una ruta con camiones hacia el Pacífico. Texto: Chile vende más minería, aunque saca menos cobre. Un sello dice: 74.150 millones de dólares.",
+    "Exportaciones mineras: Chile vendió 74.150 millones de dólares en minería entre enero y noviembre de 2026, 25,5% más que en el mismo período de 2025.",
+    "De dónde sale la plata: cobre, 62.342 millones de dólares, 19,9% más, más de la mitad de lo que exporta Chile; litio, 5.988 millones, casi el triple que en 2025; solo en noviembre, la minería vendió 6.413 millones, 13,5% más.",
+    "La paradoja: Chile cierra 2026 con la menor producción de cobre desde 2003, pero la libra promedia 6,12 dólares en el año, 37,6% más que en 2025. Por eso entra más plata con menos toneladas. Ojo: en diciembre bajó a 5,49 dólares.",
+    "Y de yapa: en 11 meses Chile exportó 116.880 millones de dólares, más que en todo 2025, que fueron 107.004 millones. Del lado argentino, Vicuña va a sacar su cobre por Chile desde 2030.",
+    "¿Sos de Chile o de San Juan? Contame en los comentarios si se nota la minería en tu región, guardalo y compartilo, y seguí a Pepa."
+  ],
+  "fact_check": [
+    {
+      "claim": "Exportaciones mineras ene-nov 2026: US$74.150 M, +25,5%",
+      "status": "ok",
+      "sources": [
+        "https://electromineria.cl/exportaciones-mineras-chile-us74150-millones-noviembre-2026/",
+        "https://www.rumbominero.com/chile/chile-exportaciones-25-5-uss-74150-millones-noviembre-2026/",
+        "https://www.mch.cl/exportaciones-mineras-aportan-mas-de-us74-000-millones-entre-enero-noviembre-2026/"
+      ],
+      "note": "Avance del informe mensual de Subrei. Sitios chilenos no legibles desde este entorno: cifras vía resúmenes de WebSearch, coinciden entre medios."
+    },
+    {
+      "claim": "Cobre US$62.342 M (+19,9%), 53,3% del total exportado",
+      "status": "ok",
+      "sources": [
+        "https://electromineria.cl/exportaciones-mineras-chile-us74150-millones-noviembre-2026/",
+        "https://www.rumbominero.com/chile/chile-exportaciones-25-5-uss-74150-millones-noviembre-2026/"
+      ]
+    },
+    {
+      "claim": "Litio US$5.988 M (+176,2%)",
+      "status": "ok",
+      "sources": [
+        "https://electromineria.cl/exportaciones-mineras-chile-us74150-millones-noviembre-2026/",
+        "https://www.redimin.cl/chile-casi-triplica-el-valor-de-sus-exportaciones-de-litio-y-alcanza-los-us-5-988-millones-en-once-meses"
+      ]
+    },
+    {
+      "claim": "Noviembre: minería US$6.413 M (+13,5%)",
+      "status": "una_fuente",
+      "sources": [
+        "https://electromineria.cl/exportaciones-mineras-chile-us74150-millones-noviembre-2026/"
+      ],
+      "note": "Dato oficial de Subrei citado por un medio."
+    },
+    {
+      "claim": "Exportaciones totales ene-nov US$116.880 M, más que todo 2025 (US$107.004 M)",
+      "status": "ok",
+      "sources": [
+        "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/07/exportaciones-chilenas-superan-en-once-meses-lo-vendido-durante-todo-2025-mineria-impulsa-el-alza.shtml",
+        "https://www.df.cl/economia-y-politica/comercio-exterior/exportaciones-chilenas-crecen-en-noviembre-y-superan-el-total-vendido-al"
+      ]
+    },
+    {
+      "claim": "Producción de cobre 2026 la más baja desde 2003",
+      "status": "ok",
+      "sources": [
+        "https://www.df.cl/empresas/mineria/produccion-de-cobre-en-chile-cerrara-2026-en-su-nivel-mas-bajo-en-23-anos-y",
+        "https://www.emol.com/noticias/Economia/2026/11/26/1218299/congo-chile-exportaciones-mineras.html"
+      ]
+    },
+    {
+      "claim": "Precio promedio 2026 US$6,12/lb (+37,6%); cierre US$5,49 semana al 4/12",
+      "status": "una_fuente",
+      "sources": [
+        "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-30-de-noviembre-al-4-de-diciembre-de-2026/"
+      ],
+      "note": "Fuente oficial (Cochilco). CNN Chile da promedio 6,14: diferencia de fecha de corte."
+    },
+    {
+      "claim": "Vicuña exportará por Chile desde 2030",
+      "status": "ok",
+      "sources": [
+        "posts/2026-12-09-vicuna-cobre-por-chile.json"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Récord histórico de exportaciones mineras",
+      "why": "No se confirmó que sea el máximo de la serie; se dice 'más minería' sin 'récord'."
+    }
+  ]
+}
