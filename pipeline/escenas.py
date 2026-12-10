@@ -291,9 +291,48 @@ def laboratorio():
     return granito(im, 9)
 
 
+def crecida():
+    """Río cordillerano crecido que corta un camino de ripio, con ganado y casa en la orilla."""
+    im = grad((150, 196, 226), (250, 232, 200))
+    im.alpha_composite(paisaje('mina_sanjuan', SW, 640, fy=0.22), (0, 0))
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 600, SW, SH], fill=(222, 204, 160)); d.line([0, 600, SW, 600], fill=INK, width=8)
+    # río: banda ondulada de agua turbia (marrón chocolate) que cruza todo el ancho
+    xs = np.arange(0, SW + 41, 40)
+    top = [(x, 655 + 22 * np.sin(x / 140) + 10 * np.sin(x / 47)) for x in xs]
+    bot = [(x, 865 + 20 * np.sin(x / 120 + 1.3) + 8 * np.sin(x / 39)) for x in xs[::-1]]
+    d.polygon(top + bot, fill=(118, 90, 64))
+    d.line(top, fill=INK, width=8); d.line(bot, fill=INK, width=8)
+    for k, yb in enumerate((700, 745, 790, 835)):      # espuma y corriente
+        pts = [(x, yb + 12 * np.sin(x / 70 + k)) for x in range(0, SW + 1, 20)]
+        for a in range(0, len(pts) - 6, 11):
+            d.line(pts[a + k % 3:a + k % 3 + 5], fill=(238, 226, 204), width=7)
+    # camino de ripio que llega al río y queda cortado, con la barrera en la orilla de acá
+    d.polygon([(540, SH), (1000, SH), (880, 868), (650, 868)], fill=(176, 168, 156), outline=INK, width=8)
+    for yy in (905, 950):
+        d.line([(765, yy), (765, yy + 26)], fill=(250, 238, 210), width=8)
+    d.polygon([(705, 652), (815, 652), (790, 600), (728, 600)], fill=(176, 168, 156), outline=INK, width=6)
+    put(im, 'construction', 210, 770, 990)
+    put(im, 'police-car-light', 90, 620, 985)
+    put(im, 'no-entry', 120, 500, 985, rot=-8)
+    put(im, 'warning', 130, 1040, 990, rot=8)
+    # lo que arrastra el agua
+    put(im, 'rock', 110, 330, 815, rot=-10)
+    put(im, 'wood', 150, 990, 835, rot=18)
+    put(im, 'water-wave', 125, 470, 820, rot=-4)
+    put(im, 'water-wave', 120, 1320, 835, rot=6)
+    # orilla de enfrente: casa y ganado
+    put(im, 'house', 210, 200, 655)
+    put(im, 'cow', 170, 1170, 650)
+    put(im, 'goat', 120, 1350, 648, rot=-4)
+    put(im, 'cloud-with-snow', 210, 1400, 250, rot=6)
+    return granito(im, 10)
+
+
 ESCENAS = {'salud_107': salud_107, 'oficina_contable': oficina_contable, 'mantenimiento': mantenimiento,
            'deposito': deposito, 'diseno': diseno,
-           'taller': taller, 'cocina': cocina, 'telecom': telecom, 'laboratorio': laboratorio}
+           'taller': taller, 'cocina': cocina, 'telecom': telecom, 'laboratorio': laboratorio,
+           'crecida': crecida}
 
 if __name__ == '__main__':
     for name in sys.argv[1:] or ESCENAS:

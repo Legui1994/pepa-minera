@@ -1,0 +1,280 @@
+{
+  "id": "2026-12-10-crecida-los-patos",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "crecida",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "crecida",
+      "pose": "sorprendida",
+      "pose_height": 760,
+      "pose_dx": 105,
+      "kicker": "RÍO LOS PATOS · CALINGASTA",
+      "title": [
+        "El río más alto",
+        "en *30 años*"
+      ],
+      "title_size": 120,
+      "sub": "Y puede volver a subir",
+      "sticker": [
+        [
+          "600",
+          86
+        ],
+        [
+          "m³ POR",
+          28
+        ],
+        [
+          "SEGUNDO",
+          25
+        ]
+      ],
+      "sticker_at": [
+        190,
+        800
+      ],
+      "sticker_r": 165
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "EL DATO",
+      "lead": "El lunes 7, en La Plateada (Calingasta), el río Los Patos llevó",
+      "value": "600 m³/s",
+      "value_size": 200,
+      "sub": "Es como llenar una pileta olímpica cada 4 segundos. Según Hidráulica, no se veía hace al menos 30 años.",
+      "bubble": "¡Cuánta agua!",
+      "pose_height": 470,
+      "bubble_dy": 40,
+      "source": "Fuente: Hidráulica y COPRE, vía Diario de Cuyo, 0264Noticias y Diario Huarpe · La pileta (2.500 m³) es un cálculo de Pepa"
+    },
+    {
+      "type": "compare",
+      "pose": "senalando",
+      "kicker": "EN UNA SEMANA",
+      "lead": "El caudal más alto de cada día, en La Plateada",
+      "from": {
+        "value": "387",
+        "label": "m³/s el martes 1"
+      },
+      "to": {
+        "value": "600",
+        "label": "m³/s el lunes 7"
+      },
+      "badge": "+55%",
+      "bubble": "El martes 8 bajó un poquito: 580",
+      "source": "Fuente: partes de Hidráulica, vía Diario de Cuyo y 0264Noticias"
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "QUÉ ESTÁ CORTADO",
+      "title": "Antes de salir, mirá esto",
+      "bullets": [
+        {
+          "text": "Ruta 406 en Sorocayense: a Barreal, andá por la Ruta 149"
+        },
+        {
+          "text": "Calle Salta en Chimbas, de Centenario a Las Tapias: a Albardón, por la Ruta 40"
+        },
+        {
+          "text": "El camino al campamento minero de El Pachón quedó intransitable"
+        },
+        {
+          "text": "No cruces badenes ni caminos con agua: la corriente arrastra",
+          "warn": true
+        }
+      ],
+      "bullet_size": 35,
+      "pose_height": 380,
+      "source": "Datos al 10/12 · Fuente: Municipio de Calingasta, Hidráulica y Vialidad, vía Diario Huarpe, 0264Noticias y Tiempo de San Juan"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "LO QUE VIENE",
+      "title": "¿Y ahora?",
+      "bullets": [
+        {
+          "text": "Más nieve en la cordillera: el SMN puso alerta amarilla por nevadas en Calingasta"
+        },
+        {
+          "text": "Hidráulica avisa que el río seguirá alto en diciembre y buena parte de enero"
+        },
+        {
+          "text": "Si sube la temperatura, puede haber otro pico la semana que viene"
+        },
+        {
+          "text": "Un especialista de la UNSJ pide atención desde la noche del miércoles 16 en Calingasta, Iglesia y Jáchal",
+          "warn": true
+        }
+      ],
+      "bullet_size": 35,
+      "pose_height": 380,
+      "source": "Fuente: SMN, Hidráulica y Silvio Pastore (UNSJ), vía 0264Noticias, Diario de Cuyo y Tiempo de San Juan"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "LAS DOS CAMPANAS",
+      "title": "¿Fueron 600 o no?",
+      "bullets": [
+        {
+          "text": "El Gobierno informó los 600 m³/s con los partes técnicos de Hidráulica"
+        },
+        {
+          "text": "Silvio Pastore (UNSJ) duda de cómo se midió y dice que no hay datos públicos actualizados"
+        },
+        {
+          "text": "También advierte que el río San Juan no se mide en el km 101 desde mediados de noviembre"
+        }
+      ],
+      "bubble": "Te cuento las dos",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Diario de Cuyo, 0264Noticias, Diario Huarpe y Tiempo de San Juan"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "bg": "crecida",
+      "kicker": "SI VIVÍS CERCA DEL RÍO",
+      "title": "Tené todo listo",
+      "bullets": [
+        "Mochila con agua, linterna, botiquín, remedios y copia de tus documentos",
+        "Acordá a qué casa de un familiar ir si hay que salir",
+        "Sacá el ganado y tus cosas de la orilla",
+        "Emergencias: 911. Informate por canales oficiales"
+      ],
+      "wrap": 860,
+      "pose_height": 420,
+      "bubble": "¡Pasáselo a Calingasta!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "🌊 El río Los Patos, en su máximo en 30 años\n\nEl lunes 7 llevó 600 m³ por segundo en La Plateada, en la cordillera de Calingasta, según Hidráulica: es como llenar una pileta olímpica cada 4 segundos. El martes bajó un poco, a 580, pero avisan que va a seguir alto en diciembre y buena parte de enero.\n\n🚧 Qué está cortado (datos al 10/12):\n• Ruta 406 en Sorocayense: a Barreal, por la Ruta 149\n• Calle Salta en Chimbas, de Centenario a Las Tapias: a Albardón, por la Ruta 40\n• El camino al campamento minero de El Pachón quedó intransitable (el campamento ya estaba levantado)\n\n❄️ Lo que viene: el SMN puso alerta amarilla por nevadas en la cordillera de Calingasta, y si después sube la temperatura puede haber otro pico la semana que viene. Silvio Pastore, especialista de la UNSJ, pide atención desde la noche del miércoles 16 en Calingasta, Iglesia y Jáchal, y recomienda sacar el ganado y las cosas de la orilla antes.\n\n⚖️ Las dos campanas: el Gobierno informó los 600 m³/s con partes técnicos de Hidráulica. Pastore duda de cómo se midió y dice que no hay datos públicos actualizados.\n\n🎒 Si vivís cerca del río: mochila con agua, linterna, botiquín, remedios y copia de tus documentos; acordá a qué casa ir si hay que salir; no cruces badenes con agua. Emergencias: 911.\n\n📌 Fuentes: Hidráulica, COPRE, SMN y Municipio de Calingasta, vía Diario de Cuyo, 0264Noticias, Diario Huarpe y Tiempo de San Juan. Lo de la pileta es un cálculo de Pepa (pileta olímpica de 2.500 m³).\n\n👉 Compartilo con alguien de Calingasta, Iglesia o Jáchal.\n\n#SanJuan #Calingasta #RioLosPatos #Crecida #Barreal #Iglesia #Jachal #ElPachon #Mineria #Clima #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, mira sorprendida un río marrón crecido que corta un camino con una valla. Texto: Río Los Patos, Calingasta. El río más alto en 30 años. Y puede volver a subir. Un sello dice: 600 metros cúbicos por segundo.",
+    "El dato: el lunes 7, en La Plateada (Calingasta), el río Los Patos llevó 600 metros cúbicos por segundo. Es como llenar una pileta olímpica cada 4 segundos. Según Hidráulica, no se veía hace al menos 30 años.",
+    "En una semana, el caudal más alto del día pasó de 387 metros cúbicos por segundo el martes 1 a 600 el lunes 7: un 55% más. El martes 8 bajó a 580.",
+    "Qué está cortado: Ruta 406 en Sorocayense, a Barreal se va por la Ruta 149. Calle Salta en Chimbas, de Centenario a Las Tapias, a Albardón por la Ruta 40. El camino al campamento minero de El Pachón quedó intransitable. Advertencia: no cruces badenes ni caminos con agua.",
+    "Lo que viene: alerta amarilla del SMN por nevadas en Calingasta; el río seguirá alto en diciembre y buena parte de enero; puede haber otro pico la semana que viene. Advertencia: un especialista de la UNSJ pide atención desde la noche del miércoles 16 en Calingasta, Iglesia y Jáchal.",
+    "Las dos campanas: el Gobierno informó los 600 metros cúbicos por segundo con partes de Hidráulica; Silvio Pastore, de la UNSJ, duda de cómo se midió y advierte que el río San Juan no se mide en el kilómetro 101 desde mediados de noviembre.",
+    "Si vivís cerca del río: mochila con agua, linterna, botiquín, remedios y documentos; acordá a qué casa ir; sacá el ganado y tus cosas de la orilla; emergencias 911."
+  ],
+  "fact_check": [
+    {
+      "claim": "Los Patos llegó a 600 m³/s el lunes 7 en La Plateada y bajó a 580 el martes 8",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/san-juan/crecida-del-rio-los-patos-san-juan-llego-600-ms-y-piden-precaucion-calingasta-el-deshielo-n6590763",
+        "https://www.0264noticias.com.ar/noticias/2026/12/09/120156-luego-de-alcanzar-el-rio-los-patos-un-record-de-caudal-en-mas-de-30-anos-el-smn-insiste-con-una-alerta-amarilla-por-nevadas-en-la-cordillera-de-calingasta",
+        "https://www.diariohuarpe.com/nota/el-rio-los-patos-supero-los-600-m-s-y-complica-los-accesos-en-calingasta-202612917140",
+        "https://www.tiempodesanjuan.com/san-juan/deshielo-crecidas-y-prevencion-como-trabaja-proteccion-civil-para-contener-el-impacto-en-los-rios-sanjuaninos-por-el-super-nino_1796865446"
+      ],
+      "note": "Partes de Hidráulica/COPRE. Protección Civil (Tiempo) también dice 600."
+    },
+    {
+      "claim": "Es el caudal más alto en al menos 30 años",
+      "status": "ok",
+      "sources": [
+        "https://www.0264noticias.com.ar/noticias/2026/12/09/120156-luego-de-alcanzar-el-rio-los-patos-un-record-de-caudal-en-mas-de-30-anos-el-smn-insiste-con-una-alerta-amarilla-por-nevadas-en-la-cordillera-de-calingasta",
+        "https://www.diariohuarpe.com/nota/el-rio-los-patos-supero-los-600-m-s-y-complica-los-accesos-en-calingasta-202612917140"
+      ],
+      "note": "Estimación de Hidráulica; Ginestar en Huarpe."
+    },
+    {
+      "claim": "Subió 55% entre el 1 y el 7 de diciembre (387 → 600)",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/san-juan/crecida-del-rio-los-patos-san-juan-llego-600-ms-y-piden-precaucion-calingasta-el-deshielo-n6590763",
+        "https://www.0264noticias.com.ar/noticias/2026/12/09/120156-luego-de-alcanzar-el-rio-los-patos-un-record-de-caudal-en-mas-de-30-anos-el-smn-insiste-con-una-alerta-amarilla-por-nevadas-en-la-cordillera-de-calingasta"
+      ],
+      "note": "La serie diaria (386,78 el 1/12) está en DdC; 0264 confirma el 55%, el 600 y el 580."
+    },
+    {
+      "claim": "Pileta olímpica cada 4 segundos",
+      "status": "ok",
+      "sources": [
+        "Cálculo propio: 2.500 m³ ÷ 600 m³/s = 4,2 s"
+      ],
+      "note": "Pileta olímpica de 50 × 25 × 2 m."
+    },
+    {
+      "claim": "Ruta 406 cortada en Sorocayense; alternativa Ruta 149",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/corte-en-la-ruta-406-en-sorocayense-vecinos-reclaman-soluciones-a-5-dias-de-la-crecida-202612915240",
+        "https://www.diariohuarpe.com/nota/el-rio-los-patos-supero-los-600-m-s-y-complica-los-accesos-en-calingasta-202612917140",
+        "https://www.tiempodesanjuan.com/san-juan/tras-el-desborde-en-sorocayense-en-que-otros-puntos-de-san-juan-el-rio-puso-en-jaque-las-defensas_1796823750"
+      ],
+      "note": "El corte lo informa el Municipio de Calingasta vía Huarpe (dos notas); Tiempo confirma el desborde en el puente Sorocayense del 5/12."
+    },
+    {
+      "claim": "Calle Salta cortada de Centenario a Las Tapias; alternativa Ruta 40",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/corte-total-en-calle-salta-por-socavones-tras-la-crecida-del-rio-san-juan-202612912430",
+        "https://www.0264noticias.com.ar/noticias/2026/12/09/120138-tras-el-avance-del-agua-interrumpen-el-transito-en-un-tramo-de-calle-salta-debido-a-las-condiciones-del-asfalto"
+      ]
+    },
+    {
+      "claim": "Camino al campamento de El Pachón intransitable; campamento levantado",
+      "status": "a_confirmar",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/el-rio-los-patos-supero-los-600-m-s-y-complica-los-accesos-en-calingasta-202612917140"
+      ],
+      "note": "Una sola fuente: el director de Hidráulica, José María Ginestar, en Diario Huarpe. Va atribuido a Hidráulica en el texto."
+    },
+    {
+      "claim": "Alerta amarilla del SMN por nevadas en la cordillera de Calingasta",
+      "status": "ok",
+      "sources": [
+        "https://www.0264noticias.com.ar/noticias/2026/12/09/120156-luego-de-alcanzar-el-rio-los-patos-un-record-de-caudal-en-mas-de-30-anos-el-smn-insiste-con-una-alerta-amarilla-por-nevadas-en-la-cordillera-de-calingasta",
+        "https://www.tiempodesanjuan.com/economia/alerta-en-la-cordillera-advierten-por-un-combo-climatico-anomalo-y-nuevas-crecidas-de-rios-desde-el-16-de-diciembre_1796858546"
+      ],
+      "note": "0264 da la alerta (jueves tarde-noche a viernes mañana); Pastore en Tiempo también anticipa nevadas para el finde."
+    },
+    {
+      "claim": "Caudales altos en diciembre y buena parte de enero; posible nuevo pico la semana que viene",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/san-juan/crecida-del-rio-los-patos-san-juan-llego-600-ms-y-piden-precaucion-calingasta-el-deshielo-n6590763",
+        "https://www.0264noticias.com.ar/noticias/2026/12/09/120156-luego-de-alcanzar-el-rio-los-patos-un-record-de-caudal-en-mas-de-30-anos-el-smn-insiste-con-una-alerta-amarilla-por-nevadas-en-la-cordillera-de-calingasta",
+        "https://www.tiempodesanjuan.com/economia/alerta-en-la-cordillera-advierten-por-un-combo-climatico-anomalo-y-nuevas-crecidas-de-rios-desde-el-16-de-diciembre_1796858546"
+      ]
+    },
+    {
+      "claim": "Pastore (UNSJ): atención desde la noche del 16/12 en Calingasta, Iglesia y Jáchal; duda de los 600 m³/s; el río San Juan no se mide en el km 101 desde mediados de noviembre",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/economia/alerta-en-la-cordillera-advierten-por-un-combo-climatico-anomalo-y-nuevas-crecidas-de-rios-desde-el-16-de-diciembre_1796858546"
+      ],
+      "note": "Declaraciones atribuidas a Pastore en una entrevista de Tiempo Streaming. Es su pronóstico, no un dato oficial."
+    },
+    {
+      "claim": "Recomendaciones: mochila, lugar de resguardo, 911, canales oficiales",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/san-juan/crecida-del-rio-los-patos-san-juan-llego-600-ms-y-piden-precaucion-calingasta-el-deshielo-n6590763",
+        "https://www.0264noticias.com.ar/noticias/2026/12/09/120156-luego-de-alcanzar-el-rio-los-patos-un-record-de-caudal-en-mas-de-30-anos-el-smn-insiste-con-una-alerta-amarilla-por-nevadas-en-la-cordillera-de-calingasta",
+        "https://www.tiempodesanjuan.com/san-juan/deshielo-crecidas-y-prevencion-como-trabaja-proteccion-civil-para-contener-el-impacto-en-los-rios-sanjuaninos-por-el-super-nino_1796865446"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Promedio histórico del río Los Patos: 49 m³/s",
+      "why": "Una sola fuente (0264); no lo pude confirmar."
+    },
+    {
+      "claim": "Más de 20 cm de nieve en Agua Negra este finde",
+      "why": "Una sola fuente (Pastore en Tiempo)."
+    }
+  ]
+}
