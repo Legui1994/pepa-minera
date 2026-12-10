@@ -28,6 +28,7 @@ Cada episodio es un JSON en `episodes/` con el audio, los tiempos de las palabra
 ```bash
 python3 pipeline/carousel.py posts/POST.json out/POST/   # una imagen por lámina + sheet.jpg para revisar
 python3 pipeline/reel.py posts/POST.json publish/POST/    # el mismo carrusel como reel vertical (reel.mp4)
+python3 pipeline/short3d.py shorts/SHORT.json             # Short con clips 3D de Google Flow, carteles, subtítulos y cierre con fuentes
 ```
 
 Los reels llegan a gente que no sigue la cuenta; los carruseles, casi solo a seguidores. El reel no trae música: se elige una en Instagram al subirlo.

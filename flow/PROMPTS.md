@@ -44,7 +44,7 @@ Animate this illustration. The gold-nugget cartoon character waves at the camera
 
 ## Resultado de la primera prueba (10/12)
 
-Clip A con Veo 3.1 Lite: 4 segundos, 720×1280, con voz y sin marca de agua visible. Pepa salió igual que en los dibujos, pero en 3D. Quedó guardado en `assets/video/pepa3d_intro_saludo.mp4`, y un cuadro de esa Pepa 3D en `flow/pepa3d_referencia.png` para usar de referencia en los próximos clips.
+Clip A con Veo 3.1 Lite: 4 segundos, 720×1280, con voz y sin marca de agua visible. Pepa salió igual que en los dibujos, pero en 3D. Quedó guardado en `assets/video/flow/intro_saludo.mp4`, y un cuadro de esa Pepa 3D en `flow/pepa3d_referencia.png` para usar de referencia en los próximos clips.
 
 ## Short 3D: la crecida del río Los Patos (4 clips de unos 4 segundos)
 
@@ -74,4 +74,29 @@ Referencias en cada clip: `pepa3d_referencia.png` y `pepa_referencia_1.png`. Mis
 3D animated film style, vertical shot. Same scene: Pepa, the gold-nugget mascot from the reference images, on the rocky riverbank with the swollen muddy brown river behind her. She looks straight at the camera, kind and serious, raises one finger and says in Spanish with an Argentine accent, in her bright, playful young female cartoon voice: "Si vivís cerca del río, tené lista la mochila. ¡Cuidate!" Then she gives a small wave. Sound of rushing water. No on-screen text, no subtitles, no music. Keep her design exactly like the references.
 ```
 
-Con los 4 clips armo el Short: subtítulos, carteles con los datos (600 m³/s, rutas cortadas) y un cierre con las fuentes.
+Con los clips se arma el Short: subtítulos, carteles con los datos (600 m³/s, rutas cortadas) y un cierre con las fuentes.
+
+### Resultado (10/12)
+
+Salieron los clips 1, 2 y 3; el 4 no, porque se terminaron los créditos del día. Están en `assets/video/flow/crecida_*.mp4`. El Short se arma con:
+
+```
+python3 pipeline/short3d.py shorts/2026-12-10-crecida-los-patos.json
+```
+
+Sale en `out/shorts/2026-12-10-crecida-los-patos/short.mp4` (21 s, 1080×1920, −14 LUFS). El consejo del clip 4 va en una placa de cierre, junto con las rutas cortadas y las fuentes.
+
+Lo que pasó y cómo evitarlo la próxima:
+
+- **Frases cortadas.** Veo deja más o menos 1 segundo de río antes de que Pepa hable, así que en un clip de 4 s quedan unos 3 s de voz. Los clips 1 y 3 terminan con Pepa hablando; el 2 entra justo. Regla: **10 a 12 sílabas por clip** como mucho, y agregar al prompt *"She starts talking right away and finishes the line one second before the end."* El saludo del clip A también llega justo al final.
+- **Pepa cambia de un clip a otro.** En el 1 tiene el casco y los guantes crema; en el 2 y el 3, blancos. Agregar *"cream hard hat and cream gloves, not white"*.
+- **El lugar cambia.** El 1 parece Calingasta (valle seco, Andes nevados). El 2 y el 3 tienen árboles verdes, como selva. Agregar *"dry, rocky desert valley with almost no trees, like Calingasta"*.
+- **Aviso de IA.** El río parece filmado de verdad, así que el video lleva la etiqueta "Animación hecha con IA" y hay que marcar la etiqueta de IA al subirlo.
+
+Frases más cortas para repetir alguno:
+
+| Clip | Frase |
+|---|---|
+| 1 | "¡Los Patos, como nunca en treinta años!" |
+| 3 | "¡Y puede volver a crecer!" |
+| 4 | "¡Tené lista la mochila! ¡Cuidate!" |

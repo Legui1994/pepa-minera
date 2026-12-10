@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-10-crecida-los-patos",
+  "post": "posts/2026-12-10-crecida-los-patos.json",
+  "ai_label": "Animación hecha con IA (Google Veo)",
+  "clips": [
+    {
+      "file": "assets/video/flow/crecida_1_sorpresa.mp4",
+      "start": 0.6,
+      "kicker": "RÍO LOS PATOS · CALINGASTA",
+      "big": "El más alto en 30 años",
+      "sub": [
+        "Según Hidráulica de San Juan"
+      ],
+      "say": "¡El río Los Patos está como nunca en treinta años!",
+      "say_at": 0.7,
+      "cut_end": true
+    },
+    {
+      "file": "assets/video/flow/crecida_2_dato.mp4",
+      "start": 0.35,
+      "end": 3.85,
+      "kicker": "LUNES 7 · PARTE DE HIDRÁULICA",
+      "big": "600",
+      "unit": "m³/s",
+      "big_size": 190,
+      "sub": [
+        "Una pileta olímpica cada 4 segundos"
+      ],
+      "note": "Un especialista de la UNSJ duda de cómo se midió",
+      "say": "¡Llegó a seiscientos metros cúbicos por segundo!",
+      "say_at": 0.4
+    },
+    {
+      "file": "assets/video/flow/crecida_3_lo_que_viene.mp4",
+      "start": 0.25,
+      "kicker": "LO QUE VIENE",
+      "big": "Puede volver a crecer",
+      "sub": [
+        "Alerta amarilla por nevadas en la cordillera",
+        "Si sube el calor, otro pico la semana que viene"
+      ],
+      "say": "Y avisan que la semana que viene puede crecer otra vez.",
+      "say_at": 0.9,
+      "cut_end": true
+    }
+  ],
+  "cards": [
+    {
+      "kicker": "QUÉ ESTÁ CORTADO",
+      "title": "Antes de salir, mirá esto",
+      "pose": "senalando",
+      "dur": 5.0,
+      "bullets": [
+        {
+          "text": "Ruta 406 en Sorocayense: a Barreal, andá por la Ruta 149"
+        },
+        {
+          "text": "Calle Salta en Chimbas, de Centenario a Las Tapias: a Albardón, por la Ruta 40"
+        },
+        {
+          "text": "No cruces badenes ni caminos con agua",
+          "warn": true
+        }
+      ],
+      "source": "Datos al 10/12 · Municipio de Calingasta, Hidráulica y Vialidad, vía Diario Huarpe, 0264Noticias y Tiempo de San Juan"
+    },
+    {
+      "kicker": "SI VIVÍS CERCA DEL RÍO",
+      "title": "Tené lista la mochila",
+      "pose": "saludo",
+      "dur": 5.5,
+      "bullets": [
+        {
+          "text": "Agua, linterna, botiquín, remedios y copia de tus documentos"
+        },
+        {
+          "text": "Acordá a qué casa ir si hay que salir"
+        },
+        {
+          "text": "Emergencias: 911",
+          "warn": true
+        }
+      ],
+      "source": "Fuentes: Hidráulica, COPRE, SMN y Municipio de Calingasta, vía Diario de Cuyo, 0264Noticias, Diario Huarpe y Tiempo de San Juan. Lo de la pileta es un cálculo de Pepa.",
+      "follow": "Seguí a Pepa Minera"
+    }
+  ],
+  "card_bg": {
+    "file": "assets/video/flow/crecida_2_dato.mp4"
+  },
+  "card_ambience": {
+    "file": "assets/video/flow/crecida_1_sorpresa.mp4",
+    "from": 0.0,
+    "to": 1.2
+  }
+}
