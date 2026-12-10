@@ -200,8 +200,100 @@ def diseno():
     return granito(im, 5)
 
 
+def taller():
+    """Taller metalúrgico: soldadura, calidad, mantenimiento eléctrico."""
+    im = grad((172, 184, 196), (224, 214, 194))
+    ventana(im, (1000, 120, 1440, 400), src='mina_sanjuan', fy=0.3)
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 30, SW, 74], fill=(118, 124, 132), outline=INK, width=7)   # viga del techo
+    for x in range(40, SW, 120):
+        d.ellipse([x - 7, 45, x + 7, 59], fill=(200, 200, 196), outline=INK, width=3)
+    d.line([330, 74, 330, 150], fill=INK, width=6)
+    put(im, 'light-bulb', 130, 330, 300, rot=180)
+    put(im, 'gear', 270, 660, 440, rot=8)
+    d.line([150, 150, 150, 200], fill=INK, width=6)
+    put(im, 'safety-vest', 230, 150, 470)
+    put(im, 'high-voltage', 140, 870, 300)
+    escritorio(im, 700, x0=30, x1=1570, color=(118, 128, 140))
+    put(im, 'rescue-workers-helmet', 200, 230, 715)
+    put(im, 'wrench', 240, 480, 715, rot=-24)
+    put(im, 'hammer', 230, 720, 715, rot=18)
+    put(im, 'nut-and-bolt', 140, 900, 715)
+    put(im, 'electric-plug', 160, 1060, 715, rot=-12)
+    put(im, 'fire', 150, 1220, 715)
+    put(im, 'toolbox', 220, 1420, 715)
+    return granito(im, 6)
+
+
+def cocina():
+    """Cocina de campamento minero o de restaurante."""
+    im = grad((238, 214, 178), (246, 232, 206))
+    d = ImageDraw.Draw(im)
+    for y in range(440, 700, 64):          # azulejos
+        d.line([0, y, SW, y], fill=(214, 194, 160), width=4)
+    for x in range(0, SW, 64):
+        d.line([x, 440, x, 700], fill=(214, 194, 160), width=4)
+    ventana(im, (560, 100, 1040, 400), src='mina_sanjuan', fy=0.3)
+    put(im, 'fork-and-knife-with-plate', 180, 200, 400, rot=-8)
+    put(im, 'cook', 430, 1330, 770)        # detrás de la mesada
+    escritorio(im, 700, color=(156, 166, 172))
+    put(im, 'pot-of-food', 270, 300, 715)
+    put(im, 'cooking', 220, 570, 715, rot=-6)
+    put(im, 'bread', 180, 790, 715)
+    put(im, 'green-salad', 200, 1000, 715)
+    put(im, 'steaming-bowl', 180, 1200, 715)
+    return granito(im, 7)
+
+
+def telecom():
+    """Antena de comunicaciones en la cordillera, con camioneta."""
+    im = grad((150, 196, 226), (250, 232, 200))
+    im.alpha_composite(paisaje('mina_sanjuan', SW, 700, fy=0.22), (0, 0))
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 690, SW, SH], fill=(198, 170, 128)); d.line([0, 690, SW, 690], fill=INK, width=8)
+    # torre reticulada
+    top, base, cx, half = 150, 700, 1160, 110
+    l0, r0 = (cx - half, base), (cx + half, base)
+    d.line([l0, (cx - 16, top)], fill=INK, width=14); d.line([r0, (cx + 16, top)], fill=INK, width=14)
+    for k in range(9):
+        t0, t1 = k / 9, (k + 1) / 9
+        xa = cx - half + (half - 16) * t0; xb = cx + half - (half - 16) * t1
+        ya = base - (base - top) * t0; yb = base - (base - top) * t1
+        col = (210, 70, 50) if k % 2 else (245, 245, 240)
+        d.line([(xa, ya), (xb, yb)], fill=INK, width=12); d.line([(xa, ya), (xb, yb)], fill=col, width=5)
+        d.line([(2 * cx - xa, ya), (2 * cx - xb, yb)], fill=INK, width=12)
+        d.line([(2 * cx - xa, ya), (2 * cx - xb, yb)], fill=col, width=5)
+    put(im, 'satellite-antenna', 150, cx, top + 60)
+    put(im, 'antenna-bars', 150, 1380, 300, rot=8)
+    put(im, 'satellite-antenna', 330, 330, 780)
+    put(im, 'pickup-truck', 420, 760, 910)
+    put(im, 'radio', 170, 120, 950, rot=-6)
+    put(im, 'mobile-phone', 150, 1450, 950, rot=10)
+    return granito(im, 8)
+
+
+def laboratorio():
+    """Laboratorio de bodega: análisis de uvas y vinos."""
+    im = grad((222, 232, 236), (242, 234, 218))
+    ventana(im, (1000, 110, 1440, 400), src='agua_cordillera', fy=0.2)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([60, 360, 820, 386], 8, fill=(196, 160, 116), outline=INK, width=6)   # estante
+    put(im, 'test-tube', 150, 150, 368, rot=-6)
+    put(im, 'alembic', 190, 330, 368)
+    put(im, 'petri-dish', 130, 520, 368)
+    put(im, 'dna', 150, 690, 368, rot=8)
+    escritorio(im, 700, color=(228, 228, 224))
+    put(im, 'microscope', 320, 320, 715)
+    put(im, 'grapes', 210, 640, 715, rot=-6)
+    put(im, 'wine-glass', 240, 840, 715)
+    put(im, 'test-tube', 190, 1030, 715, rot=12)
+    put(im, 'clipboard', 180, 1230, 715, rot=-6)
+    return granito(im, 9)
+
+
 ESCENAS = {'salud_107': salud_107, 'oficina_contable': oficina_contable, 'mantenimiento': mantenimiento,
-           'deposito': deposito, 'diseno': diseno}
+           'deposito': deposito, 'diseno': diseno,
+           'taller': taller, 'cocina': cocina, 'telecom': telecom, 'laboratorio': laboratorio}
 
 if __name__ == '__main__':
     for name in sys.argv[1:] or ESCENAS:

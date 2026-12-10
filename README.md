@@ -40,7 +40,7 @@ Cada post es un JSON en `posts/` con las láminas, el texto para Instagram, los 
 
 **Avisos de empleo (lámina `job`):** usan su propio diseño de banner. Arriba va la imagen del rubro, nítida; debajo, una tarjeta crema con el aviso y Pepa señalando desde arriba; la misma imagen, desenfocada, completa el fondo. El recorte se centra con `FOCO` en `carousel.py`, o con `"bg_fy"` en la lámina. Si la tarjeta queda muy cargada, el render avisa por consola.
 
-**Fondos sin créditos:** `pipeline/escenas.py` arma fondos ilustrados por código, con íconos Fluent Emoji (MIT, en `assets/icons/fluent`) y recortes de nuestras montañas. Hoy hay `salud_107`, `oficina_contable`, `mantenimiento`, `deposito` y `diseno`. Sirven cuando ElevenLabs llega al tope diario de imágenes del plan gratis.
+**Fondos sin créditos:** `pipeline/escenas.py` arma fondos ilustrados por código, con íconos Fluent Emoji (MIT, en `assets/icons/fluent`) y recortes de nuestras montañas. Hoy hay `salud_107`, `oficina_contable`, `mantenimiento`, `deposito`, `diseno`, `taller`, `cocina`, `telecom` y `laboratorio`. Sirven cuando ElevenLabs llega al tope diario de imágenes del plan gratis.
 
 **Pose `pala`:** la arma `pipeline/pose_pala.py`, que le dibuja una pala a la pose `saludo`. Va en las tapas de empleo.
 

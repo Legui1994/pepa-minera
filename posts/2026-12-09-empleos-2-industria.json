@@ -1,0 +1,228 @@
+{
+  "id": "2026-12-09-empleos-2-industria",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "taller",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "taller",
+      "pose": "pala",
+      "pose_height": 760,
+      "pose_dx": 105,
+      "kicker": "EMPLEOS · PARTE 2 DE 3",
+      "title": [
+        "¡Más *laburo*",
+        "en San Juan!"
+      ],
+      "title_size": 124,
+      "sub": "6 búsquedas más en San Juan",
+      "sticker": [
+        [
+          "6",
+          92
+        ],
+        [
+          "AVISOS",
+          32
+        ],
+        [
+          "NUEVOS",
+          27
+        ]
+      ],
+      "sticker_at": [
+        190,
+        770
+      ],
+      "sticker_r": 165
+    },
+    {
+      "type": "job",
+      "bg": "telecom",
+      "pose": "senalando",
+      "kicker": "TELECOMUNICACIONES · 1 DE 6",
+      "puesto": "Ejecutivo/a comercial B2B",
+      "empresa": "Minetech, telecomunicaciones para industria y minería",
+      "lugar": "San Juan",
+      "jornada": "Presencial · full time · efectivo",
+      "requisitos": [
+        "Ventas B2B industriales o técnicas (excluyente)",
+        "Manejo de CRM y Excel",
+        "Licencia de conducir y disponibilidad para viajar por el país"
+      ],
+      "postular": "CV con remuneración pretendida a rrhh@minetech.com.ar",
+      "postular_nota": "Todos los datos, también en la descripción",
+      "source": "Aviso difundido por @sanjuanenmarcha · Datos tal cual el aviso"
+    },
+    {
+      "type": "job",
+      "bg": "mantenimiento",
+      "pose": "senalando",
+      "kicker": "OBRAS · 2 DE 6",
+      "puesto": "Coordinador/a de operaciones",
+      "empresa": "Minetech, telecomunicaciones",
+      "lugar": "Vivir en San Juan",
+      "requisitos": [
+        "Ingeniero/a o técnico/a senior en electrónica, telecomunicaciones o industrial",
+        "Experiencia coordinando obras y contratistas en campo",
+        "Registro de conducir y disponibilidad para viajar"
+      ],
+      "postular": "CV con remuneración pretendida a rrhh@minetech.com.ar",
+      "postular_nota": "Todos los datos, también en la descripción",
+      "source": "Aviso difundido por @sanjuanenmarcha · Datos tal cual el aviso"
+    },
+    {
+      "type": "job",
+      "bg": "deposito",
+      "pose": "senalando",
+      "kicker": "COMPRAS · 3 DE 6",
+      "puesto": "Comprador/a senior",
+      "empresa": "Minetech",
+      "lugar": "San Juan y Buenos Aires",
+      "jornada": "Presencial · efectivo",
+      "requisitos": [
+        "Experiencia gestionando compras de punta a punta",
+        "Negociación de precios, plazos y condiciones",
+        "Organización y seguimiento de órdenes de compra"
+      ],
+      "postular": "CV con remuneración pretendida a rrhh@minetech.com.ar",
+      "postular_nota": "Todos los datos, también en la descripción",
+      "source": "Aviso difundido por @sanjuanenmarcha · Datos tal cual el aviso"
+    },
+    {
+      "type": "job",
+      "bg": "oficina_contable",
+      "pose": "senalando",
+      "kicker": "OFICINA · 4 DE 6",
+      "puesto": "Asistente de gerencia",
+      "empresa": "Minetech, telecomunicaciones",
+      "lugar": "Vivir en San Juan",
+      "requisitos": [
+        "Experiencia administrativa o en soporte a proyectos (se valora)",
+        "Manejo de agenda, Excel y Office",
+        "Registro de conducir y disponibilidad para viajar"
+      ],
+      "postular": "CV con remuneración pretendida a rrhh@minetech.com.ar",
+      "postular_nota": "Todos los datos, también en la descripción",
+      "source": "Aviso difundido por @sanjuanenmarcha · Datos tal cual el aviso"
+    },
+    {
+      "type": "job",
+      "bg": "taller",
+      "pose": "senalando",
+      "kicker": "PASANTÍA · 5 DE 6",
+      "puesto": "Pasantes para el área de calidad",
+      "empresa": "Servicios Industriales",
+      "jornada": "Pasantía",
+      "requisitos": [
+        "Estudiantes avanzados de Ing. Industrial, Ing. Civil o Arquitectura",
+        "Interés en estructuras metálicas, infraestructura y obras",
+        "Herramientas informáticas y documentación técnica"
+      ],
+      "postular": "CV a talento@ser-ind.com.ar · Asunto: Pasante QAQC",
+      "postular_nota": "Todos los datos, también en la descripción",
+      "source": "Aviso difundido por @sanjuanenmarcha · Datos tal cual el aviso"
+    },
+    {
+      "type": "job",
+      "bg": "laboratorio",
+      "pose": "senalando",
+      "kicker": "BODEGA · 6 DE 6",
+      "puesto": "Analista de laboratorio",
+      "empresa": "Grupo Peñaflor",
+      "lugar": "San Martín, San Juan",
+      "jornada": "Temporal · Vendimia 2027 · horarios rotativos",
+      "requisitos": [
+        "Graduado/a o estudiante avanzado/a de Enología, Ing. en Alimentos, Ing. Química o afines",
+        "Manejo de herramientas de Microsoft",
+        "Presencial y en horarios rotativos"
+      ],
+      "postular": "CV a busquedas.sj@grupopenaflor.com.ar · Asunto: ANALISTA DE LABORATORIO",
+      "postular_nota": "Todos los datos, también en la descripción",
+      "source": "Aviso difundido por @sanjuanenmarcha · Datos tal cual el aviso"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "bg": "mina_oro_sanjuan",
+      "kicker": "OJO CON LAS ESTAFAS",
+      "title": "Antes de mandar tu CV",
+      "bullets": [
+        "Postulate solo por el canal del aviso",
+        "Nadie te puede cobrar por una entrevista",
+        "No pases claves, códigos ni datos de tu tarjeta",
+        "Mirá las 3 partes en el perfil"
+      ],
+      "wrap": 860,
+      "pose_height": 420,
+      "bubble": "¡Suerte!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "🏭 ¡Más laburo en San Juan! 6 búsquedas en industria, compras y bodega (parte 2 de 3)\n\nTe dejo cada aviso con su contacto. Guardalo y pasáselo a quien esté buscando 👇\n\n1. Ejecutivo/a comercial B2B · Minetech, telecomunicaciones para industria y minería\n📍 San Juan · Presencial · full time · efectivo\n✉️ CV con remuneración pretendida a rrhh@minetech.com.ar\n\n2. Coordinador/a de operaciones · Minetech, telecomunicaciones\n📍 Vivir en San Juan\n✉️ CV con remuneración pretendida a rrhh@minetech.com.ar\n\n3. Comprador/a senior · Minetech\n📍 San Juan y Buenos Aires · Presencial · efectivo\n✉️ CV con remuneración pretendida a rrhh@minetech.com.ar\n\n4. Asistente de gerencia · Minetech, telecomunicaciones\n📍 Vivir en San Juan\n✉️ CV con remuneración pretendida a rrhh@minetech.com.ar\n\n5. Pasantes para el área de calidad · Servicios Industriales\n📍 Pasantía\n✉️ CV a talento@ser-ind.com.ar · Asunto: Pasante QAQC\n\n6. Analista de laboratorio · Grupo Peñaflor\n📍 San Martín, San Juan · Temporal · Vendimia 2027 · horarios rotativos\n✉️ CV a busquedas.sj@grupopenaflor.com.ar · Asunto: ANALISTA DE LABORATORIO\n\n📌 Avisos difundidos por @sanjuanenmarcha. Los datos van tal cual los publicó cada empresa; ante cualquier duda, consultá con la empresa antes de mandar tus datos.\n\n⚠️ Ojo con las estafas: ninguna empresa seria te cobra por una entrevista ni te pide claves o códigos. Desconfiá de los avisos que no dicen qué empresa busca.\n\nMirá las 3 partes en el perfil 👆\n\n#empleo #trabajo #SanJuan #Argentina #busquedalaboral #mineria #EmpleoSanJuan #industria #telecomunicaciones #vendimia #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sostiene una pala y sonríe. Texto: ¡Más laburo en San Juan! 6 búsquedas más en San Juan. Parte 2 de 3. Un sello rojo dice: 6 avisos nuevos.",
+    "Aviso 1 de 6: Ejecutivo/a comercial B2B, en Minetech, telecomunicaciones para industria y minería. San Juan · Presencial · full time · efectivo. Requisitos: Ventas B2B industriales o técnicas (excluyente); Manejo de CRM y Excel; Licencia de conducir y disponibilidad para viajar por el país. Cómo postularse: CV con remuneración pretendida a rrhh@minetech.com.ar.",
+    "Aviso 2 de 6: Coordinador/a de operaciones, en Minetech, telecomunicaciones. Vivir en San Juan. Requisitos: Ingeniero/a o técnico/a senior en electrónica, telecomunicaciones o industrial; Experiencia coordinando obras y contratistas en campo; Registro de conducir y disponibilidad para viajar. Cómo postularse: CV con remuneración pretendida a rrhh@minetech.com.ar.",
+    "Aviso 3 de 6: Comprador/a senior, en Minetech. San Juan y Buenos Aires · Presencial · efectivo. Requisitos: Experiencia gestionando compras de punta a punta; Negociación de precios, plazos y condiciones; Organización y seguimiento de órdenes de compra. Cómo postularse: CV con remuneración pretendida a rrhh@minetech.com.ar.",
+    "Aviso 4 de 6: Asistente de gerencia, en Minetech, telecomunicaciones. Vivir en San Juan. Requisitos: Experiencia administrativa o en soporte a proyectos (se valora); Manejo de agenda, Excel y Office; Registro de conducir y disponibilidad para viajar. Cómo postularse: CV con remuneración pretendida a rrhh@minetech.com.ar.",
+    "Aviso 5 de 6: Pasantes para el área de calidad, en Servicios Industriales. Pasantía. Requisitos: Estudiantes avanzados de Ing. Industrial, Ing. Civil o Arquitectura; Interés en estructuras metálicas, infraestructura y obras; Herramientas informáticas y documentación técnica. Cómo postularse: CV a talento@ser-ind.com.ar · Asunto: Pasante QAQC.",
+    "Aviso 6 de 6: Analista de laboratorio, en Grupo Peñaflor. San Martín, San Juan · Temporal · Vendimia 2027 · horarios rotativos. Requisitos: Graduado/a o estudiante avanzado/a de Enología, Ing. en Alimentos, Ing. Química o afines; Manejo de herramientas de Microsoft; Presencial y en horarios rotativos. Cómo postularse: CV a busquedas.sj@grupopenaflor.com.ar · Asunto: ANALISTA DE LABORATORIO.",
+    "Ojo con las estafas. Antes de mandar tu CV: postulate solo por el canal del aviso; nadie te puede cobrar por una entrevista; no pases claves, códigos ni datos de tu tarjeta; mirá las 3 partes en el perfil."
+  ],
+  "fact_check": [
+    {
+      "claim": "Minetech, telecomunicaciones para industria y minería busca Ejecutivo/a comercial B2B",
+      "status": "ok",
+      "sources": [
+        "Captura del aviso en Instagram (@sanjuanenmarcha), enviada a Pepa el 9/12/2026"
+      ],
+      "note": "No consideran perfiles solo de venta minorista. Mail con dominio de la empresa."
+    },
+    {
+      "claim": "Minetech, telecomunicaciones busca Coordinador/a de operaciones",
+      "status": "ok",
+      "sources": [
+        "Captura del aviso en Instagram (@sanjuanenmarcha), enviada a Pepa el 9/12/2026"
+      ],
+      "note": "Deseable: VHF/UHF, fibra óptica, radioenlaces, energía o torres."
+    },
+    {
+      "claim": "Minetech busca Comprador/a senior",
+      "status": "ok",
+      "sources": [
+        "Captura del aviso en Instagram (@sanjuanenmarcha), enviada a Pepa el 9/12/2026"
+      ],
+      "note": "Mail con dominio de la empresa."
+    },
+    {
+      "claim": "Minetech, telecomunicaciones busca Asistente de gerencia",
+      "status": "ok",
+      "sources": [
+        "Captura del aviso en Instagram (@sanjuanenmarcha), enviada a Pepa el 9/12/2026"
+      ],
+      "note": "Mail con dominio de la empresa."
+    },
+    {
+      "claim": "Servicios Industriales busca Pasantes para el área de calidad",
+      "status": "ok",
+      "sources": [
+        "Captura del aviso en Instagram (@sanjuanenmarcha), enviada a Pepa el 9/12/2026"
+      ],
+      "note": "Mail con dominio de la empresa (ser-ind.com.ar). El aviso no dice dónde es."
+    },
+    {
+      "claim": "Grupo Peñaflor busca Analista de laboratorio",
+      "status": "ok",
+      "sources": [
+        "Captura del aviso en Instagram (@sanjuanenmarcha), enviada a Pepa el 9/12/2026"
+      ],
+      "note": "Mail con dominio de la empresa."
+    }
+  ],
+  "dropped": []
+}

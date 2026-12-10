@@ -370,7 +370,8 @@ def slide_timeline(s, i, n):
 
 # punto de interés (0 arriba, 1 abajo) de cada fondo, para el recorte del banner
 FOCO = {'mina_sanjuan': 0.56, 'mina_oro_sanjuan': 0.56, 'ruta_camiones_pacifico': 0.64, 'agua_cordillera': 0.5,
-        'salud_107': 0.64, 'oficina_contable': 0.5, 'mantenimiento': 0.62, 'deposito': 0.56, 'diseno': 0.46}
+        'salud_107': 0.64, 'oficina_contable': 0.5, 'mantenimiento': 0.62, 'deposito': 0.56, 'diseno': 0.46,
+        'taller': 0.55, 'cocina': 0.5, 'telecom': 0.52, 'laboratorio': 0.52}
 
 def banner_bg(name, band, fy, vis=None):
     """Fondo de aviso: la imagen nítida arriba (alto 'band') y la misma, desenfocada y oscura, abajo.
