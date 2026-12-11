@@ -1,0 +1,238 @@
+{
+  "id": "2026-12-11-empleos-sanjuan",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "mina_sanjuan",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "pala",
+      "pose_height": 760,
+      "pose_dx": 105,
+      "kicker": "EMPLEOS · SAN JUAN",
+      "title": [
+        "Laburo en la",
+        "*minería*"
+      ],
+      "title_size": 124,
+      "sub": "6 avisos, 9 puestos en San Juan",
+      "sticker": [
+        [
+          "9",
+          92
+        ],
+        [
+          "PUESTOS",
+          30
+        ],
+        [
+          "NUEVOS",
+          27
+        ]
+      ],
+      "sticker_at": [
+        190,
+        770
+      ],
+      "sticker_r": 165
+    },
+    {
+      "type": "job",
+      "bg": "mina_sanjuan",
+      "pose": "senalando",
+      "kicker": "MINERÍA · 1 DE 6",
+      "puesto": "4 puestos de topografía",
+      "empresa": "Donatello Project, ingeniería y topografía",
+      "lugar": "Importante proyecto minero en San Juan",
+      "jornada": "Roster 14x14",
+      "requisitos": [
+        "Supervisor/a de topografía: 7 años o más en minería",
+        "Topógrafo/a: 2 años o más en minería",
+        "Cadista: 2 años o más en minería",
+        "Ayudante de topografía"
+      ],
+      "postular": "CV a rrhh@donatelloproject.com.ar",
+      "postular_nota": "Todos los datos, también en la descripción",
+      "source": "Aviso difundido por @empleo.sj · Datos tal cual el aviso"
+    },
+    {
+      "type": "job",
+      "bg": "taller",
+      "pose": "senalando",
+      "kicker": "MINERÍA · ENERGÍA · 2 DE 6",
+      "puesto": "Técnico/a en grupos electrógenos",
+      "empresa": "Chiconi Instalaciones",
+      "lugar": "Proyectos mineros",
+      "jornada": "Roster de minería",
+      "requisitos": [
+        "Título técnico electromecánico o electricista",
+        "Experiencia en generación eléctrica con grupos electrógenos",
+        "Roster y experiencia en minería (excluyente)",
+        "Se valora: grupos diésel de 500 kVA o más"
+      ],
+      "postular": "En su web chiconisrl.com.ar → «Contacto» → «Trabajá con nosotros»",
+      "postular_nota": "Todos los datos, también en la descripción",
+      "source": "Aviso difundido por @empleo.sj · Datos tal cual el aviso"
+    },
+    {
+      "type": "job",
+      "bg": "mina_oro_sanjuan",
+      "pose": "senalando",
+      "kicker": "MINERÍA · ENERGÍA · 3 DE 6",
+      "puesto": "Supervisor/a de generación eléctrica",
+      "empresa": "Chiconi Instalaciones",
+      "lugar": "Proyectos mineros",
+      "jornada": "Roster de minería",
+      "requisitos": [
+        "Ingeniero/a electromecánico/a o electricista (excluyente)",
+        "Experiencia en generación distribuida con grupos electrógenos",
+        "Roster y experiencia en minería (excluyente)",
+        "Deseable: túnel o exploración y manejo 4x4"
+      ],
+      "postular": "En su web chiconisrl.com.ar → «Contacto» → «Trabajá con nosotros»",
+      "postular_nota": "Todos los datos, también en la descripción",
+      "source": "Aviso difundido por @empleo.sj · Datos tal cual el aviso"
+    },
+    {
+      "type": "job",
+      "bg": "salud_107",
+      "pose": "senalando",
+      "kicker": "MINERÍA · SALUD · 4 DE 6",
+      "puesto": "Enfermero/a chofer",
+      "empresa": "Alentar",
+      "lugar": "Operación minera en San Juan",
+      "jornada": "Roster 14x14",
+      "requisitos": [
+        "Título universitario de enfermero/a con matrícula vigente",
+        "Licencia profesional categoría D4",
+        "Conocimientos de mecánica y conducción"
+      ],
+      "postular": "CV a mineria@alentar.net · Asunto: Enfermero/a Chofer",
+      "postular_nota": "Todos los datos, también en la descripción",
+      "source": "Aviso difundido por @empleo.sj · Datos tal cual el aviso"
+    },
+    {
+      "type": "job",
+      "bg": "laboratorio",
+      "pose": "senalando",
+      "kicker": "INDUSTRIA · 5 DE 6",
+      "puesto": "Auditor/a de calidad",
+      "empresa": "Alentar, envases y films para la industria alimenticia",
+      "lugar": "San Juan",
+      "requisitos": [
+        "Formación técnica en Tecnología de Alimentos, Química o afines",
+        "HACCP, BPM o ISO 22000 (deseable)",
+        "Experiencia en industria alimenticia o packaging (preferente)"
+      ],
+      "postular": "CV a busquedas@alentar.net · Asunto: Auditor/a de Calidad",
+      "postular_nota": "Todos los datos, también en la descripción",
+      "source": "Aviso difundido por @empleo.sj · Datos tal cual el aviso"
+    },
+    {
+      "type": "job",
+      "bg": "oficina_contable",
+      "pose": "senalando",
+      "kicker": "OFICINA · 6 DE 6",
+      "puesto": "Administrativo/a",
+      "empresa": "Neumáticos Davighi",
+      "lugar": "San Juan",
+      "jornada": "Part time",
+      "requisitos": [
+        "Manejo de software de gestión",
+        "Control de stock, carga de facturas y análisis de datos",
+        "Perfil analítico, organizado y atento al detalle"
+      ],
+      "postular": "CV a ventas@neumaticosdavighi.com",
+      "postular_nota": "Todos los datos, también en la descripción",
+      "source": "Aviso difundido por @empleo.sj · Datos tal cual el aviso"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "bg": "mina_oro_sanjuan",
+      "kicker": "OJO CON LAS ESTAFAS",
+      "title": "Antes de mandar tu CV",
+      "bullets": [
+        "Postulate solo por el canal del aviso",
+        "Nadie te puede cobrar por una entrevista",
+        "No pases claves, códigos ni datos de tu tarjeta",
+        "Guardalo y compartilo"
+      ],
+      "wrap": 860,
+      "pose_height": 420,
+      "bubble": "¡Suerte!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "⛏️ Laburo en la minería y más: 6 avisos con 9 puestos en San Juan\n\nTopografía, energía y enfermería para proyectos mineros, y también calidad y oficina. Te dejo cada aviso con su contacto. Guardalo y pasáselo a quien esté buscando 👇\n\n1. 4 puestos de topografía · Donatello Project, ingeniería y topografía\n📍 Importante proyecto minero en San Juan · Roster 14x14\n✉️ CV a rrhh@donatelloproject.com.ar\n\n2. Técnico/a en grupos electrógenos · Chiconi Instalaciones\n📍 Proyectos mineros · Roster de minería\n✉️ En su web chiconisrl.com.ar → «Contacto» → «Trabajá con nosotros»\n\n3. Supervisor/a de generación eléctrica · Chiconi Instalaciones\n📍 Proyectos mineros · Roster de minería\n✉️ En su web chiconisrl.com.ar → «Contacto» → «Trabajá con nosotros»\n\n4. Enfermero/a chofer · Alentar\n📍 Operación minera en San Juan · Roster 14x14\n✉️ CV a mineria@alentar.net · Asunto: Enfermero/a Chofer\n\n5. Auditor/a de calidad · Alentar, envases y films para la industria alimenticia\n📍 San Juan\n✉️ CV a busquedas@alentar.net · Asunto: Auditor/a de Calidad\n\n6. Administrativo/a · Neumáticos Davighi\n📍 San Juan · Part time\n✉️ CV a ventas@neumaticosdavighi.com\n\n📌 Avisos difundidos por @empleo.sj. Los datos van tal cual los publicó cada empresa; ante cualquier duda, consultá con la empresa antes de mandar tus datos.\n\n⚠️ Ojo con las estafas: ninguna empresa seria te cobra por una entrevista ni te pide claves o códigos. Desconfiá de los avisos que no dicen qué empresa busca.\n\n#empleo #trabajo #SanJuan #Argentina #busquedalaboral #mineria #EmpleoSanJuan #topografia #enfermeria #electromecanica #rostermineria #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sostiene una pala y sonríe. Texto: Laburo en la minería. 6 avisos, 9 puestos en San Juan. Un sello rojo dice: 9 puestos nuevos.",
+    "Aviso 1 de 6: 4 puestos de topografía, en Donatello Project, ingeniería y topografía. Importante proyecto minero en San Juan · Roster 14x14. Requisitos: Supervisor/a de topografía: 7 años o más en minería; Topógrafo/a: 2 años o más en minería; Cadista: 2 años o más en minería; Ayudante de topografía. Cómo postularse: CV a rrhh@donatelloproject.com.ar.",
+    "Aviso 2 de 6: Técnico/a en grupos electrógenos, en Chiconi Instalaciones. Proyectos mineros · Roster de minería. Requisitos: Título técnico electromecánico o electricista; Experiencia en generación eléctrica con grupos electrógenos; Roster y experiencia en minería (excluyente); Se valora: grupos diésel de 500 kVA o más. Cómo postularse: En su web chiconisrl.com.ar → «Contacto» → «Trabajá con nosotros».",
+    "Aviso 3 de 6: Supervisor/a de generación eléctrica, en Chiconi Instalaciones. Proyectos mineros · Roster de minería. Requisitos: Ingeniero/a electromecánico/a o electricista (excluyente); Experiencia en generación distribuida con grupos electrógenos; Roster y experiencia en minería (excluyente); Deseable: túnel o exploración y manejo 4x4. Cómo postularse: En su web chiconisrl.com.ar → «Contacto» → «Trabajá con nosotros».",
+    "Aviso 4 de 6: Enfermero/a chofer, en Alentar. Operación minera en San Juan · Roster 14x14. Requisitos: Título universitario de enfermero/a con matrícula vigente; Licencia profesional categoría D4; Conocimientos de mecánica y conducción. Cómo postularse: CV a mineria@alentar.net · Asunto: Enfermero/a Chofer.",
+    "Aviso 5 de 6: Auditor/a de calidad, en Alentar, envases y films para la industria alimenticia. San Juan. Requisitos: Formación técnica en Tecnología de Alimentos, Química o afines; HACCP, BPM o ISO 22000 (deseable); Experiencia en industria alimenticia o packaging (preferente). Cómo postularse: CV a busquedas@alentar.net · Asunto: Auditor/a de Calidad.",
+    "Aviso 6 de 6: Administrativo/a, en Neumáticos Davighi. San Juan · Part time. Requisitos: Manejo de software de gestión; Control de stock, carga de facturas y análisis de datos; Perfil analítico, organizado y atento al detalle. Cómo postularse: CV a ventas@neumaticosdavighi.com.",
+    "Ojo con las estafas. Antes de mandar tu CV: postulate solo por el canal del aviso; nadie te puede cobrar por una entrevista; no pases claves, códigos ni datos de tu tarjeta; guardalo y compartilo."
+  ],
+  "fact_check": [
+    {
+      "claim": "Donatello Project, ingeniería y topografía busca 4 puestos de topografía",
+      "status": "ok",
+      "sources": [
+        "Captura del aviso en Instagram (@empleo.sj), enviada a Pepa el 11/12/2026"
+      ],
+      "note": "Mail con dominio de la empresa. El aviso no nombra el proyecto."
+    },
+    {
+      "claim": "Chiconi Instalaciones busca Técnico/a en grupos electrógenos",
+      "status": "ok",
+      "sources": [
+        "Captura del aviso en Instagram (@empleo.sj), enviada a Pepa el 11/12/2026"
+      ],
+      "note": "Postulación por la web oficial de la empresa. Se valora: motores Caterpillar/Cummins/Perkins/MTU, controladores ComAp/DEIF/Woodward/Deep Sea, sincronismo, tableros TTA, altura. Deseable túnel o exploración y manejo 4x4."
+    },
+    {
+      "claim": "Chiconi Instalaciones busca Supervisor/a de generación eléctrica",
+      "status": "ok",
+      "sources": [
+        "Captura del aviso en Instagram (@empleo.sj), enviada a Pepa el 11/12/2026"
+      ],
+      "note": "Postulación por la web oficial de la empresa. Se valora: dimensionamiento, puesta en marcha, power management, tableros, media y baja tensión."
+    },
+    {
+      "claim": "Alentar busca Enfermero/a chofer",
+      "status": "ok",
+      "sources": [
+        "Captura del aviso en Instagram (@empleo.sj), enviada a Pepa el 11/12/2026"
+      ],
+      "note": "Mail con dominio de la empresa. Atención de enfermería en sitio y en traslado."
+    },
+    {
+      "claim": "Alentar, envases y films para la industria alimenticia busca Auditor/a de calidad",
+      "status": "ok",
+      "sources": [
+        "Captura del aviso en Instagram (@empleo.sj), enviada a Pepa el 11/12/2026"
+      ],
+      "note": "Mail con dominio de la empresa."
+    },
+    {
+      "claim": "Neumáticos Davighi busca Administrativo/a",
+      "status": "ok",
+      "sources": [
+        "Captura del aviso en Instagram (@empleo.sj), enviada a Pepa el 11/12/2026"
+      ],
+      "note": "Mail con dominio de la empresa. El aviso no dice la ciudad; @empleo.sj es de San Juan."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Huarpe Seguridad Integral busca Contador/a (postulaciones.huarpe@gmail.com)",
+      "why": "Ya salió en el carrusel del 9/12 (2026-12-09-empleos-3-mas-rubros)."
+    }
+  ]
+}
