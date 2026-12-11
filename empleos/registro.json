@@ -721,5 +721,27 @@
   "estado": "listo",
   "nota": "Consultora con nombre y canal oficial; no dice qué empresa contrata. Vence 8/1/2027.",
   "jornada_txt": "Full time · movilidad propia"
+ },
+ {
+  "url": "captura:2026-12-11/ut-zlato-mineria-chediack-buscamos-personal",
+  "fuente": "Flyer de la empresa (captura enviada a Pepa)",
+  "puesto": "Choferes, operadores de equipos, mecánicos y taller, topografía, oficina técnica, personal de obra y calidad",
+  "empresa": "UT Zlato Minería – Chediack",
+  "lugar": "San Juan",
+  "jornada": "",
+  "jornada_txt": "Roster",
+  "publicado": "2026-12-11",
+  "vence": "",
+  "visto": "2026-12-11",
+  "requisitos": [
+   "Licencia de conducir vigente (profesional para choferes)",
+   "Experiencia comprobable en minería, alta montaña u obra vial",
+   "Preferentemente vivir en San Juan",
+   "Disponibilidad para trabajar en roster"
+  ],
+  "postular": "CV a rrhh@utzlatochediack.com.ar o por WhatsApp al +54 9 264 604-1400",
+  "estado": "listo",
+  "nota": "Mail con dominio propio de la UT (utzlatochediack.com.ar), no verificable desde este entorno (sin DNS). WhatsApp +54 9 264 604-1400. El QR del flyer lleva a un formulario de Google Apps Script: no se publica el link porque no se puede verificar quién lo administra.",
+  "carrusel": "2026-12-11-empleos-zlato-chediack"
  }
 ]

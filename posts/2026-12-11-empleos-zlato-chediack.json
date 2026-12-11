@@ -1,0 +1,158 @@
+{
+  "id": "2026-12-11-empleos-zlato-chediack",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "mina_sanjuan",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "pala",
+      "pose_height": 760,
+      "pose_dx": 105,
+      "kicker": "EMPLEOS · MINERÍA Y OBRA VIAL",
+      "title": [
+        "¡Buscan",
+        "*personal*!"
+      ],
+      "title_size": 130,
+      "sub": "7 rubros en San Juan, con roster",
+      "sticker": [
+        [
+          "7",
+          92
+        ],
+        [
+          "RUBROS",
+          30
+        ],
+        [
+          "ROSTER",
+          27
+        ]
+      ],
+      "sticker_at": [
+        190,
+        770
+      ],
+      "sticker_r": 165
+    },
+    {
+      "type": "points",
+      "pose": "explicando",
+      "bg": "ruta_camiones_pacifico",
+      "kicker": "QUIÉN BUSCA",
+      "title": "Zlato y Chediack, juntas",
+      "bullets": [
+        {
+          "text": "Minera Zlato es sanjuanina; Chediack es una constructora nacional"
+        },
+        {
+          "text": "En noviembre se quedaron con 50 km del camino a Vicuña, entre La Majadita y el campamento"
+        },
+        {
+          "text": "El aviso no dice para qué obra es la búsqueda",
+          "warn": true
+        }
+      ],
+      "bullet_size": 37,
+      "pose_height": 380,
+      "source": "Fuente: Tiempo de San Juan, Canal 13 y Telesol (adjudicación del 20/11)"
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "bg": "taller",
+      "kicker": "QUÉ PUESTOS",
+      "title": "Los 7 rubros",
+      "bullets": [
+        {
+          "text": "Choferes y operadores de equipos"
+        },
+        {
+          "text": "Mecánicos y personal de taller"
+        },
+        {
+          "text": "Topografía y oficina técnica"
+        },
+        {
+          "text": "Personal de obra y calidad"
+        }
+      ],
+      "bullet_size": 40,
+      "pose_height": 400,
+      "bubble": "¡Hay de todo!",
+      "bubble_dy": 60,
+      "source": "Aviso de la UT Zlato Minería – Chediack · Datos tal cual el aviso"
+    },
+    {
+      "type": "job",
+      "bg": "mina_oro_sanjuan",
+      "pose": "senalando",
+      "kicker": "MINERÍA · CÓMO POSTULARTE",
+      "puesto": "Choferes, operadores, mecánicos y más",
+      "empresa": "UT Zlato Minería – Chediack",
+      "lugar": "San Juan",
+      "jornada": "Roster",
+      "requisitos": [
+        "Licencia de conducir vigente (profesional para choferes)",
+        "Experiencia comprobable en minería, alta montaña u obra vial",
+        "Preferentemente vivir en San Juan",
+        "Disponibilidad para trabajar en roster"
+      ],
+      "postular": "CV a rrhh@utzlatochediack.com.ar o por WhatsApp al +54 9 264 604-1400",
+      "postular_nota": "Todos los datos, también en la descripción",
+      "source": "Aviso de la UT Zlato Minería – Chediack · Datos tal cual el aviso"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "bg": "mina_oro_sanjuan",
+      "kicker": "OJO CON LAS ESTAFAS",
+      "title": "Antes de mandar tu CV",
+      "bullets": [
+        "Postulate solo por el canal del aviso",
+        "Nadie te puede cobrar por una entrevista",
+        "No pases claves, códigos ni datos de tu tarjeta",
+        "Guardalo y compartilo"
+      ],
+      "wrap": 860,
+      "pose_height": 420,
+      "bubble": "¡Suerte!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "⛏️ ¡Buscan personal para minería y obra vial en San Juan!\n\nLa UT Zlato Minería – Chediack busca gente en 7 rubros, para trabajar con roster 👇\n\n🔧 Puestos:\n• Choferes\n• Operadores de equipos\n• Mecánicos y taller\n• Topografía\n• Oficina técnica\n• Personal de obra\n• Calidad\n\n✅ Requisitos:\n• Licencia de conducir vigente (profesional para choferes)\n• Experiencia comprobable en minería, alta montaña u obra vial\n• Preferentemente vivir en San Juan\n• Disponibilidad para trabajar en roster\n\n✉️ Cómo postularte: CV a rrhh@utzlatochediack.com.ar o por WhatsApp al +54 9 264 604-1400. El aviso original también tiene un QR para cargar el CV.\n\n🏔️ Para que sepas: Minera Zlato (sanjuanina) y la constructora Chediack se quedaron en noviembre con 50 km del camino a Vicuña, entre La Majadita y el campamento (Tiempo de San Juan, Canal 13, Telesol). El aviso no dice para qué obra es esta búsqueda.\n\n📌 Los datos van tal cual el aviso de la empresa; ante cualquier duda, consultá con la empresa antes de mandar tus datos.\n\n⚠️ Ojo con las estafas: ninguna empresa seria te cobra por una entrevista ni te pide claves o códigos.\n\nGuardalo y pasáselo a quien esté buscando 🙌\n\n#empleo #trabajo #SanJuan #mineria #EmpleoSanJuan #roster #choferes #mecanicos #topografia #obravial #Vicuña #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sostiene una pala en una mina de San Juan. Texto: ¡Buscan personal! 7 rubros en San Juan, con roster. Un sello rojo dice: 7 rubros, roster.",
+    "Quién busca: Minera Zlato, sanjuanina, y la constructora nacional Chediack. En noviembre se quedaron con 50 km del camino a Vicuña, entre La Majadita y el campamento. El aviso no dice para qué obra es la búsqueda.",
+    "Los 7 rubros: choferes y operadores de equipos; mecánicos y personal de taller; topografía y oficina técnica; personal de obra y calidad.",
+    "Cómo postularte: UT Zlato Minería – Chediack, San Juan, roster. Requisitos: Licencia de conducir vigente (profesional para choferes); Experiencia comprobable en minería, alta montaña u obra vial; Preferentemente vivir en San Juan; Disponibilidad para trabajar en roster. CV a rrhh@utzlatochediack.com.ar o por WhatsApp al +54 9 264 604-1400.",
+    "Ojo con las estafas. Antes de mandar tu CV: postulate solo por el canal del aviso; nadie te puede cobrar por una entrevista; no pases claves, códigos ni datos de tu tarjeta; guardalo y compartilo."
+  ],
+  "fact_check": [
+    {
+      "claim": "UT Zlato Minería – Chediack busca choferes, operadores de equipos, mecánicos y taller, topografía, personal de obra, oficina técnica y calidad en San Juan, con roster",
+      "status": "ok",
+      "sources": [
+        "Captura del aviso (flyer de la UT Zlato Minería – Chediack), enviada a Pepa el 11/12/2026"
+      ],
+      "note": "Mail con dominio propio de la UT (utzlatochediack.com.ar), no verificable desde este entorno (sin DNS). WhatsApp +54 9 264 604-1400. El QR del flyer lleva a un formulario de Google Apps Script: no se publica el link porque no se puede verificar quién lo administra."
+    },
+    {
+      "claim": "La UTE Minera Zlato – José J. Chediack se adjudicó los tramos E y F (50 km) del Corredor Norte de Vicuña, entre La Majadita y el campamento",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/mineria/vicuna-adjudico-la-construccion-de-otros-50-kilometros-del-corredor-norte-a-una-firma-sanjuanina-asociada-con-una-constructora-nacional_1795179495",
+        "https://www.canal13sanjuan.com/mineria/una-empresa-sanjuanina-gano-junto-a-una-constructora-nacional-una-obra-clave-para-vicuna_a6b004a4acd25aee2884ea335",
+        "https://www.telesoldiario.com/economia/vicuna-adjudico-50-kilometros-de-camino-a-una-ute-sanjuanina",
+        "https://www.rumbominero.com/argentina/proyecto-vicuna-adjudican-construccion-de-50-kilometros-de-carretera-en-argentina/"
+      ],
+      "note": "Notas del 20/11/2026. El flyer no dice que la búsqueda sea para esa obra."
+    }
+  ],
+  "dropped": []
+}
