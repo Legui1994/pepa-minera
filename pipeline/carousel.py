@@ -6,6 +6,7 @@ No gasta créditos: usa las poses y fondos que ya están en assets/.
 Fondo temático en láminas interiores: "bg": "nombre" en la lámina, o "inner_bg" en el post
 (una lámina con "bg": null queda lisa).
 """
+import re
 import json, os, sys
 import cv2
 import numpy as np
@@ -25,7 +26,7 @@ def tsize(d, t, f):
 
 def wrap(d, text, f, maxw):
     lines, cur = [], ''
-    for w in text.split():
+    for w in re.split(r'[ \t\n]+', text.strip()):
         t = (cur + ' ' + w).strip()
         if tsize(d, t, f)[0] > maxw and cur: lines.append(cur); cur = w
         else: cur = t
