@@ -1,0 +1,203 @@
+{
+  "id": "2026-12-11-presupuesto-2027",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "oficina_contable",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "oficina_contable",
+      "pose": "sorprendida",
+      "kicker": "SAN JUAN · PRESUPUESTO 2027",
+      "title": [
+        "¿En qué se va",
+        "la *plata*?"
+      ],
+      "title_size": 116,
+      "sub": "El Presupuesto 2027, en simple",
+      "sticker": [
+        [
+          "$",
+          30
+        ],
+        [
+          "5,3",
+          62
+        ],
+        [
+          "BILLONES",
+          22
+        ]
+      ],
+      "sticker_r": 170
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "LO QUE SAN JUAN PREVÉ GASTAR",
+      "lead": "El proyecto que el Gobierno mandó a Diputados para 2027",
+      "value": "$ 5,3 billones",
+      "value_size": 140,
+      "sub": "Prevé que entren unos $ 4,8 billones: faltan $ 520.557 millones",
+      "bubble": "¡En pesos!",
+      "pose_height": 440,
+      "source": "Fuente: proyecto de ley, vía El Zonda, Canal 13 y Diario Huarpe"
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "A DÓNDE VA",
+      "title": "Las partidas más grandes",
+      "bullets": [
+        {
+          "text": "Sueldos de estatales: $ 2,09 billones (39% del total)"
+        },
+        {
+          "text": "Educación y cultura: $ 1,23 billones (23%)"
+        },
+        {
+          "text": "Salud: $ 747.173 millones (14%)"
+        },
+        {
+          "text": "Vivienda: $ 482.381 millones: terminar 810 casas y empezar 2.460"
+        }
+      ],
+      "bullet_size": 36,
+      "pose_height": 360,
+      "source": "Fuente: proyecto de ley, vía El Zonda, Canal 13 y Diario Huarpe"
+    },
+    {
+      "type": "points",
+      "pose": "pala",
+      "kicker": "LA PARTE MINERA",
+      "title": "El cobre entra al presupuesto",
+      "bullets": [
+        {
+          "text": "Vicuña aporta $ 422.326 millones para obras en su zona de influencia"
+        },
+        {
+          "text": "Para obras y equipamiento: $ 1,53 billones (29% del total)"
+        },
+        {
+          "text": "El proyecto liga esas obras al avance de la minería en San Juan"
+        }
+      ],
+      "bullet_size": 38,
+      "pose_height": 400,
+      "bubble": "¡Obras!",
+      "bubble_dy": 60,
+      "source": "Fuente: proyecto de ley, vía El Zonda y Canal 13"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "LOS DOS LADOS",
+      "title": "¿Tiene rojo o no?",
+      "bullets": [
+        {
+          "text": "El peronismo marca un saldo negativo de $ 520.557 millones",
+          "warn": true
+        },
+        {
+          "text": "El ministro Gutiérrez dice que el resultado es positivo: $ 36.000 millones"
+        },
+        {
+          "text": "Según él, la diferencia son obras pagadas con plata que se consiguió en 2026: el Bono San Juan (US$ 600 millones) y créditos de la CAF"
+        }
+      ],
+      "bullet_size": 35,
+      "pose_height": 360,
+      "bubble": "Hmm…",
+      "bubble_dy": 60,
+      "source": "Fuente: Tiempo de San Juan, Del Sur Diario y Canal 13"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "bg": "oficina_contable",
+      "kicker": "LO QUE SIGUE",
+      "title": "El jueves 17/12 lo debate Diputados",
+      "bullets": [
+        "Antes, el ministro se lo explica a los diputados",
+        "¿Vos en qué pondrías más plata?",
+        "Guardalo y compartilo"
+      ],
+      "wrap": 860,
+      "pose_height": 440,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "💰 ¿En qué se va la plata de San Juan en 2027?\n\nEl Gobierno mandó a Diputados el Presupuesto 2027: prevé gastar $ 5,3 billones y que entren unos $ 4,8 billones.\n\n📊 Las partidas más grandes:\n👷 Sueldos de estatales: $ 2,09 billones (39%)\n📚 Educación y cultura: $ 1,23 billones (23%)\n🏥 Salud: $ 747.173 millones (14%)\n🏠 Vivienda: $ 482.381 millones, para terminar 810 casas y empezar otras 2.460\n\n⛏️ La parte minera: Vicuña aporta $ 422.326 millones para obras en su zona de influencia, y para obras y equipamiento van $ 1,53 billones (29% del total).\n\n⚖️ Los dos lados: el peronismo marca un saldo negativo de $ 520.557 millones. El ministro Roberto Gutiérrez dice que el resultado es positivo ($ 36.000 millones) y que la diferencia son obras pagadas con plata conseguida en 2026, como el Bono San Juan de US$ 600 millones y créditos de la CAF.\n\n🗓️ El jueves 17 de diciembre lo debate la Cámara de Diputados.\n\n¿Vos en qué pondrías más plata? Contame 👇\n\nFuentes: proyecto de ley vía Diario El Zonda, Canal 13 San Juan y Diario Huarpe; declaraciones de Gutiérrez: Tiempo de San Juan; saldo negativo: Del Sur Diario. Montos en pesos argentinos salvo que diga US$.\n\n#SanJuan #Presupuesto2027 #economia #mineria #Vicuña #educacion #salud #vivienda #Argentina #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, mira sorprendida en una oficina. Texto: ¿En qué se va la plata? El Presupuesto 2027, en simple. Un sello dice: $5,3 billones.",
+    "Lo que San Juan prevé gastar en 2027: $5,3 billones. Prevé que entren unos $4,8 billones: faltan $520.557 millones.",
+    "A dónde va: sueldos de estatales $2,09 billones (39%); educación y cultura $1,23 billones (23%); salud $747.173 millones (14%); vivienda $482.381 millones, para terminar 810 casas y empezar 2.460.",
+    "La parte minera: Vicuña aporta $422.326 millones para obras en su zona de influencia; para obras y equipamiento van $1,53 billones (29% del total).",
+    "Los dos lados: el peronismo marca un saldo negativo de $520.557 millones; el ministro Gutiérrez dice que el resultado es positivo, de $36.000 millones, porque la diferencia son obras pagadas con plata conseguida en 2026.",
+    "Lo que sigue: el jueves 17 de diciembre lo debate Diputados. ¿Vos en qué pondrías más plata? Guardalo y compartilo."
+  ],
+  "fact_check": [
+    {
+      "claim": "Gasto total $5.318.496.996.000; recursos ~$4,8 billones; diferencia $520.557 M",
+      "status": "ok",
+      "sources": [
+        "https://www.diarioelzondasj.com.ar/politica/san-juan-proyecta-un-presupuesto-de-53-billones-para-2027",
+        "https://www.canal13sanjuan.com/san-juan/san-juan-proyecta-gastos-por--5-3-billones-para-2027---en-que-se-usara-la-plata-_a6b1aa61de87555fbe9b545b7",
+        "https://delsurdiario.com/economia/san-juan-abrio-el-presupuesto-2027-con-un-rojo-de-520557-millones-y-ahora-empieza-la-pulseada"
+      ]
+    },
+    {
+      "claim": "Sueldos $2,088 billones (39,27%); Educación $1,229 billones (23,1%); Salud $747.173 M; Vivienda $482.381 M; 810 viviendas a terminar y 2.460 a iniciar",
+      "status": "ok",
+      "sources": [
+        "https://www.diarioelzondasj.com.ar/politica/san-juan-proyecta-un-presupuesto-de-53-billones-para-2027",
+        "https://www.canal13sanjuan.com/san-juan/san-juan-proyecta-gastos-por--5-3-billones-para-2027---en-que-se-usara-la-plata-_a6b1aa61de87555fbe9b545b7",
+        "https://www.diariohuarpe.com/nota/san-juan-destinara-mas-de-1-200-000-000-000-a-educacion-en-2027-2026121011470"
+      ],
+      "note": "El 14% de salud y los porcentajes salen de El Zonda; montos coinciden en Canal 13."
+    },
+    {
+      "claim": "Aporte DIA Fijo de Vicuña $422.326 M para infraestructura en su zona de influencia",
+      "status": "ok",
+      "sources": [
+        "https://www.diarioelzondasj.com.ar/politica/san-juan-proyecta-un-presupuesto-de-53-billones-para-2027",
+        "https://www.canal13sanjuan.com/san-juan/san-juan-proyecta-gastos-por--5-3-billones-para-2027---en-que-se-usara-la-plata-_a6b1aa61de87555fbe9b545b7"
+      ]
+    },
+    {
+      "claim": "Gastos de capital $1,529 billones (28,76%)",
+      "status": "ok",
+      "sources": [
+        "https://www.diarioelzondasj.com.ar/politica/san-juan-proyecta-un-presupuesto-de-53-billones-para-2027",
+        "https://www.canal13sanjuan.com/san-juan/san-juan-proyecta-gastos-por--5-3-billones-para-2027---en-que-se-usara-la-plata-_a6b1aa61de87555fbe9b545b7"
+      ]
+    },
+    {
+      "claim": "Gutiérrez: resultado financiero positivo de $36.000 M; Bono San Juan US$600 M y créditos CAF",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/economia/gutierrez-nego-que-el-presupuesto-2027-sea-deficitario-y-lo-atribuyo-a-las-inversiones-para-el-crecimiento-de-san-juan_1796944024",
+        "https://www.examedia.com.ar/portada/post/88401493"
+      ],
+      "note": "Atribuido al ministro."
+    },
+    {
+      "claim": "Debate en Diputados el jueves 17/12, junto con el Código Electoral",
+      "status": "ok",
+      "sources": [
+        "https://www.diarioelzondasj.com.ar/politica/gutierrez-explicara-el-presupuesto-2027-antes-del-debate-en-diputados",
+        "https://www.telesoldiario.com/politica/gutierrez-explicara-el-presupuesto-2027-antes-del-debate-en-diputados"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "$785.307 M de gasto de capital en rutas, energía y agua ligados a Vicuña, Los Azules y El Pachón",
+      "why": "Solo en Canal 13; se usó el total de gastos de capital, que está en dos fuentes."
+    }
+  ]
+}
