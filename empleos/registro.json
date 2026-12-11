@@ -700,5 +700,26 @@
   "estado": "listo",
   "nota": "Mail con dominio de la empresa. El aviso no dice la ciudad; @empleo.sj es de San Juan.",
   "carrusel": "2026-12-11-empleos-sanjuan"
+ },
+ {
+  "url": "https://www.randstad.com.ar/trabajos/tecnicoa-electronico-industria_san-juan_47890128/",
+  "fuente": "Randstad",
+  "puesto": "Técnico/a electrónico/a industrial",
+  "empresa": "Randstad, para una importante empresa",
+  "lugar": "San Juan",
+  "jornada": "FULL_TIME",
+  "publicado": "2026-12-10",
+  "vence": "2027-01-08",
+  "visto": "2026-12-11",
+  "descripcion": "¡Esta propuesta te puede interesar!\n Nos encontramos en búsqueda de un/a Técnico/a Electrónico para integrarse al equipo de una importante empresa.\n Requisitos: Formación: Contar con título técnico o superior en electrónica o carreras afines.\n Experiencia: Tener experiencia comprobable en industrias realizando mantenimiento electrónico preventivo y correctivo.\n Conocimientos técnicos: Sólidos conocimientos en lectura de planos, sensores, variadores de frecuencia y PLC, entre otros.\n Responsabilidades: Controlar y realizar inspecciones mensuales de equipos y herramientas eléctricas.\n Disponibilidad: Contar con disponibilidad horaria full-time.\n Movilidad: Contar con movilidad propia.\n Si consideras que reunís los requisitos para el puesto y te gustan los desafíos, no lo dudes…. ¡Envíanos tu CV!\n Nos esforzamos todos los días en crear un entorno diverso y nos enorgullece ser una empresa con igualdad de oportunidades para todas las personas, independientemente de su raza, color, religión, sexo, identidad sexual u orientación sexual, país de origen, genética, discapacidad o edad. \n educación\n Terciario completo",
+  "requisitos": [
+   "Título técnico o superior en electrónica o afines",
+   "Experiencia en mantenimiento electrónico en industria",
+   "Lectura de planos, sensores, variadores y PLC"
+  ],
+  "postular": "En randstad.com.ar, buscando «Técnico/a Electrónico Industria» en San Juan",
+  "estado": "listo",
+  "nota": "Consultora con nombre y canal oficial; no dice qué empresa contrata. Vence 8/1/2027.",
+  "jornada_txt": "Full time · movilidad propia"
  }
 ]
