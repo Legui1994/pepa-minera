@@ -4,6 +4,10 @@ Uso (desde la raíz del repo):
   python3 pipeline/empleos.py buscar     lee Randstad y CareerMine (San Juan) y suma avisos nuevos al registro
   python3 pipeline/empleos.py estado     muestra cuántos avisos están listos para el próximo carrusel
   python3 pipeline/empleos.py carrusel   arma posts/AAAA-MM-DD-empleos-sanjuan.json con 10 avisos listos y lo dibuja
+  python3 pipeline/empleos.py oficio ID [clave]   suma a un carrusel ya armado la lámina «Pepa explica · el oficio»
+
+El carrusel suma solo una lámina «Pepa explica · el oficio» (empleos/oficios.json) antes del cierre,
+si alguno de los puestos coincide con un oficio: es la puerta de entrada de los empleos a la minería.
 
 El registro es empleos/registro.json. Los avisos que trae "buscar" entran como "revisar":
 alguien (Claude, en el informe diario) los lee y los pasa a "listo" o "descartado" según
@@ -138,6 +142,43 @@ def estado():
     return listos
 
 
+OFICIOS = os.path.join(ROOT, 'empleos', 'oficios.json')
+
+def elegir_oficio(puestos):
+    """Clave del oficio de empleos/oficios.json que mejor va con estos puestos (o None).
+    Entre los que coinciden, prefiere el que se usó menos veces."""
+    of = json.load(open(OFICIOS, encoding='utf-8'))
+    txt = ' '.join(puestos).lower()
+    hits = [k for k, o in of.items() if any(b in txt for b in o['busca'])]
+    return min(hits, key=lambda k: len(of[k]['usado_en'])) if hits else None
+
+def sumar_oficio(post, clave):
+    """Mete la lámina «Pepa explica · el oficio» justo antes del cierre del carrusel,
+    con su texto alternativo, su verificación y una línea en la descripción."""
+    of = json.load(open(OFICIOS, encoding='utf-8')); o = of[clave]
+    if any(s.get('kicker', '').startswith('PEPA EXPLICA') for s in post['slides']):
+        print('Este carrusel ya tiene lámina de oficio: no sumo otra.'); return post
+    post['slides'].insert(len(post['slides']) - 1, dict(o['slide']))
+    post['alt_text'].insert(len(post['alt_text']) - 1, o['alt'])
+    post['fact_check'].append(dict(o['fact_check']))
+    cap = post['caption']; marca = '\n📌' if '\n📌' in cap else '\n⚠️'
+    post['caption'] = cap.replace(marca, f"\n{o['caption']}\n{marca}", 1) if marca in cap else cap + '\n\n' + o['caption']
+    if post['id'] not in o['usado_en']: o['usado_en'].append(post['id'])
+    json.dump(of, open(OFICIOS, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return post
+
+def oficio(pid, clave=None):
+    """Suma la lámina de oficio a un carrusel ya armado: empleos.py oficio ID [clave]."""
+    path = os.path.join(ROOT, 'posts', pid + '.json')
+    post = json.load(open(path, encoding='utf-8'))
+    clave = clave or elegir_oficio([s.get('puesto', '') + ' ' + ' '.join(b['text'] if isinstance(b, dict) else b
+                                     for b in s.get('bullets', [])) for s in post['slides']])
+    if not clave:
+        print('Ningún oficio de empleos/oficios.json coincide con estos puestos.'); return
+    json.dump(sumar_oficio(post, clave), open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+    print(f'Lámina de oficio «{clave}» sumada a posts/{pid}.json')
+
+
 def carrusel(minimo=POR_CARRUSEL):
     hoy = date.today(); reg = cargar()
     listos = sorted(estado(), key=lambda a: a['publicado'], reverse=True)[:POR_CARRUSEL]
@@ -177,6 +218,8 @@ def carrusel(minimo=POR_CARRUSEL):
     alt.append('¿Te sirvió? Pasáselo a quien busca trabajo. Postulate solo por el link oficial, nunca pagues ni pases códigos por un trabajo y seguí a Pepa Minera.')
     post = {'id': pid, 'format': 'instagram_carousel', 'size': [1080, 1350], 'inner_bg': 'mina_sanjuan', 'slides': slides,
             'caption': '\n'.join(caption), 'alt_text': alt, 'fact_check': checks, 'dropped': []}
+    clave = elegir_oficio([a['puesto'] for a in listos])
+    if clave: post = sumar_oficio(post, clave)   # la lámina «Pepa explica · el oficio», antes del cierre
     json.dump(post, open(os.path.join(ROOT, 'posts', pid + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
     subprocess.run([sys.executable, os.path.join(ROOT, 'pipeline', 'carousel.py'),
                     os.path.join(ROOT, 'posts', pid + '.json'), os.path.join(ROOT, 'out', pid)], check=True)
@@ -189,4 +232,7 @@ if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'estado'
     if '--dias' in sys.argv:   # p. ej. buscar --dias 21 para traer también avisos abiertos más viejos
         FRESCO = int(sys.argv[sys.argv.index('--dias') + 1])
-    {'buscar': buscar, 'estado': estado, 'carrusel': carrusel}[cmd]()
+    if cmd == 'oficio':
+        oficio(*sys.argv[2:4])
+    else:
+        {'buscar': buscar, 'estado': estado, 'carrusel': carrusel}[cmd]()

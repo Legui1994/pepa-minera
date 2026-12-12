@@ -1,0 +1,52 @@
+{
+ "operador_equipos": {
+  "busca": [
+   "operador",
+   "operadores",
+   "equipos pesados",
+   "maquinista"
+  ],
+  "slide": {
+   "type": "points",
+   "pose": "explicando",
+   "bg": "mina_sanjuan",
+   "kicker": "PEPA EXPLICA · EL OFICIO",
+   "title": "¿Qué hace un operador de equipos?",
+   "bullets": [
+    {
+     "text": "Maneja máquinas grandes: camiones mineros, palas, cargadores, excavadoras y motoniveladoras"
+    },
+    {
+     "text": "Carga y mueve roca y tierra, y arma caminos y plataformas"
+    },
+    {
+     "text": "Antes de arrancar revisa su equipo: niveles, filtros y pérdidas"
+    },
+    {
+     "text": "Para entrar suelen pedir licencia de conducir, experiencia o un curso de operador"
+    }
+   ],
+   "bullet_size": 35,
+   "pose_height": 360,
+   "bubble": "¡Oficio clave!",
+   "bubble_dy": 40,
+   "source": "Fuente: perfiles mineros del CCM (Chile), Cat y avisos de San Juan"
+  },
+  "caption": "👷 Bonus: qué hace un operador de equipos en una mina (casi al final).",
+  "alt": "Pepa explica el oficio: ¿qué hace un operador de equipos? Maneja máquinas grandes como camiones mineros, palas, cargadores, excavadoras y motoniveladoras; carga y mueve roca y tierra, y arma caminos y plataformas; antes de arrancar revisa su equipo (niveles, filtros y pérdidas); para entrar suelen pedir licencia de conducir, experiencia o un curso de operador.",
+  "fact_check": {
+   "claim": "Qué hace un operador de equipos en minería y qué suelen pedir para entrar",
+   "status": "ok",
+   "sources": [
+    "https://www.mch.cl/actualizan-perfiles-ocupacionales-de-extraccion-rajo-abierto-abriendo-opcion-de-certificacion-de-competencias-para-4-500-trabajadores/",
+    "https://www.reporteminero.cl/noticia/noticias/2021/08/perfiles-ocupacionales-extraccion-rajo-abierto",
+    "https://www.cat.com/es_PE/support/cat-training/Heavy-Equipment-Operator-Training.html",
+    "https://www.tiempodesanjuan.com/economia/el-iman-de-la-mineria-cientos-de-sanjuaninos-hicieron-fila-por-un-puesto-de-operador_1781276232"
+   ],
+   "note": "Descripción general del oficio, sin cifras. Carguío y transporte: perfiles del Consejo de Competencias Mineras (CCM, Chile). Revisión diaria del equipo: Cat. Requisitos: avisos de San Juan (carnet de conducir vigente, experiencia). Cada empresa pide lo suyo: la lámina dice «suelen pedir»."
+  },
+  "usado_en": [
+   "2026-12-11-empleos-zlato-chediack"
+  ]
+ }
+}

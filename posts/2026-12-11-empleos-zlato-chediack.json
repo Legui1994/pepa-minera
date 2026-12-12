@@ -108,6 +108,32 @@
       "source": "Aviso de la UT Zlato Minería – Chediack · Datos tal cual el aviso"
     },
     {
+      "type": "points",
+      "pose": "explicando",
+      "bg": "mina_sanjuan",
+      "kicker": "PEPA EXPLICA · EL OFICIO",
+      "title": "¿Qué hace un operador de equipos?",
+      "bullets": [
+        {
+          "text": "Maneja máquinas grandes: camiones mineros, palas, cargadores, excavadoras y motoniveladoras"
+        },
+        {
+          "text": "Carga y mueve roca y tierra, y arma caminos y plataformas"
+        },
+        {
+          "text": "Antes de arrancar revisa su equipo: niveles, filtros y pérdidas"
+        },
+        {
+          "text": "Para entrar suelen pedir licencia de conducir, experiencia o un curso de operador"
+        }
+      ],
+      "bullet_size": 35,
+      "pose_height": 360,
+      "bubble": "¡Oficio clave!",
+      "bubble_dy": 40,
+      "source": "Fuente: perfiles mineros del CCM (Chile), Cat y avisos de San Juan"
+    },
+    {
       "type": "cta",
       "pose": "saludo",
       "bg": "mina_oro_sanjuan",
@@ -125,12 +151,13 @@
       "bubble_dy": 60
     }
   ],
-  "caption": "⛏️ ¡Buscan personal para minería y obra vial en San Juan!\n\nLa UT Zlato Minería – Chediack busca gente en 7 rubros, para trabajar con roster 👇\n\n🔧 Puestos:\n• Choferes\n• Operadores de equipos\n• Mecánicos y taller\n• Topografía\n• Oficina técnica\n• Personal de obra\n• Calidad\n\n✅ Requisitos:\n• Licencia de conducir vigente (profesional para choferes)\n• Experiencia comprobable en minería, alta montaña u obra vial\n• Preferentemente vivir en San Juan\n• Disponibilidad para trabajar en roster\n\n✉️ Cómo postularte: CV a rrhh@utzlatochediack.com.ar o por WhatsApp al +54 9 264 604-1400. El aviso original también tiene un QR para cargar el CV.\n\n🏔️ Para que sepas: Minera Zlato (sanjuanina) y la constructora Chediack se quedaron en noviembre con 50 km del camino a Vicuña, entre La Majadita y el campamento (Tiempo de San Juan, Canal 13, Telesol). El aviso no dice para qué obra es esta búsqueda.\n\n📌 Los datos van tal cual el aviso de la empresa; ante cualquier duda, consultá con la empresa antes de mandar tus datos.\n\n⚠️ Ojo con las estafas: ninguna empresa seria te cobra por una entrevista ni te pide claves o códigos.\n\nGuardalo y pasáselo a quien esté buscando 🙌\n\n#empleo #trabajo #SanJuan #mineria #EmpleoSanJuan #roster #choferes #mecanicos #topografia #obravial #Vicuña #PepaMinera",
+  "caption": "⛏️ ¡Buscan personal para minería y obra vial en San Juan!\n\nLa UT Zlato Minería – Chediack busca gente en 7 rubros, para trabajar con roster 👇\n\n🔧 Puestos:\n• Choferes\n• Operadores de equipos\n• Mecánicos y taller\n• Topografía\n• Oficina técnica\n• Personal de obra\n• Calidad\n\n✅ Requisitos:\n• Licencia de conducir vigente (profesional para choferes)\n• Experiencia comprobable en minería, alta montaña u obra vial\n• Preferentemente vivir en San Juan\n• Disponibilidad para trabajar en roster\n\n✉️ Cómo postularte: CV a rrhh@utzlatochediack.com.ar o por WhatsApp al +54 9 264 604-1400. El aviso original también tiene un QR para cargar el CV.\n\n🏔️ Para que sepas: Minera Zlato (sanjuanina) y la constructora Chediack se quedaron en noviembre con 50 km del camino a Vicuña, entre La Majadita y el campamento (Tiempo de San Juan, Canal 13, Telesol). El aviso no dice para qué obra es esta búsqueda.\n\n👷 Bonus: qué hace un operador de equipos en una mina (casi al final).\n\n📌 Los datos van tal cual el aviso de la empresa; ante cualquier duda, consultá con la empresa antes de mandar tus datos.\n\n⚠️ Ojo con las estafas: ninguna empresa seria te cobra por una entrevista ni te pide claves o códigos.\n\nGuardalo y pasáselo a quien esté buscando 🙌\n\n#empleo #trabajo #SanJuan #mineria #EmpleoSanJuan #roster #choferes #mecanicos #topografia #obravial #Vicuña #PepaMinera",
   "alt_text": [
     "Pepa Minera, una pepita de oro con casco, sostiene una pala en una mina de San Juan. Texto: ¡Buscan personal! 7 rubros en San Juan, con roster. Un sello rojo dice: 7 rubros, roster.",
     "Quién busca: Minera Zlato, sanjuanina, y la constructora nacional Chediack. En noviembre se quedaron con 50 km del camino a Vicuña, entre La Majadita y el campamento. El aviso no dice para qué obra es la búsqueda.",
     "Los 7 rubros: choferes y operadores de equipos; mecánicos y personal de taller; topografía y oficina técnica; personal de obra y calidad.",
     "Cómo postularte: UT Zlato Minería – Chediack, San Juan, roster. Requisitos: Licencia de conducir vigente (profesional para choferes); Experiencia comprobable en minería, alta montaña u obra vial; Preferentemente vivir en San Juan; Disponibilidad para trabajar en roster. CV a rrhh@utzlatochediack.com.ar o por WhatsApp al +54 9 264 604-1400.",
+    "Pepa explica el oficio: ¿qué hace un operador de equipos? Maneja máquinas grandes como camiones mineros, palas, cargadores, excavadoras y motoniveladoras; carga y mueve roca y tierra, y arma caminos y plataformas; antes de arrancar revisa su equipo (niveles, filtros y pérdidas); para entrar suelen pedir licencia de conducir, experiencia o un curso de operador.",
     "Ojo con las estafas. Antes de mandar tu CV: postulate solo por el canal del aviso; nadie te puede cobrar por una entrevista; no pases claves, códigos ni datos de tu tarjeta; guardalo y compartilo."
   ],
   "fact_check": [
@@ -152,6 +179,17 @@
         "https://www.rumbominero.com/argentina/proyecto-vicuna-adjudican-construccion-de-50-kilometros-de-carretera-en-argentina/"
       ],
       "note": "Notas del 20/11/2026. El flyer no dice que la búsqueda sea para esa obra."
+    },
+    {
+      "claim": "Qué hace un operador de equipos en minería y qué suelen pedir para entrar",
+      "status": "ok",
+      "sources": [
+        "https://www.mch.cl/actualizan-perfiles-ocupacionales-de-extraccion-rajo-abierto-abriendo-opcion-de-certificacion-de-competencias-para-4-500-trabajadores/",
+        "https://www.reporteminero.cl/noticia/noticias/2021/08/perfiles-ocupacionales-extraccion-rajo-abierto",
+        "https://www.cat.com/es_PE/support/cat-training/Heavy-Equipment-Operator-Training.html",
+        "https://www.tiempodesanjuan.com/economia/el-iman-de-la-mineria-cientos-de-sanjuaninos-hicieron-fila-por-un-puesto-de-operador_1781276232"
+      ],
+      "note": "Descripción general del oficio, sin cifras. Carguío y transporte: perfiles del Consejo de Competencias Mineras (CCM, Chile). Revisión diaria del equipo: Cat. Requisitos: avisos de San Juan (carnet de conducir vigente, experiencia). Cada empresa pide lo suyo: la lámina dice «suelen pedir»."
     }
   ],
   "dropped": []
