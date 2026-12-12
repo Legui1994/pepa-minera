@@ -29,6 +29,7 @@ Cada episodio es un JSON en `episodes/` con el audio, los tiempos de las palabra
 python3 pipeline/carousel.py posts/POST.json out/POST/   # una imagen por lámina + sheet.jpg para revisar
 python3 pipeline/reel.py posts/POST.json publish/POST/    # el mismo carrusel como reel vertical (reel.mp4)
 python3 pipeline/reel_animado.py posts/POST.json        # carrusel animado (publish/POST/reel_animado.mp4 + portada_reel.jpg): texto por renglones, Pepa entra y se mueve; 0 créditos
+python3 pipeline/flow_prompts.py flow/ep01_oro.json   # hoja de prompts de Flow de un video largo (cuenta sílabas)
 python3 pipeline/empleos.py oficio POST [clave]          # suma la lámina «Pepa explica · el oficio» (empleos/oficios.json) a un carrusel de empleos
 python3 pipeline/short3d.py shorts/SHORT.json             # Short con clips 3D de Google Flow, carteles, subtítulos y cierre con fuentes
 python3 pipeline/revisar_clips.py clip1.mp4 clip2.mp4      # avisa si Pepa quedó cortada al final de algún clip de Flow

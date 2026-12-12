@@ -1,0 +1,578 @@
+{
+ "id": "ep01_oro",
+ "titulo": "Episodio 1 · ¿De dónde sale el oro? El viaje de Pepa, de la montaña al lingote",
+ "intro": "\nVideo largo para YouTube, horizontal (16:9), de unos **5 minutos**. Pepa es una pepita de oro y cuenta su propio viaje: de la montaña al lingote, pasando por la perforación, la voladura, los camiones, la chancadora, la pila y la fundición, con un poco de historia de San Juan.\n\nSon **41 clips de 8 segundos**, de dos tipos:\n\n- **Pepa habla** (27): Pepa está en el lugar y dice **una sola oración de 20 sílabas como mucho**. En un clip de 8 s hay unos 6 s de voz, así que la frase entra entera.\n- **Apoyo, sin voz** (14): las máquinas y la acción, solo con el sonido del lugar. Como nadie habla, no se puede cortar nada. El dato va en un cartel que pongo yo en el montaje.\n\nEl montaje lo armo yo, sin gastar créditos: 1920×1080, carteles con los datos, subtítulos, música suave de la Biblioteca de audio de YouTube, la etiqueta «Animación hecha con IA» y capítulos para la descripción. Arranca con 3 segundos de la voladura como gancho, antes del saludo, y para eso se reusa el clip `A06`.\n\nCon los mismos clips salen Shorts sin gastar más: después del día 4, «Así se vuela una montaña»; después del día 9, «Del agujero al lingote».\n",
+ "pasos": [
+  "En Flow, creá un proyecto nuevo con formato **horizontal 16:9**, modelo **Veo 3.1 Lite**, duración **8 segundos** y **1 resultado por prompt**.",
+  "Antes de generar el primero, fijate cuántos créditos marca. Según la ayuda de Google, el Lite cuesta 10 créditos por clip, sea de 4, 6 u 8 s. Si el de 8 s te cobra más, avisame y paso las frases a clips de 4 s (12 sílabas).",
+  "**Clips de Pepa:** usá el modo «Ingredientes a video» con las referencias que dice cada uno. Mandame el primer clip bueno de cada lugar: te saco un cuadro para usar como referencia del lugar en los siguientes, así el lugar no cambia.",
+  "**Clips de apoyo:** texto a video, sin referencias. Pepa no aparece.",
+  "Generá de a uno y miralo antes de hacer el siguiente. Repetí solo el que salga mal: Pepa cortada, casco o guantes blancos, o el lugar cambiado. Para eso está el quinto crédito del día.",
+  "Descargá cada MP4 con su código (`P01.mp4`, `A01.mp4`…) y mandámelos. Yo reviso si alguno quedó cortado y voy armando el montaje."
+ ],
+ "max_silabas": 20,
+ "estilo": "3D animated film style, horizontal 16:9 widescreen shot, documentary feel, natural daylight.",
+ "pepa": "Pepa, the gold-nugget mascot from the reference images: shiny faceted gold body, big cartoon eyes with eyelashes, a CREAM-colored hard hat (not white), CREAM cartoon gloves (not white), thin dark brown arms and legs, teal rubber boots.",
+ "voz": "She starts talking within the first half second and says only this one sentence, in Spanish with an Argentine (Rioplatense) accent, in her bright, playful young female cartoon voice: \"FRASE\". She finishes the sentence by the sixth second, then smiles and holds still until the clip ends.",
+ "encuadre_pepa": "Medium-wide horizontal shot at her eye level: her full body, from hat to boots, in the left third of the frame, and the place in the other two thirds. No music, no on-screen text, no subtitles. Keep her design and the place exactly like the references.",
+ "final_apoyo": "Nobody speaks: no dialogue, no narration, no voice-over, no music, no on-screen text, no subtitles. Pepa does not appear in this shot.",
+ "lugares": {
+  "mirador": {
+   "texto": "She stands on a dirt viewpoint at the edge of a huge terraced open-pit gold mine high in the dry Andes of San Juan, Argentina: grey and ochre rock benches, tiny yellow haul trucks on the ramps, snowy peaks and a clear deep-blue sky. Faint mountain wind."
+  },
+  "mirador_atardecer": {
+   "texto": "She stands on a dirt viewpoint at the edge of a huge terraced open-pit gold mine high in the dry Andes of San Juan, Argentina, at golden sunset: warm orange light on the grey and ochre rock benches, long shadows, snowy peaks glowing pink. Faint mountain wind."
+  },
+  "roca": {
+   "texto": "She stands on a flat bench of grey rock inside the open-pit mine, next to a big broken grey boulder about her height; behind her, terraced rock benches and snowy Andes peaks under a clear blue sky. Faint wind."
+  },
+  "perforacion": {
+   "texto": "She stands on a flat rocky bench inside the open-pit mine, at a safe distance from a big yellow drill rig with a tall mast that is drilling a vertical hole in the ground, raising a little grey dust. Behind, terraced benches and snowy Andes peaks under a clear blue sky. Rumbling drill sound."
+  },
+  "voladura": {
+   "texto": "She stands behind a tall safety berm of earth at a viewpoint far away from the blasting area of the open-pit mine. Far in the distance, a flat bench of grey rock with neat rows of small holes and orange safety cones, and nobody near it. Snowy Andes peaks and clear blue sky. Faint wind."
+  },
+  "camiones": {
+   "texto": "She stands on the side of a wide dirt haul road inside the open-pit mine, right next to a parked giant yellow mining haul truck whose tire is more than twice her height. In the background, a huge electric shovel loads rock into another giant truck. Snowy peaks and clear blue sky. Rumbling engines."
+  },
+  "chancadora": {
+   "texto": "She stands on a yellow safety walkway with railings next to a huge primary crusher at the mine: a deep concrete pit where trucks dump rock, big steel structures, and a long conveyor belt that leaves toward the dry hills. Loud grinding sound in the background."
+  },
+  "pila": {
+   "texto": "She stands on a gravel road at the foot of a huge terraced heap leach pad in the dry Andes: crushed light-grey ore piled in wide flat steps, rows of thin black irrigation pipes on top, and the edge of a black plastic liner visible at the base. Snowy peaks and clear blue sky. Faint wind."
+  },
+  "planta": {
+   "texto": "She stands behind a yellow safety rail inside a gold processing plant: big steel tanks and pipes, and in the background a furnace glowing orange, with workers in silver heat-protective suits and face shields. Humming machines."
+  },
+  "hualilan": {
+   "texto": "She stands among the ruins of an old 19th-century gold mine in the dry brown hills of Ullum, San Juan, Argentina: crumbling adobe walls, an old wooden ore cart on rusty rails, and a stone mine entrance. Warm late-afternoon light, clear sky, gentle wind."
+  }
+ },
+ "notas_dia": {
+  "1": "presentación en el mirador",
+  "4": "con esto ya sale el Short «Así se vuela una montaña»",
+  "9": "con esto ya sale el Short «Del agujero al lingote»",
+  "11": "sobran 3 lugares para repetir lo que haga falta"
+ },
+ "capitulos": [
+  {
+   "titulo": "0. Presentación",
+   "clips": [
+    {
+     "id": "P01",
+     "tipo": "pepa",
+     "lugar": "mirador",
+     "frase": "¡Hola! Soy Pepa Minera, y hoy te cuento de dónde vengo.",
+     "accion": "She bounces a little and waves at the camera with a big smile.",
+     "dia": 1
+    },
+    {
+     "id": "P02",
+     "tipo": "pepa",
+     "lugar": "mirador",
+     "frase": "Soy una pepita de oro y salí de una montaña.",
+     "accion": "She proudly points at herself with both gloved hands.",
+     "dia": 1
+    },
+    {
+     "id": "A01",
+     "tipo": "apoyo",
+     "lugar": "mirador",
+     "resumen": "vuelo de dron sobre la mina",
+     "escena": "Slow aerial drone shot flying over a huge terraced open-pit gold mine high in the dry Andes of San Juan, Argentina: grey and ochre rock benches, yellow haul trucks moving along winding ramps, snowy peaks and a clear deep-blue sky.",
+     "sonido": "strong mountain wind and distant truck engines",
+     "dia": 1,
+     "cartel": "«Las minas de oro de San Juan, como Veladero, están a más de 4.000 metros de altura»"
+    },
+    {
+     "id": "P03",
+     "tipo": "pepa",
+     "lugar": "mirador",
+     "frase": "Acompañame a ver todo el viaje, de la roca al lingote.",
+     "accion": "She waves at the camera to follow her and takes one step toward the mine.",
+     "dia": 1
+    }
+   ]
+  },
+  {
+   "titulo": "1. El oro escondido",
+   "clips": [
+    {
+     "id": "P04",
+     "tipo": "pepa",
+     "lugar": "roca",
+     "frase": "El oro está escondido en la roca, y casi no se ve.",
+     "accion": "She knocks on the boulder with one gloved hand, curious.",
+     "dia": 5
+    },
+    {
+     "id": "A02",
+     "tipo": "apoyo",
+     "lugar": "roca",
+     "resumen": "piedra con puntitos de oro",
+     "escena": "Extreme close-up of a broken grey rock held in a worker's work glove, turning slowly in the sunlight; tiny gold specks glitter inside the rock.",
+     "sonido": "faint wind and small gravel crunching",
+     "dia": 5
+    },
+    {
+     "id": "P05",
+     "tipo": "pepa",
+     "lugar": "roca",
+     "frase": "En una tonelada de roca hay menos de un gramo de oro.",
+     "accion": "She holds up one finger, surprised.",
+     "dia": 5,
+     "cartel": "«Menos de 1 gramo de oro por tonelada de roca» (a confirmar, ver la tabla de datos)"
+    },
+    {
+     "id": "P06",
+     "tipo": "pepa",
+     "lugar": "roca",
+     "frase": "Por eso hay que mover muchísima piedra.",
+     "accion": "She spreads her arms wide to show something huge.",
+     "dia": 5
+    }
+   ]
+  },
+  {
+   "titulo": "2. Un poco de historia",
+   "clips": [
+    {
+     "id": "P07",
+     "tipo": "pepa",
+     "lugar": "hualilan",
+     "frase": "En San Juan se busca oro desde hace siglos.",
+     "accion": "She looks around the old ruins with curiosity.",
+     "dia": 10
+    },
+    {
+     "id": "P08",
+     "tipo": "pepa",
+     "lugar": "hualilan",
+     "frase": "Los huarpes y los incas ya sacaban oro en estas sierras.",
+     "accion": "She gently touches an old adobe wall.",
+     "dia": 10
+    },
+    {
+     "id": "A03",
+     "tipo": "apoyo",
+     "lugar": "hualilan",
+     "resumen": "campamento minero del siglo XIX en Hualilán",
+     "escena": "A 19th-century gold mining camp in the dry brown hills of Ullum, San Juan, Argentina: adobe buildings, miners in period clothes and hats lead mules loaded with sacks of ore, and a small water-powered stamp mill crushes rock. Warm sepia light, like an old memory.",
+     "sonido": "mules, pickaxes hitting rock and wind",
+     "dia": 11,
+     "cartel": "«1862 · Sarmiento, gobernador, impulsa las minas de Hualilán (Ullum)»"
+    },
+    {
+     "id": "P09",
+     "tipo": "pepa",
+     "lugar": "hualilan",
+     "frase": "Y Sarmiento, de gobernador, impulsó las minas de Hualilán.",
+     "accion": "She points at the old wooden ore cart on the rails.",
+     "dia": 10
+    },
+    {
+     "id": "P10",
+     "tipo": "pepa",
+     "lugar": "mirador",
+     "frase": "Hoy el trabajo se hace con máquinas gigantes.",
+     "accion": "She turns and gestures toward the giant trucks in the pit, impressed.",
+     "dia": 4
+    }
+   ]
+  },
+  {
+   "titulo": "3. La perforación",
+   "clips": [
+    {
+     "id": "P11",
+     "tipo": "pepa",
+     "lugar": "perforacion",
+     "frase": "Primero, una perforadora hace agujeros en la roca.",
+     "accion": "She points at the drill rig behind her.",
+     "dia": 2
+    },
+    {
+     "id": "A04",
+     "tipo": "apoyo",
+     "lugar": "perforacion",
+     "resumen": "la mecha perforando",
+     "escena": "Close-up of a big drill bit spinning into grey rock on a mine bench, throwing small chips and a cloud of grey dust as the steel rod goes down into the hole.",
+     "sonido": "loud rumbling drill and air hiss",
+     "dia": 2,
+     "cartel": "«PERFORACIÓN»"
+    },
+    {
+     "id": "P12",
+     "tipo": "pepa",
+     "lugar": "perforacion",
+     "frase": "Los agujeros forman una malla, todos a la misma distancia.",
+     "accion": "She draws a grid in the air with one finger.",
+     "dia": 2
+    }
+   ]
+  },
+  {
+   "titulo": "4. La voladura",
+   "clips": [
+    {
+     "id": "A05",
+     "tipo": "apoyo",
+     "lugar": "voladura",
+     "resumen": "carga de los agujeros",
+     "escena": "On a flat bench of an open-pit mine, workers in orange high-visibility suits and hard hats carefully fill rows of drill holes with blasting material through a thick hose from a mining service truck, one hole at a time.",
+     "sonido": "truck engine idling and wind",
+     "dia": 2,
+     "cartel": "«Los agujeros se cargan con explosivos de uso minero»"
+    },
+    {
+     "id": "P13",
+     "tipo": "pepa",
+     "lugar": "voladura",
+     "frase": "Después se cargan con explosivos: es la voladura.",
+     "accion": "She points far away at the rows of holes, serious.",
+     "dia": 3
+    },
+    {
+     "id": "P14",
+     "tipo": "pepa",
+     "lugar": "voladura",
+     "frase": "¡Suena la sirena y todos a taparse los oídos!",
+     "accion": "A siren wails in the distance; she covers her ears with both gloved hands and crouches a little behind the berm.",
+     "dia": 3
+    },
+    {
+     "id": "A06",
+     "tipo": "apoyo",
+     "lugar": "voladura",
+     "resumen": "¡la voladura!",
+     "escena": "Wide shot from far away of a controlled blast in an open-pit mine: rows of rock jets burst up along a bench one after another, then a big cloud of brown dust rises slowly. No people near the blast.",
+     "sonido": "deep rumbling boom echoing in the mountains",
+     "dia": 3,
+     "cartel": "«VOLADURA»"
+    },
+    {
+     "id": "P15",
+     "tipo": "pepa",
+     "lugar": "voladura",
+     "frase": "En un segundo, la roca queda partida en pedazos.",
+     "accion": "She peeks over the berm, amazed, with wide eyes; a thin brown dust cloud hangs far away.",
+     "dia": 3
+    },
+    {
+     "id": "A07",
+     "tipo": "apoyo",
+     "lugar": "voladura",
+     "resumen": "la roca ya partida",
+     "escena": "The brown dust slowly clears and reveals a bench of an open-pit mine turned into a big pile of broken rock; a yellow water truck sprays water on the road to keep the dust down.",
+     "sonido": "wind and the water truck spraying",
+     "dia": 4
+    }
+   ]
+  },
+  {
+   "titulo": "5. Palas y camiones",
+   "clips": [
+    {
+     "id": "P16",
+     "tipo": "pepa",
+     "lugar": "camiones",
+     "frase": "Una pala enorme carga la roca en camiones gigantes.",
+     "accion": "She points at the giant shovel loading the truck in the background.",
+     "dia": 6
+    },
+    {
+     "id": "A08",
+     "tipo": "apoyo",
+     "lugar": "camiones",
+     "resumen": "la pala carga el camión",
+     "escena": "Close shot: the bucket of a huge electric rope shovel dumps broken rock into the bed of a giant yellow mining haul truck; dust rises and rocks rattle.",
+     "sonido": "heavy rumble and falling rocks",
+     "dia": 6,
+     "cartel": "«Un camión como el Cat 793 carga hasta 240 toneladas (dato del fabricante)»"
+    },
+    {
+     "id": "P17",
+     "tipo": "pepa",
+     "lugar": "camiones",
+     "frase": "¡Mirá el tamaño de estas ruedas!",
+     "accion": "She looks up at the giant tire next to her and laughs, amazed.",
+     "dia": 6
+    },
+    {
+     "id": "A09",
+     "tipo": "apoyo",
+     "lugar": "camiones",
+     "resumen": "el camión sube la rampa",
+     "escena": "A giant yellow mining haul truck full of rock drives slowly up a winding ramp of an open-pit mine toward the camera, leaving a trail of dust, with snowy Andes peaks behind.",
+     "sonido": "big diesel engine roaring",
+     "dia": 6
+    }
+   ]
+  },
+  {
+   "titulo": "6. La chancadora",
+   "clips": [
+    {
+     "id": "P18",
+     "tipo": "pepa",
+     "lugar": "chancadora",
+     "frase": "La chancadora rompe la roca en pedazos más chicos.",
+     "accion": "She points down at the crusher.",
+     "dia": 7
+    },
+    {
+     "id": "A10",
+     "tipo": "apoyo",
+     "lugar": "chancadora",
+     "resumen": "la chancadora",
+     "escena": "A giant yellow haul truck tips its load of rock into the deep pit of a primary crusher; below, the rocks are crushed and come out in smaller pieces on a long conveyor belt.",
+     "sonido": "loud grinding and rocks falling",
+     "dia": 7,
+     "cartel": "«CHANCADO»"
+    }
+   ]
+  },
+  {
+   "titulo": "7. La pila",
+   "clips": [
+    {
+     "id": "P19",
+     "tipo": "pepa",
+     "lugar": "pila",
+     "frase": "La roca molida se apila sobre una lona especial.",
+     "accion": "She points at the huge terraced pile behind her.",
+     "dia": 7
+    },
+    {
+     "id": "A11",
+     "tipo": "apoyo",
+     "lugar": "pila",
+     "resumen": "la pila desde el aire",
+     "escena": "Slow aerial drone shot over a huge terraced heap leach pad in the dry Andes: crushed light-grey ore in wide flat steps, rows of thin black irrigation pipes on top, a black plastic liner along the edges, and a lined pond at the bottom.",
+     "sonido": "wind",
+     "dia": 7,
+     "cartel": "«Abajo hay una lona plástica gruesa (geomembrana), para que el líquido no llegue al suelo»"
+    },
+    {
+     "id": "P20",
+     "tipo": "pepa",
+     "lugar": "pila",
+     "frase": "Se riega con una solución que despega el oro de la roca.",
+     "accion": "She mimics watering plants with one hand, like a gardener.",
+     "dia": 8
+    },
+    {
+     "id": "A12",
+     "tipo": "apoyo",
+     "lugar": "pila",
+     "resumen": "goteo sobre la roca",
+     "escena": "Close-up of thin black drip irrigation lines on top of crushed rock: clear liquid drips slowly from small emitters and soaks into the rock.",
+     "sonido": "soft dripping",
+     "dia": 8,
+     "cartel": "«Es una solución diluida de cianuro: disuelve el oro»"
+    },
+    {
+     "id": "P21",
+     "tipo": "pepa",
+     "lugar": "pila",
+     "frase": "Lleva cianuro, por eso los controles del agua son clave.",
+     "accion": "She looks at the camera, serious and kind, and raises one finger.",
+     "dia": 8,
+     "cartel": "«Septiembre de 2015: derrame de más de un millón de litros de solución cianurada en Veladero. Barrick fue multada.»"
+    }
+   ]
+  },
+  {
+   "titulo": "8. La planta y la fundición",
+   "clips": [
+    {
+     "id": "P22",
+     "tipo": "pepa",
+     "lugar": "planta",
+     "frase": "En la planta, el oro se separa del líquido.",
+     "accion": "She points at the steel tanks and pipes.",
+     "dia": 9
+    },
+    {
+     "id": "A13",
+     "tipo": "apoyo",
+     "lugar": "planta",
+     "resumen": "la colada en la fundición",
+     "escena": "A worker in a silver heat-protective suit and face shield tilts a glowing furnace and pours bright molten metal into a row of steel molds; sparks fly.",
+     "sonido": "roaring furnace and crackling sparks",
+     "dia": 9
+    },
+    {
+     "id": "P23",
+     "tipo": "pepa",
+     "lugar": "planta",
+     "frase": "Y se funde en barras de oro y plata, llamadas doré.",
+     "accion": "She claps her hands, excited, looking at the furnace.",
+     "dia": 9
+    },
+    {
+     "id": "A14",
+     "tipo": "apoyo",
+     "lugar": "planta",
+     "resumen": "la barra doré",
+     "escena": "Close-up of a freshly cast metal bar cooling on a steel table: it glows orange, then fades to a shiny gold-and-silver color, and a gloved hand stamps a number on it.",
+     "sonido": "soft sizzling and a metal stamp hit",
+     "dia": 9,
+     "cartel": "«DORÉ: oro + plata. Se refina afuera»"
+    },
+    {
+     "id": "P24",
+     "tipo": "pepa",
+     "lugar": "planta",
+     "frase": "Después se refinan afuera hasta quedar oro puro.",
+     "accion": "She mimes an airplane flying away with one hand.",
+     "dia": 10
+    }
+   ]
+  },
+  {
+   "titulo": "9. Cierre",
+   "clips": [
+    {
+     "id": "P25",
+     "tipo": "pepa",
+     "lugar": "mirador_atardecer",
+     "frase": "Y así, de una montaña, sale el oro de un anillo.",
+     "accion": "She puts one hand on her heart and smiles.",
+     "dia": 8
+    },
+    {
+     "id": "P26",
+     "tipo": "pepa",
+     "lugar": "mirador_atardecer",
+     "frase": "Contame en los comentarios qué mina querés conocer.",
+     "accion": "She points at the viewer, curious.",
+     "dia": 4
+    },
+    {
+     "id": "P27",
+     "tipo": "pepa",
+     "lugar": "mirador_atardecer",
+     "frase": "¡Suscribite y nos vemos en el próximo viaje!",
+     "accion": "She waves goodbye and jumps a little.",
+     "dia": 4
+    }
+   ]
+  }
+ ],
+ "datos": [
+  {
+   "dato": "Veladero está a más de 4.000 m de altura",
+   "donde": "A01",
+   "fuentes": [
+    [
+     "Canadian Mining Journal (banco más alto a 4.550 m)",
+     "https://canadianminingjournal.com/featured-article/high-hopes-hard-work-at-veladero"
+    ],
+    [
+     "Wikipedia (aerogenerador a casi 4.200 m)",
+     "https://en.wikipedia.org/wiki/Veladero_mine"
+    ]
+   ],
+   "estado": "Confirmado"
+  },
+  {
+   "dato": "Menos de 1 g de oro por tonelada de roca",
+   "donde": "P05",
+   "fuentes": [
+    [
+     "Mining Data Online (reservas 2023: 0,7 g/t)",
+     "https://miningdataonline.com/property/255/Veladero-Mine.aspx"
+    ],
+    [
+     "Mercado (1 a 1,5 g/t, nota vieja)",
+     "https://mercado.com.ar/revista/numero-1100/se-descorre-el-velo-sobre-veladero/"
+    ]
+   ],
+   "estado": "**A confirmar** con el reporte técnico de Barrick. Si no se confirma, la frase cambia a «En una tonelada de roca hay apenas un poquito de oro»."
+  },
+  {
+   "dato": "Los huarpes y los incas ya sacaban oro",
+   "donde": "P08",
+   "fuentes": [
+    [
+     "Tiempo de San Juan",
+     "https://www.tiempodesanjuan.com/mineria/el-despertar-de-la-tierra-los-inicios-de-la-mineria-en-san-juan_1781374730"
+    ],
+    [
+     "Diario de Cuyo, «Pasos de la historia»",
+     "https://www.diariodecuyo.com.ar/noticias/pasos-de-la-historia-955056.html"
+    ]
+   ],
+   "estado": "**A confirmar**: Tiempo lo dice; falta leer la nota de Diario de Cuyo, que no pude abrir."
+  },
+  {
+   "dato": "1862: Sarmiento, gobernador, impulsa las minas de Hualilán",
+   "donde": "P09 y A03",
+   "fuentes": [
+    [
+     "Tiempo de San Juan",
+     "https://www.tiempodesanjuan.com/mineria/el-despertar-de-la-tierra-los-inicios-de-la-mineria-en-san-juan_1781374730"
+    ],
+    [
+     "Revista IGA (UNSJ)",
+     "https://www.revistaiga.unsj.edu.ar/wp-content/uploads/2019/11/Art.-LAS-EXPLOTACIONES-MINERAS-Y-SUS-PROTAGONISTAS....pdf"
+    ]
+   ],
+   "estado": "**A confirmar** la segunda fuente."
+  },
+  {
+   "dato": "Pila sobre lona impermeable, riego con solución de cianuro y barras doré que se refinan afuera",
+   "donde": "P19 a P24",
+   "fuentes": [
+    [
+     "Diario de Cuyo, «El proceso del oro»",
+     "https://www.diariodecuyo.com.ar/noticias/el-proceso-del-oro-1008552.html"
+    ],
+    [
+     "Mercado",
+     "https://mercado.com.ar/revista/numero-1100/se-descorre-el-velo-sobre-veladero/"
+    ]
+   ],
+   "estado": "Confirmado (el proceso en general)"
+  },
+  {
+   "dato": "El Cat 793 carga hasta 240 toneladas",
+   "donde": "A08",
+   "fuentes": [
+    [
+     "Caterpillar, ficha oficial",
+     "https://www.cat.com/es_ES/products/new/equipment/off-highway-trucks/mining-trucks/116620.html"
+    ]
+   ],
+   "estado": "Dato del fabricante. No dice que Veladero use ese modelo: decir «un camión como el Cat 793»."
+  },
+  {
+   "dato": "Derrame de 2015 en Veladero: más de un millón de litros, y Barrick fue multada",
+   "donde": "P21",
+   "fuentes": [
+    [
+     "FARN",
+     "https://farn.org.ar/wp-content/uploads/2018/05/Nota-censurada-Denuncian-en-J%C3%A1chal-niveles-de-cianuro....pdf"
+    ],
+    [
+     "Unidiversidad",
+     "https://www.unidiversidad.com.ar/la-saga-toxica-de-veladero"
+    ],
+    [
+     "Northern Miner",
+     "https://www.northernminer.com/?p=1003769698"
+    ],
+    [
+     "Diario de Cuyo (2023)",
+     "https://www.diariodecuyo.com.ar/noticias/la-justicia-confirmo-una-millonaria-multa-que-barrick-pago-por-el-derrame-56792.html"
+    ]
+   ],
+   "estado": "Confirmado. El monto de la multa cambia según la fuente, así que no se pone."
+  }
+ ],
+ "refs_pepa": [
+  "flow/pepa3d_referencia.png",
+  "flow/pepa_referencia_1.png"
+ ]
+}

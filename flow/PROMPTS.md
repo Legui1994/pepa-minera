@@ -1,5 +1,7 @@
 # Videos de Pepa en 3D con Google Flow (Veo)
 
+> **Video largo para YouTube (12/12):** el episodio 1, «¿De dónde sale el oro?», está en `flow/ep01_oro.md`. Son clips horizontales de 8 s con una oración de 20 sílabas como mucho. La hoja se arma desde el guion con `python3 pipeline/flow_prompts.py flow/ep01_oro.json`.
+
 Flow da 50 créditos gratis por día, y no se acumulan. Un clip de Veo 3.1 Lite gasta unos 10 créditos, o sea unos 5 clips por día. Un Short de 4 clips usa 40 y deja 10 para repetir uno si sale mal.
 
 ## Pasos para cada Short
