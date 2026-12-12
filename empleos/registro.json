@@ -743,5 +743,21 @@
   "estado": "listo",
   "nota": "Mail con dominio propio de la UT (utzlatochediack.com.ar), no verificable desde este entorno (sin DNS). WhatsApp +54 9 264 604-1400. El QR del flyer lleva a un formulario de Google Apps Script: no se publica el link porque no se puede verificar quién lo administra.",
   "carrusel": "2026-12-11-empleos-zlato-chediack"
+ },
+ {
+  "url": "https://www.careermine.com/job/ar-veladero-supervisor-vlf-planning-298090",
+  "fuente": "CareerMine",
+  "puesto": "AR - Veladero - Supervisor - VLF Planning",
+  "empresa": "Barrick Mining Corporation",
+  "lugar": "San Juan",
+  "jornada": "FULL_TIME",
+  "publicado": "2026-12-11",
+  "vence": "2027-01-10",
+  "visto": "2026-12-12",
+  "descripcion": "Supervisor - VLF Planning Job Identification 243222 Posting Date 2026-12-10 Job Schedule Tiempo completo Job Category Processing Locations Veladero, San Juan, Argentina",
+  "requisitos": [],
+  "postular": "https://jobs.barrick.com/#en/sites/CX_5/job/243222/?mode=location",
+  "estado": "descartado",
+  "nota": "Empresa real y canal oficial (jobs.barrick.com, Job ID 243222), pero el aviso no muestra requisitos ni detalle: el sitio de Barrick es una app que no se puede leer sin su API interna. Sin requisitos no entra al carrusel. Si el usuario lo quiere, puede revisarlo a mano."
  }
 ]
