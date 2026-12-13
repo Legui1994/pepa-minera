@@ -1,0 +1,194 @@
+{
+  "id": "2026-12-13-ruta-20-autopista",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "ruta20_autopista",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "ruta20_autopista",
+      "pose": "senalando",
+      "kicker": "SAN JUAN · SANTA LUCÍA · OBRAS",
+      "title": [
+        "La *Ruta 20*",
+        "va a ser",
+        "autopista"
+      ],
+      "title_size": 110,
+      "sub": "8 ofertas para construirla",
+      "sticker": [
+        [
+          "12 KM",
+          44
+        ],
+        [
+          "DE OBRA",
+          26
+        ]
+      ],
+      "sticker_r": 140
+    },
+    {
+      "type": "points",
+      "pose": "explicando",
+      "kicker": "QUÉ SE HACE",
+      "title": "12 km entre Gorriti y Eusebio Zapata",
+      "bullets": [
+        {
+          "text": "Dos calzadas separadas por una barrera de hormigón, con dos carriles por mano y calles colectoras para los vecinos"
+        },
+        {
+          "text": "Tres puentes: en calle Eusebio Zapata (Ruta 182), en el acceso al aeropuerto y en la Ruta 3, a la altura del Monumento del Gaucho"
+        },
+        {
+          "text": "La idea es separar a los camiones y el tránsito regional de los viajes del barrio"
+        }
+      ],
+      "bullet_size": 35,
+      "pose_height": 360,
+      "source": "Fuente: Vialidad Provincial, vía Diario Huarpe y Tiempo de San Juan"
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "EL PLAZO",
+      "lead": "El plazo previsto para hacer la obra es de",
+      "value": "1.140 días",
+      "value_size": 200,
+      "sub": "más de 3 años · presupuesto oficial: $126.572 millones, según Tiempo de San Juan",
+      "bubble": "¡Es una obra larga!",
+      "pose_height": 460,
+      "source": "Fuente: Licitación 27/2026, vía Diario Huarpe y Tiempo de San Juan"
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "QUIÉNES SE PRESENTARON",
+      "title": "8 ofertas, 12 empresas",
+      "bullets": [
+        {
+          "text": "Solas: Vial Agro, Ivica y A. Dumandzic, José J. Chediack y Federico Hnos."
+        },
+        {
+          "text": "En sociedad (UTE): Sigma y Pietroboni, Terusi y Boetto y Buttigliengo, BWT y Armegom, y Mapal y Petersen, Thiele y Cruz"
+        },
+        {
+          "text": "Chediack es la que construye, con Zlato, 50 km del camino de Vicuña"
+        },
+        {
+          "text": "Todavía no se conocen los montos: 6 oferentes tienen que completar papeles y después se evalúa",
+          "warn": true
+        }
+      ],
+      "bullet_size": 33,
+      "pose_height": 330,
+      "source": "Fuente: Diario Huarpe y Tiempo de San Juan (12/12)"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿PASÁS POR AHÍ?",
+      "title": "¿Te cambia el día esta obra?",
+      "bullets": [
+        "Contame en los comentarios",
+        "Guardalo y compartilo",
+        "Seguí a Pepa: obras, minería y empleo"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "🚧 La Ruta 20 va a ser autopista\n\nEl 11/12 se abrieron los sobres de la licitación para transformar en autopista 12 km de la Ruta Nacional 20 en Santa Lucía, entre calle Gorriti y calle Eusebio Zapata. Se presentaron 8 ofertas, de 12 empresas.\n\n🛣️ Qué se hace:\n🔸 Dos calzadas separadas por una barrera de hormigón, con dos carriles por mano\n🔸 Calles colectoras para los vecinos\n🔸 Tres puentes: en Eusebio Zapata, en el acceso al aeropuerto y en la Ruta 3, a la altura del Monumento del Gaucho\n🔸 Plazo previsto: 1.140 días, más de 3 años\n\n💰 Según Tiempo de San Juan, el presupuesto oficial es de $126.572 millones y se paga con el Bono San Juan.\n\n🏗️ Quiénes se presentaron: Vial Agro, Ivica y A. Dumandzic, José J. Chediack y Federico Hnos., solas; y cuatro UTE: Sigma–Pietroboni, Terusi–Boetto y Buttigliengo, BWT–Armegom y Mapal–Petersen, Thiele y Cruz. Chediack es la que construye, con Zlato, 50 km del camino de Vicuña.\n\n⚠️ Todavía no se conocen los montos ofertados: 6 oferentes tienen que completar papeles y después se evalúa.\n\n¿Pasás todos los días por ahí? Contame 👇\n\nFuentes: Vialidad Provincial, vía Diario Huarpe, Tiempo de San Juan y 0264 Noticias.\n\n#SanJuan #SantaLucia #Ruta20 #autopista #obrapublica #construccion #empleo #mineria #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, señalando una autopista en obra en el valle, con un puente, vallas y una grúa. Texto: La Ruta 20 va a ser autopista. 8 ofertas para construirla. Un sello dice: 12 km de obra.",
+    "Qué se hace: 12 kilómetros entre Gorriti y Eusebio Zapata. Dos calzadas separadas por una barrera de hormigón, con dos carriles por mano y calles colectoras para los vecinos. Tres puentes: en calle Eusebio Zapata, en el acceso al aeropuerto y en la Ruta 3, a la altura del Monumento del Gaucho. La idea es separar a los camiones y el tránsito regional de los viajes del barrio.",
+    "El plazo: el plazo previsto para hacer la obra es de 1.140 días, más de 3 años. Presupuesto oficial: 126.572 millones de pesos, según Tiempo de San Juan. Pepa dice: ¡es una obra larga!",
+    "Quiénes se presentaron: 8 ofertas, 12 empresas. Solas: Vial Agro, Ivica y A. Dumandzic, José J. Chediack y Federico Hermanos. En sociedad: Sigma y Pietroboni, Terusi y Boetto y Buttigliengo, BWT y Armegom, y Mapal y Petersen, Thiele y Cruz. Chediack construye, con Zlato, 50 kilómetros del camino de Vicuña. Ojo: todavía no se conocen los montos; 6 oferentes tienen que completar papeles y después se evalúa.",
+    "¿Pasás por ahí? ¿Te cambia el día esta obra? Contame en los comentarios, guardalo y compartilo, y seguí a Pepa."
+  ],
+  "fact_check": [
+    {
+      "claim": "Licitación 27/2026: apertura de sobres el 11/12, 8 ofertas admisibles",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/ocho-empresas-ofertaron-para-transformar-en-autopista-la-ruta-20-en-san-juan-20261212100200",
+        "https://www.tiempodesanjuan.com/san-juan/empresas-conocidas-y-otras-que-llegan-quienes-son-las-que-quieren-construir-la-nueva-ruta-20-en-san-juan_1797047372",
+        "https://www.0264noticias.com.ar/noticias/2026/12/12/120511-ocho-empresas-presentaron-ofertas-para-transformar-en-autopista-la-ruta-nacional-20-en-san-juan"
+      ]
+    },
+    {
+      "claim": "12 km en Santa Lucía, entre Gorriti (RP 108) y Eusebio Zapata (RP 182)",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/ocho-empresas-ofertaron-para-transformar-en-autopista-la-ruta-20-en-san-juan-20261212100200",
+        "https://www.tiempodesanjuan.com/san-juan/empresas-conocidas-y-otras-que-llegan-quienes-son-las-que-quieren-construir-la-nueva-ruta-20-en-san-juan_1797047372"
+      ]
+    },
+    {
+      "claim": "Dos calzadas con barrera de hormigón, dos carriles por sentido, colectoras; tres puentes (RP 182, acceso al aeropuerto, RP 3 en el Monumento del Gaucho)",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/ocho-empresas-ofertaron-para-transformar-en-autopista-la-ruta-20-en-san-juan-20261212100200",
+        "https://www.tiempodesanjuan.com/san-juan/empresas-conocidas-y-otras-que-llegan-quienes-son-las-que-quieren-construir-la-nueva-ruta-20-en-san-juan_1797047372"
+      ],
+      "note": "Diario Huarpe dice «calzadas separadas físicamente»; la barrera de hormigón la detalla Tiempo."
+    },
+    {
+      "claim": "Plazo de 1.140 días corridos (más de 3 años)",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/ocho-empresas-ofertaron-para-transformar-en-autopista-la-ruta-20-en-san-juan-20261212100200",
+        "https://www.tiempodesanjuan.com/san-juan/empresas-conocidas-y-otras-que-llegan-quienes-son-las-que-quieren-construir-la-nueva-ruta-20-en-san-juan_1797047372"
+      ],
+      "note": "1.140 / 365 = 3,1 años: cálculo de Pepa."
+    },
+    {
+      "claim": "Lista de los 8 oferentes (4 solos y 4 UTE, 12 empresas)",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/ocho-empresas-ofertaron-para-transformar-en-autopista-la-ruta-20-en-san-juan-20261212100200",
+        "https://www.tiempodesanjuan.com/san-juan/empresas-conocidas-y-otras-que-llegan-quienes-son-las-que-quieren-construir-la-nueva-ruta-20-en-san-juan_1797047372"
+      ]
+    },
+    {
+      "claim": "6 oferentes deben completar documentación; no se conocen los montos",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/ocho-empresas-ofertaron-para-transformar-en-autopista-la-ruta-20-en-san-juan-20261212100200",
+        "https://www.tiempodesanjuan.com/san-juan/empresas-conocidas-y-otras-que-llegan-quienes-son-las-que-quieren-construir-la-nueva-ruta-20-en-san-juan_1797047372"
+      ],
+      "note": "Lo de los montos lo dice Tiempo; Diario Huarpe solo dice que sigue la evaluación."
+    },
+    {
+      "claim": "Presupuesto oficial de $126.572 millones, con el Bono San Juan",
+      "status": "a confirmar",
+      "sources": [
+        "https://www.tiempodesanjuan.com/san-juan/empresas-conocidas-y-otras-que-llegan-quienes-son-las-que-quieren-construir-la-nueva-ruta-20-en-san-juan_1797047372"
+      ],
+      "note": "Una sola fuente: atribuido a Tiempo de San Juan en la lámina y el texto."
+    },
+    {
+      "claim": "La UTE Zlato–Chediack construye los tramos E y F (50 km) del Corredor Norte de Vicuña",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/mineria/vicuna-adjudico-la-construccion-de-otros-50-kilometros-del-corredor-norte-a-una-firma-sanjuanina-asociada-con-una-constructora-nacional_1795179495",
+        "posts/2026-12-11-empleos-zlato-chediack.json"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Antecedentes de cada constructora (obras para proyectos mineros, Ruta 40 Norte)",
+      "why": "Una sola fuente y no hace falta para la historia."
+    },
+    {
+      "claim": "Cuántos empleos va a generar la obra",
+      "why": "Ninguna fuente da un número."
+    }
+  ]
+}

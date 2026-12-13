@@ -329,10 +329,125 @@ def crecida():
     return granito(im, 10)
 
 
+def nevar(im, seed=3, n=900, ymax=None):
+    """Copos cayendo: puntos blancos de distintos tamaños, algunos apenas desenfocados."""
+    rng = np.random.default_rng(seed); ymax = ymax or SH
+    lay = Image.new('RGBA', (SW, SH), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    for _ in range(n):
+        x, y = rng.uniform(0, SW), rng.uniform(0, ymax); r = rng.choice([2, 3, 3, 4, 5, 7])
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, int(rng.uniform(150, 235))))
+    im.alpha_composite(lay.filter(ImageFilter.GaussianBlur(0.8)))
+
+
+def nevado(src, w, h, fy, umbral=0.42, seed=4):
+    """Recorte de un fondo nuestro con nieve: lo claro y lo que mira para arriba queda blanco."""
+    im = paisaje(src, w, h, fy).convert('RGB')
+    a = np.array(im).astype(np.float32) / 255
+    lum = a @ np.array([0.3, 0.55, 0.15])
+    up = np.clip(lum - np.roll(lum, 6, axis=0), 0, 1)           # bordes que miran al cielo
+    rng = np.random.default_rng(seed)
+    ruido = np.array(Image.fromarray((rng.random((h // 16 + 1, w // 16 + 1)) * 255).astype(np.uint8))
+                     .resize((w, h), Image.BICUBIC)).astype(np.float32) / 255
+    m = np.clip((lum + 1.6 * up + 0.25 * ruido - umbral) / 0.18, 0, 1)
+    m = np.array(Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(2))).astype(np.float32) / 255
+    nieve = np.stack([0.86 + 0.12 * lum, 0.9 + 0.09 * lum, 0.96 + 0.04 * lum], -1)   # blanco apenas celeste
+    gris = a * 0.55 + np.array([0.42, 0.45, 0.5]) * 0.45                              # día nublado
+    out = gris * (1 - m[..., None]) + nieve * m[..., None]
+    return Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8), 'RGB').convert('RGBA')
+
+
+def veladero_nieve():
+    """Mina de alta montaña tapada de nieve, con la camioneta parada esperando que mejore el tiempo."""
+    im = nevado('mina_sanjuan', SW, SH, fy=0.42)
+    sky = grad((150, 160, 176), (205, 212, 222), h=320)
+    sky.putalpha(Image.fromarray(np.repeat(np.linspace(210, 0, 320)[:, None], SW, 1).astype(np.uint8)))
+    im.alpha_composite(sky)
+    put(im, 'cloud-with-snow', 230, 260, 300, rot=-6)
+    put(im, 'cloud-with-snow', 180, 1380, 250, rot=8)
+    put(im, 'pickup-truck', 360, 560, 960)
+    put(im, 'warning', 140, 860, 975, rot=6)
+    put(im, 'snowflake', 120, 1150, 560, rot=10)
+    put(im, 'thermometer', 150, 140, 970, rot=-8)
+    nevar(im)
+    return granito(im, 11)
+
+
+def ruta20_autopista():
+    """Autopista en obra en el valle: dos calzadas con barrera de hormigón, un puente y máquinas."""
+    im = grad((150, 196, 226), (250, 232, 200))
+    im.alpha_composite(paisaje('agua_cordillera', SW, 520, fy=0.08), (0, 0))
+    d = ImageDraw.Draw(im)
+    hz = 500
+    d.rectangle([0, hz, SW, SH], fill=(200, 190, 140)); d.line([0, hz, SW, hz], fill=INK, width=8)
+    for k in range(9):                                           # hileras de viña a los costados
+        yy = hz + 18 + int((SH - hz) * (k / 9) ** 1.7)
+        d.line([0, yy, SW, yy], fill=(150, 160, 96), width=4 + k)
+    vx = 800
+    def carril(x0b, x1b, x0t, x1t, col):
+        d.polygon([(x0b, SH), (x1b, SH), (x1t, hz), (x0t, hz)], fill=col, outline=INK)
+    carril(120, 760, 770, 794, (96, 96, 100))                    # calzada de ida
+    carril(840, 1480, 806, 830, (96, 96, 100))                   # calzada de vuelta
+    d.polygon([(760, SH), (840, SH), (806, hz), (794, hz)], fill=(214, 208, 196), outline=INK)   # barrera de hormigón
+    d.line([(760, SH), (794, hz)], fill=INK, width=6); d.line([(840, SH), (806, hz)], fill=INK, width=6)
+    for side in (-1, 1):                                         # líneas de carril
+        for k in range(10):
+            t0 = (k / 10) ** 1.8; t1 = ((k + 0.5) / 10) ** 1.8
+            for f in (0.5,):
+                xb = vx + side * (40 + 320 * 2 * f); xt = vx + side * (12 + 6)
+                y0 = SH - (SH - hz) * t0; y1 = SH - (SH - hz) * t1
+                xa = xb + (xt - xb) * t0; xc = xb + (xt - xb) * t1
+                d.line([(xa, y0), (xc, y1)], fill=(250, 238, 210), width=max(2, int(12 * (1 - t0))))
+    # puente que cruza más adelante
+    py = 600
+    d.rectangle([0, py - 44, SW, py], fill=(222, 214, 198), outline=INK, width=7)
+    d.line([0, py - 58, SW, py - 58], fill=INK, width=6)
+    for x in range(40, SW, 120):
+        d.line([x, py - 58, x, py - 44], fill=INK, width=5)
+    for x in (430, 1170):
+        d.rectangle([x - 26, py, x + 26, py + 70], fill=(200, 192, 178), outline=INK, width=6)
+    put(im, 'construction', 220, 300, 985, rot=-4)
+    put(im, 'construction', 150, 1320, 960, rot=5)
+    put(im, 'building-construction', 260, 1420, 560)
+    put(im, 'delivery-truck', 260, 560, 880)
+    put(im, 'safety-vest', 120, 1520, 985, rot=8)
+    put(im, 'warning', 120, 120, 980, rot=-8)
+    return granito(im, 12)
+
+
+def cobre_mercado():
+    """Oficina de mercado: pantalla con el precio del cobre y una pila de cátodos."""
+    im = grad((236, 222, 200), (246, 232, 206))
+    ventana(im, (980, 100, 1460, 380), src='mina_oro_sanjuan', fy=0.35)
+    escritorio(im, 700, x0=40, x1=1560)
+    d = ImageDraw.Draw(im)
+    # monitor con gráfico de línea (sube fuerte en el año y afloja al final)
+    x0, y0, x1, y1 = 120, 300, 760, 660
+    d.rounded_rectangle([x0 - 18, y0 - 18, x1 + 18, y1 + 18], 22, fill=(60, 52, 48), outline=INK, width=8)
+    d.rectangle([x0, y0, x1, y1], fill=(30, 40, 52))
+    for k in range(1, 4):
+        yy = y0 + (y1 - y0) * k / 4; d.line([x0, yy, x1, yy], fill=(70, 84, 100), width=2)
+    pts = [0.78, 0.74, 0.7, 0.6, 0.52, 0.44, 0.3, 0.12, 0.2, 0.34, 0.46, 0.4, 0.43]
+    xy = [(x0 + 30 + (x1 - x0 - 60) * k / (len(pts) - 1), y0 + 30 + (y1 - y0 - 60) * v) for k, v in enumerate(pts)]
+    d.line(xy, fill=(232, 140, 72), width=10, joint='curve')
+    ex, ey = xy[-1]; d.ellipse([ex - 14, ey - 14, ex + 14, ey + 14], fill=(250, 200, 90), outline=INK, width=4)
+    d.rectangle([410, y1 + 18, 470, 700], fill=(60, 52, 48), outline=INK, width=6)
+    # pila de cátodos de cobre sobre un pallet
+    bx, by = 860, 700
+    d.rectangle([bx - 20, by - 40, bx + 420, by], fill=(176, 128, 76), outline=INK, width=6)
+    for k in range(5):
+        yy = by - 40 - (k + 1) * 34
+        d.rectangle([bx, yy, bx + 400, yy + 34], fill=(196, 104, 58) if k % 2 else (214, 122, 70), outline=INK, width=5)
+        d.line([bx + 12, yy + 9, bx + 388, yy + 9], fill=(240, 170, 120), width=3)
+    put(im, 'bar-chart', 150, 1400, 470, rot=6)
+    put(im, 'globe-showing-americas', 130, 860, 460, rot=-6)
+    return granito(im, 13)
+
+
 ESCENAS = {'salud_107': salud_107, 'oficina_contable': oficina_contable, 'mantenimiento': mantenimiento,
            'deposito': deposito, 'diseno': diseno,
            'taller': taller, 'cocina': cocina, 'telecom': telecom, 'laboratorio': laboratorio,
-           'crecida': crecida}
+           'crecida': crecida, 'veladero_nieve': veladero_nieve, 'ruta20_autopista': ruta20_autopista,
+           'cobre_mercado': cobre_mercado}
 
 if __name__ == '__main__':
     for name in sys.argv[1:] or ESCENAS:

@@ -1,0 +1,176 @@
+{
+  "id": "2026-12-13-cobre-semana",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "cobre_mercado",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "cobre_mercado",
+      "pose": "pensando",
+      "kicker": "CHILE · COBRE · SEMANA DEL 7 AL 11/12",
+      "title": [
+        "¿Cómo cerró",
+        "el *cobre*",
+        "esta semana?"
+      ],
+      "title_size": 104,
+      "sub": "US$ 5,44 la libra",
+      "sticker": [
+        [
+          "−0,82%",
+          36
+        ],
+        [
+          "EN LA SEMANA",
+          22
+        ]
+      ],
+      "sticker_r": 150
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "EL CIERRE",
+      "lead": "El viernes 11/12, en la Bolsa de Metales de Londres, la libra de cobre quedó en",
+      "value": "US$ 5,44",
+      "value_size": 200,
+      "sub": "0,82% menos que el viernes anterior · el jueves había llegado a US$ 5,57",
+      "bubble": "¡En dólares!",
+      "pose_height": 450,
+      "source": "Fuente: Cochilco y Redimin"
+    },
+    {
+      "type": "compare",
+      "pose": "senalando",
+      "kicker": "DEL RÉCORD A HOY",
+      "lead": "Precio de una libra de cobre, en dólares",
+      "from": {
+        "value": "6,74",
+        "label": "17/8: récord"
+      },
+      "to": {
+        "value": "5,44",
+        "label": "11/12: cierre"
+      },
+      "badge": "−19%",
+      "bubble": "¡Igual sigue alto!",
+      "source": "Fuente: Cochilco, vía La Tercera, Reporte Minero y Redimin · el −19% es cálculo de Pepa"
+    },
+    {
+      "type": "points",
+      "pose": "explicando",
+      "kicker": "EN EL AÑO",
+      "title": "Por qué importa",
+      "bullets": [
+        {
+          "text": "En lo que va de 2026, la libra promedia unos US$ 6,11: un 36,8% más que en 2025"
+        },
+        {
+          "text": "Según Redimin, los inventarios de cobre en Shanghai subieron 33% en una semana. Más cobre guardado suele empujar el precio para abajo"
+        },
+        {
+          "text": "El cobre es lo que más exporta Chile, y su precio también pesa en los proyectos de San Juan: Vicuña, Los Azules y El Pachón"
+        }
+      ],
+      "bullet_size": 35,
+      "pose_height": 360,
+      "source": "Fuente: Cochilco y Redimin"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿VOS QUÉ CREÉS?",
+      "title": "¿El cobre vuelve a subir en 2027?",
+      "bullets": [
+        "Contame en los comentarios",
+        "Guardalo y compartilo",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "🇨🇱 ¿Cómo cerró el cobre esta semana?\n\nEl viernes 11/12, la libra de cobre quedó en US$ 5,44 en la Bolsa de Metales de Londres: 0,82% menos que el viernes anterior. El jueves había llegado a US$ 5,57.\n\n📉 Del récord a hoy: el 17 de agosto tocó US$ 6,74. Desde ahí bajó cerca de un 19%.\n\n📊 Pero en el año sigue alto: en lo que va de 2026, la libra promedia unos US$ 6,11, un 36,8% más que en 2025.\n\n🔸 Según Redimin, los inventarios de cobre en Shanghai subieron 33% en una semana. Más cobre guardado suele empujar el precio para abajo.\n🔸 El cobre es lo que más exporta Chile, y su precio también pesa en los proyectos de San Juan.\n\n¿El cobre vuelve a subir en 2027? Contame 👇\n\nFuentes: Cochilco (informe semanal del 11/12) y Redimin. El récord, vía La Tercera y Reporte Minero. El −19% es cálculo de Pepa.\n\n#Chile #cobre #Cochilco #mineria #mineriachilena #precio #Codelco #SanJuan #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, pensativa en una oficina con una pantalla que muestra el precio del cobre y una pila de placas de cobre. Texto: ¿Cómo cerró el cobre esta semana? US$ 5,44 la libra. Un sello dice: −0,82% en la semana.",
+    "El cierre: el viernes 11 de diciembre, en la Bolsa de Metales de Londres, la libra de cobre quedó en 5,44 dólares, 0,82% menos que el viernes anterior. El jueves había llegado a 5,57.",
+    "Del récord a hoy: la libra de cobre pasó de 6,74 dólares, su récord del 17 de agosto, a 5,44 en el cierre del 11 de diciembre. Bajó un 19%. Pepa dice: ¡igual sigue alto!",
+    "Por qué importa: en lo que va de 2026, la libra promedia unos 6,11 dólares, 36,8% más que en 2025. Según Redimin, los inventarios de cobre en Shanghai subieron 33% en una semana, y más cobre guardado suele empujar el precio para abajo. El cobre es lo que más exporta Chile y su precio pesa en los proyectos de San Juan: Vicuña, Los Azules y El Pachón.",
+    "¿Vos qué creés? ¿El cobre vuelve a subir en 2027? Contame en los comentarios, guardalo y compartilo, y seguí a Pepa."
+  ],
+  "fact_check": [
+    {
+      "claim": "Cierre LME contado del viernes 11/12/2026: US$ 5,44/lb, −0,82% contra el viernes anterior",
+      "status": "ok",
+      "sources": [
+        "Informe semanal de Cochilco, 11/12/2026 (PDF en portalminero.com): https://www.portalminero.com/wp/wp-content/uploads/panel/informes/cochilco-20261211-t2m7MHlj.pdf",
+        "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-7-al-11-de-diciembre-de-2026/",
+        "https://www.redimin.cl/el-cobre-cae-a-us-5-45-la-libra-mientras-los-inventarios-de-shanghai-aumentan-un-33-en-una-semana"
+      ],
+      "note": "Redimin titula US$ 5,45: se usa el dato de Cochilco. cochilco.cl, portalminero y redimin no se leen desde este entorno: datos vía resúmenes de WebSearch."
+    },
+    {
+      "claim": "Máximo de la semana: US$ 5,57 el jueves 10/12",
+      "status": "ok",
+      "sources": [
+        "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-7-al-11-de-diciembre-de-2026/",
+        "https://www.redimin.cl/el-cobre-cae-a-us-5-45-la-libra-mientras-los-inventarios-de-shanghai-aumentan-un-33-en-una-semana"
+      ]
+    },
+    {
+      "claim": "Promedio 2026 a la fecha: unos US$ 6,11/lb, +36,8% contra 2025",
+      "status": "ok",
+      "sources": [
+        "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-7-al-11-de-diciembre-de-2026/",
+        "https://www.redimin.cl/el-cobre-cae-a-us-5-45-la-libra-mientras-los-inventarios-de-shanghai-aumentan-un-33-en-una-semana"
+      ],
+      "note": "El post de exportaciones del 10/12 decía 6,12 y +37,6% con un corte anterior."
+    },
+    {
+      "claim": "Récord de US$ 6,74 el 17/8/2026",
+      "status": "ok",
+      "sources": [
+        "https://www.latercera.com/pulso/noticia/precio-cobre-mas-bajo-2026-impacto-cifras-fiscales/",
+        "https://www.reporteminero.cl/noticia/noticias/2026/08/cobre-maximo-historico-us-673-libra-cochilco-londres-bml"
+      ],
+      "note": "Ya chequeado en el post 2026-12-07-cobre-se-desplomo."
+    },
+    {
+      "claim": "−19% del récord al cierre del 11/12",
+      "status": "ok",
+      "sources": [],
+      "note": "Cálculo de Pepa: 5,44 / 6,74 − 1 = −19,3%. Se aclara en la lámina."
+    },
+    {
+      "claim": "Inventarios de cobre en Shanghai +33% en una semana",
+      "status": "a confirmar",
+      "sources": [
+        "https://www.redimin.cl/el-cobre-cae-a-us-5-45-la-libra-mientras-los-inventarios-de-shanghai-aumentan-un-33-en-una-semana"
+      ],
+      "note": "Una sola fuente: atribuido a Redimin en la lámina y el texto."
+    },
+    {
+      "claim": "El cobre es la principal exportación de Chile",
+      "status": "ok",
+      "sources": [
+        "posts/2026-12-10-chile-exportaciones-mineras.json"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Proyección de Cochilco para 2026 y 2027 (US$ 5,95 y 5,10)",
+      "why": "Es del informe trimestral anterior; ya no coincide con el promedio actual del año. No hace falta."
+    },
+    {
+      "claim": "Por qué bajó esta semana (China, aranceles, dólar)",
+      "why": "No tengo el texto completo del informe semanal: no invento causas."
+    }
+  ]
+}

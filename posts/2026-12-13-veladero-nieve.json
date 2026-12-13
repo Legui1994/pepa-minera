@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-13-veladero-nieve",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "veladero_nieve",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "veladero_nieve",
+      "pose": "sorprendida",
+      "kicker": "SAN JUAN · IGLESIA · VELADERO",
+      "title": [
+        "¿Nieve en",
+        "*diciembre*?"
+      ],
+      "title_size": 120,
+      "sub": "Así quedó Veladero",
+      "sticker": [
+        [
+          "A 8 DÍAS",
+          30
+        ],
+        [
+          "DEL VERANO",
+          26
+        ]
+      ],
+      "sticker_r": 150
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "QUÉ PASÓ",
+      "title": "Veladero amaneció blanco",
+      "bullets": [
+        {
+          "text": "La nevada en la cordillera de Iglesia dejó cubierta de nieve la mina Veladero, a más de 4.000 metros de altura"
+        },
+        {
+          "text": "Un trabajador lo mostró en un video de Cadena 3: «Estamos como si estuviéramos en pleno invierno»"
+        },
+        {
+          "text": "Según contó, no podían salir a trabajar a la mina y tenían que esperar a que mejorara el tiempo"
+        }
+      ],
+      "bullet_size": 37,
+      "pose_height": 380,
+      "source": "Fuente: Cadena 3, vía Tiempo de San Juan, Diario La Provincia SJ y Examedia"
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "Y HOY, VIENTO",
+      "lead": "Alerta amarilla en la cordillera de Iglesia y Calingasta, con ráfagas de más de",
+      "value": "90 km/h",
+      "value_size": 230,
+      "sub": "este domingo, de 15 a 21 h · vientos de 60 a 75 km/h",
+      "bubble": "¡Agarrate el casco!",
+      "pose_height": 460,
+      "source": "Fuente: SMN, vía Diario Huarpe y Tiempo de San Juan"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "DEL OTRO LADO DE LA CORDILLERA",
+      "title": "Chile también se prepara",
+      "bullets": [
+        {
+          "text": "Según Reporte Minero, Anglo American reforzó el monitoreo del clima y sus medidas preventivas en Los Bronces (Región Metropolitana) por un sistema frontal"
+        },
+        {
+          "text": "En alta montaña, la nieve y el deshielo pueden cortar caminos y hacer crecer los ríos, como pasó con el Los Patos esta semana"
+        }
+      ],
+      "bullet_size": 37,
+      "pose_height": 380,
+      "source": "Fuente: Reporte Minero (10/12) y post de Pepa sobre la crecida (10/12)"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿Y VOS?",
+      "title": "¿Viste nieve en diciembre alguna vez?",
+      "bullets": [
+        "Contame en los comentarios",
+        "Guardalo y compartilo",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Abrigate!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "❄️ ¿Nieve en diciembre? Así quedó Veladero\n\nA 8 días del verano, la nevada en la cordillera de Iglesia dejó cubierta de blanco la mina Veladero, a más de 4.000 metros de altura.\n\n🎥 Un trabajador lo mostró en un video de Cadena 3: «En este tiempo es muy difícil que tengamos nieve, pero hoy sí. Estamos como si estuviéramos en pleno invierno». Según contó, no podían salir a trabajar a la mina y tenían que esperar a que mejorara el tiempo.\n\n💨 Y hoy, viento: hay alerta amarilla en la cordillera de Iglesia y Calingasta, de 15 a 21 h, con vientos de 60 a 75 km/h y ráfagas de más de 90 km/h (SMN).\n\n🇨🇱 Del otro lado: según Reporte Minero, Anglo American reforzó el monitoreo del clima y sus medidas preventivas en Los Bronces por un sistema frontal.\n\n¿Viste nieve en diciembre alguna vez? Contame 👇\n\nFuentes: video de Cadena 3, vía Tiempo de San Juan, Diario La Provincia SJ y Examedia; SMN, vía Diario Huarpe y Tiempo de San Juan; Reporte Minero.\n\n#SanJuan #Iglesia #Veladero #nieve #cordillera #mineria #Chile #LosBronces #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sorprendida frente a una mina de alta montaña cubierta de nieve, con una camioneta parada. Texto: ¿Nieve en diciembre? Así quedó Veladero. Un sello dice: a 8 días del verano.",
+    "Qué pasó: la nevada en la cordillera de Iglesia dejó cubierta de nieve la mina Veladero, a más de 4.000 metros. Un trabajador lo mostró en un video de Cadena 3: estamos como si estuviéramos en pleno invierno. Según contó, no podían salir a trabajar a la mina y tenían que esperar a que mejorara el tiempo.",
+    "Y hoy, viento: alerta amarilla en la cordillera de Iglesia y Calingasta, con ráfagas de más de 90 kilómetros por hora, este domingo de 15 a 21 horas, con vientos de 60 a 75. Pepa dice: ¡agarrate el casco!",
+    "Del otro lado de la cordillera: según Reporte Minero, Anglo American reforzó el monitoreo del clima y sus medidas preventivas en Los Bronces, en la Región Metropolitana de Chile, por un sistema frontal. En alta montaña, la nieve y el deshielo pueden cortar caminos y hacer crecer los ríos, como pasó con el Los Patos esta semana.",
+    "¿Y vos? ¿Viste nieve en diciembre alguna vez? Contame en los comentarios, guardalo y compartilo, y seguí a Pepa."
+  ],
+  "fact_check": [
+    {
+      "claim": "Veladero quedó cubierto de nieve tras la nevada de esta semana en la cordillera de Iglesia",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/san-juan/como-si-fuera-pleno-invierno-los-videos-de-veladero-cubierta-de-nieve_1797118251",
+        "https://diariolaprovinciasj.com/historias/como-si-estuvieramos-en-pleno-invierno-el-sorprendente-temporal-de-nieve-en-veladero-en-diciembre-406980/",
+        "https://www.examedia.com.ar/portada/post/88413945"
+      ]
+    },
+    {
+      "claim": "Cita del trabajador: «Estamos como si estuviéramos en pleno invierno»; no podían salir a la mina activa y debían esperar",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/san-juan/como-si-fuera-pleno-invierno-los-videos-de-veladero-cubierta-de-nieve_1797118251",
+        "https://diariolaprovinciasj.com/historias/como-si-estuvieramos-en-pleno-invierno-el-sorprendente-temporal-de-nieve-en-veladero-en-diciembre-406980/"
+      ],
+      "note": "Es la voz en off del video de Cadena 3 que citan los medios. No se nombra al trabajador."
+    },
+    {
+      "claim": "Veladero está a más de 4.000 m",
+      "status": "ok",
+      "sources": [
+        "https://canadianminingjournal.com/featured-article/high-hopes-hard-work-at-veladero",
+        "https://en.wikipedia.org/wiki/Veladero_mine"
+      ]
+    },
+    {
+      "claim": "Alerta amarilla por viento en la cordillera de Iglesia y Calingasta: 60–75 km/h, ráfagas de más de 90 km/h; domingo 13/12 de 15 a 21 h",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/viento-en-iglesia-y-calingasta-san-juan-hoy-a-que-hora-rige-la-alerta-amarilla-202612131731",
+        "https://www.tiempodesanjuan.com/san-juan/como-si-fuera-pleno-invierno-los-videos-de-veladero-cubierta-de-nieve_1797118251"
+      ],
+      "note": "Tiempo dice que la alerta abarcaba la noche del sábado y la tarde del domingo; Diario Huarpe da el horario de hoy."
+    },
+    {
+      "claim": "A 8 días del verano",
+      "status": "ok",
+      "sources": [],
+      "note": "El verano empieza el 21/12 (solsticio); 13/12 + 8 días."
+    },
+    {
+      "claim": "Los Bronces reforzó el monitoreo del clima y medidas preventivas por un sistema frontal",
+      "status": "a confirmar",
+      "sources": [
+        "https://www.reporteminero.cl/noticia/noticias/2026/12/los-bronces-refuerza-medidas-preventivas-ante-sistema-frontal-diciembre-2026"
+      ],
+      "note": "Una sola fuente, con información de la empresa: atribuido a Reporte Minero en la lámina."
+    },
+    {
+      "claim": "Crecida del Los Patos esta semana",
+      "status": "ok",
+      "sources": [
+        "posts/2026-12-10-crecida-los-patos.json"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Nevadas de 5 a 20 cm anunciadas por el SMN para el 10 y el 11/12",
+      "why": "Solo lo encontré en 0264 Noticias: no se usa la cifra."
+    },
+    {
+      "claim": "Los videos de Cadena 3 y de TikTok",
+      "why": "Son de otros: no se usan sin permiso. Las láminas se arman con Pepa y se cita la fuente."
+    },
+    {
+      "claim": "Qué es el «operativo invierno» de Veladero",
+      "why": "La nota lo nombra pero no lo explica; no tengo una fuente que lo describa."
+    }
+  ]
+}
