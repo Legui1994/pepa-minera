@@ -327,7 +327,7 @@ def slide_points(s, i, n):
             d.ellipse([M + 8, y - 2, M + 64, y + 54], fill=RED, outline=INK, width=5)
             mk = '!'
         else:
-            k += 1; mk = str(k)
+            k += 1; mk = str(b.get('n', k))   # 'n' fija la marca: sigue la numeración de otra lámina o pone '+'
             d.rounded_rectangle([M + 8, y - 2, M + 64, y + 54], 14, fill=GOLD, outline=INK, width=5)
         fm = font('black', 34); bb = d.textbbox((0, 0), mk, font=fm)
         d.text((M + 36 - (bb[2] - bb[0]) / 2 - bb[0], y + 26 - (bb[3] - bb[1]) / 2 - bb[1]), mk, font=fm, fill=CREAM if b.get('warn') else INK)

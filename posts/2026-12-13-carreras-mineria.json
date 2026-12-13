@@ -1,0 +1,371 @@
+{
+  "id": "2026-12-13-carreras-mineria",
+  "format": "carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "aula_minera",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "aula_minera",
+      "pose": "senalando",
+      "kicker": "GUÍA · ESTUDIAR EN SAN JUAN",
+      "title": [
+        "¿Qué estudiar",
+        "para trabajar",
+        "en *minería*?"
+      ],
+      "title_size": 104,
+      "sub": "10 carreras con futuro",
+      "sticker": [
+        [
+          "10",
+          76
+        ],
+        [
+          "CARRERAS",
+          30
+        ]
+      ],
+      "sticker_r": 150
+    },
+    {
+      "type": "stat",
+      "bg": "mina_sanjuan",
+      "pose": "explicando",
+      "kicker": "POR QUÉ AHORA",
+      "lead": "Vicuña (Josemaría y Filo del Sol) hoy tiene 1.881 trabajadores. Para el pico de la obra, entre 2028 y 2030, prevé más de",
+      "value": "10.000",
+      "value_size": 230,
+      "sub": "puestos · y la ley provincial fija metas de hasta 80% de empleo sanjuanino",
+      "bubble": "¡Se viene!",
+      "pose_height": 440,
+      "source": "Fuente: Diario de Cuyo, 0264 Noticias, El Monterizo y Minería y Desarrollo"
+    },
+    {
+      "type": "points",
+      "bg": "mina_oro_sanjuan",
+      "pose": "senalando",
+      "kicker": "EN LA MINA",
+      "title": "Buscar, medir y sacar el mineral",
+      "bullets": [
+        {
+          "n": 1,
+          "text": "Ingeniería en Minas: diseña cómo se explota la mina. Fue la más elegida del ingreso 2026 a Ingeniería, con 668 aspirantes"
+        },
+        {
+          "n": 2,
+          "text": "Geología y Geofísica: buscan dónde está el mineral. Diario Huarpe dice que los geólogos están «muy disputados»"
+        },
+        {
+          "n": 3,
+          "text": "Agrimensura: mide el terreno. Esta semana subí avisos de topografía para proyectos mineros"
+        }
+      ],
+      "bullet_size": 35,
+      "pose_height": 360,
+      "source": "Fuente: Facultad de Ingeniería UNSJ vía Tiempo de San Juan, Diario Huarpe y avisos de Pepa"
+    },
+    {
+      "type": "points",
+      "bg": "planta_minera",
+      "pose": "explicando",
+      "kicker": "EN LA PLANTA Y EL TALLER",
+      "title": "Que todo funcione",
+      "bullets": [
+        {
+          "n": 4,
+          "text": "Metalurgia Extractiva: saca el metal de la roca. Según la facultad es la única del país, y tiene pocos alumnos"
+        },
+        {
+          "n": 5,
+          "text": "Electromecánica: camiones, palas y generadores andando. Esta semana la pidieron 3 avisos mineros"
+        },
+        {
+          "n": 6,
+          "text": "Ingeniería Mecánica: de los perfiles «muy disputados», según Diario Huarpe"
+        },
+        {
+          "n": 7,
+          "text": "Energía Eléctrica: lleva la energía a la mina, con líneas y generación propia"
+        }
+      ],
+      "bullet_size": 34,
+      "pose_height": 340,
+      "source": "Fuente: Tiempo de San Juan, Diario Huarpe y avisos de Pepa (Chiconi y Randstad)"
+    },
+    {
+      "type": "points",
+      "bg": "ruta_camiones_pacifico",
+      "pose": "pensando",
+      "kicker": "CUIDAR Y ORGANIZAR",
+      "title": "Sin esto, la mina no arranca",
+      "bullets": [
+        {
+          "n": 8,
+          "text": "Higiene y Seguridad (a distancia): para 2027 se interesaron más de 12.000 personas para unos 250 lugares"
+        },
+        {
+          "n": 9,
+          "text": "Ingeniería Civil: caminos, campamentos y obras en la cordillera. También «muy disputada»"
+        },
+        {
+          "n": 10,
+          "text": "Ingeniería Industrial: costos, compras y logística. La piden avisos de proveedores mineros"
+        }
+      ],
+      "bullet_size": 35,
+      "pose_height": 360,
+      "source": "Fuente: Diario Huarpe, Diario La Provincia SJ, Código Docente y avisos de Pepa"
+    },
+    {
+      "type": "points",
+      "bg": "agua_cordillera",
+      "pose": "festejando",
+      "kicker": "NO TODO ES TÍTULO",
+      "title": "Carreras cortas y oficios",
+      "bullets": [
+        {
+          "n": "+",
+          "text": "Tecnicatura en Exploración Geológica (UNSJ): se cursa en Jáchal"
+        },
+        {
+          "n": "+",
+          "text": "Tecnicatura en Higiene y Seguridad: 2 años, a distancia, y suma para la licenciatura"
+        },
+        {
+          "n": "+",
+          "text": "Oficios: soldadura, electricidad, mecánica y perforación. Los piden mucho, y hay cursos gratis en los municipios"
+        }
+      ],
+      "bullet_size": 35,
+      "pose_height": 360,
+      "bubble": "¡Todo suma!",
+      "bubble_dy": 60,
+      "source": "Fuente: Diario de Cuyo, Diario Huarpe, 0264 Noticias y Tiempo de San Juan"
+    },
+    {
+      "type": "points",
+      "bg": "oficina_contable",
+      "pose": "senalando",
+      "kicker": "LO QUE PIDIERON LOS AVISOS",
+      "title": "Títulos en los avisos mineros que subí esta semana",
+      "bullets": [
+        {
+          "n": 3,
+          "text": "avisos: Electromecánica o Eléctrica"
+        },
+        {
+          "n": 3,
+          "text": "avisos: Ingeniería Industrial"
+        },
+        {
+          "n": 2,
+          "text": "avisos: Higiene y Seguridad"
+        },
+        {
+          "n": 2,
+          "text": "avisos: Topografía"
+        },
+        {
+          "n": 1,
+          "text": "aviso: Geología (oficina técnica)"
+        }
+      ],
+      "bullet_size": 36,
+      "pose_height": 360,
+      "source": "Fuente: avisos con empresa y canal oficial publicados por Pepa Minera del 9 al 11/12"
+    },
+    {
+      "type": "points",
+      "pose": "explicando",
+      "kicker": "DÓNDE SE ESTUDIA",
+      "title": "En la UNSJ, pública y gratuita",
+      "bullets": [
+        {
+          "text": "Facultad de Ingeniería: Minas, Metalurgia, Electromecánica, Mecánica, Eléctrica, Agrimensura, Civil e Industrial"
+        },
+        {
+          "text": "Facultad de Ciencias Exactas: Geología, Geofísica y la tecnicatura de Jáchal"
+        },
+        {
+          "text": "FAUD: Higiene y Seguridad, a distancia"
+        },
+        {
+          "text": "Las fechas de inscripción 2027 las publica cada facultad en su web oficial: chequealas ahí",
+          "warn": true
+        }
+      ],
+      "bullet_size": 34,
+      "pose_height": 340,
+      "source": "Fuente: fi.unsj.edu.ar, exactas.unsj.edu.ar, FAUD UNSJ, Tiempo de San Juan y Diario Huarpe"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿Y VOS?",
+      "title": "¿Qué estudiarías?",
+      "bullets": [
+        "Contame en los comentarios",
+        "Guardalo y pasáselo a quien está por elegir carrera",
+        "Seguí a Pepa: empleo y minería de San Juan"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡A estudiar!",
+      "bubble_dy": 60,
+      "bg": "mina_oro_sanjuan"
+    }
+  ],
+  "caption": "¿Qué estudiar para trabajar en minería en San Juan? 🎓⛏️\n\nVicuña prevé más de 10.000 puestos en el pico de su obra (2028–2030), y la ley provincial fija metas de hasta 80% de empleo sanjuanino. Estas 10 carreras de la UNSJ apuntan a eso:\n\n⛏️ En la mina: Ingeniería en Minas, Geología y Geofísica, Agrimensura\n⚙️ En la planta y el taller: Metalurgia Extractiva, Electromecánica, Mecánica, Energía Eléctrica\n🦺 Cuidar y organizar: Higiene y Seguridad, Civil, Industrial\n\n¿Algo más corto? Tecnicatura en Exploración Geológica (se cursa en Jáchal), Tecnicatura en Higiene y Seguridad (2 años, a distancia) y oficios como soldadura, electricidad, mecánica y perforación.\n\n📅 Las fechas de inscripción 2027 las publica cada facultad en su web oficial:\nfi.unsj.edu.ar · exactas.unsj.edu.ar · higieneyseguridad.faud.unsj.edu.ar\n\n¿Vos qué estudiarías? Contame 👇 y pasáselo a quien está por elegir carrera.\n\nFuentes: Tiempo de San Juan, Diario Huarpe, Diario de Cuyo, 0264 Noticias, El Monterizo, Minería y Desarrollo, Diario La Provincia SJ y Código Docente.\n\n#SanJuan #mineria #UNSJ #carreras #empleo",
+  "alt_text": [
+    "Tapa: Pepa Minera, una pepita de oro con casco, en un aula con pizarrón, libros, birrete y casco de seguridad. Título: ¿Qué estudiar para trabajar en minería? 10 carreras con futuro.",
+    "Por qué ahora: Vicuña hoy tiene 1.881 trabajadores y prevé más de 10.000 en el pico de la obra, entre 2028 y 2030. La ley provincial fija metas de hasta 80% de empleo sanjuanino.",
+    "En la mina: 1 Ingeniería en Minas, la más elegida del ingreso 2026 a Ingeniería con 668 aspirantes. 2 Geología y Geofísica. 3 Agrimensura, por los avisos de topografía.",
+    "En la planta y el taller: 4 Metalurgia Extractiva, que según la facultad es la única del país. 5 Electromecánica, pedida por 3 avisos mineros esta semana. 6 Ingeniería Mecánica. 7 Energía Eléctrica.",
+    "Cuidar y organizar: 8 Higiene y Seguridad, a distancia, con más de 12.000 interesados para unos 250 lugares en 2027. 9 Ingeniería Civil. 10 Ingeniería Industrial.",
+    "No todo es título: Tecnicatura en Exploración Geológica en Jáchal, Tecnicatura en Higiene y Seguridad de 2 años, y oficios como soldadura, electricidad, mecánica y perforación.",
+    "Títulos que pidieron los avisos mineros que subió Pepa esta semana: 3 Electromecánica o Eléctrica, 3 Industrial, 2 Higiene y Seguridad, 2 Topografía, 1 Geología.",
+    "Dónde se estudia: en la UNSJ, pública y gratuita. Facultad de Ingeniería, Facultad de Ciencias Exactas y FAUD. Las fechas de inscripción 2027 se ven en la web de cada facultad.",
+    "Cierre: ¿Qué estudiarías? Contame en los comentarios, guardalo y seguí a Pepa."
+  ],
+  "fact_check": [
+    {
+      "claim": "Vicuña: 1.881 trabajadores hoy; más de 10.000 en el pico de la construcción (2028–2030)",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/cuyo-minero/vicuna-empezo-construir-los-tiempos-previstos-84-contratos-y-2000-millones-dolares-2027-n6590482",
+        "https://www.0264noticias.com.ar/noticias/2026/12/03/119477-tras-el-anuncio-vicuna-proyecta-10000-empleos-en-el-pico-de-construccion-de-josemaria-donde-mandar-el-curriculum-y-los-tiempos-que-manejan-para-la-contratacion-de-mano-de-obra",
+        "https://elmonterizo.com/vicuna-ya-mueve-tierra-los-84-contratos-y-los-2000-millones-que-se-vienen-en-2027"
+      ],
+      "note": "Mismos datos y fuentes que el post 2026-12-07-vicuna-construccion."
+    },
+    {
+      "claim": "Ley 2827-M reglamentada: metas de hasta 80% de empleo local",
+      "status": "ok",
+      "sources": [
+        "https://www.mineriaydesarrollo.com/noticias/2026/12/01/28215-san-juan-reglamento-la-ley-de-proveedores-mineros-y-fijo-metas-de-hasta-80por_ciento-de-empleo-local",
+        "https://www.shale24.com/mineria/san-juan-reglamento-su-ley-compre-minero-metas-80-empleo-local-n2192/amp"
+      ],
+      "note": "Mismas fuentes que el post 2026-12-06-ley-local-sanjuan."
+    },
+    {
+      "claim": "Ingeniería en Minas fue la carrera más elegida del ingreso 2026 a la Facultad de Ingeniería, con 668 aspirantes",
+      "status": "atribuido",
+      "sources": [
+        "https://www.tiempodesanjuan.com/san-juan/prefieren-venir-san-juan-la-facultad-la-unsj-que-sigue-atrayendo-gran-cantidad-jovenes-fuera-la-provincia-n422035",
+        "https://www.tiempodesanjuan.com/san-juan/las-otras-carreras-universitarias-que-presentaron-gran-demanda-aspirantes-el-impacto-minero-san-juan-n423696",
+        "https://www.diariodecuyo.com.ar/sanjuan/mas-de-2-800-jovenes-la-gran-mayoria-sanjuaninos-buscan-estudiar-ingenieria-en-la-unsj-1825102.html"
+      ],
+      "note": "El 668 sale de datos de la FI publicados por Tiempo (dos notas). Diario de Cuyo confirma el total de más de 2.800 aspirantes; su texto no se pudo leer. En la lámina se atribuye a la facultad."
+    },
+    {
+      "claim": "Geólogos e ingenieros civiles, hidráulicos o mecánicos son «muy disputados»; también se buscan electromecánicos, soldadores, perforistas, electricistas y especialistas en seguridad e higiene",
+      "status": "atribuido",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/mineria-en-san-juan-cuales-son-los-perfiles-profesionales-mas-buscados-2026101513550",
+        "https://www.0264noticias.com.ar/noticias/2026/10/21/114208-de-mecanicos-a-psicologos-los-perfiles-que-necesitara-la-mineria-para-generar-miles-de-puestos-de-trabajo-en-san-juan"
+      ],
+      "note": "La cita «muy disputados» es de Diario Huarpe y se le atribuye. 0264 coincide en mecánicos, técnicos y oficios, y en que no todos los puestos piden título universitario."
+    },
+    {
+      "claim": "Geología y Geofísica (FCEFN) entre las carreras con más demanda de aspirantes por el impacto minero",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/san-juan/las-otras-carreras-universitarias-que-presentaron-gran-demanda-aspirantes-el-impacto-minero-san-juan-n423696",
+        "https://exactas.unsj.edu.ar/wp-content/uploads/2026/03/HORARIOS-GEOLOGIA-2026-1.pdf"
+      ],
+      "note": "La lámina no da cifra de aspirantes de Exactas."
+    },
+    {
+      "claim": "Ingeniería en Metalurgia Extractiva: según la FI es la única del país; tiene muy pocos alumnos",
+      "status": "atribuido",
+      "sources": [
+        "https://www.tiempodesanjuan.com/san-juan/que-paso-la-carrera-la-unsj-que-ofrecia-sueldos-mensuales-casi-5000000-sus-egresados-n422674",
+        "https://www.tiempodesanjuan.com/san-juan/es-el-unico-alumno-su-ano-una-carrera-la-unsj-amplia-salida-laboral-y-muy-pocos-graduados-n432070",
+        "https://www.buscouniversidad.com.ar/ingenieria-en-metalurgia-extractiva-san-juan-4019.html"
+      ],
+      "note": "Lo de «única del país» lo dice un vicedecano de la FI (Tiempo); se atribuye a la facultad. La FI planea pasarla a Ingeniería en Metalurgia: no se menciona porque no está confirmado que ya ocurrió."
+    },
+    {
+      "claim": "Carreras de la Facultad de Ingeniería: Minas, Metalurgia Extractiva, Electromecánica, Mecánica, Energía Eléctrica, Agrimensura, Civil e Industrial (entre 13)",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/san-juan/cuales-son-las-carreras-y-los-cambios-que-llegarian-la-facultad-que-ofrece-mayor-salida-laboral-la-unsj-n385871",
+        "https://www.diariodecuyo.com.ar/columnas-opinion/el-aumento-estudiantes-ingenieria-la-unsj-abre-nuevas-expectativas-n6569274"
+      ]
+    },
+    {
+      "claim": "Higiene y Seguridad (FAUD, a distancia): Licenciatura de 4 años y Tecnicatura de 2 que suma para la licenciatura; más de 12.000 interesados para unos 250 lugares en 2027",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/dos-carreras-de-higiene-y-seguridad-de-la-unsj-convocaron-a-12-000-personas-20261251970",
+        "https://www.diariohuarpe.com/nota/la-unsj-aprobo-dos-nuevas-carreras-a-distancia-vinculadas-a-la-mineria-20261251460",
+        "https://codigodocente.com.ar/2026/07/02/unsj-aprueba-carreras-higiene-seguridad-distancia/",
+        "https://diariolaprovinciasj.com/educacion/la-unsj-sumo-una-carrera-100-online-en-un-area-clave-para-el-desarrollo-minero-de-san-juan-384082/"
+      ],
+      "note": "El 12.000 y los ~250 lugares los dio el decano de la FAUD (vía Tiempo, citado por Diario Huarpe). El registro para 2027 cerró el 20/11: por eso la lámina no invita a anotarse ya."
+    },
+    {
+      "claim": "Tecnicatura Universitaria en Exploración Geológica (FCEFN UNSJ) se cursa en Jáchal",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/cartasdellector/convenio-educativo-entre-unsj-y-jachal-1733506.html",
+        "https://www.diariodecuyo.com.ar/noticias/en-jachal-dictaran-la-tecnicatura-en-exploracion-geologica-999576.html",
+        "https://www.tiempodesanjuan.com/san-juan/las-otras-carreras-universitarias-que-presentaron-gran-demanda-aspirantes-el-impacto-minero-san-juan-n423696"
+      ],
+      "note": "Existe desde 2010 (no es nueva); en 2025 la UNSJ y Jáchal firmaron un convenio para que siga."
+    },
+    {
+      "claim": "Los municipios dan cursos de oficios gratis",
+      "status": "ok",
+      "sources": [
+        "https://www.diariodecuyo.com.ar/economia/capacitaciones-de-oficios-gratuitas-en-san-juan-que-se-dicta-como-inscribirse-y-quienes-pueden-anotarse-1836424.html",
+        "Post 2026-12-10-donde-anotarse-gratis (Capital, Rawson y Chimbas, con sus fuentes)"
+      ]
+    },
+    {
+      "claim": "Conteo de títulos en avisos mineros publicados por Pepa (9 al 11/12): Electromecánica o Eléctrica 3 (Chiconi ×2, Randstad), Industrial 3 (Randstad, Origen Empresarial, Minetech), Higiene y Seguridad 2 (Equipo RH, Minetech), Topografía 2 (Donatello, UT Zlato–Chediack), Geología 1 (Equipo RH)",
+      "status": "ok",
+      "sources": [
+        "empleos/registro.json (campo requisitos)"
+      ],
+      "note": "Dato propio. Un aviso puede contar en más de un título (Randstad: Mecánica, Electromecánica o Industrial)."
+    },
+    {
+      "claim": "La UNSJ es pública y gratuita",
+      "status": "ok",
+      "sources": [
+        "Universidad nacional: el grado es gratuito (Ley de Educación Superior, art. 2 bis)"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Sueldo de US$ 3.000–3.500 por mes para egresados de Metalurgia",
+      "why": "Una sola fuente (la FI vía Tiempo) y las notas dan cifras distintas según el año: no se usa."
+    },
+    {
+      "claim": "Fechas de inscripción 2027 de cada facultad",
+      "why": "No se encontraron publicadas; las webs de la UNSJ no se abren desde acá. Se manda a chequear en la web oficial."
+    },
+    {
+      "claim": "Duración de 5 años de Geología",
+      "why": "Solo en Buscouniversidad."
+    },
+    {
+      "claim": "Proponer pasar de 3.000 a 5.000–7.000 técnicos por año",
+      "why": "Propuesta de una sola persona entrevistada por 0264; no hace falta para el post."
+    },
+    {
+      "claim": "Ingeniería Química, Electrónica y otras carreras de la FI",
+      "why": "Sin fuente que las vincule con la demanda minera de San Juan; quedan para otro post."
+    },
+    {
+      "claim": "Que la Tecnicatura en Exploración Geológica es nueva",
+      "why": "Existe desde 2010: se corrigió."
+    }
+  ]
+}

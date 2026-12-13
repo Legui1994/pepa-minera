@@ -443,11 +443,86 @@ def cobre_mercado():
     return granito(im, 13)
 
 
+def pizarron(base, box, seed=5):
+    """Pizarrón verde con marco de madera y dibujos de tiza: cerro con tajo en terrazas."""
+    x0, y0, x1, y1 = box
+    d = ImageDraw.Draw(base)
+    d.rounded_rectangle([x0 - 26, y0 - 26, x1 + 26, y1 + 26], 14, fill=(150, 96, 56), outline=INK, width=8)
+    d.rectangle([x0, y0, x1, y1], fill=(46, 84, 66), outline=INK, width=6)
+    rng = np.random.default_rng(seed)
+    a = np.array(base).astype(np.int16)          # textura de tiza borrada
+    blot = rng.integers(0, 14, (y1 - y0, x1 - x0))
+    a[y0:y1, x0:x1, :3] += blot[..., None]
+    base.paste(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), 'RGBA'))
+    d = ImageDraw.Draw(base)
+    chalk = (236, 236, 226)
+    w, h = x1 - x0, y1 - y0
+    X = lambda f: x0 + w * f; Y = lambda f: y0 + h * f
+    # cerro con el tajo abierto en escalones (mitad derecha: la que queda a la vista)
+    d.line([(X(0.36), Y(0.86)), (X(0.52), Y(0.40)), (X(0.58), Y(0.28)), (X(0.64), Y(0.34)),
+            (X(0.80), Y(0.30)), (X(0.98), Y(0.86))], fill=chalk, width=6, joint='curve')
+    xl, xr, yy = X(0.54), X(0.84), Y(0.36)
+    for k in range(4):                                   # terrazas del tajo
+        d.line([xl, yy, xr, yy], fill=chalk, width=4)
+        d.line([xl, yy, xl + 14, yy + h * 0.08], fill=chalk, width=4)
+        d.line([xr, yy, xr - 14, yy + h * 0.08], fill=chalk, width=4)
+        xl += 14 + w * 0.012; xr -= 14 + w * 0.012; yy += h * 0.08
+    d.line([X(0.32), Y(0.86), X(0.99), Y(0.86)], fill=chalk, width=4)
+    # sol
+    sx, sy, r = X(0.20), Y(0.22), h * 0.08
+    d.ellipse([sx - r, sy - r, sx + r, sy + r], outline=(250, 224, 120), width=5)
+    for ang in range(0, 360, 45):
+        t = np.radians(ang)
+        d.line([sx + np.cos(t) * r * 1.35, sy + np.sin(t) * r * 1.35,
+                sx + np.cos(t) * r * 1.8, sy + np.sin(t) * r * 1.8], fill=(250, 224, 120), width=4)
+    # bandeja con tizas
+    d.rounded_rectangle([x0 - 10, y1 + 26, x1 + 10, y1 + 46], 6, fill=(170, 112, 66), outline=INK, width=6)
+    for k, col in enumerate([(250, 250, 240), (250, 214, 90), (240, 150, 150)]):
+        tx = x0 + 60 + k * 70
+        d.rounded_rectangle([tx, y1 + 12, tx + 50, y1 + 28], 6, fill=col, outline=INK, width=3)
+
+
+def aula_minera():
+    """Aula de la facultad: pizarrón con el cerro, ventana a la mina y el escritorio con libros, birrete y casco."""
+    im = grad((238, 222, 190), (246, 232, 204))
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, SW, 70], fill=(210, 186, 146)); d.line([0, 70, SW, 70], fill=INK, width=6)
+    pizarron(im, (220, 150, 930, 560))
+    ventana(im, (1050, 150, 1440, 500), src='mina_oro_sanjuan', fy=0.35)
+    put(im, 'compass', 120, 1130, 660, rot=-8)
+    desk = 720; b = desk + 58          # 'put' deja aire bajo el ícono: lo bajo para apoyarlo
+    escritorio(im, desk, x0=80, x1=1520, color=(176, 116, 70))
+    put(im, 'hammer-and-pick', 200, 330, b, rot=-6)
+    put(im, 'books', 250, 560, b)
+    put(im, 'graduation-cap', 220, 565, b - 168, rot=-8)
+    put(im, 'rescue-workers-helmet', 230, 800, b, rot=6)
+    put(im, 'rock', 120, 975, b)
+    put(im, 'gem-stone', 90, 1075, b, rot=10)
+    put(im, 'open-book', 220, 1250, b, rot=-4)
+    put(im, 'straight-ruler', 170, 1430, b, rot=18)
+    return granito(im, 17)
+
+def planta_minera():
+    """Planta de proceso al pie del tajo: fábrica, engranaje y caja de herramientas, bajos y chicos
+    para que entren enteros en la franja que deja ver el panel de texto."""
+    im = paisaje('mina_oro_sanjuan', SW, SH, fy=0.55)
+    d = ImageDraw.Draw(im)
+    g = 885
+    d.rectangle([0, g, SW, SH], fill=(214, 176, 128)); d.line([0, g, SW, g], fill=INK, width=8)
+    for x in range(-60, SW, 260):                                  # huellas de camión en el ripio
+        d.rounded_rectangle([x, g + 50, x + 150, g + 62], 6, fill=(190, 150, 104))
+    b = g + 40
+    put(im, 'rock', 110, 455, b)
+    put(im, 'factory', 270, 625, b)
+    put(im, 'gear', 140, 800, b, rot=12)
+    put(im, 'toolbox', 120, 920, b)
+    return granito(im, 21)
+
 ESCENAS = {'salud_107': salud_107, 'oficina_contable': oficina_contable, 'mantenimiento': mantenimiento,
            'deposito': deposito, 'diseno': diseno,
            'taller': taller, 'cocina': cocina, 'telecom': telecom, 'laboratorio': laboratorio,
            'crecida': crecida, 'veladero_nieve': veladero_nieve, 'ruta20_autopista': ruta20_autopista,
-           'cobre_mercado': cobre_mercado}
+           'cobre_mercado': cobre_mercado, 'aula_minera': aula_minera, 'planta_minera': planta_minera}
 
 if __name__ == '__main__':
     for name in sys.argv[1:] or ESCENAS:
