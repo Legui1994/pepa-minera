@@ -58,22 +58,26 @@
     {
       "type": "points",
       "pose": "festejando",
-      "kicker": "2 · FERIAS DE EMPLEO",
-      "title": "Andá con tu CV",
+      "kicker": "2 · AVISOS CON NOMBRE",
+      "title": "Dónde ver avisos reales",
       "bullets": [
         {
-          "text": "Viernes 11/12, de 14 a 21: Capital Conecta Empleo, en el Centro de Convenciones, con empresas mineras"
+          "text": "Randstad (randstad.com.ar): consultora que publica búsquedas para mineras en San Juan"
         },
         {
-          "text": "Domingo 13/12, 19 h: Encuentro Joven y Minería, en Ancestral, entrada libre"
+          "text": "CareerMine (careermine.com): ahí publican mineras como Barrick"
         },
         {
-          "text": "Llevá varias copias del CV y anotá a quién se lo dejaste"
+          "text": "Las ferias de empleo de tu municipio: Capital hizo una el 11/12, con empresas mineras"
+        },
+        {
+          "text": "Si el aviso no dice qué empresa busca, o solo da un WhatsApp, desconfiá",
+          "warn": true
         }
       ],
-      "bullet_size": 36,
-      "pose_height": 380,
-      "source": "Fuente: Diario Huarpe y El Zonda"
+      "bullet_size": 35,
+      "pose_height": 360,
+      "source": "Fuente: Randstad, CareerMine, Diario Huarpe y Acero y Roca"
     },
     {
       "type": "points",
@@ -88,18 +92,15 @@
           "text": "Barrick (Veladero): jobs.barrick.com"
         },
         {
-          "text": "Minas Argentinas (Gualcamayo): minasargentinas.com/work-with-us"
+          "text": "Minas Argentinas (Gualcamayo): minasargentinas.com, en «Trabajá con nosotros»"
         },
         {
           "text": "Glencore (El Pachón): glencore.com/careers"
-        },
-        {
-          "text": "McEwen (Los Azules): cv@mcewencopper.com"
         }
       ],
-      "bullet_size": 33,
-      "pose_height": 340,
-      "source": "Fuente: Tiempo de San Juan (junio de 2026). Los links pueden cambiar"
+      "bullet_size": 35,
+      "pose_height": 360,
+      "source": "Fuente: Tiempo de San Juan, Diario La Provincia SJ y Redimin · Entrá siempre desde la web oficial"
     },
     {
       "type": "points",
@@ -143,24 +144,25 @@
       "bubble_dy": 60
     }
   ],
-  "caption": "🔎 ¿Buscás laburo en San Juan? Estos son los lugares donde podés anotarte GRATIS.\n\nMuchos me escriben preguntando por trabajo. Yo no tomo currículums, pero te junto todo lo que sirve:\n\n1️⃣ Oficina de Empleo de tu municipio. Capital, Rawson, Chimbas y otros departamentos tienen la suya: te suman a la bolsa de trabajo y dan cursos de oficios gratis. Llevá tu DNI.\n\n2️⃣ Ferias de empleo:\n📅 Viernes 11/12, de 14 a 21: Capital Conecta Empleo, en el Centro de Convenciones, con empresas mineras.\n📅 Domingo 13/12, 19 h: Encuentro Joven y Minería, en Ancestral, entrada libre.\n\n3️⃣ Portales de las mineras: Vicuña, Barrick (Veladero), Minas Argentinas (Gualcamayo), Glencore (El Pachón) y McEwen (Los Azules). Los links están en la lámina 4.\n\n4️⃣ Un CV de una hoja con todos tus oficios: limpieza, cocina, construcción, mecánica… todo suma.\n\n⚠️ Nunca pagues por trabajar. Nadie te puede cobrar por anotarte ni pedirte códigos o datos del banco.\n\nGuardalo y pasáselo a quien esté buscando 👇\n\nFuentes: Diario Huarpe, El Zonda, El Sol de San Juan y Tiempo de San Juan.\n\n#SanJuan #empleo #trabajo #buscotrabajo #ofertaslaborales #mineria #Rawson #Chimbas #Capital #PepaMinera",
+  "caption": "🔎 ¿Buscás laburo en San Juan? Estos son los lugares donde podés anotarte GRATIS.\n\nMuchos me escriben preguntando por trabajo. Yo no tomo currículums, pero te junto todo lo que sirve:\n\n1️⃣ Oficina de Empleo de tu municipio. Capital, Rawson, Chimbas y otros departamentos tienen la suya: te suman a la bolsa de trabajo y dan cursos de oficios gratis. Llevá tu DNI.\n\n2️⃣ Avisos con nombre: Randstad (randstad.com.ar) publica búsquedas para mineras en San Juan, y en CareerMine (careermine.com) publican mineras como Barrick. También sirven las ferias de empleo de tu municipio: Capital hizo una el 11/12, con empresas mineras.\n⚠️ Si el aviso no dice qué empresa busca, o solo da un WhatsApp, desconfiá.\n\n3️⃣ Portales de las mineras: Vicuña, Barrick (Veladero), Minas Argentinas (Gualcamayo) y Glencore (El Pachón). Los links están en la lámina 4. Entrá siempre desde la web oficial de la empresa.\n\n4️⃣ Un CV de una hoja con todos tus oficios: limpieza, cocina, construcción, mecánica… todo suma.\n\n⚠️ Nunca pagues por trabajar. Nadie te puede cobrar por anotarte ni pedirte códigos o datos del banco.\n\nGuardalo y pasáselo a quien esté buscando 👇\n\nFuentes: Diario Huarpe, El Zonda, El Sol de San Juan, Tiempo de San Juan, Diario La Provincia SJ, Acero y Roca y Redimin.\n\n#SanJuan #empleo #trabajo #buscotrabajo #ofertaslaborales #mineria #Rawson #Chimbas #Capital #PepaMinera",
   "alt_text": [
     "Pepa Minera, una pepita de oro con casco, señalando en una oficina. Texto: ¿Buscás laburo? Dónde anotarte gratis. Un sello dice: 100% gratis.",
     "1, Oficina de Empleo de tu municipio: Capital, Rawson, Chimbas y otros departamentos tienen la suya; te suman a la bolsa de trabajo; dan cursos de oficios gratis, varios para minería; llevá tu DNI y, si tenés, un CV impreso.",
-    "2, Ferias de empleo: viernes 11 de diciembre, de 14 a 21, Capital Conecta Empleo en el Centro de Convenciones, con empresas mineras; domingo 13 de diciembre a las 19, Encuentro Joven y Minería en Ancestral, entrada libre; llevá varias copias del CV.",
-    "3, Portales de las mineras: Vicuña en vicunacorp.com/careers; Barrick en jobs.barrick.com; Minas Argentinas en minasargentinas.com/work-with-us; Glencore en glencore.com/careers; McEwen al mail cv@mcewencopper.com.",
+    "Avisos con nombre: Randstad, en randstad.com.ar, es una consultora que publica búsquedas para mineras en San Juan. En CareerMine, careermine.com, publican mineras como Barrick. También sirven las ferias de empleo de tu municipio: Capital hizo una el 11 de diciembre, con empresas mineras. Ojo: si el aviso no dice qué empresa busca, o solo da un WhatsApp, desconfiá.",
+    "Portales de las mineras para cargar tu CV: Vicuña, en vicunacorp.com/careers; Barrick, en jobs.barrick.com; Minas Argentinas, en minasargentinas.com, sección Trabajá con nosotros; y Glencore, en glencore.com/careers. Entrá siempre desde la web oficial.",
     "4, Tu CV: una hoja con datos de contacto, qué sabés hacer y dónde trabajaste; poné todos tus oficios; los años de experiencia suman; usá un mail que revises todos los días.",
     "Ojo con las estafas: nunca pagues por trabajar; nadie te puede cobrar por anotarte; no des códigos, claves ni datos del banco; desconfiá del sueldazo sin experiencia; seguí a Pepa."
   ],
   "fact_check": [
     {
-      "claim": "Capital tiene Oficina de Empleo con bolsa de trabajo y cursos mineros; feria Capital Conecta Empleo viernes 11/12",
+      "claim": "Capital tiene Oficina de Empleo con bolsa de trabajo y cursos mineros; hizo la feria Capital Conecta Empleo el viernes 11/12, con empresas mineras",
       "status": "ok",
       "sources": [
         "https://www.diariohuarpe.com/nota/capital-logro-insertar-laboralmente-a-casi-700-jovenes-durante-2026-202612815170",
-        "WebSearch: Centro de Convenciones, 14 a 21 (Diario Huarpe)"
+        "WebSearch: Centro de Convenciones, 14 a 21 (Diario Huarpe)",
+        "https://aceroyroca.com/2026/12/12/noticias-empleo-minero-en-san-juan-oficios-capital-conecta/"
       ],
-      "note": "Horario y lugar a reconfirmar si la Municipalidad publica un flyer."
+      "note": "La feria ya se hizo (nota del 12/12). Acero y Roca no se abre desde acá: dato vía resumen de WebSearch."
     },
     {
       "claim": "Rawson y Chimbas tienen Oficina de Empleo municipal con cursos gratis",
@@ -171,20 +173,31 @@
       ]
     },
     {
-      "claim": "Encuentro Joven y Minería, domingo 13/12 19 h en Ancestral, entrada libre",
-      "status": "una_fuente",
+      "claim": "Randstad publica búsquedas para empresas mineras en San Juan",
+      "status": "ok",
       "sources": [
-        "https://www.diarioelzondasj.com.ar/locales/que-oportunidades-abrira-la-mineria-convocan-a-los-jovenes-sanjuaninos-a-un-encuentro-especial"
+        "https://www.randstad.com.ar/trabajos/ingenieroa-de-proyecto-jr_san-juan_47863105/",
+        "empleos/registro.json"
+      ],
+      "note": "Avisos leídos por empleos.py en el sitio oficial de Randstad."
+    },
+    {
+      "claim": "En CareerMine publican mineras como Barrick",
+      "status": "ok",
+      "sources": [
+        "https://www.careermine.com/",
+        "empleos/registro.json (aviso de Barrick Veladero, Job ID 243222, visto en CareerMine el 12/12)"
       ]
     },
     {
-      "claim": "Portales de empleo de Vicuña, Barrick, Minas Argentinas, Glencore y McEwen",
-      "status": "una_fuente",
+      "claim": "Portales: Vicuña (vicunacorp.com/careers), Barrick (jobs.barrick.com), Minas Argentinas («Trabajá con nosotros» en su web), Glencore (glencore.com/careers)",
+      "status": "ok",
       "sources": [
         "https://www.tiempodesanjuan.com/mineria/buscas-trabajo-en-mineria-las-empresas-que-reciben-cv-en-san-juan-y-como-postularte_1781039194",
+        "https://diariolaprovinciasj.com/zout/empleo-minero-en-san-juan-como-postularse-en-veladero-gualcamayo-josemaria-y-casposo-330718/",
         "https://www.redimin.cl/proyecto-vicuna-en-san-juan-revisa-10-ofertas-para-operadores-y-profesionales"
       ],
-      "note": "No se pudieron abrir los sitios de las empresas desde este entorno; Vicuña aparece también en Redimin."
+      "note": "jobs.barrick.com responde desde acá (13/12). El link exacto de Glencore sale solo de Tiempo; es su sitio global de empleo. Los demás sitios no se pueden abrir desde este entorno."
     }
   ],
   "dropped": [
@@ -195,6 +208,22 @@
     {
       "claim": "Registro de Proveedores Mineros (RE.PRO.MIN.)",
       "why": "Es para empresas y todavía no abrió la inscripción."
+    },
+    {
+      "claim": "McEwen (Los Azules): cv@mcewencopper.com",
+      "why": "Una sola fuente (Tiempo, junio) y es un mail: si estuviera mal, la gente mandaría su CV a cualquier lado."
+    },
+    {
+      "claim": "Encuentro Joven y Minería (13/12) y feria Capital Conecta (11/12) como fechas",
+      "why": "Ya pasaron o pasan hoy: la lámina queda sin fechas para que el post no venza."
+    },
+    {
+      "claim": "Portal Empleo de Nación",
+      "why": "Sigue sin responder desde este entorno (13/12)."
+    },
+    {
+      "claim": "Hualilán: cv.comunidades@hualilan.com",
+      "why": "Una sola fuente (Minería en Positivo, junio)."
     }
   ]
 }
