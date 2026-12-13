@@ -1,0 +1,245 @@
+{
+  "id": "2026-12-13-bill-gates-chuquicamata",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "mina_sanjuan",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "sorprendida",
+      "kicker": "CHILE · CALAMA · CODELCO",
+      "title": [
+        "¿Qué hacía",
+        "*Bill Gates* en",
+        "Chuquicamata?"
+      ],
+      "title_size": 104,
+      "sub": "Codelco le explicó la visita al Congreso",
+      "sticker": [
+        [
+          "VISITA",
+          26
+        ],
+        [
+          "SORPRESA",
+          30
+        ]
+      ],
+      "sticker_r": 150
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "QUÉ PASÓ",
+      "title": "Una visita sin aviso",
+      "bullets": [
+        {
+          "text": "El 4 de noviembre, Bill Gates recorrió Chuquicamata, la mina de cobre de Codelco en Calama (región de Antofagasta)"
+        },
+        {
+          "text": "Fue con su familia, en un viaje de vacaciones por el norte de Chile"
+        },
+        {
+          "text": "No se anunció: se supo después, por la prensa"
+        }
+      ],
+      "bullet_size": 38,
+      "pose_height": 400,
+      "source": "Fuente: Emol, Reporte Minero y BioBioChile"
+    },
+    {
+      "type": "points",
+      "pose": "explicando",
+      "kicker": "LO QUE DIJO CODELCO",
+      "title": "«Privada y turística»",
+      "bullets": [
+        {
+          "text": "Codelco le respondió por escrito a la Cámara de Diputados: fue una visita privada y turística"
+        },
+        {
+          "text": "Reconoce que cambió su recorrido habitual a pedido de Gates, y que lo acompañaron tres gerentes"
+        },
+        {
+          "text": "Duró cerca de una hora y media, y el pedido llegó por una agencia de turismo"
+        }
+      ],
+      "bullet_size": 36,
+      "pose_height": 380,
+      "bubble": "¡3 gerentes!",
+      "bubble_dy": 60,
+      "source": "Fuente: BioBioChile, 24 Horas y El Reporte Diario (12/12)"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "POR QUÉ HAY RUIDO",
+      "title": "El debate por Codelco",
+      "bullets": [
+        {
+          "text": "El gobierno de Kast evalúa sumar capital privado en algunos activos de Codelco"
+        },
+        {
+          "text": "Diputados de oposición (PS y Frente Amplio) preguntaron si en la visita se habló de inversiones"
+        },
+        {
+          "text": "Gates invierte, a través de un fondo, en KoBold Metals, que busca minerales con inteligencia artificial"
+        }
+      ],
+      "bullet_size": 36,
+      "pose_height": 360,
+      "source": "Fuente: Bloomberg Línea, CNN Chile, El Desconcierto y Rumbo Minero"
+    },
+    {
+      "type": "points",
+      "pose": "explicando",
+      "kicker": "LOS DOS LADOS",
+      "title": "¿Alcanza la explicación?",
+      "bullets": [
+        {
+          "text": "Codelco: no hubo reuniones de negocios ni se entregó información técnica, y no va a dar más datos"
+        },
+        {
+          "text": "El diputado José Antonio Rivas (PS) dice que no alcanza: quiere saber qué información vio Gates"
+        },
+        {
+          "text": "Hasta ahora no hay pruebas públicas de que se haya negociado algo",
+          "warn": true
+        }
+      ],
+      "bullet_size": 36,
+      "pose_height": 360,
+      "bubble": "¡Ojo!",
+      "bubble_dy": 60,
+      "source": "Fuente: BioBioChile, 24 Horas y Rumbo Minero"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿VOS QUÉ PENSÁS?",
+      "title": "Contame en los comentarios",
+      "bullets": [
+        "¿Codelco debería sumar capital privado?",
+        "Guardalo y compartilo",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "🇨🇱 ¿Qué hacía Bill Gates en Chuquicamata?\n\nEl 4 de noviembre, el fundador de Microsoft recorrió la mina de cobre de Codelco en Calama, en una visita sorpresa. Ahora Codelco le explicó a la Cámara de Diputados cómo fue.\n\n📋 Lo que dijo Codelco:\n🔸 Fue una visita «privada y turística», con su familia\n🔸 Cambió su recorrido habitual a pedido de Gates, y lo acompañaron tres gerentes\n🔸 Duró cerca de una hora y media\n🔸 No hubo reuniones de negocios, y no va a dar más datos\n\n🤔 Por qué hay ruido: el gobierno evalúa sumar capital privado en algunos activos de Codelco, y diputados de oposición preguntaron si en la visita se habló de inversiones. Gates invierte, a través de un fondo, en KoBold Metals, una empresa que busca minerales con inteligencia artificial.\n\n⚖️ Hasta ahora no hay pruebas públicas de que se haya negociado algo. El diputado José Antonio Rivas (PS) dice que la respuesta de Codelco no alcanza.\n\n¿Codelco debería sumar capital privado? Contame 👇\n\nFuentes: BioBioChile, 24 Horas y El Reporte Diario (12/12); Emol y Reporte Minero (la visita); Bloomberg Línea, CNN Chile y El Desconcierto (el debate); Rumbo Minero.\n\n#Chile #Codelco #Chuquicamata #BillGates #mineria #cobre #Calama #Antofagasta #mineriachilena #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sorprendida frente a una mina a cielo abierto. Texto: ¿Qué hacía Bill Gates en Chuquicamata? Codelco le explicó la visita al Congreso. Un sello dice: visita sorpresa.",
+    "Qué pasó: el 4 de noviembre, Bill Gates recorrió Chuquicamata, la mina de cobre de Codelco en Calama, región de Antofagasta. Fue con su familia, en un viaje de vacaciones por el norte de Chile. No se anunció: se supo después, por la prensa.",
+    "Lo que dijo Codelco: le respondió por escrito a la Cámara de Diputados que fue una visita privada y turística. Reconoce que cambió su recorrido habitual a pedido de Gates y que lo acompañaron tres gerentes. Duró cerca de una hora y media, y el pedido llegó por una agencia de turismo.",
+    "Por qué hay ruido: el gobierno de Kast evalúa sumar capital privado en algunos activos de Codelco. Diputados de oposición preguntaron si en la visita se habló de inversiones. Gates invierte, a través de un fondo, en KoBold Metals, que busca minerales con inteligencia artificial.",
+    "Los dos lados: Codelco dice que no hubo reuniones de negocios ni se entregó información técnica, y que no va a dar más datos. El diputado José Antonio Rivas dice que no alcanza. Hasta ahora no hay pruebas públicas de que se haya negociado algo.",
+    "¿Vos qué pensás? Contame en los comentarios si Codelco debería sumar capital privado, guardalo y compartilo, y seguí a Pepa."
+  ],
+  "fact_check": [
+    {
+      "claim": "Bill Gates visitó Chuquicamata el 4/11/2026, visita sorpresa y privada",
+      "status": "ok",
+      "sources": [
+        "https://www.emol.com/noticias/Economia/2026/11/05/1216182/bill-gates-chuquicamata-codelco-visita.html",
+        "https://www.reporteminero.cl/noticia/noticias/2026/11/bill-gates-visita-chuquicamata-mineria-inteligencia-artificial",
+        "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/de-pasillo/2026/12/12/tres-gerentes-y-un-recorrido-a-la-medida-los-detalles-de-la-visita-de-bill-gates-a-chuquicamata.shtml"
+      ],
+      "note": "Sitios chilenos no legibles desde este entorno: datos vía resúmenes de WebSearch, coinciden entre medios."
+    },
+    {
+      "claim": "Fue con su familia, en vacaciones por el norte",
+      "status": "ok",
+      "sources": [
+        "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/de-pasillo/2026/12/12/tres-gerentes-y-un-recorrido-a-la-medida-los-detalles-de-la-visita-de-bill-gates-a-chuquicamata.shtml",
+        "https://www.emol.com/noticias/Economia/2026/11/05/1216182/bill-gates-chuquicamata-codelco-visita.html"
+      ]
+    },
+    {
+      "claim": "Codelco respondió a la Cámara: visita privada y turística, recorrido modificado a pedido, tres gerentes",
+      "status": "ok",
+      "sources": [
+        "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/de-pasillo/2026/12/12/tres-gerentes-y-un-recorrido-a-la-medida-los-detalles-de-la-visita-de-bill-gates-a-chuquicamata.shtml",
+        "https://www.24horas.cl/actualidad/nacional/revelan-detalles-de-la-visita-de-bill-gates-a-chuquicamata-recorrido",
+        "https://reportediario.cl/2026/12/12/codelco-reconocio-modificaciones-en-la-visita-de-bill-gates-a-chuquicamata-ch-d723562e500a72d8"
+      ]
+    },
+    {
+      "claim": "Duró cerca de una hora y media; pedido vía agencia de turismo (29/10)",
+      "status": "ok",
+      "sources": [
+        "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/de-pasillo/2026/12/12/tres-gerentes-y-un-recorrido-a-la-medida-los-detalles-de-la-visita-de-bill-gates-a-chuquicamata.shtml",
+        "https://www.24horas.cl/actualidad/nacional/revelan-detalles-de-la-visita-de-bill-gates-a-chuquicamata-recorrido"
+      ],
+      "note": "Un resumen dice 90 minutos y otro «cerca de una hora y media»: se usa la segunda."
+    },
+    {
+      "claim": "Sin reuniones de negocios ni información técnica; Codelco no dará más antecedentes",
+      "status": "ok",
+      "sources": [
+        "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/de-pasillo/2026/12/12/tres-gerentes-y-un-recorrido-a-la-medida-los-detalles-de-la-visita-de-bill-gates-a-chuquicamata.shtml",
+        "https://www.24horas.cl/actualidad/nacional/revelan-detalles-de-la-visita-de-bill-gates-a-chuquicamata-recorrido"
+      ]
+    },
+    {
+      "claim": "El gobierno evalúa capital privado en activos de Codelco",
+      "status": "ok",
+      "sources": [
+        "https://www.bloomberglinea.com/latinoamerica/chile/bill-gates-visito-una-mina-de-codelco-y-crece-el-debate-por-planes-de-kast-para-abrir-la-minera-a-privados/",
+        "https://www.cnnchile.com/negocios/bill-gates-visita-chuquicamata-polemica-capital-privado-codelco/"
+      ]
+    },
+    {
+      "claim": "Diputados PS y FA ofician a Codelco por la visita",
+      "status": "ok",
+      "sources": [
+        "https://puranoticia.pnt.cl/nacional/diputados-del-ps-y-fa-cuestionan-eventual-ingreso-de-capital-privado-a",
+        "https://eldesconcierto.cl/actualidad/bill-gates-chuquicamata-diputados-ofician-codelco-trasparentar-si-existieron-negociaciones-n5464292",
+        "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/20/oposicion-exige-aclarar-si-visita-de-bill-gates-a-chuquicamata-incluyo-negociaciones-con-privados.shtml"
+      ]
+    },
+    {
+      "claim": "Gates invierte vía Breakthrough Energy Ventures en KoBold Metals (exploración con IA)",
+      "status": "ok",
+      "sources": [
+        "https://www.rumbominero.com/chile/codelco-visita-de-bill-gates-genera-interrogantes-sobre-inversiones/",
+        "https://www.reporteminero.cl/noticia/noticias/2026/11/bill-gates-visita-chuquicamata-mineria-inteligencia-artificial"
+      ]
+    },
+    {
+      "claim": "Diputado José Antonio Rivas (PS): la respuesta no es suficiente",
+      "status": "una_fuente",
+      "sources": [
+        "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/de-pasillo/2026/12/12/tres-gerentes-y-un-recorrido-a-la-medida-los-detalles-de-la-visita-de-bill-gates-a-chuquicamata.shtml"
+      ],
+      "note": "Se atribuye a Rivas; es su opinión."
+    },
+    {
+      "claim": "No hay evidencia pública de negociaciones",
+      "status": "ok",
+      "sources": [
+        "https://www.rumbominero.com/chile/codelco-visita-de-bill-gates-genera-interrogantes-sobre-inversiones/",
+        "https://www.cnnchile.com/negocios/bill-gates-visita-chuquicamata-polemica-capital-privado-codelco/"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Visitó la refinería y el mirador del rajo",
+      "why": "Aparece en un solo resumen y otro dice que las fuentes no lo mencionan."
+    },
+    {
+      "claim": "Nombre del firmante del oficio de Codelco",
+      "why": "Una sola fuente; no hace falta para la historia."
+    },
+    {
+      "claim": "Chuquicamata, el rajo más grande del mundo",
+      "why": "No se buscó una segunda fuente; no hace falta."
+    }
+  ]
+}
