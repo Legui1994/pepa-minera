@@ -8,10 +8,13 @@ Cada lámina se dibuja con carousel.py, pero por capas:
 Arriba hay una barra de progreso tipo historias. La lámina va un poco arriba del centro
 para que la descripción y los botones de la app no la tapen.
 
-Sin música: el video lleva una pista muda y el sonido se elige en TikTok o Instagram
-(así no hay problemas de derechos). Saca también portada_reel.jpg, por si la app pide una portada.
+Audio: música de fondo y efectos sincronizados con cada animación (whoosh al pasar de lámina,
+pop en títulos y globos, tic en cada renglón, boing de Pepa y golpe de sello), todo armado en código
+por audio_reel.py: sin derechos de terceros y sin créditos. En TikTok o Instagram se le puede sumar
+un sonido de la app y bajar el volumen del original. Con --mudo sale con una pista muda, como antes.
+Saca también portada_reel.jpg, por si la app pide una portada.
 
-Uso: python3 pipeline/reel_animado.py posts/ID.json [publish/ID/reel_animado.mp4]
+Uso: python3 pipeline/reel_animado.py posts/ID.json [publish/ID/reel_animado.mp4] [--mudo]
 """
 import json, math, os, subprocess, sys
 from contextlib import contextmanager
@@ -21,6 +24,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import carousel as C
+import audio_reel as A
 
 VW, VH, FPS = 1080, 1920, 30
 SW, SH = C.W, C.H            # lámina: 1080 x 1350
@@ -249,17 +253,37 @@ def progress(frame, n, k, frac):
         f = 1.0 if j < k else frac if j == k else 0.0
         if f > 0: frame[y:y + h, x0:x0 + max(1, round((x1 - x0) * f))] = C.GOLD
 
-def main(post_path, out=None):
+def eventos(slides):
+    """Cuándo suena cada efecto, en segundos desde el arranque del video (los mismos tiempos que la animación)."""
+    ev, cur, n = [], 0.0, len(slides)
+    for k, sl in enumerate(slides):
+        for b in sl.bands:
+            if b['t'] >= 0: ev.append((cur + b['t'], 'pop' if b['pop'] else 'tic'))
+        if sl.sticker is not None: ev.append((cur + sl.t_sticker, 'sello'))
+        if sl.pepa and (k == 0 or sl.pop_pepa): ev.append((cur + sl.t_pepa, 'boing'))
+        if sl.bubble is not None: ev.append((cur + sl.t_bubble, 'pop_globo'))
+        cur += round(sl.dur * FPS) / FPS
+        if k + 1 < n:
+            ev.append((cur, 'whoosh')); cur += round(PUSH * FPS) / FPS
+    return ev, cur
+
+def main(post_path, out=None, mudo=False):
     post = json.load(open(post_path, encoding='utf-8'))
     pid = post['id']; out = out or os.path.join(C.ROOT, 'publish', pid, 'reel_animado.mp4')
     os.makedirs(os.path.dirname(out), exist_ok=True)
     n = len(post['slides'])
     slides = [Slide(post, i, s, n, i == 1, i == n) for i, s in enumerate(post['slides'], 1)]
-    total = sum(sl.dur for sl in slides) + PUSH * (n - 1)
+    ev, total = eventos(slides)
+    wav = out + '.audio.wav'
+    if mudo:
+        audio_in = ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo']; afilt = []
+    else:
+        A.guardar_wav(wav, A.pista(ev, total + 0.1))
+        audio_in = ['-i', wav]; afilt = ['-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100']
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{VW}x{VH}',
-                           '-r', str(FPS), '-i', '-', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo',
+                           '-r', str(FPS), '-i', '-', *audio_in,
                            '-shortest', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p',
-                           '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
+                           *afilt, '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     frames = 0
     def emit(fr):
         nonlocal frames; ff.stdin.write(fr.tobytes()); frames += 1
@@ -283,7 +307,10 @@ def main(post_path, out=None):
                 progress(fr, n, k + 1, 0.0)
                 emit(fr)
     ff.stdin.close(); ff.wait()
-    print(f'{out}: {frames / FPS:.1f} s, láminas {[sl.dur for sl in slides]}')
+    if os.path.exists(wav): os.remove(wav)
+    print(f'{out}: {frames / FPS:.1f} s, láminas {[sl.dur for sl in slides]}, ' +
+          ('sin audio' if mudo else f'audio con {len(ev)} efectos'))
 
 if __name__ == '__main__':
-    main(*sys.argv[1:])
+    args = [a for a in sys.argv[1:] if a != '--mudo']
+    main(*args, mudo='--mudo' in sys.argv[1:])
