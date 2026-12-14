@@ -518,11 +518,130 @@ def planta_minera():
     put(im, 'toolbox', 120, 920, b)
     return granito(im, 21)
 
+def cerros(d, y0, amp, col, seed, width=7):
+    """Cordón de cerros pelados: perfil ondulado relleno hasta abajo."""
+    xs = np.arange(0, SW + 41, 40)
+    pts = [(x, y0 + amp * np.sin(x / 190 + seed) + amp * 0.45 * np.sin(x / 61 + 2 * seed)) for x in xs]
+    d.polygon(pts + [(SW, SH), (0, SH)], fill=col)
+    d.line(pts, fill=INK, width=width)
+
+
+def antofagasta_empleo():
+    """Antofagasta: el mar y la ciudad al pie de los cerros, el tajo en el desierto,
+    y adelante lo de buscar trabajo (valija, compu, casco, lupa)."""
+    im = grad((140, 192, 228), (250, 226, 190))
+    d = ImageDraw.Draw(im)
+    put(im, 'sun', 190, 1240, 250)
+    cerros(d, 300, 55, (190, 126, 90), 0.4)
+    cerros(d, 400, 34, (212, 152, 106), 2.1, width=6)
+    # desierto: el pie de los cerros baja hasta el llano
+    d.rectangle([0, 560, SW, SH], fill=(226, 186, 136)); d.line([0, 560, SW, 560], fill=INK, width=7)
+    # mar a la izquierda: cuña con la costa en curva
+    xs = np.arange(0, 821, 20)
+    costa = [(x, 470 + 92 * (1 - x / 820) ** 0.55) for x in xs]
+    d.polygon([(0, 470), (820, 470)] + costa[::-1], fill=(70, 140, 186))
+    d.line([(0, 470), (820, 470)], fill=INK, width=6); d.line(costa, fill=INK, width=7)
+    for k, yy in enumerate((488, 510, 532)):
+        for x in range(20 + 40 * k, 780 - 120 * k, 110):
+            d.arc([x, yy - 6, x + 46, yy + 10], 200, 340, fill=(220, 236, 244), width=4)
+    # la ciudad sobre la costa
+    for cx, sz in ((200, 130), (330, 170), (820, 180), (950, 130)):   # dos barrios; el mar queda a la vista en el medio
+        put(im, 'office-building', sz, cx, 640)
+    # el tajo: terrazas que bajan, cada vez más oscuras y corridas hacia abajo
+    cx, cy = 1230, 740
+    for k, (rw, rh) in enumerate(((340, 118), (282, 96), (226, 76), (170, 56), (114, 37), (60, 19))):
+        t = k / 5
+        col = tuple(int(c * (1 - 0.32 * t)) for c in (210, 166, 120))
+        d.ellipse([cx - rw, cy - rh + 9 * k, cx + rw, cy + rh + 9 * k], fill=col, outline=INK, width=6)
+    d.line([(cx + 300, cy - 50), (cx + 60, cy + 40)], fill=(236, 214, 176), width=14)   # rampa
+    put(im, 'factory', 170, 1500, 620)
+    put(im, 'pickup-truck', 130, 1430, 690)
+    # adelante: buscar trabajo
+    put(im, 'briefcase', 150, 470, 985, rot=-6)
+    put(im, 'laptop', 190, 680, 990)
+    put(im, 'rescue-workers-helmet', 140, 880, 985, rot=6)
+    put(im, 'magnifying-glass-tilted-left', 130, 1080, 980, rot=-8)
+    put(im, 'safety-vest', 120, 260, 985, rot=8)
+    return granito(im, 31)
+
+
+def cordillera_tratado():
+    """La cordillera compartida: un camino sube al paso con el hito de frontera, y a cada lado una mina.
+    Sin banderas enfrentadas: el tratado (pergamino) y el apretón de manos van en el medio."""
+    im = grad((150, 196, 226), (250, 232, 200))
+    im.alpha_composite(paisaje('agua_cordillera', SW, 620, fy=0.1), (0, 0))
+    d = ImageDraw.Draw(im)
+    g = 600
+    d.rectangle([0, g, SW, SH], fill=(214, 190, 146)); d.line([0, g, SW, g], fill=INK, width=8)
+    # camino de ripio en zigzag que sube al paso, a la izquierda (a la derecha va Pepa en la tapa)
+    hx = 610
+    path = [(520, SH), (420, 900), (720, 800), (500, 700), (hx, 612)]
+    d.line(path, fill=INK, width=64, joint='curve')
+    d.line(path, fill=(176, 168, 156), width=48, joint='curve')
+    # hito de frontera en el paso
+    d.polygon([(hx - 30, 615), (hx + 30, 615), (hx + 18, 470), (hx - 18, 470)], fill=(236, 230, 218), outline=INK, width=7)
+    d.polygon([(hx - 22, 470), (hx + 22, 470), (hx, 436)], fill=(236, 230, 218), outline=INK, width=7)
+    put(im, 'scroll', 120, 515, 610, rot=-8)        # abajo del título de la tapa, a los lados del hito
+    put(im, 'handshake', 130, 1105, 560, rot=8)
+    # una mina de cada lado
+    put(im, 'hammer-and-pick', 120, 200, 700, rot=-8)
+    put(im, 'factory', 170, 330, 690)
+    put(im, 'factory', 170, 1290, 690)
+    put(im, 'hammer-and-pick', 120, 1420, 700, rot=8)
+    put(im, 'pickup-truck', 170, 870, 960)
+    put(im, 'rock', 100, 300, 975, rot=-6)
+    put(im, 'construction', 140, 1100, 985)
+    put(im, 'snow-capped-mountain', 120, 160, 980)
+    return granito(im, 32)
+
+
+def crecida_noche():
+    """El río crecido de noche: luna, cerros con nieve que se derrite, la regla que mide el agua."""
+    im = nevado('mina_sanjuan', SW, 640, fy=0.3).convert('RGB')
+    a = np.array(im).astype(np.float32) * np.array([0.42, 0.46, 0.66])            # todo en clave noche
+    im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert('RGBA')
+    base = grad((22, 30, 64), (64, 70, 110))
+    base.alpha_composite(im, (0, 0))
+    im = base
+    sky = grad((18, 24, 56), (40, 48, 90), h=300)
+    sky.putalpha(Image.fromarray(np.repeat(np.linspace(235, 0, 300)[:, None], SW, 1).astype(np.uint8)))
+    im.alpha_composite(sky)
+    rng = np.random.default_rng(7); d = ImageDraw.Draw(im)
+    for _ in range(140):                                                         # estrellas
+        x, y = rng.uniform(0, SW), rng.uniform(0, 260); r = rng.choice([2, 2, 3, 4])
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(250, 244, 220))
+    put(im, 'crescent-moon', 150, 1110, 250, rot=-10)
+    d.rectangle([0, 600, SW, SH], fill=(110, 100, 86)); d.line([0, 600, SW, 600], fill=INK, width=8)
+    # río ancho y turbio
+    xs = np.arange(0, SW + 41, 40)
+    top = [(x, 640 + 20 * np.sin(x / 140) + 9 * np.sin(x / 47)) for x in xs]
+    bot = [(x, 900 + 18 * np.sin(x / 120 + 1.3) + 8 * np.sin(x / 39)) for x in xs[::-1]]
+    d.polygon(top + bot, fill=(92, 72, 56))
+    d.line(top, fill=INK, width=8); d.line(bot, fill=INK, width=8)
+    for k, yb in enumerate((690, 740, 790, 840)):
+        pts = [(x, yb + 12 * np.sin(x / 70 + k)) for x in range(0, SW + 1, 20)]
+        for s in range(0, len(pts) - 6, 11):
+            d.line(pts[s + k % 3:s + k % 3 + 5], fill=(196, 188, 170), width=6)
+    # regla hidrométrica: franjas, con la marca roja tapada por el agua
+    rx, ry0, ry1 = 560, 560, 880
+    d.rectangle([rx - 26, ry0, rx + 26, ry1], fill=(244, 236, 214), outline=INK, width=6)
+    for k, yy in enumerate(range(ry0 + 20, ry1, 40)):
+        d.rectangle([rx - 20, yy, rx + (20 if k % 2 else 0), yy + 16], fill=(214, 60, 48) if yy > 720 else INK)
+    put(im, 'warning', 130, 380, 985, rot=-6)
+    put(im, 'flashlight', 140, 760, 990, rot=-12)
+    put(im, 'alarm-clock', 120, 980, 985, rot=6)
+    put(im, 'wood', 140, 1160, 860, rot=18)
+    put(im, 'rock', 100, 300, 820, rot=-10)
+    return granito(im, 33)
+
+
 ESCENAS = {'salud_107': salud_107, 'oficina_contable': oficina_contable, 'mantenimiento': mantenimiento,
            'deposito': deposito, 'diseno': diseno,
            'taller': taller, 'cocina': cocina, 'telecom': telecom, 'laboratorio': laboratorio,
            'crecida': crecida, 'veladero_nieve': veladero_nieve, 'ruta20_autopista': ruta20_autopista,
-           'cobre_mercado': cobre_mercado, 'aula_minera': aula_minera, 'planta_minera': planta_minera}
+           'cobre_mercado': cobre_mercado, 'aula_minera': aula_minera, 'planta_minera': planta_minera,
+           'antofagasta_empleo': antofagasta_empleo, 'cordillera_tratado': cordillera_tratado,
+           'crecida_noche': crecida_noche}
 
 if __name__ == '__main__':
     for name in sys.argv[1:] or ESCENAS:

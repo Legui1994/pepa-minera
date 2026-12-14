@@ -1,0 +1,224 @@
+{
+  "id": "2026-12-14-crecidas-16-19",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "crecida_noche",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "crecida_noche",
+      "pose": "sorprendida",
+      "kicker": "SAN JUAN · RÍOS DE LA CORDILLERA",
+      "title": [
+        "Vuelven a",
+        "crecer los *ríos*"
+      ],
+      "title_size": 110,
+      "sub": "Del miércoles 16 al sábado 19",
+      "sticker": [
+        [
+          "OJO",
+          36
+        ],
+        [
+          "DE NOCHE",
+          26
+        ]
+      ],
+      "sticker_r": 140,
+      "sticker_at": [
+        180,
+        1080
+      ],
+      "pose_height": 620
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "QUÉ SE ESPERA",
+      "title": "Picos del 16 al 19 de diciembre",
+      "bullets": [
+        {
+          "text": "Se esperan picos de caudal entre el miércoles 16 y el sábado 19, con bajadas entre medio"
+        },
+        {
+          "text": "El río Los Patos ya llegó a 600 m³/s en sectores de Calingasta"
+        },
+        {
+          "text": "Si además llueve en la cuenca, el agua puede subir más de lo previsto"
+        }
+      ],
+      "bullet_size": 37,
+      "pose_height": 380,
+      "source": "Fuente: Diario Huarpe (14/12)"
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "¿POR QUÉ?",
+      "lead": "Con el calor, la nieve se derrite hasta",
+      "value": "4.900 m",
+      "value_size": 230,
+      "sub": "la isoterma de 0 °C (donde empieza el deshielo) está entre 4.100 y 4.900 metros",
+      "bubble": "¡Más calor, más agua!",
+      "pose_height": 440,
+      "source": "Fuente: Diario Huarpe (14/12)"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "NIEVE DE SOBRA",
+      "title": "Mucha nieve y una semana de calor",
+      "bullets": [
+        {
+          "text": "Según Silvio Pastore (UNSJ), la nieve acumulada supera los registros de las últimas décadas para principios de diciembre"
+        },
+        {
+          "text": "Pastore ya había avisado de nuevas crecidas desde el 16 de diciembre"
+        },
+        {
+          "text": "Este lunes es el día más fresco de la semana (27°), pero desde el martes vuelve el calor: más sol, más deshielo"
+        }
+      ],
+      "bullet_size": 36,
+      "pose_height": 360,
+      "source": "Fuente: Tiempo de San Juan (10 y 14/12) y 0264 Noticias"
+    },
+    {
+      "type": "points",
+      "pose": "sorprendida",
+      "kicker": "OJO: DE NOCHE",
+      "title": "El agua sube cuando no se ve",
+      "bullets": [
+        {
+          "text": "El sol derrite la nieve de día, pero el agua tarda horas en bajar desde la cordillera"
+        },
+        {
+          "text": "Por eso parte de la crecida puede llegar de noche, cuando cuesta más verla",
+          "warn": true
+        }
+      ],
+      "bullet_size": 38,
+      "pose_height": 400,
+      "source": "Fuente: Diario Huarpe (14/12)"
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "CUIDATE",
+      "title": "Los consejos de Pepa",
+      "bullets": [
+        {
+          "text": "No cruces ríos ni vados crecidos, ni a pie ni en vehículo"
+        },
+        {
+          "text": "No acampes ni dejes animales en la orilla"
+        },
+        {
+          "text": "Si subís a la cordillera por trabajo, consultá el estado de los caminos antes de salir"
+        },
+        {
+          "text": "Seguí los avisos oficiales de Hidráulica y Defensa Civil"
+        }
+      ],
+      "bullet_size": 36,
+      "pose_height": 360,
+      "source": "Consejos de Pepa"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿Y VOS?",
+      "title": "¿Cómo está el río en tu zona?",
+      "bullets": [
+        "Contame en los comentarios",
+        "Compartilo con quien vive cerca de un río",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Cuidate!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "🌊 Desde el miércoles vuelven a crecer los ríos\n\nSe esperan picos de caudal entre el miércoles 16 y el sábado 19 de diciembre en los ríos de la cordillera de San Juan, con bajadas entre medio. El río Los Patos ya llegó a 600 m³/s en sectores de Calingasta.\n\n☀️ ¿Por qué? Con el calor, la nieve se derrite cada vez más arriba: la isoterma de 0 °C está entre 4.100 y 4.900 metros. Y hay nieve de sobra: según Silvio Pastore (UNSJ), la acumulada supera los registros de las últimas décadas para principios de diciembre.\n\n🌙 Ojo de noche: el sol derrite la nieve de día, pero el agua tarda horas en bajar. Parte de la crecida puede llegar de noche, cuando cuesta más verla.\n\n✅ Consejos de Pepa: no cruces ríos ni vados crecidos, no acampes ni dejes animales en la orilla y, si subís a la cordillera por trabajo, consultá el estado de los caminos antes de salir. Seguí los avisos oficiales de Hidráulica y Defensa Civil.\n\n¿Cómo está el río en tu zona? Contame 👇\n\nFuentes: Diario Huarpe, Tiempo de San Juan y 0264 Noticias.\n\n#SanJuan #Calingasta #crecida #cordillera #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sorprendida de noche frente a un río crecido, con luna y cerros nevados. Hay una regla que mide el agua, una linterna, un despertador y un cartel de peligro. Texto: Vuelven a crecer los ríos, del miércoles 16 al sábado 19. Un sello dice: ojo de noche.",
+    "Qué se espera: picos de caudal entre el miércoles 16 y el sábado 19, con bajadas entre medio. El río Los Patos ya llegó a 600 metros cúbicos por segundo en sectores de Calingasta. Si además llueve en la cuenca, el agua puede subir más de lo previsto.",
+    "¿Por qué? Con el calor, la nieve se derrite hasta los 4.900 metros: la isoterma de 0 grados está entre 4.100 y 4.900 metros. Pepa dice: ¡más calor, más agua!",
+    "Nieve de sobra: según Silvio Pastore, de la UNSJ, la nieve acumulada supera los registros de las últimas décadas para principios de diciembre. Pastore ya había avisado de nuevas crecidas desde el 16 de diciembre. Este lunes es el día más fresco de la semana, con 27 grados, pero desde el martes vuelve el calor.",
+    "Ojo de noche: el sol derrite la nieve de día, pero el agua tarda horas en bajar desde la cordillera. Por eso parte de la crecida puede llegar de noche, cuando cuesta más verla.",
+    "Los consejos de Pepa: no cruces ríos ni vados crecidos, ni a pie ni en vehículo. No acampes ni dejes animales en la orilla. Si subís a la cordillera por trabajo, consultá el estado de los caminos antes de salir. Seguí los avisos oficiales de Hidráulica y Defensa Civil.",
+    "¿Y vos? ¿Cómo está el río en tu zona? Contame en los comentarios, compartilo con quien vive cerca de un río y seguí a Pepa."
+  ],
+  "fact_check": [
+    {
+      "claim": "Picos de caudal entre el miércoles 16 y el sábado 19, con descensos temporarios",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/por-que-preocupan-las-crecidas-de-agua-desde-el-miercoles-en-san-juan-20261213215400",
+        "https://www.tiempodesanjuan.com/economia/alerta-en-la-cordillera-advierten-por-un-combo-climatico-anomalo-y-nuevas-crecidas-de-rios-desde-el-16-de-diciembre_1796858546"
+      ],
+      "note": "Diario Huarpe da las fechas; Tiempo (Pastore, UNSJ) anticipó nuevas crecidas desde el 16/12."
+    },
+    {
+      "claim": "El Los Patos llegó a 600 m³/s en sectores de Calingasta",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/por-que-preocupan-las-crecidas-de-agua-desde-el-miercoles-en-san-juan-20261213215400",
+        "posts/2026-12-10-crecida-los-patos.json"
+      ]
+    },
+    {
+      "claim": "Isoterma de 0 °C entre 4.100 y 4.900 m",
+      "status": "a confirmar",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/por-que-preocupan-las-crecidas-de-agua-desde-el-miercoles-en-san-juan-20261213215400"
+      ],
+      "note": "Una sola fuente: la lámina la cita."
+    },
+    {
+      "claim": "El agua puede llegar de noche por el desfase del escurrimiento",
+      "status": "a confirmar",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/por-que-preocupan-las-crecidas-de-agua-desde-el-miercoles-en-san-juan-20261213215400"
+      ],
+      "note": "Una sola fuente: la lámina la cita. Es la explicación física habitual del deshielo."
+    },
+    {
+      "claim": "Nieve acumulada por encima de los registros de las últimas décadas para el 9 de diciembre (Pastore, UNSJ)",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/economia/alerta-en-la-cordillera-advierten-por-un-combo-climatico-anomalo-y-nuevas-crecidas-de-rios-desde-el-16-de-diciembre_1796858546"
+      ],
+      "note": "Es una declaración: atribuida a Pastore."
+    },
+    {
+      "claim": "Lunes 14/12 con máxima de 27°; desde el martes vuelve el calor (31°) y es una semana calurosa",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/san-juan/un-respiro-antes-de-los-35-como-estara-el-tiempo-este-lunes-en-san-juan-y-que-dia-vuelve-el-calor-intenso_1797211637",
+        "https://www.0264noticias.com.ar/noticias/2026/12/13/120565-domingo-con-probabilidad-de-tormentas-en-san-juan-la-previa-de-una-semana-calurosa"
+      ]
+    },
+    {
+      "claim": "No hay alerta oficial de Hidráulica ni de Defensa Civil al 14/12",
+      "status": "ok",
+      "sources": [],
+      "note": "No encontré un aviso oficial; por eso se habla de pronóstico y se pide seguir los canales oficiales."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Más de 20 cm de nieve en Agua Negra",
+      "why": "No lo volví a chequear para esta tanda."
+    },
+    {
+      "claim": "Que Iglesia también tendrá crecidas",
+      "why": "Las notas hablan de la cuenca del río San Juan y de Calingasta; no lo afirmo para Iglesia."
+    }
+  ]
+}

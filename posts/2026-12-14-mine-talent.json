@@ -1,0 +1,238 @@
+{
+  "id": "2026-12-14-mine-talent",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "antofagasta_empleo",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "antofagasta_empleo",
+      "pose": "festejando",
+      "kicker": "CHILE · ANTOFAGASTA · EMPLEO",
+      "title": [
+        "Más de *1.100*",
+        "puestos mineros"
+      ],
+      "title_size": 112,
+      "sub": "En una sola página",
+      "sticker": [
+        [
+          "SE LANZA",
+          26
+        ],
+        [
+          "EL 16/12",
+          34
+        ]
+      ],
+      "sticker_r": 150,
+      "sticker_at": [
+        190,
+        1070
+      ]
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "QUÉ ES",
+      "title": "Mine Talent, una vidriera minera",
+      "bullets": [
+        {
+          "text": "Es una plataforma que junta más de 1.100 vacantes de la minería chilena, para técnicos y profesionales"
+        },
+        {
+          "text": "La presentó Mine Class y ya está funcionando en mine-talent.com"
+        },
+        {
+          "text": "La selección y la contratación las hace directamente cada empresa"
+        }
+      ],
+      "bullet_size": 37,
+      "pose_height": 380,
+      "source": "Fuente: Reporte Minero y Portal Minero"
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "EL DATO",
+      "lead": "Vacantes de la minería chilena publicadas en un solo lugar",
+      "value": "+1.100",
+      "value_size": 230,
+      "sub": "para técnicos y profesionales · Chile",
+      "bubble": "¡Una vidriera enorme!",
+      "pose_height": 460,
+      "source": "Fuente: Reporte Minero y Portal Minero"
+    },
+    {
+      "type": "timeline",
+      "pose": "senalando",
+      "kicker": "CÓMO SE USA",
+      "title": "En 3 pasos",
+      "events": [
+        {
+          "year": "1",
+          "title": "Entrá a mine-talent.com",
+          "sub": "y creá tu perfil"
+        },
+        {
+          "year": "2",
+          "title": "Mirá los avisos",
+          "sub": "para técnicos y profesionales"
+        },
+        {
+          "year": "3",
+          "title": "Postulá",
+          "sub": "la selección la hace cada empresa",
+          "highlight": true
+        }
+      ],
+      "bubble": "¡Así de fácil!",
+      "pose_height": 380,
+      "source": "Fuente: Reporte Minero y Portal Minero"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "OJO",
+      "title": "Cuidá tu postulación",
+      "bullets": [
+        {
+          "text": "Nunca pagues por postular a un trabajo",
+          "warn": true
+        },
+        {
+          "text": "Antes de mandar tus datos, fijate que el aviso sea de una empresa real"
+        },
+        {
+          "text": "Desconfiá de los avisos que piden códigos o que solo dan un WhatsApp"
+        }
+      ],
+      "bullet_size": 37,
+      "pose_height": 380,
+      "source": "Consejo de Pepa"
+    },
+    {
+      "type": "points",
+      "pose": "explicando",
+      "kicker": "MIÉRCOLES 16 DE DICIEMBRE",
+      "title": "El lanzamiento, en Antofagasta",
+      "bullets": [
+        {
+          "text": "Será en el encuentro Mine Talent 2026, en el Hotel Terrado de Antofagasta"
+        },
+        {
+          "text": "Van a estar ejecutivos de Codelco y de Novandino Litio, y autoridades regionales"
+        },
+        {
+          "text": "No es casualidad: la Región de Antofagasta tiene la mitad del empleo minero de Chile",
+          "n": "+"
+        }
+      ],
+      "bullet_size": 37,
+      "pose_height": 380,
+      "source": "Fuente: Reporte Minero, Portal Minero y Guía Minera; estudio Alianza CCM-Eleva"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿Y VOS?",
+      "title": "¿En qué área de la minería te gustaría trabajar?",
+      "bullets": [
+        "Contame en los comentarios",
+        "Compartilo con quien busca trabajo",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Suerte!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "💼 Chile: más de 1.100 puestos en minería en una sola página\n\nMine Talent es una nueva plataforma que junta más de 1.100 vacantes de la minería chilena, para técnicos y profesionales. La presentó Mine Class y ya está funcionando en mine-talent.com.\n\n👉 Cómo funciona: entrás, mirás los avisos y postulás. La selección y la contratación las hace directamente cada empresa.\n\n📍 El lanzamiento oficial es el miércoles 16 de diciembre en Antofagasta, en el encuentro Mine Talent 2026, con ejecutivos de Codelco y de Novandino Litio, y autoridades regionales.\n\n⚠️ Ojo: nunca pagues por postular a un trabajo, y desconfiá de los avisos que piden códigos o que solo dan un WhatsApp.\n\n¿En qué área de la minería te gustaría trabajar? Contame 👇\n\nFuentes: Reporte Minero, Portal Minero y Guía Minera.\n\n#Chile #Antofagasta #mineria #empleo #PepaMinera",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, festejando en el desierto de Antofagasta, con el mar, edificios de la ciudad y una mina a cielo abierto. Adelante hay una valija, una computadora, un casco y una lupa. Texto: Más de 1.100 puestos mineros en una sola página. Un sello dice: se lanza el 16/12.",
+    "Qué es: Mine Talent es una plataforma que junta más de 1.100 vacantes de la minería chilena, para técnicos y profesionales. La presentó Mine Class y ya está funcionando en mine-talent.com. La selección y la contratación las hace directamente cada empresa.",
+    "El dato: más de 1.100 vacantes de la minería chilena publicadas en un solo lugar, para técnicos y profesionales. Pepa dice: ¡una vidriera enorme!",
+    "Cómo se usa, en 3 pasos: 1, entrá a mine-talent.com y creá tu perfil. 2, mirá los avisos. 3, postulá: la selección la hace cada empresa.",
+    "Ojo, cuidá tu postulación: nunca pagues por postular a un trabajo. Antes de mandar tus datos, fijate que el aviso sea de una empresa real. Desconfiá de los avisos que piden códigos o que solo dan un WhatsApp.",
+    "Miércoles 16 de diciembre: el lanzamiento será en el encuentro Mine Talent 2026, en el Hotel Terrado de Antofagasta, con ejecutivos de Codelco y de Novandino Litio, y autoridades regionales. La Región de Antofagasta tiene la mitad del empleo minero de Chile.",
+    "¿Y vos? ¿En qué área de la minería te gustaría trabajar? Contame en los comentarios, compartilo con quien busca trabajo y seguí a Pepa."
+  ],
+  "fact_check": [
+    {
+      "claim": "Mine Talent junta más de 1.100 vacantes para técnicos y profesionales de la minería",
+      "status": "ok",
+      "sources": [
+        "https://reporteminero.cl/noticia/noticias/2026/12/mine-talent-plataforma-laboral-mineria-vacantes",
+        "https://www.portalminero.com/mine-talent-lanzan-nueva-plataforma-laboral-que-reune-mas-de-1100-vacantes-para-tecnicos-y-profesionales"
+      ]
+    },
+    {
+      "claim": "La presentó Mine Class y ya está operativa en mine-talent.com",
+      "status": "ok",
+      "sources": [
+        "https://reporteminero.cl/noticia/noticias/2026/12/mine-talent-plataforma-laboral-mineria-vacantes",
+        "https://www.portalminero.com/mine-talent-lanzan-nueva-plataforma-laboral-que-reune-mas-de-1100-vacantes-para-tecnicos-y-profesionales"
+      ]
+    },
+    {
+      "claim": "La selección y la contratación las gestionan directamente las empresas",
+      "status": "ok",
+      "sources": [
+        "https://reporteminero.cl/noticia/noticias/2026/12/mine-talent-plataforma-laboral-mineria-vacantes",
+        "https://www.portalminero.com/mine-talent-lanzan-nueva-plataforma-laboral-que-reune-mas-de-1100-vacantes-para-tecnicos-y-profesionales"
+      ]
+    },
+    {
+      "claim": "Lanzamiento oficial el miércoles 16/12 en Mine Talent 2026, Hotel Terrado de Antofagasta",
+      "status": "ok",
+      "sources": [
+        "https://reporteminero.cl/noticia/noticias/2026/12/mine-talent-2026-mineria-antofagasta-capital-humano",
+        "https://www.portalminero.com/mine-talent-2026-reunira-en-antofagasta-a-lideres-de-la-mineria-para-abordar-los-desafios-del-capital-humano",
+        "https://www.guiaminera.cl/mine-talent-2026-reunira-en-antofagasta-a-lideres-de-la-mineria-para-abordar-desafios-del-capital-humano/"
+      ]
+    },
+    {
+      "claim": "Participan ejecutivos de Codelco y Novandino Litio y autoridades regionales",
+      "status": "ok",
+      "sources": [
+        "https://reporteminero.cl/noticia/noticias/2026/12/mine-talent-2026-mineria-antofagasta-capital-humano",
+        "https://www.portalminero.com/mine-talent-2026-reunira-en-antofagasta-a-lideres-de-la-mineria-para-abordar-los-desafios-del-capital-humano"
+      ]
+    },
+    {
+      "claim": "La Región de Antofagasta concentra la mitad (50%) del empleo minero de Chile",
+      "status": "ok",
+      "sources": [
+        "https://www.portalminero.com/antofagasta-concentra-el-50-del-empleo-minero-del-pais-y-requerira-mas-de-18-mil-nuevos-talentos-durante-la-proxima-decada",
+        "https://www.redimin.cl/antofagasta-requiere-18-mil-nuevos-mineros-en-la-proxima-decada-para-sostener-la-industria-minera"
+      ],
+      "note": "Estudio de la Alianza CCM-Eleva (junio-julio 2026)."
+    },
+    {
+      "claim": "Crear el perfil en la plataforma",
+      "status": "ok",
+      "sources": [
+        "https://www.portalminero.com/mine-talent-lanzan-nueva-plataforma-laboral-que-reune-mas-de-1100-vacantes-para-tecnicos-y-profesionales"
+      ],
+      "note": "Las notas dicen que los usuarios se registran en la plataforma. No dicen si es gratis: no se pone 'gratis'."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "36.895 nuevos trabajadores hacia 2034",
+      "why": "Solo lo vi en un fragmento de búsqueda, sin la nota completa."
+    },
+    {
+      "claim": "Mine Pass como coorganizador",
+      "why": "Las fuentes no coinciden en quién organiza junto a Mine Class."
+    },
+    {
+      "claim": "Que registrarse es gratis",
+      "why": "Ninguna fuente lo dice."
+    }
+  ]
+}
