@@ -1,0 +1,210 @@
+{
+  "id": "2026-12-14-empleos-sanjuan",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "mina_sanjuan",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "pala",
+      "pose_height": 620,
+      "pose_dx": 140,
+      "kicker": "EMPLEOS · SAN JUAN",
+      "title": [
+        "Laburo en la",
+        "*minería*",
+        "y más"
+      ],
+      "title_size": 110,
+      "sub": "4 avisos con empresa",
+      "sticker": [
+        [
+          "4",
+          92
+        ],
+        [
+          "AVISOS",
+          34
+        ]
+      ],
+      "sticker_at": [
+        185,
+        1060
+      ],
+      "sticker_r": 150
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "bg": "planta_minera",
+      "kicker": "MINERÍA · 1 DE 4",
+      "puesto": "Técnico/a de motores diésel (nivel 1 y 2)",
+      "empresa": "Cummins Argentina",
+      "lugar": "Proyecto minero en San Juan",
+      "jornada": "Turno 14x14",
+      "requisitos": [
+        "Secundario completo y licencia de conducir B1",
+        "3 a 5 años en motores diésel de alta cilindrada y maquinaria pesada",
+        "Mantenimiento preventivo y correctivo, y diagnóstico",
+        "Disponibilidad para viajar"
+      ],
+      "postular": "En Computrabajo, buscá «Técnico de Motores Diésel Nivel 1 y 2» en San Juan",
+      "source": "Aviso en portales de empleo (Computrabajo y otros) · Se publicó en octubre: confirmá que siga abierto",
+      "postular_nota": "Fijate que siga abierto antes de postularte"
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "bg": "ruta20_autopista",
+      "kicker": "MINERÍA · CONSTRUCCIÓN · 2 DE 4",
+      "puesto": "Jefe/a de Relaciones Laborales",
+      "empresa": "Benito Roggio e Hijos",
+      "lugar": "Proyecto minero en San Juan",
+      "jornada": "Roster",
+      "requisitos": [
+        "Título en Relaciones del Trabajo, RRHH o afines",
+        "5 años en puestos similares: constructoras, industria o minería",
+        "Relaciones sindicales y negociación colectiva"
+      ],
+      "postular": "En Computrabajo, buscá «Jefe de Relaciones Laborales Construcción y Minería» en San Juan",
+      "source": "Aviso en portales de empleo (Computrabajo y Jooble) · Confirmá que siga abierto",
+      "postular_nota": "Fijate que siga abierto antes de postularte"
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "bg": "mantenimiento",
+      "kicker": "INDUSTRIA · 3 DE 4",
+      "puesto": "Técnico/a electrónico/a industrial",
+      "empresa": "Randstad, para una importante empresa",
+      "lugar": "San Juan",
+      "jornada": "Abierto hasta el 8/1",
+      "requisitos": [
+        "Título técnico o superior en electrónica o afines",
+        "Experiencia en mantenimiento electrónico en industria",
+        "Lectura de planos, sensores, variadores y PLC"
+      ],
+      "postular": "En randstad.com.ar, buscá «Técnico/a Electrónico Industria» en San Juan",
+      "source": "Aviso en randstad.com.ar · Datos tal cual el aviso",
+      "postular_nota": "Fijate que siga abierto antes de postularte"
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "bg": "salud_107",
+      "kicker": "EMERGENCIAS MÉDICAS · 4 DE 4",
+      "puesto": "Analista de RRHH",
+      "empresa": "Emergencias",
+      "lugar": "Capital, San Juan",
+      "jornada": "Lunes a viernes, de 9 a 18",
+      "requisitos": [
+        "Formación terciaria o universitaria en RRHH, Relaciones Laborales o afines",
+        "2 a 3 años en puestos similares",
+        "Vivir en San Juan"
+      ],
+      "postular": "En Computrabajo, buscá «Analista de RRHH» en San Juan",
+      "source": "Aviso en portales de empleo (Computrabajo y otros) · Confirmá que siga abierto",
+      "postular_nota": "Fijate que siga abierto antes de postularte"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "bg": "mina_oro_sanjuan",
+      "kicker": "OJO CON LAS ESTAFAS",
+      "title": "Antes de mandar tu CV",
+      "bullets": [
+        "Postulate solo por el canal del aviso",
+        "Nadie te puede cobrar por una entrevista",
+        "No pases claves, códigos ni datos de tu tarjeta",
+        "Guardalo y compartilo"
+      ],
+      "wrap": 860,
+      "pose_height": 420,
+      "bubble": "¡Suerte!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "⛏️ Laburo en la minería y más: 4 avisos con empresa en San Juan\n\nMecánica diésel y relaciones laborales para proyectos mineros, y también electrónica y RRHH. Te dejo cada aviso con dónde postularte. Guardalo y pasáselo a quien esté buscando 👇\n\n1. Técnico/a de motores diésel (nivel 1 y 2) · Cummins Argentina\n📍 Proyecto minero en San Juan · Turno 14x14\n✉️ En Computrabajo, buscá «Técnico de Motores Diésel Nivel 1 y 2» en San Juan\n\n2. Jefe/a de Relaciones Laborales · Benito Roggio e Hijos\n📍 Proyecto minero en San Juan · Roster\n✉️ En Computrabajo, buscá «Jefe de Relaciones Laborales Construcción y Minería» en San Juan\n\n3. Técnico/a electrónico/a industrial · Randstad, para una importante empresa\n📍 San Juan · Abierto hasta el 8/1\n✉️ En randstad.com.ar, buscá «Técnico/a Electrónico Industria» en San Juan\n\n4. Analista de RRHH · Emergencias\n📍 Capital, San Juan · Lunes a viernes, de 9 a 18\n✉️ En Computrabajo, buscá «Analista de RRHH» en San Juan\n\n📌 Son avisos publicados en portales de empleo y en randstad.com.ar. Algunos llevan semanas publicados: fijate que sigan abiertos antes de mandar tus datos.\n\n⚠️ Ojo con las estafas: ninguna empresa seria te cobra por una entrevista ni te pide claves o códigos. Desconfiá de los avisos que no dicen qué empresa busca.\n\n#empleo #trabajo #SanJuan #mineria #busqueda",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco y pala, frente a una mina de San Juan. Texto: Laburo en la minería y más, 4 avisos con empresa.",
+    "Aviso 1 de 4: Técnico/a de motores diésel (nivel 1 y 2), Cummins Argentina. Proyecto minero en San Juan, Turno 14x14. Requisitos: Secundario completo y licencia de conducir B1; 3 a 5 años en motores diésel de alta cilindrada y maquinaria pesada; Mantenimiento preventivo y correctivo, y diagnóstico; Disponibilidad para viajar. Cómo postularse: En Computrabajo, buscá «Técnico de Motores Diésel Nivel 1 y 2» en San Juan.",
+    "Aviso 2 de 4: Jefe/a de Relaciones Laborales, Benito Roggio e Hijos. Proyecto minero en San Juan, Roster. Requisitos: Título en Relaciones del Trabajo, RRHH o afines; 5 años en puestos similares: constructoras, industria o minería; Relaciones sindicales y negociación colectiva. Cómo postularse: En Computrabajo, buscá «Jefe de Relaciones Laborales Construcción y Minería» en San Juan.",
+    "Aviso 3 de 4: Técnico/a electrónico/a industrial, Randstad, para una importante empresa. San Juan, Abierto hasta el 8/1. Requisitos: Título técnico o superior en electrónica o afines; Experiencia en mantenimiento electrónico en industria; Lectura de planos, sensores, variadores y PLC. Cómo postularse: En randstad.com.ar, buscá «Técnico/a Electrónico Industria» en San Juan.",
+    "Aviso 4 de 4: Analista de RRHH, Emergencias. Capital, San Juan, Lunes a viernes, de 9 a 18. Requisitos: Formación terciaria o universitaria en RRHH, Relaciones Laborales o afines; 2 a 3 años en puestos similares; Vivir en San Juan. Cómo postularse: En Computrabajo, buscá «Analista de RRHH» en San Juan.",
+    "Ojo con las estafas: postulate solo por el canal del aviso, nadie te puede cobrar por una entrevista, no pases claves ni datos de tu tarjeta."
+  ],
+  "fact_check": [
+    {
+      "claim": "Cummins Argentina busca Técnico/a de motores diésel nivel 1 y 2 para un proyecto minero en San Juan, turno 14x14; secundario, licencia B1, 3 a 5 años",
+      "status": "ok",
+      "sources": [
+        "https://freehire.me/jobs/tecnico-de-motores-diesel-nivel-1-y-2-cummins-argentina-sa-yrwwawx2",
+        "https://ar.computrabajo.com/trabajo-de-tecnico-soporte-en-san-juan-en-capital",
+        "Captura de la búsqueda de Google que mandó la usuaria, 14/12"
+      ],
+      "note": "Freehire lo fecha el 19/10/2026; Jooble muestra copias de hace 14 días a un mes. No es de hoy: la lámina pide confirmar que siga abierto. Freehire dice 3 a 5 años en el texto y 5 en el encabezado."
+    },
+    {
+      "claim": "Benito Roggio e Hijos busca Jefe/a de Relaciones Laborales para un proyecto minero en San Juan; 5 años en puestos similares; relaciones sindicales y negociación colectiva",
+      "status": "ok",
+      "sources": [
+        "https://ar.computrabajo.com/trabajo-de-gerente-de-obra-en-san-juan-en-capital",
+        "Jooble vía WebSearch: «Jefe de Relaciones Laborales para proyecto minero en San Juan» (Benito Roggio)",
+        "Captura de la búsqueda de Google, 14/12"
+      ],
+      "note": "El convenio UOCRA y el roster salen solo de la captura de Google: el roster se deja porque es un proyecto minero; UOCRA no se pone. Fechas dispares en los portales."
+    },
+    {
+      "claim": "Randstad busca Técnico/a electrónico/a industrial en San Juan, abierto hasta el 8/1/2027",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/tecnicoa-electronico-industria_san-juan_47890128/"
+      ],
+      "note": "Ya estaba en empleos/registro.json como listo."
+    },
+    {
+      "claim": "Emergencias busca Analista de RRHH en San Juan; formación en RRHH o afines, 2 a 3 años, vivir en San Juan; lunes a viernes de 9 a 18",
+      "status": "ok",
+      "sources": [
+        "https://freehire.me/jobs/analista-de-rrhh-emergencias-hfmdc7io",
+        "https://ar.computrabajo.com/trabajo-de-tecnico-analista-en-san-juan-en-capital",
+        "Captura de la búsqueda de Google, 14/12"
+      ],
+      "note": "Otra copia en Jooble mezcla requisitos de salud (matrícula, mala praxis): no se usan. El horario sale solo de la captura de Google."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Nueva Chevallier: conductores profesionales de transporte minero (Chimbas)",
+      "why": "No apareció en ninguna búsqueda: solo lo dice el resumen de Google."
+    },
+    {
+      "claim": "Finning: Jefe/a de Administración Soporte Minería",
+      "why": "No apareció en ninguna búsqueda."
+    },
+    {
+      "claim": "Bayton: chofer profesional de reparto (Santa Lucía)",
+      "why": "No apareció: los avisos de Santa Lucía encontrados son de otra consultora."
+    },
+    {
+      "claim": "PedidosYa: pickers en Capital",
+      "why": "No apareció en San Juan; los avisos de PedidosYa encontrados son de Buenos Aires."
+    },
+    {
+      "claim": "Riiing Tecnología: vendedores de salón",
+      "why": "Las copias encontradas son viejas (una cerrada en 2025) y piden edad de 18 a 35 años."
+    },
+    {
+      "claim": "Adecco: ejecutivo/a de ventas territoriales en Caucete (Mercado Pago)",
+      "why": "La búsqueda existe en otras ciudades, pero no apareció en Caucete."
+    },
+    {
+      "claim": "Randstad: puesto con SAP y calibración de bombas hidráulicas",
+      "why": "La captura no muestra el título y no está entre los avisos de Randstad San Juan de hoy."
+    }
+  ]
+}
