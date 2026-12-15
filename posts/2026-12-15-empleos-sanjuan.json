@@ -1,0 +1,218 @@
+{
+  "id": "2026-12-15-empleos-sanjuan",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "agua_cordillera",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "agua_cordillera",
+      "pose": "pala",
+      "pose_height": 620,
+      "pose_dx": 140,
+      "kicker": "EMPLEOS · SAN JUAN",
+      "title": [
+        "5 trabajos",
+        "abiertos *hoy*"
+      ],
+      "title_size": 112,
+      "sub": "Minería, bodegas y comercio",
+      "sticker": [
+        [
+          "2 CIERRAN",
+          26
+        ],
+        [
+          "EL 18/12",
+          34
+        ]
+      ],
+      "sticker_at": [
+        185,
+        1060
+      ],
+      "sticker_r": 150
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "bg": "mina_sanjuan",
+      "kicker": "MINERÍA · ALTA MONTAÑA · 1 DE 5",
+      "puesto": "Mecánico/a especialista en excavadoras de gran tonelaje",
+      "empresa": "Randstad, para un proyecto minero a cielo abierto",
+      "lugar": "Alta montaña, San Juan · campamento en el sitio",
+      "jornada": "Roster 14x14 · cierra el 18/12",
+      "requisitos": [
+        "Terciario en mecánica, electromecánica o equipo pesado",
+        "Más de 5 años con excavadoras hidráulicas grandes",
+        "Licencia B2 o superior e inglés intermedio"
+      ],
+      "postular": "En randstad.com.ar, buscá «Mecánico/a Especialista en Excavadoras» en San Juan",
+      "postular_nota": "Fijate que siga abierto antes de postularte",
+      "source": "Aviso en randstad.com.ar, publicado el 19/11 · Datos tal cual el aviso"
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "bg": "mina_oro_sanjuan",
+      "kicker": "MINERÍA · ALTA MONTAÑA · 2 DE 5",
+      "puesto": "Mecánico/a especialista de flota híbrida",
+      "empresa": "Randstad, para un proyecto minero de gran escala",
+      "lugar": "Alta montaña, San Juan · campamento en el sitio",
+      "jornada": "Roster 14x14 · cierra el 18/12",
+      "requisitos": [
+        "Técnico/a mecánico/a con terciario completo",
+        "Más de 5 años en equipo pesado o en propulsión diésel-eléctrica o híbrida",
+        "Licencia B2 o superior e inglés intermedio"
+      ],
+      "postular": "En randstad.com.ar, buscá «Mecánico/a Especialista de Flota Híbrida» en San Juan",
+      "postular_nota": "Fijate que siga abierto antes de postularte",
+      "source": "Aviso en randstad.com.ar, publicado el 19/11 · Datos tal cual el aviso"
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "bg": "bodega_tanques",
+      "kicker": "BODEGA · LOGÍSTICA · 3 DE 5",
+      "puesto": "Conductor/a de autoelevador (clarkista)",
+      "empresa": "Randstad, para una importante bodega",
+      "lugar": "San Juan",
+      "jornada": "Full time, horario fijo · eventual · cierra el 23/12",
+      "requisitos": [
+        "Secundario completo",
+        "1 año reciente manejando autoelevador, con referencias",
+        "Control de stock y armado de pedidos"
+      ],
+      "postular": "En randstad.com.ar, buscá «Manejo de autoelevador» en San Juan",
+      "postular_nota": "Fijate que siga abierto antes de postularte",
+      "source": "Aviso en randstad.com.ar, publicado el 24/11 · Datos tal cual el aviso",
+      "bg_fy": 0.5
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "bg": "vinedo_sanjuan",
+      "kicker": "BODEGA · CALIDAD · 4 DE 5",
+      "puesto": "Analista o técnico/a de aseguramiento de calidad",
+      "empresa": "Randstad, para una importante bodega",
+      "lugar": "San Juan · presencial en la bodega",
+      "jornada": "Full time · cierra el 23/12",
+      "requisitos": [
+        "Técnico/a enólogo/a, en alimentos o afines (terciario o universitario)",
+        "Deseable: 1 año en aseguramiento de calidad",
+        "Control de envasado, etiquetado e insumos"
+      ],
+      "postular": "En randstad.com.ar, buscá «Técnico/a Enólogo/a» en San Juan",
+      "postular_nota": "Fijate que siga abierto antes de postularte",
+      "source": "Aviso en randstad.com.ar, publicado el 24/11 · Datos tal cual el aviso"
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "bg": "ruta_camiones_pacifico",
+      "kicker": "COMERCIO · VENTAS · 5 DE 5",
+      "puesto": "Preventista / activador (canal mayorista)",
+      "empresa": "Randstad, para una importante cadena de hipermercados",
+      "lugar": "San Juan · ingreso inmediato",
+      "jornada": "Full time, turnos rotativos · cierra el 30/12",
+      "requisitos": [
+        "Secundario completo, con el analítico",
+        "6 meses o más en preventa",
+        "Perfil comercial y buena negociación"
+      ],
+      "postular": "En randstad.com.ar, buscá «Preventista / Activador» en San Juan",
+      "postular_nota": "Fijate que siga abierto antes de postularte",
+      "source": "Aviso en randstad.com.ar, publicado el 13/11 · Datos tal cual el aviso"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "OJO CON LAS ESTAFAS",
+      "title": "Antes de mandar tu CV",
+      "bullets": [
+        "Postulate solo por el canal del aviso",
+        "Nadie te puede cobrar por una entrevista",
+        "No pases claves, códigos ni datos de tu tarjeta",
+        "Guardalo y compartilo"
+      ],
+      "wrap": 860,
+      "pose_height": 420,
+      "bubble": "¡Suerte!",
+      "bubble_dy": 60,
+      "bg": "vinedo_sanjuan"
+    }
+  ],
+  "caption": "💼 5 trabajos abiertos hoy en San Juan: minería, bodegas y comercio\n\nTe dejo cada aviso con dónde postularte. Dos cierran este viernes 18/12: si te interesan, no lo dejes para después 👇\n\n1. Mecánico/a especialista en excavadoras de gran tonelaje · Randstad, para un proyecto minero a cielo abierto\n📍 Alta montaña, San Juan · campamento en el sitio · Roster 14x14 · cierra el 18/12\n✉️ En randstad.com.ar, buscá «Mecánico/a Especialista en Excavadoras» en San Juan\n\n2. Mecánico/a especialista de flota híbrida · Randstad, para un proyecto minero de gran escala\n📍 Alta montaña, San Juan · campamento en el sitio · Roster 14x14 · cierra el 18/12\n✉️ En randstad.com.ar, buscá «Mecánico/a Especialista de Flota Híbrida» en San Juan\n\n3. Conductor/a de autoelevador (clarkista) · Randstad, para una importante bodega\n📍 San Juan · Full time, horario fijo · eventual · cierra el 23/12\n✉️ En randstad.com.ar, buscá «Manejo de autoelevador» en San Juan\n\n4. Analista o técnico/a de aseguramiento de calidad · Randstad, para una importante bodega\n📍 San Juan · presencial en la bodega · Full time · cierra el 23/12\n✉️ En randstad.com.ar, buscá «Técnico/a Enólogo/a» en San Juan\n\n5. Preventista / activador (canal mayorista) · Randstad, para una importante cadena de hipermercados\n📍 San Juan · ingreso inmediato · Full time, turnos rotativos · cierra el 30/12\n✉️ En randstad.com.ar, buscá «Preventista / Activador» en San Juan\n\n📌 Son avisos de randstad.com.ar, abiertos al 15/12. Fijate que sigan abiertos antes de mandar tus datos.\n\n⚠️ Ojo con las estafas: ninguna empresa seria te cobra por una entrevista ni te pide claves o códigos.\n\n#empleo #trabajo #SanJuan #mineria #bodega",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco y una pala, frente a un valle de San Juan con la cordillera nevada, un río y una ciudad a lo lejos. Texto: 5 trabajos abiertos hoy. Minería, bodegas y comercio. Un sello dice: 2 cierran el 18/12.",
+    "Aviso 1 de 5. Minería · Alta Montaña · 1 De 5. Mecánico/a especialista en excavadoras de gran tonelaje. Randstad, para un proyecto minero a cielo abierto. Alta montaña, San Juan · campamento en el sitio. Roster 14x14 · cierra el 18/12. Requisitos: Terciario en mecánica, electromecánica o equipo pesado; Más de 5 años con excavadoras hidráulicas grandes; Licencia B2 o superior e inglés intermedio. Cómo postularte: En randstad.com.ar, buscá «Mecánico/a Especialista en Excavadoras» en San Juan.",
+    "Aviso 2 de 5. Minería · Alta Montaña · 2 De 5. Mecánico/a especialista de flota híbrida. Randstad, para un proyecto minero de gran escala. Alta montaña, San Juan · campamento en el sitio. Roster 14x14 · cierra el 18/12. Requisitos: Técnico/a mecánico/a con terciario completo; Más de 5 años en equipo pesado o en propulsión diésel-eléctrica o híbrida; Licencia B2 o superior e inglés intermedio. Cómo postularte: En randstad.com.ar, buscá «Mecánico/a Especialista de Flota Híbrida» en San Juan.",
+    "Aviso 3 de 5. Bodega · Logística · 3 De 5. Conductor/a de autoelevador (clarkista). Randstad, para una importante bodega. San Juan. Full time, horario fijo · eventual · cierra el 23/12. Requisitos: Secundario completo; 1 año reciente manejando autoelevador, con referencias; Control de stock y armado de pedidos. Cómo postularte: En randstad.com.ar, buscá «Manejo de autoelevador» en San Juan.",
+    "Aviso 4 de 5. Bodega · Calidad · 4 De 5. Analista o técnico/a de aseguramiento de calidad. Randstad, para una importante bodega. San Juan · presencial en la bodega. Full time · cierra el 23/12. Requisitos: Técnico/a enólogo/a, en alimentos o afines (terciario o universitario); Deseable: 1 año en aseguramiento de calidad; Control de envasado, etiquetado e insumos. Cómo postularte: En randstad.com.ar, buscá «Técnico/a Enólogo/a» en San Juan.",
+    "Aviso 5 de 5. Comercio · Ventas · 5 De 5. Preventista / activador (canal mayorista). Randstad, para una importante cadena de hipermercados. San Juan · ingreso inmediato. Full time, turnos rotativos · cierra el 30/12. Requisitos: Secundario completo, con el analítico; 6 meses o más en preventa; Perfil comercial y buena negociación. Cómo postularte: En randstad.com.ar, buscá «Preventista / Activador» en San Juan.",
+    "Ojo con las estafas, antes de mandar tu CV: postulate solo por el canal del aviso, nadie te puede cobrar por una entrevista, no pases claves, códigos ni datos de tu tarjeta. Guardalo y compartilo."
+  ],
+  "fact_check": [
+    {
+      "claim": "Mecánico/a especialista en excavadoras de gran tonelaje: datos, fecha de publicación y cierre",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/mecanicoa-especialista-en-excavadoras-de-gran-tonelaje-alta-montana_san-juan_47787215/"
+      ],
+      "note": "Leído del JobPosting del aviso (datePosted y validThrough) el 15/12."
+    },
+    {
+      "claim": "Mecánico/a especialista de flota híbrida: datos, fecha de publicación y cierre",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/mecanicoa-especialista-de-flota-hibrida-alta-montana_san-juan_47787216/"
+      ],
+      "note": "Leído del JobPosting del aviso (datePosted y validThrough) el 15/12."
+    },
+    {
+      "claim": "Conductor/a de autoelevador (clarkista): datos, fecha de publicación y cierre",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/manejo-de-autoelevador_san-juan_47812139/"
+      ],
+      "note": "Leído del JobPosting del aviso (datePosted y validThrough) el 15/12."
+    },
+    {
+      "claim": "Analista o técnico/a de aseguramiento de calidad: datos, fecha de publicación y cierre",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/tecnicoa-enologoa-tecnicoa-en-alimento_san-juan_47812141/"
+      ],
+      "note": "Leído del JobPosting del aviso (datePosted y validThrough) el 15/12."
+    },
+    {
+      "claim": "Preventista / activador (canal mayorista): datos, fecha de publicación y cierre",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/preventista-activador-canal-mayorista_san-juan_47757255/"
+      ],
+      "note": "Leído del JobPosting del aviso (datePosted y validThrough) el 15/12."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Avisos publicados en las últimas 24 horas",
+      "why": "No encontré ninguno que se pueda verificar: LinkedIn, Indeed, Computrabajo, Bumeran, ZonaJobs y Jobted no se pueden abrir desde acá, y Randstad y CareerMine no tienen avisos nuevos de San Juan desde el 4/12 y el 11/12."
+    },
+    {
+      "claim": "Operador/a de perforadora (ManpowerGroup) y otros avisos de agregadores",
+      "why": "Solo los vi en fragmentos de búsqueda, sin poder abrir el aviso ni confirmar la fecha."
+    },
+    {
+      "claim": "Asesor técnico en Veladero (Liebherr)",
+      "why": "Está en el sitio de Liebherr, pero no pude abrirlo para ver la fecha ni si sigue abierto."
+    },
+    {
+      "claim": "Operarios para exploración, técnico/a de mantenimiento part-time y carniceros/as (Randstad)",
+      "why": "Siguen abiertos, pero se publicaron hace meses (dic. 2025 y julio 2026)."
+    }
+  ]
+}

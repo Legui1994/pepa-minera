@@ -824,5 +824,110 @@
     "estado": "listo",
     "nota": "Fecha sin confirmar. Una copia en Jooble mezcla requisitos de salud: no se usan.",
     "carrusel": "2026-12-14-empleos-sanjuan"
+  },
+  {
+    "carrusel": "2026-12-15-empleos-sanjuan",
+    "empresa": "Randstad, para un proyecto minero a cielo abierto",
+    "estado": "listo",
+    "fuente": "Randstad",
+    "jornada": "",
+    "jornada_txt": "Roster 14x14 · cierra el 18/12",
+    "lugar": "Alta montaña, San Juan · campamento en el sitio",
+    "nota": "Publicado hace más de 24 h; abierto al 15/12 según validThrough del aviso.",
+    "postular": "En randstad.com.ar, buscá «Mecánico/a Especialista en Excavadoras» en San Juan",
+    "publicado": "2026-11-19",
+    "puesto": "Mecánico/a especialista en excavadoras de gran tonelaje",
+    "requisitos": [
+      "Terciario en mecánica, electromecánica o equipo pesado",
+      "Más de 5 años con excavadoras hidráulicas grandes",
+      "Licencia B2 o superior e inglés intermedio"
+    ],
+    "url": "https://www.randstad.com.ar/trabajos/mecanicoa-especialista-en-excavadoras-de-gran-tonelaje-alta-montana_san-juan_47787215/",
+    "vence": "2026-12-18",
+    "visto": "2026-12-15"
+  },
+  {
+    "carrusel": "2026-12-15-empleos-sanjuan",
+    "empresa": "Randstad, para un proyecto minero de gran escala",
+    "estado": "listo",
+    "fuente": "Randstad",
+    "jornada": "",
+    "jornada_txt": "Roster 14x14 · cierra el 18/12",
+    "lugar": "Alta montaña, San Juan · campamento en el sitio",
+    "nota": "Publicado hace más de 24 h; abierto al 15/12 según validThrough del aviso.",
+    "postular": "En randstad.com.ar, buscá «Mecánico/a Especialista de Flota Híbrida» en San Juan",
+    "publicado": "2026-11-19",
+    "puesto": "Mecánico/a especialista de flota híbrida",
+    "requisitos": [
+      "Técnico/a mecánico/a con terciario completo",
+      "Más de 5 años en equipo pesado o en propulsión diésel-eléctrica o híbrida",
+      "Licencia B2 o superior e inglés intermedio"
+    ],
+    "url": "https://www.randstad.com.ar/trabajos/mecanicoa-especialista-de-flota-hibrida-alta-montana_san-juan_47787216/",
+    "vence": "2026-12-18",
+    "visto": "2026-12-15"
+  },
+  {
+    "carrusel": "2026-12-15-empleos-sanjuan",
+    "empresa": "Randstad, para una importante bodega",
+    "estado": "listo",
+    "fuente": "Randstad",
+    "jornada": "",
+    "jornada_txt": "Full time, horario fijo · eventual · cierra el 23/12",
+    "lugar": "San Juan",
+    "nota": "Publicado hace más de 24 h; abierto al 15/12 según validThrough del aviso.",
+    "postular": "En randstad.com.ar, buscá «Manejo de autoelevador» en San Juan",
+    "publicado": "2026-11-24",
+    "puesto": "Conductor/a de autoelevador (clarkista)",
+    "requisitos": [
+      "Secundario completo",
+      "1 año reciente manejando autoelevador, con referencias",
+      "Control de stock y armado de pedidos"
+    ],
+    "url": "https://www.randstad.com.ar/trabajos/manejo-de-autoelevador_san-juan_47812139/",
+    "vence": "2026-12-23",
+    "visto": "2026-12-15"
+  },
+  {
+    "carrusel": "2026-12-15-empleos-sanjuan",
+    "empresa": "Randstad, para una importante bodega",
+    "estado": "listo",
+    "fuente": "Randstad",
+    "jornada": "",
+    "jornada_txt": "Full time · cierra el 23/12",
+    "lugar": "San Juan · presencial en la bodega",
+    "nota": "Publicado hace más de 24 h; abierto al 15/12 según validThrough del aviso.",
+    "postular": "En randstad.com.ar, buscá «Técnico/a Enólogo/a» en San Juan",
+    "publicado": "2026-11-24",
+    "puesto": "Analista o técnico/a de aseguramiento de calidad",
+    "requisitos": [
+      "Técnico/a enólogo/a, en alimentos o afines (terciario o universitario)",
+      "Deseable: 1 año en aseguramiento de calidad",
+      "Control de envasado, etiquetado e insumos"
+    ],
+    "url": "https://www.randstad.com.ar/trabajos/tecnicoa-enologoa-tecnicoa-en-alimento_san-juan_47812141/",
+    "vence": "2026-12-23",
+    "visto": "2026-12-15"
+  },
+  {
+    "carrusel": "2026-12-15-empleos-sanjuan",
+    "empresa": "Randstad, para una importante cadena de hipermercados",
+    "estado": "listo",
+    "fuente": "Randstad",
+    "jornada": "",
+    "jornada_txt": "Full time, turnos rotativos · cierra el 30/12",
+    "lugar": "San Juan · ingreso inmediato",
+    "nota": "Publicado hace más de 24 h; abierto al 15/12 según validThrough del aviso.",
+    "postular": "En randstad.com.ar, buscá «Preventista / Activador» en San Juan",
+    "publicado": "2026-11-13",
+    "puesto": "Preventista / activador (canal mayorista)",
+    "requisitos": [
+      "Secundario completo, con el analítico",
+      "6 meses o más en preventa",
+      "Perfil comercial y buena negociación"
+    ],
+    "url": "https://www.randstad.com.ar/trabajos/preventista-activador-canal-mayorista_san-juan_47757255/",
+    "vence": "2026-12-30",
+    "visto": "2026-12-15"
   }
 ]

@@ -635,13 +635,177 @@ def crecida_noche():
     return granito(im, 33)
 
 
+# --- Escenas pintadas, sin íconos: todo dibujado en el mismo trazo fino que los paisajes ---
+
+LINEA = (70, 52, 40)
+
+
+def follaje(base, poly, escala, seed, verde=(86, 120, 58)):
+    """Rellena un polígono con hojitas de varios verdes, más chicas cuanto más lejos (escala 0..1)."""
+    rng = np.random.default_rng(seed)
+    m = Image.new('L', (SW, SH), 0); ImageDraw.Draw(m).polygon(poly, fill=255)
+    lay = Image.new('RGBA', (SW, SH), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.polygon(poly, fill=tuple(int(c * 0.78) for c in verde) + (255,))
+    xs = [p[0] for p in poly]; ys = [p[1] for p in poly]
+    x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys)
+    area = max(1, (x1 - x0) * (y1 - y0))
+    for _ in range(int(min(5000, area / 90))):
+        x, y = rng.uniform(x0, x1), rng.uniform(y0, y1)
+        t = (y - y0) / max(1, y1 - y0)                    # arriba más luz, abajo más sombra
+        r = rng.uniform(3, 9) * (0.35 + escala)
+        k = rng.uniform(0.75, 1.25) * (1.18 - 0.42 * t)
+        col = tuple(int(np.clip(c * k, 0, 255)) for c in verde)
+        d.ellipse([x - r, y - r * 0.8, x + r, y + r * 0.8], fill=col + (255,))
+    base.paste(lay, (0, 0), Image.composite(lay, Image.new('RGBA', (SW, SH)), m).getchannel('A'))
+
+
+def vinedo(im, vp, y_hor, filas, seed=1, alto=170, ancho=150, sep=300):
+    """Hileras de viña que se van al punto de fuga vp, con postes y la sombra en el suelo."""
+    d = ImageDraw.Draw(im)
+    vx, vy = vp
+    orden = sorted(filas, key=lambda j: -abs(j))           # de afuera hacia el centro: las de adelante tapan
+    for j in orden:
+        xb = vx + j * sep
+        def punto(t, alt=0.0, lado=0.0):
+            s = 1 - t
+            x = xb + (vx - xb) * t + lado * ancho * s
+            y = (SH + 40) + (vy - (SH + 40)) * t - alt * alto * s
+            return (x, y)
+        ts = np.linspace(0, 0.985, 40)
+        sombra = [punto(t, 0, -0.9) for t in ts] + [punto(t, 0, 0.9) for t in ts[::-1]]
+        d.polygon(sombra, fill=(150, 116, 80))
+        lado = 0.5 if j < 0 else -0.5                      # se ve la cara que da al centro
+        poly = [punto(t, 1.0, 0) for t in ts] + [punto(t, 0.0, lado) for t in ts[::-1]]
+        follaje(im, [(round(x), round(y)) for x, y in poly], 1.0, seed * 100 + (j + 50) * 7)
+        d = ImageDraw.Draw(im)
+        for t in (0.0, 0.32, 0.55, 0.7, 0.8, 0.87, 0.92):  # postes, cada vez más juntos
+            x, yb = punto(t, 0, 0); _, yt = punto(t, 1.15, 0)
+            w = max(1, round(9 * (1 - t)))
+            d.line([(x, yb), (x, yt)], fill=(96, 70, 48), width=w)
+        d.line([punto(t, 1.08, 0) for t in ts], fill=(120, 110, 96), width=2)   # alambre
+
+
+def valle(subir=150):
+    """agua_cordillera corrido hacia arriba: cielo, cordillera y cerros verdes hasta y = 620 - subir."""
+    src = paisaje('agua_cordillera', SW, SH, fy=0.0)
+    im = Image.new('RGBA', (SW, SH)); im.paste(src, (0, -subir))
+    return im
+
+
+def hileras_lejos(im, y0, y1, seed=5, n=7):
+    """Viña de costado, lejos: hileras horizontales cada vez más separadas hacia adelante."""
+    for k in range(n):
+        t0 = (k / n) ** 1.6; t1 = ((k + 0.55) / n) ** 1.6
+        ya = y0 + (y1 - y0) * t0; yb = y0 + (y1 - y0) * t1
+        xs = np.arange(0, SW + 21, 20)
+        top = [(x, ya + 3 * np.sin(x / 37 + k)) for x in xs]
+        follaje(im, [(round(x), round(y)) for x, y in top] + [(SW, round(yb)), (0, round(yb))], 0.2 + 0.6 * k / n, seed + k)
+
+
+def alamos(im, y, x0=0, x1=SW, alto=120, paso=34, seed=11):
+    """Cortina de álamos en el horizonte, como las que cortan el viento en las fincas de Cuyo."""
+    rng = np.random.default_rng(seed)
+    for x in range(x0, x1, paso):
+        h = alto * rng.uniform(0.8, 1.15); w = h * 0.2
+        cx = x + rng.uniform(-8, 8)
+        pts = [(cx + w * np.sin(a) * (1 - abs(np.cos(a)) * 0.2), y - h / 2 - h / 2 * np.cos(a)) for a in np.linspace(0, 2 * np.pi, 24)]
+        follaje(im, [(round(a), round(b)) for a, b in pts], 0.05, seed + x, verde=(70, 104, 54))
+
+
+def suelo(im, y_hor, c_lejos=(206, 178, 132), c_cerca=(176, 134, 92)):
+    g = grad(c_lejos, c_cerca, h=SH - y_hor)
+    im.paste(g, (0, y_hor))
+
+
+def tanque(d, x, y_base, w, h, sombra_der=True):
+    """Tanque de acero inoxidable: cilindro con brillo vertical, cono arriba y anillos."""
+    for k in range(w):
+        t = k / w
+        v = 150 + 85 * np.exp(-((t - 0.3) / 0.16) ** 2) - 60 * t ** 2   # brillo a la izquierda
+        c = int(np.clip(v, 90, 245))
+        d.line([(x + k, y_base - h), (x + k, y_base)], fill=(c, c + 4, c + 10))
+    d.polygon([(x, y_base - h), (x + w, y_base - h), (x + w * 0.62, y_base - h - w * 0.32), (x + w * 0.38, y_base - h - w * 0.32)],
+              fill=(196, 202, 210), outline=LINEA)
+    d.rectangle([x, y_base - h, x + w, y_base], outline=LINEA, width=2)
+    for f in (0.25, 0.6):
+        yy = y_base - h * f; d.line([(x, yy), (x + w, yy)], fill=(120, 126, 134), width=2)
+    d.ellipse([x + w * 0.42, y_base - h * 0.2, x + w * 0.58, y_base - h * 0.2 + w * 0.16], fill=(90, 96, 104), outline=LINEA)
+    for k in range(3):                                      # patas
+        xx = x + w * (0.12 + 0.38 * k); d.line([(xx, y_base), (xx, y_base + 14)], fill=LINEA, width=3)
+
+
+def vinedo_sanjuan():
+    """Viñedo en el valle, con la cordillera nevada atrás y una bodega chica a lo lejos."""
+    y_hor = 470
+    im = valle(150)
+    suelo(im, y_hor)
+    alamos(im, y_hor + 8, x1=1150)
+    d = ImageDraw.Draw(im)
+    # bodega a lo lejos: nave blanca con techo de tejas y tanques al costado
+    bx, by = 1180, y_hor + 6
+    d.rectangle([bx, by - 62, bx + 230, by], fill=(238, 228, 206), outline=LINEA, width=2)
+    d.polygon([(bx - 10, by - 62), (bx + 240, by - 62), (bx + 210, by - 88), (bx + 20, by - 88)], fill=(176, 88, 60), outline=LINEA)
+    for k in range(4):
+        d.rectangle([bx + 24 + k * 52, by - 44, bx + 44 + k * 52, by - 22], fill=(92, 74, 60))
+    for k in range(4):
+        tanque(d, bx + 250 + k * 30, by, 24, 58)
+    d.line([(0, y_hor), (SW, y_hor)], fill=(150, 130, 96), width=2)
+    vinedo(im, (760, y_hor), y_hor, range(-5, 6), seed=3, alto=250, ancho=80, sep=340)
+    out = im.filter(ImageFilter.GaussianBlur(0.5))
+    return granito(out, 41)
+
+
+def bodega_tanques():
+    """Patio de una bodega: fila de tanques de acero, la nave, un pallet con cajas y la viña detrás."""
+    y_hor = 470
+    im = valle(150)
+    suelo(im, y_hor, c_lejos=(204, 182, 140), c_cerca=(170, 132, 92))
+    alamos(im, y_hor + 8)
+    hileras_lejos(im, y_hor + 10, 780, seed=9)
+    d = ImageDraw.Draw(im)
+    # nave de la bodega a la derecha
+    nx0, ny = 1020, 760
+    d.rectangle([nx0, ny - 300, SW, ny], fill=(236, 226, 204), outline=LINEA, width=3)
+    d.polygon([(nx0 - 20, ny - 300), (SW, ny - 300), (SW, ny - 360), (nx0 + 30, ny - 360)], fill=(170, 84, 58), outline=LINEA)
+    for k in range(9):
+        d.line([(nx0 + 30 + k * 66, ny - 360), (nx0 + 6 + k * 66, ny - 300)], fill=(140, 66, 46), width=3)
+    d.rectangle([nx0 + 120, ny - 210, nx0 + 380, ny], fill=(96, 78, 62), outline=LINEA, width=3)     # portón
+    for k in range(1, 6):
+        yy = ny - 210 + k * 35; d.line([(nx0 + 120, yy), (nx0 + 380, yy)], fill=(78, 62, 50), width=2)
+    for k in range(3):
+        d.rectangle([nx0 + 430 + k * 50, ny - 240, nx0 + 462 + k * 50, ny - 196], fill=(120, 150, 170), outline=LINEA, width=2)
+    # patio de cemento
+    d.polygon([(0, ny), (SW, ny), (SW, SH), (0, SH)], fill=(188, 182, 170))
+    for k in range(1, 5):
+        yy = ny + int((SH - ny) * (k / 5) ** 1.4); d.line([(0, yy), (SW, yy)], fill=(172, 166, 154), width=2)
+    for x in range(-200, SW + 200, 220):
+        d.line([(800 + (x - 800) * 0.4, ny), (x, SH)], fill=(172, 166, 154), width=2)
+    # fila de tanques
+    for k, (x, w, h) in enumerate(((60, 150, 380), (240, 150, 400), (420, 150, 380), (600, 150, 400), (780, 150, 380))):
+        tanque(d, x, ny + 10, w, h)
+    d.line([(40, ny - 300), (940, ny - 300)], fill=(110, 116, 124), width=6)      # pasarela
+    for x in range(40, 941, 60):
+        d.line([(x, ny - 300), (x, ny - 330)], fill=(110, 116, 124), width=3)
+    d.line([(40, ny - 330), (940, ny - 330)], fill=(110, 116, 124), width=4)
+    # pallet con cajas de vino en el patio
+    px, py = 500, 960
+    d.rectangle([px, py - 22, px + 300, py], fill=(176, 132, 84), outline=LINEA, width=3)
+    for r in range(3):
+        for c in range(4 - (r == 2)):
+            x0 = px + 8 + c * 72 + (r == 2) * 36; y0 = py - 22 - (r + 1) * 58
+            d.rectangle([x0, y0, x0 + 68, y0 + 56], fill=(204, 160, 110), outline=LINEA, width=3)
+            d.line([(x0 + 34, y0), (x0 + 34, y0 + 56)], fill=(176, 130, 84), width=4)
+    out = im.filter(ImageFilter.GaussianBlur(0.5))
+    return granito(out, 42)
+
+
 ESCENAS = {'salud_107': salud_107, 'oficina_contable': oficina_contable, 'mantenimiento': mantenimiento,
            'deposito': deposito, 'diseno': diseno,
            'taller': taller, 'cocina': cocina, 'telecom': telecom, 'laboratorio': laboratorio,
            'crecida': crecida, 'veladero_nieve': veladero_nieve, 'ruta20_autopista': ruta20_autopista,
            'cobre_mercado': cobre_mercado, 'aula_minera': aula_minera, 'planta_minera': planta_minera,
            'antofagasta_empleo': antofagasta_empleo, 'cordillera_tratado': cordillera_tratado,
-           'crecida_noche': crecida_noche}
+           'crecida_noche': crecida_noche, 'vinedo_sanjuan': vinedo_sanjuan, 'bodega_tanques': bodega_tanques}
 
 if __name__ == '__main__':
     for name in sys.argv[1:] or ESCENAS:
