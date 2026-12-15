@@ -1,0 +1,262 @@
+{
+  "id": "2026-12-15-rio-tinto-los-azules",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "mina_sanjuan",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "sorprendida",
+      "kicker": "CALINGASTA · COBRE",
+      "title": [
+        "Rio Tinto *duplica*",
+        "su apuesta en",
+        "Los Azules"
+      ],
+      "title_size": 98,
+      "sub": "Pasaría del 17,2% al 34%",
+      "sticker": [
+        [
+          "×2",
+          96
+        ],
+        [
+          "EN ACCIONES",
+          22
+        ]
+      ],
+      "sticker_r": 165,
+      "pose_height": 600,
+      "pose_dx": 170
+    },
+    {
+      "type": "compare",
+      "pose": "explicando",
+      "kicker": "LA JUGADA",
+      "lead": "Parte de Rio Tinto en McEwen Copper, la empresa dueña de Los Azules",
+      "from": {
+        "value": "17,2%",
+        "label": "hoy"
+      },
+      "to": {
+        "value": "34%",
+        "label": "si cierra (aprox.)"
+      },
+      "badge": "×2",
+      "bubble": "¡Un tercio de la empresa!",
+      "source": "Fuente: Rio Tinto, vía Diario Huarpe, Tiempo de San Juan, Diario de Cuyo y CNBC"
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "LOS SOCIOS",
+      "title": "¿De quién es Los Azules?",
+      "bullets": [
+        {
+          "text": "El proyecto es de McEwen Copper, y su socia mayor es McEwen Inc."
+        },
+        {
+          "text": "Stellantis, la automotriz de Fiat y Peugeot, también es socia"
+        },
+        {
+          "text": "Rio Tinto entra con Nuton, su área que investiga cómo sacar cobre puro con lixiviación"
+        }
+      ],
+      "bubble": "¡Socios de peso!",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Diario Huarpe, Tiempo de San Juan y Diario de Cuyo"
+    },
+    {
+      "type": "points",
+      "pose": "pensando",
+      "kicker": "LO QUE NO SE SABE",
+      "title": "Todavía no está cerrado",
+      "bullets": [
+        {
+          "text": "Rio Tinto no dijo cuánto paga ni a quién le compra las acciones"
+        },
+        {
+          "text": "Separa US$ 4.000 millones para crecer en cobre en el mundo, pero no dijo cuánto va a Los Azules"
+        },
+        {
+          "text": "Espera cerrar la compra «en las próximas semanas»"
+        }
+      ],
+      "bubble": "¡Ojo con esto!",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Rio Tinto, vía Diario Huarpe, Tiempo de San Juan, Diario de Cuyo y CNBC"
+    },
+    {
+      "type": "points",
+      "bg": "agua_cordillera",
+      "pose": "explicando",
+      "kicker": "EL AGUA",
+      "title": "Falta el permiso de agua",
+      "bullets": [
+        {
+          "text": "Las cámaras de proveedores, la Unión Industrial y el intendente de Calingasta piden que Hidráulica lo apruebe"
+        },
+        {
+          "text": "La Junta de Riego de Calingasta dice que no se opone a la minería, pero pide más controles en alta montaña y una comisión con la comunidad"
+        },
+        {
+          "text": "Sin ese permiso, el proyecto no puede avanzar a la construcción",
+          "warn": true
+        }
+      ],
+      "bullet_size": 35,
+      "bubble": "Se decide en Hidráulica",
+      "pose_height": 380,
+      "bubble_dy": 60,
+      "source": "Fuente: Diario Huarpe (14/12) y Tiempo de San Juan (11/12)"
+    },
+    {
+      "type": "timeline",
+      "pose": "senalando",
+      "kicker": "QUÉ SIGUE",
+      "title": "Los próximos pasos",
+      "events": [
+        {
+          "year": "PRONTO",
+          "title": "Rio Tinto cierra la compra",
+          "sub": "si se concreta"
+        },
+        {
+          "year": "2027",
+          "title": "Decisión de inversión",
+          "sub": "McEwen Copper apunta a mediados de año"
+        },
+        {
+          "year": "2030",
+          "title": "Primer cobre",
+          "sub": "según el plan de la empresa",
+          "highlight": true
+        }
+      ],
+      "bubble": "¡A seguirlo!",
+      "pose_height": 400,
+      "bubble_dy": 60,
+      "source": "Fuente: Diario Huarpe, Diario de Cuyo y CNBC"
+    },
+    {
+      "type": "cta",
+      "bg": "agua_cordillera",
+      "pose": "saludo",
+      "kicker": "¿QUÉ OPINÁS?",
+      "title": "¿Le sirve a San Juan?",
+      "bullets": [
+        "Contame en los comentarios",
+        "Compartilo con alguien de Calingasta",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "⛏️ Rio Tinto duplica su apuesta en Los Azules\n\nRio Tinto, una de las mineras más grandes del mundo, anunció el lunes 14/12 que llegó a un acuerdo para subir su parte en McEwen Copper, la dueña del proyecto de cobre Los Azules, en Calingasta. Pasaría del 17,2% a alrededor del 34%.\n\n📌 Lo que se sabe:\n• Lo anunció en su presentación de fin de año, ante las bolsas de Australia y Londres.\n• Entra con Nuton, su área que investiga cómo sacar cobre puro con lixiviación.\n• Espera cerrar la compra «en las próximas semanas».\n\n❓ Lo que no se sabe:\n• Cuánto paga y a quién le compra las acciones.\n• Cuánto de los US$ 4.000 millones que separa para crecer en cobre va a Los Azules.\n\n💧 Lo que falta: Los Azules todavía espera el permiso de agua de Hidráulica. Las cámaras de proveedores, la Unión Industrial y el intendente de Calingasta piden que se apruebe. La Junta de Riego de Calingasta dice que no se opone a la minería, pero pide más controles en alta montaña y una comisión con la comunidad.\n\n📅 Qué sigue: McEwen Copper apunta a decidir la inversión a mediados de 2027 y a producir cobre en 2030.\n\n🇨🇱 Para los de Chile: Rio Tinto también acordó asociarse con Codelco en el litio del salar de Maricunga.\n\n¿Le sirve a San Juan? Te leo en los comentarios 👇\n\nFuentes: Rio Tinto, vía Diario Huarpe, Tiempo de San Juan, Diario de Cuyo y CNBC. Agua: Diario Huarpe y Tiempo de San Juan. Maricunga: Reporte Minero.\n\n#LosAzules #SanJuan #cobre #mineria #RioTinto",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sorprendida frente a una mina de cobre en la cordillera nevada. Texto: Rio Tinto duplica su apuesta en Los Azules. Pasaría del 17,2% al 34%. Un sello dice: por 2 en acciones.",
+    "La jugada: la parte de Rio Tinto en McEwen Copper, la empresa dueña de Los Azules, pasaría del 17,2% hoy a cerca del 34% si se cierra la compra. Es el doble.",
+    "Los socios: el proyecto es de McEwen Copper, y su socia mayor es McEwen Inc.; Stellantis, la automotriz de Fiat y Peugeot, también es socia; Rio Tinto entra con Nuton, su área que investiga cómo sacar cobre puro con lixiviación.",
+    "Lo que no se sabe: Rio Tinto no dijo cuánto paga ni a quién le compra las acciones; separa 4.000 millones de dólares para crecer en cobre en el mundo, pero no dijo cuánto va a Los Azules; espera cerrar la compra en las próximas semanas.",
+    "Falta el permiso de agua. Las cámaras de proveedores, la Unión Industrial y el intendente de Calingasta piden que Hidráulica lo apruebe. La Junta de Riego de Calingasta dice que no se opone a la minería, pero pide más controles en alta montaña y una comisión con la comunidad. Advertencia: sin ese permiso, el proyecto no puede avanzar a la construcción. De fondo, un río entre montañas.",
+    "Los próximos pasos: pronto, Rio Tinto cierra la compra, si se concreta; en 2027, la decisión de inversión, que McEwen Copper apunta a tomar a mediados de año; en 2030, el primer cobre, según el plan de la empresa.",
+    "¿Le sirve a San Juan? Contame en los comentarios, compartilo con alguien de Calingasta y seguí a Pepa Minera para minería de Chile y Argentina."
+  ],
+  "fact_check": [
+    {
+      "claim": "Rio Tinto acordó subir su parte en McEwen Copper del 17,2% a cerca del 34%; lo anunció el 14/12 y espera cerrar en las próximas semanas",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/rio-tinto-acordo-duplicar-su-participacion-en-el-proyecto-minero-los-azules-20261214110300",
+        "https://www.tiempodesanjuan.com/mineria/rio-tinto-apuesta-mas-fuerte-por-san-juan-busca-quedarse-con-el-34-de-los-azules_1797255081",
+        "https://www.diariodecuyo.com.ar/cuyo-minero/rio-tinto-vuelve-apostar-los-azules-duplicara-su-participacion-el-proyecto-cobre-n6591140",
+        "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html"
+      ]
+    },
+    {
+      "claim": "No dijo el monto ni los vendedores; US$ 4.000 millones para cobre a nivel global sin cifra para Los Azules",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/rio-tinto-acordo-duplicar-su-participacion-en-el-proyecto-minero-los-azules-20261214110300",
+        "https://www.tiempodesanjuan.com/mineria/rio-tinto-apuesta-mas-fuerte-por-san-juan-busca-quedarse-con-el-34-de-los-azules_1797255081",
+        "https://www.diariodecuyo.com.ar/cuyo-minero/rio-tinto-vuelve-apostar-los-azules-duplicara-su-participacion-el-proyecto-cobre-n6591140"
+      ]
+    },
+    {
+      "claim": "La compra es a través de Nuton, área de Rio Tinto de lixiviación de cobre",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/mineria/rio-tinto-apuesta-mas-fuerte-por-san-juan-busca-quedarse-con-el-34-de-los-azules_1797255081",
+        "https://www.diariodecuyo.com.ar/cuyo-minero/rio-tinto-vuelve-apostar-los-azules-duplicara-su-participacion-el-proyecto-cobre-n6591140"
+      ]
+    },
+    {
+      "claim": "Socios: McEwen Inc. (mayor) y Stellantis",
+      "status": "ok · sin porcentajes",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/rio-tinto-acordo-duplicar-su-participacion-en-el-proyecto-minero-los-azules-20261214110300",
+        "https://www.mining.com/web/mcewen-lands-rio-tinto-venture-for-argentina-focused-copper-unit/"
+      ]
+    },
+    {
+      "claim": "Permiso de agua pendiente; cámaras, UISJ e intendente piden aprobarlo; la Junta de Riego pide más controles y una comisión",
+      "status": "ok · atribuido",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/industriales-piden-a-hidraulica-aprobar-la-concesion-de-agua-para-los-azules-20261214210000",
+        "https://www.tiempodesanjuan.com/mineria/la-junta-de-riego-de-calingasta-no-aprobo-el-permiso-de-agua-para-los-azules-y-las-camaras-mineras-salieron-al-cruce_1797028685"
+      ]
+    },
+    {
+      "claim": "Decisión de inversión a mediados de 2027 y producción en 2030",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/rio-tinto-acordo-duplicar-su-participacion-en-el-proyecto-minero-los-azules-20261214110300",
+        "https://www.briefs.co/news/copper-demand-drives-4-billion-financing-for-argentine-mine/",
+        "posts/2026-12-09-los-azules-europa.json (BNamericas y MiningSEE: decisión en 2027)"
+      ]
+    },
+    {
+      "claim": "Rio Tinto acordó asociarse con Codelco en el litio de Maricunga",
+      "status": "ok",
+      "sources": [
+        "https://reporteminero.cl/noticia/noticias/2026/12/codelco-rio-tinto-salar-maricunga-litio-2033",
+        "https://www.emol.com/noticias/Economia/2026/07/30/1207144/asociaciones-publico-privada-codelco.html"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Porcentajes de cada socio (46,3%, 18,2%, 13%, 3%, 2,3%)",
+      "why": "Salen solo de Diario Huarpe; Stellantis figura con 18,3% en otra fuente."
+    },
+    {
+      "claim": "Inversión inicial de US$ 3.170 millones",
+      "why": "Una sola fuente en esta tanda."
+    },
+    {
+      "claim": "205.000 t/año los primeros 5 años y vida de 55 años con Nuton",
+      "why": "Solo Tiempo de San Juan."
+    },
+    {
+      "claim": "Más de 3.000 puestos en la construcción",
+      "why": "Es lo que dice una cámara empresaria, sin segunda fuente."
+    },
+    {
+      "claim": "Votación empatada en el Consejo de Hidráulica y 244,2 l/s pedidos",
+      "why": "Solo Diario Huarpe."
+    },
+    {
+      "claim": "Rio Tinto es la segunda minera del mundo",
+      "why": "Solo Tiempo de San Juan; se dice «una de las más grandes»."
+    }
+  ]
+}
