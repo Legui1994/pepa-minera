@@ -1,0 +1,371 @@
+{
+  "id": "2026-12-16-donde-mando-el-cv",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "horario": "a definir (no publicar sin revisión)",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "EMPLEO MINERO",
+      "title": [
+        "¿Dónde mando",
+        "el *CV*?"
+      ],
+      "title_size": 112,
+      "comments": [
+        "¿Dónde puedo enviar mi CV?",
+        "Me interesa trabajar",
+        "¿Cómo hago para entrar?"
+      ],
+      "pose": "pensando",
+      "pose_height": 330,
+      "pose_x": 30,
+      "sticker": [
+        [
+          "30,9%",
+          60
+        ],
+        [
+          "DE LA CHARLA",
+          19
+        ],
+        [
+          "ES EMPLEO Y",
+          19
+        ],
+        [
+          "PROVEEDORES",
+          19
+        ]
+      ],
+      "sticker_r": 150,
+      "sticker_at": [
+        880,
+        1120
+      ],
+      "source": "Dato: informe Minería en Foco (ENTER Comunicación)",
+      "comment_w": 640,
+      "comments_dy": 40
+    },
+    {
+      "type": "goal",
+      "bg": null,
+      "kicker": "SAN JUAN",
+      "title": "¿Cuántos sanjuaninos contrata cada minera?",
+      "title_size": 56,
+      "goal": 80,
+      "goal_label": "80%",
+      "goal_text": "es la meta de trabajadores sanjuaninos que fija la ley",
+      "now_text": "HOY: todavía sin cifras publicadas",
+      "bullets": [
+        "El Ministerio de Minería lanzó un módulo público que va a mostrar cuántos sanjuaninos contrata cada minera",
+        "La ley también fija una meta de 60% de proveedores sanjuaninos"
+      ],
+      "source": "Fuente: Diario Huarpe y Tiempo de San Juan (15/12); Ley 2827-M, vía iProfesional, Ámbito y Tiempo de San Juan"
+    },
+    {
+      "type": "feature",
+      "background": "agua_cordillera",
+      "grade": "cobre",
+      "kicker": "LO PROMETIDO",
+      "title": [
+        "Los empleos que",
+        "*se proyectan*"
+      ],
+      "number": "44.600",
+      "number_label": "empleos directos e indirectos en San Juan, según ASIJEMIN",
+      "label_w": 900,
+      "chips": [
+        "Vicuña: 31.700",
+        "Los Azules: 3.500 en la obra"
+      ],
+      "bullets": [
+        {
+          "text": "Son proyecciones de los proyectos con RIGI: no son vacantes abiertas"
+        },
+        {
+          "text": "Los Azules sigue esperando el permiso de agua",
+          "warn": true
+        }
+      ],
+      "pose": "explicando",
+      "pose_height": 260,
+      "bubble": "¡No son vacantes!",
+      "bubble_dy": 30,
+      "source": "Fuente: ASIJEMIN (gremio de jerárquicos mineros), vía Diario El Zonda y Telesol"
+    },
+    {
+      "type": "feature",
+      "background": "puna_ruta",
+      "grade": "frio",
+      "kicker": "LO REAL",
+      "title": [
+        "«El crecimiento",
+        "*no llega* a todos»"
+      ],
+      "number": "3",
+      "number_label": "departamentos de Catamarca que, para la Federación Económica, quedan afuera",
+      "label_w": 720,
+      "chips": [
+        "Antofagasta de la Sierra",
+        "Belén",
+        "Tinogasta"
+      ],
+      "bullets": [
+        {
+          "text": "Lo dice Marcelo Coll, de la Federación Económica de Catamarca"
+        },
+        {
+          "text": "Es su opinión: no dio cifras",
+          "warn": true
+        }
+      ],
+      "pose": "pensando",
+      "pose_height": 260,
+      "source": "Fuente: Examedia y El Ancasti (una sola fuente)"
+    },
+    {
+      "type": "feature",
+      "background": "salar_jujuy",
+      "kicker": "JUJUY",
+      "kicker_color": [
+        32,
+        118,
+        116
+      ],
+      "title": [
+        "Egresó la primera",
+        "*diplomatura* en litio"
+      ],
+      "number": "26",
+      "number_label": "estudiantes de la UNJu en la primera cohorte",
+      "label_w": 470,
+      "polaroids": [
+        {
+          "src": "salar_jujuy",
+          "crop": [
+            0.5,
+            0.62,
+            2.6
+          ],
+          "caption": "Salar",
+          "x": 560,
+          "y": 400,
+          "w": 250,
+          "angle": -7
+        },
+        {
+          "src": "puna_ruta",
+          "crop": [
+            0.5,
+            0.45,
+            2.4
+          ],
+          "caption": "Puna jujeña",
+          "x": 770,
+          "y": 470,
+          "w": 230,
+          "angle": 6
+        }
+      ],
+      "bullets": [
+        {
+          "text": "Extracción directa de litio: la organizó la empresa CNGR, con prácticas en Palpalá"
+        },
+        {
+          "text": "Por ahora no hay inscripción abierta",
+          "warn": true
+        }
+      ],
+      "pose": "festejando",
+      "pose_height": 250,
+      "source": "Fuente: Gobierno de Jujuy y Jujuy al día (16/12)"
+    },
+    {
+      "type": "ticket",
+      "kicker": "CHILE",
+      "title": [
+        "Codelco tiene",
+        "*convocatorias abiertas*"
+      ],
+      "brand": "CODELCO · CHILE",
+      "headline": "Postulaciones abiertas",
+      "rows": [
+        {
+          "label": "CIERRAN",
+          "text": "Entre el 16 y el 31 de diciembre, según el cargo"
+        },
+        {
+          "label": "EJEMPLO: OPERADOR/A DE MINA",
+          "text": "Enseñanza media completa y experiencia"
+        },
+        {
+          "label": "DÓNDE SE POSTULA",
+          "text": "En el portal de empleos de Codelco"
+        }
+      ],
+      "stub_top": "ÚLTIMO CIERRE",
+      "stub_big": "31",
+      "stub_mid": "DIC",
+      "stub_note": "según el cargo",
+      "pose": "senalando",
+      "pose_height": 300,
+      "bubble": "¡Anotá la fecha!",
+      "bubble_dy": 40,
+      "source": "Fuente: Chile País Minero, BioBioChile y Reporte Minero"
+    },
+    {
+      "type": "chat",
+      "kicker": "OJO: ESTAFA",
+      "title": [
+        "Usan el nombre",
+        "de *Barrick*"
+      ],
+      "chat_name": "Supuesto reclutador",
+      "chat": [
+        {
+          "text": "Hola, recibimos tu CV. Hay un puesto en logística."
+        },
+        {
+          "text": "¿A qué hora podés venir a la entrevista?"
+        },
+        {
+          "text": "A las 10",
+          "me": true
+        },
+        {
+          "text": "Te va a llegar un código para confirmar el turno. ¿Me lo pasás?"
+        }
+      ],
+      "stamp": "ESTAFA",
+      "tag": "EJEMPLO",
+      "steps": [
+        "Un aviso en Instagram promete trabajo en la minera",
+        "Te lleva a un WhatsApp y te piden el CV",
+        "Te llaman y te piden un código para «confirmar la entrevista»"
+      ],
+      "explain": "Ese código es el de tu WhatsApp: si lo das, te roban la cuenta.",
+      "big": "NUNCA",
+      "big_sub": "des un código",
+      "tip": "Barrick publica sus búsquedas en jobs.barrick.com",
+      "source": "Fuente: Diario Huarpe (2/12) y la página de empleos de Barrick"
+    },
+    {
+      "type": "cta",
+      "bg": "mina_sanjuan",
+      "pose": "saludo",
+      "kicker": "GUARDALO",
+      "title": "Entonces, ¿dónde mando el CV?",
+      "bullets": [
+        "Al portal de empleos de cada minera (Barrick: jobs.barrick.com)",
+        "A consultoras con nombre y página propia, como Randstad",
+        "Nunca a un WhatsApp suelto: no pagues ni des códigos"
+      ],
+      "wrap": 860,
+      "pose_height": 430,
+      "bubble": "¡Suerte!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "📄 ¿Dónde mando el CV?\n\nEs de lo que más se pregunta sobre minería en redes. Según el informe Minería en Foco (ENTER Comunicación), el empleo y los proveedores son el 30,9% de la conversación. Acá va lo que hay, lo que se promete y cómo no caer en estafas 👇\n\n🇦🇷 San Juan: el Ministerio de Minería lanzó un módulo público que va a mostrar cuántos sanjuaninos contrata cada minera. La ley fija una meta de 80% de trabajadores sanjuaninos. Todavía no hay cifras publicadas.\n\n📈 Lo prometido: según ASIJEMIN, los proyectos con RIGI proyectan 44.600 empleos directos e indirectos en San Juan (Vicuña, 31.700; Los Azules, 3.500 en la obra). Son proyecciones, no vacantes. Y Los Azules sigue esperando el permiso de agua.\n\n🏔️ Lo real: Marcelo Coll, de la Federación Económica de Catamarca, dice que el crecimiento no llega a Antofagasta de la Sierra, Belén y Tinogasta. Es su opinión; no dio cifras.\n\n🎓 Jujuy: 26 estudiantes de la UNJu terminaron la primera diplomatura en extracción directa de litio, organizada por la empresa CNGR. Por ahora no hay inscripción abierta.\n\n🇨🇱 Chile: Codelco tiene convocatorias que cierran entre el 16 y el 31/12, según el cargo. Para operador/a de mina piden enseñanza media completa y experiencia. Se postula en su portal de empleos.\n\n⚠️ Ojo: circula una estafa con el nombre de Barrick. Un aviso en Instagram te lleva a WhatsApp y después te piden un código. Es el código de tu WhatsApp: nunca lo des. Barrick publica sus búsquedas en jobs.barrick.com.\n\n¿Dónde buscás trabajo vos? Contame 👇 Y guardalo para tenerlo a mano.\n\nFuentes: ENTER Comunicación (vía Acero y Roca), Diario Huarpe, Tiempo de San Juan, ASIJEMIN (vía Diario El Zonda y Telesol), Examedia y El Ancasti, Gobierno de Jujuy, Jujuy al día, Chile País Minero, BioBioChile y Reporte Minero.\n\n#EmpleoMinero #mineria #SanJuan #Chile #trabajo",
+  "alt_text": [
+    "Fondo amarillo casco con franjas negras. Texto: ¿Dónde mando el CV? Un celular muestra un post de minería y de él salen tres comentarios: ¿Dónde puedo enviar mi CV?, Me interesa trabajar, ¿Cómo hago para entrar? Pepa Minera, pensativa. Un sello rojo dice: 30,9% de la charla es empleo y proveedores, según el informe Minería en Foco.",
+    "San Juan: ¿cuántos sanjuaninos contrata cada minera? Mapa de la provincia y una barra con la meta del 80% de trabajadores sanjuaninos que fija la ley; el dato de hoy está en blanco: todavía no hay cifras publicadas. El Ministerio de Minería lanzó un módulo público para mostrarlo, y la ley también fija una meta de 60% de proveedores sanjuaninos.",
+    "Lo prometido: 44.600 empleos directos e indirectos proyectados en San Juan, según el gremio ASIJEMIN. Vicuña, 31.700; Los Azules, 3.500 en la obra. Son proyecciones, no vacantes abiertas, y Los Azules sigue esperando el permiso de agua. De fondo, la cordillera al atardecer.",
+    "Lo real: una ruta de ripio vacía en la Puna. Texto: «El crecimiento no llega a todos». 3 departamentos de Catamarca que, para la Federación Económica, quedan afuera: Antofagasta de la Sierra, Belén y Tinogasta. Lo dice Marcelo Coll; es su opinión, sin cifras.",
+    "Jujuy: egresó la primera diplomatura en extracción directa de litio. 26 estudiantes de la UNJu, organizada por la empresa CNGR, con prácticas en Palpalá. Por ahora no hay inscripción abierta. De fondo, un salar con piletas turquesa y dos fotos instantáneas ilustradas.",
+    "Chile: una entrada sobre fondo cobre. Codelco tiene postulaciones abiertas que cierran entre el 16 y el 31 de diciembre, según el cargo. Para operador o operadora de mina piden enseñanza media completa y experiencia. Se postula en el portal de empleos de Codelco. En el talón: último cierre, 31 de diciembre.",
+    "Ojo, estafa: usan el nombre de Barrick. Pasos: un aviso en Instagram promete trabajo, te lleva a un WhatsApp y te piden el CV, y después te llaman y te piden un código para confirmar la entrevista. Un celular muestra un chat de ejemplo con el sello ESTAFA. Ese código es el de tu WhatsApp: si lo das, te roban la cuenta. Nunca des un código. Barrick publica sus búsquedas en jobs.barrick.com.",
+    "Entonces, ¿dónde mando el CV? Al portal de empleos de cada minera; a consultoras con nombre y página propia, como Randstad; nunca a un WhatsApp suelto: no pagues ni des códigos."
+  ],
+  "fact_check": [
+    {
+      "claim": "Empleo y proveedores son el 30,9% de la conversación digital sobre minería; frases como «¿Dónde puedo enviar mi CV?»",
+      "status": "atribuido",
+      "sources": [
+        "https://aceroyroca.com/2026/12/16/noticias-mineria-en-argentina-litio-cobre-rigi/",
+        "https://www.parlamentario.com/2026/10/29/la-conversacion-digital-sobre-mineria-se-polariza-pero-mantiene-saldo-positivo-impulsado-por-inversiones-y-el-rigi/"
+      ],
+      "note": "Fuente única para el 30,9% (no pude abrir Acero y Roca desde acá). Las frases de los comentarios salen del informe. Va atribuido al informe Minería en Foco (ENTER Comunicación)."
+    },
+    {
+      "claim": "Módulo público de impacto socioeconómico (cuántos sanjuaninos contrata cada minera), lanzado el 15/12, sin cifras todavía",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/san-juan-lanzo-un-sistema-publico-para-medir-el-impacto-socioeconomico-minero-20261215120800",
+        "https://www.tiempodesanjuan.com/mineria/san-juan-lanzo-un-modulo-para-medir-el-impacto-social-y-economico-de-la-mineria_1797352634"
+      ]
+    },
+    {
+      "claim": "Ley 2827-M: meta de 80% de trabajadores y 60% de proveedores sanjuaninos",
+      "status": "ok",
+      "sources": [
+        "https://www.iprofesional.com/economia/456974-la-jugada-de-san-juan-para-obligar-a-que-80-por-ciento-del-empleo-de-empresas-mineras-sea-local",
+        "https://www.ambito.com/energia/san-juan-endurece-el-compre-local-minero-nueva-ley-y-vicuna-acelera-la-incorporacion-proveedores-n6297090",
+        "https://www.tiempodesanjuan.com/mineria/ley-de-desarrollo-local-minero-los-10-puntos-clave-de-un-proyecto-que-blindo-el-consenso-en-san-juan_1781103949"
+      ],
+      "note": "Las fuentes difieren en si es obligación o meta con incentivo fiscal: decimos «meta»."
+    },
+    {
+      "claim": "44.600 empleos directos e indirectos proyectados (Vicuña 31.700; Los Azules 3.500 en construcción)",
+      "status": "atribuido",
+      "sources": [
+        "https://www.diarioelzondasj.com.ar/politica/con-44600-empleos-proyectados-asijemin-reclamo-que-se-aceleren-los-proyectos-mineros",
+        "https://www.telesoldiario.com/politica/asijemin-pidio-acelerar-las-inversiones-mineras-y-priorizar-el-empleo-sanjuanino"
+      ],
+      "note": "Es el comunicado de ASIJEMIN: va atribuido. Otros medios dan «más de 31.000» para Vicuña."
+    },
+    {
+      "claim": "Coll: el crecimiento no llega a Antofagasta de la Sierra, Belén y Tinogasta",
+      "status": "atribuido",
+      "sources": [
+        "Examedia / El Ancasti (según la otra sesión)"
+      ],
+      "note": "No lo pude encontrar desde acá. Opinión sin cifras, fuente única: atribuido y marcado en la lámina."
+    },
+    {
+      "claim": "26 estudiantes en la primera cohorte de la diplomatura en extracción directa de litio (CNGR, UNJu)",
+      "status": "ok",
+      "sources": [
+        "https://prensa.jujuy.gob.ar/estudiantes/estudiantes-jujenos-se-capacitan-incorporarse-al-desarrollo-la-actividad-minera-n126333",
+        "https://www.jujuyaldia.com.ar/2026/12/16/estudiantes-jujenos-se-capacitan-para-incorporarse-al-desarrollo-de-la-actividad-minera/"
+      ],
+      "note": "Prácticas en Palpalá: Página Central y Periferia. «No hay inscripción abierta»: según la otra sesión."
+    },
+    {
+      "claim": "Codelco: convocatorias que cierran entre el 16 y el 31/12; operador/a de mina pide enseñanza media completa y experiencia; postulación en su portal",
+      "status": "ok",
+      "sources": [
+        "Chile País Minero y BioBioChile (según la otra sesión)",
+        "https://www.reporteminero.cl/noticia/noticias/2026/12/codelco-ofertas-laborales-diciembre-2026-postulaciones"
+      ],
+      "note": "La cantidad no va: la otra sesión tiene 17 y Reporte Minero (4/12) cuenta 16."
+    },
+    {
+      "claim": "Estafa con el nombre de Barrick: aviso en Instagram → WhatsApp → piden un código que es el de verificación de WhatsApp",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/intento-de-estafa-en-san-juan-con-falsa-promesa-de-trabajo-en-barrick-202612212510",
+        "https://www.barrick.com/Spanish/unete/default.aspx"
+      ],
+      "note": "El chat de la lámina es un EJEMPLO armado con lo que cuenta la nota; no usamos el número ni el nombre del falso reclutador."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Cantidad exacta de convocatorias de Codelco (16 o 17)",
+      "why": "Las fuentes no coinciden."
+    },
+    {
+      "claim": "Número de teléfono y nombre del falso reclutador",
+      "why": "No difundimos datos de contacto de estafadores ni nombres: no ayuda y puede confundir."
+    },
+    {
+      "claim": "70.000 empleos en la próxima década (estimación del Gobierno provincial)",
+      "why": "No estaba en el pedido y es otra proyección más."
+    }
+  ]
+}

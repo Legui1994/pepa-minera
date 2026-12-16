@@ -75,21 +75,22 @@ def hazard(d, y, h=16):
     for x in range(-h, W + h, 36):
         d.polygon([(x, y + h), (x + 18, y + h), (x + 18 + h, y), (x + h, y)], fill=INK)
 
-def header(d, i, n):
+def header(d, i, n, dark=False):
     hazard(d, 0)
     f = font('black', 30)
     d.ellipse([M, 52, M + 26, 78], fill=GOLD, outline=INK, width=4)
-    d.text((M + 40, 48), 'PEPA MINERA', font=f, fill=INK)
-    progress(d, i, n, W - M, 56)
+    if dark: d.text((M + 40, 48), 'PEPA MINERA', font=f, fill=CREAM, stroke_width=3, stroke_fill=INK)
+    else: d.text((M + 40, 48), 'PEPA MINERA', font=f, fill=INK)
+    progress(d, i, n, W - M, 56, dark)
 
-def progress(d, i, n, right, y):
+def progress(d, i, n, right, y, dark=False):
     """Avance del carrusel: un segmento por lámina; las vistas en dorado, la actual más larga."""
     sw, cw, gap, h = 18, 46, 8, 16
     x = right - (n - 1) * sw - cw - (n - 1) * gap
     for k in range(1, n + 1):
         w = cw if k == i else sw
         fill = COPPER if k == i else GOLD if k < i else (236, 220, 188)
-        d.rounded_rectangle([x, y, x + w, y + h], h // 2, fill=fill, outline=INK if k <= i else MUTED, width=3)
+        d.rounded_rectangle([x, y, x + w, y + h], h // 2, fill=fill, outline=INK if (k <= i or dark) else MUTED, width=3)
         x += w + gap
 
 def bubble(base, text, box_right, y, maxw=520):
@@ -107,10 +108,10 @@ def bubble(base, text, box_right, y, maxw=520):
         d.text((x0 + 32, y + 20 + k * lh), l, font=f, fill=INK)
     return y + bh
 
-def footer(d, text, maxw=560):
+def footer(d, text, maxw=560, label=None):
     if CTX['measure']: return
     f = font('semi', 24); lines = wrap(d, text, f, maxw)
-    if CTX['bg']:   # sobre el fondo, la fuente va en una etiqueta crema para que se lea
+    if CTX['bg'] if label is None else label:   # sobre el fondo, la fuente va en una etiqueta crema para que se lea
         tw = max(tsize(d, l, f)[0] for l in lines)
         y0 = H - 58 - (len(lines) - 1) * 32 - 12
         d.rounded_rectangle([M - 16, y0, M + tw + 16, H - 58 + 24 + 14], 14, fill=CREAM, outline=INK, width=3)
@@ -178,6 +179,7 @@ def topo(im, seed=7, alpha=34):
 GRADES = {   # luz de color (arriba, abajo) que se funde en "luz suave" sobre el fondo pintado
     'cobre': ((255, 128, 52), (150, 70, 60), 0.75),       # atardecer cobrizo
     'amanecer': ((255, 170, 120), (70, 96, 150), 0.6),    # primera luz del turno
+    'frio': ((150, 186, 236), (96, 112, 170), 0.55),      # altura, viento y frío
 }
 def grade(im, kind):
     if not kind: return im.convert('RGBA')
@@ -673,14 +675,347 @@ def slide_calendar(s, i, n):
     footer(ImageDraw.Draw(im), s['source'], maxw=fw)
     return im
 
+# --- Láminas a sangre y piezas dibujadas (celular, entrada, mapa) ---
+
+def full_bg(name, fx=0.5, kind=None, shade=215, reach=700):
+    """Fondo pintado a toda la lámina, con su gradación y un degradé oscuro arriba para el texto."""
+    bg = Image.open(P(f"assets/backgrounds/{name}.png")).convert('RGB')
+    sc = max(W / bg.width, H / bg.height)
+    bg = bg.resize((round(bg.width * sc), round(bg.height * sc)), Image.LANCZOS)
+    x0 = round((bg.width - W) * fx); top = round((bg.height - H) * 0.15)
+    im = grade(bg.crop((x0, top, x0 + W, top + H)), kind)
+    if shade:
+        g = np.zeros((H, W, 4), np.uint8); g[..., :3] = INK
+        g[..., 3] = (np.clip(1 - np.arange(H) / reach, 0, 1) ** 1.3 * shade).astype(np.uint8)[:, None]
+        im.alpha_composite(Image.fromarray(g, 'RGBA'))
+    return im
+
+def rich_line(d, x, y, line, f, base=CREAM, hl=GOLD, stroke=8, stroke_base=None):
+    """Renglón con *palabras* resaltadas."""
+    sb = stroke if stroke_base is None else stroke_base
+    for k, part in enumerate(line.split('*')):
+        if not part: continue
+        st = stroke if k % 2 else sb
+        d.text((x, y), part, font=f, fill=hl if k % 2 else base, stroke_width=st, stroke_fill=INK)
+        x += tsize(d, part, f)[0] + (12 if part.endswith(' ') else 0)
+
+def card_bullets(d, s, x0, x1, y_bottom, fill=CREAM):
+    """Tarjeta crema con puntos (warn=true en rojo), apoyada sobre y_bottom. Devuelve su borde de arriba."""
+    fb = font('bold', s.get('bullet_size', 34)); lh = round(fb.size * 1.24)
+    rows = [(b, wrap(d, b['text'], fb, x1 - x0 - 130)) for b in s['bullets']]
+    hc = sum(len(ls) * lh + 26 for _, ls in rows) + 30
+    yc = y_bottom - hc
+    d.rounded_rectangle([x0 + 6, yc + 8, x1 + 6, y_bottom + 8], 34, fill=(0, 0, 0, 90))
+    d.rounded_rectangle([x0, yc, x1, y_bottom], 34, fill=fill, outline=INK, width=6)
+    y = yc + 24; k = 0
+    for b, ls in rows:
+        if b.get('warn'):
+            d.ellipse([x0 + 30, y - 2, x0 + 82, y + 50], fill=RED, outline=INK, width=4); mk = '!'
+        else:
+            k += 1; mk = str(b.get('n', k))
+            d.rounded_rectangle([x0 + 30, y - 2, x0 + 82, y + 50], 13, fill=GOLD, outline=INK, width=4)
+        fm = font('black', 32); bb = d.textbbox((0, 0), mk, font=fm)
+        d.text((x0 + 56 - (bb[2] - bb[0]) / 2 - bb[0], y + 24 - (bb[3] - bb[1]) / 2 - bb[1]), mk, font=fm, fill=CREAM if b.get('warn') else INK)
+        for j, l in enumerate(ls):
+            d.text((x0 + 104, y + j * lh), l, font=fb, fill=RED if b.get('warn') else INK)
+        y += len(ls) * lh + 26
+    return yc
+
+def polaroid(im, pz):
+    """Foto instantánea hecha con un recorte de nuestros fondos ilustrados, con marco y epígrafe."""
+    w = pz.get('w', 280); ph = round(w * 0.8)
+    card = Image.new('RGBA', (w + 36, ph + 100), (252, 250, 244, 255))
+    src = Image.open(P(f"assets/backgrounds/{pz['src']}.png")).convert('RGB')
+    cx, cy, zoom = pz.get('crop', (0.5, 0.5, 2.0))
+    cw = src.width / zoom; ch = cw * ph / w
+    x0 = min(max(0, cx * src.width - cw / 2), src.width - cw); y0 = min(max(0, cy * src.height - ch / 2), src.height - ch)
+    card.paste(src.crop((round(x0), round(y0), round(x0 + cw), round(y0 + ch))).resize((w, ph), Image.LANCZOS), (18, 18))
+    dd = ImageDraw.Draw(card)
+    dd.rectangle([0, 0, card.width - 1, card.height - 1], outline=(200, 192, 176), width=3)
+    centered(dd, card.width / 2, ph + 40, pz['caption'], fit(dd, pz['caption'], 'black', 34, w), INK)
+    card = card.rotate(pz.get('angle', 0), resample=Image.BICUBIC, expand=True)
+    shadowed(im, card, (pz['x'], pz['y']), blur=10, off=(6, 10), alpha=120)
+
+def slide_feature(s, i, n):
+    """Fondo pintado a sangre: título, un número gigante, chips, fotos y una tarjeta con puntos abajo."""
+    im = full_bg(s['background'], s.get('bg_fx', 0.5), s.get('grade', CTX.get('grade')), s.get('shade', 225), s.get('reach', 860))
+    d = ImageDraw.Draw(im)
+    header(d, i, n, dark=True)
+    pill(d, M, 150, s['kicker'], tuple(s.get('kicker_color', COPPER)))
+    f = font('black', s.get('title_size', 62)); y = 252
+    for line in s['title']:
+        rich_line(d, M, y, line, f, stroke=6); y += round(f.size * 1.18)
+    y += 18
+    fn = font('black', s.get('number_size', 210))
+    b = d.textbbox((0, 0), s['number'], font=fn, stroke_width=10)
+    d.text((M - b[0], y - b[1]), s['number'], font=fn, fill=GOLD, stroke_width=10, stroke_fill=INK)
+    y += b[3] - b[1] + 16
+    fl = font('black', 40)
+    for l in wrap(d, s['number_label'], fl, s.get('label_w', W - 2 * M)):
+        d.text((M, y), l, font=fl, fill=CREAM, stroke_width=5, stroke_fill=INK); y += 52
+    if s.get('chips'):
+        y += 18; x = M; fc = font('black', 32)
+        for c in s['chips']:
+            tw, _ = tsize(d, c, fc)
+            if x + tw + 48 > W - M: x = M; y += 72
+            d.rounded_rectangle([x + 4, y + 6, x + tw + 52, y + 64], 29, fill=(0, 0, 0, 90))
+            d.rounded_rectangle([x, y, x + tw + 48, y + 58], 29, fill=PAPER, outline=INK, width=4)
+            d.text((x + 24, y + 10), c, font=fc, fill=INK); x += tw + 64
+    for pz in s.get('polaroids', []): polaroid(im, pz)
+    d = ImageDraw.Draw(im)
+    yc = card_bullets(d, s, M - 24, W - M + 24, H - 92)
+    if s.get('pose'):
+        p = pepa(s['pose'], s.get('pose_height', 300))
+        px, py = W - 24 - p.width + s.get('pose_dx', 0), yc - p.height + s.get('pose_dy', 14)
+        shadowed(im, p, (px, py), blur=12, alpha=100)
+        if s.get('bubble'): say(im, s, px, py, p, s.get('bubble_dy', 20))
+    footer(ImageDraw.Draw(im), s['source'], maxw=W - 2 * M - 30, label=True)
+    return im
+
+_SJ = []
+def sj_outline():
+    if not _SJ:
+        g = json.load(open(P('assets/geo/san_juan.json')))
+        ring = g['coordinates'][0] if g['type'] == 'Polygon' else max((p[0] for p in g['coordinates']), key=len)
+        lat0 = np.radians(np.mean([c[1] for c in ring]))
+        _SJ.extend((c[0] * np.cos(lat0), -c[1]) for c in ring)
+    return _SJ
+
+def slide_goal(s, i, n):
+    """Meta contra dato: el mapa de la provincia y una barra con la meta marcada y el dato real (o '?')."""
+    im = paper_bg(sun=False); d = ImageDraw.Draw(im)
+    y = title_area(im, d, s, i, n) + 34
+    # mapa de San Juan
+    pts = np.array(sj_outline()); mx, my = pts.min(0); Mx, My = pts.max(0)
+    bw, bh = 380, 540; k = min(bw / (Mx - mx), bh / (My - my))
+    ox = M + 10 + (bw - (Mx - mx) * k) / 2; oy = y + (bh - (My - my) * k) / 2
+    poly = [(ox + (a - mx) * k, oy + (b - my) * k) for a, b in pts]
+    d.polygon([(a + 8, b + 10) for a, b in poly], fill=(0, 0, 0, 40))
+    d.polygon(poly, fill=GOLD, outline=INK, width=6)
+    cxm = ox + (Mx - mx) * k * 0.52; cym = oy + (My - my) * k * 0.5
+    centered(d, cxm, cym - 40, 'SAN', font('black', 40), INK)
+    centered(d, cxm, cym + 6, 'JUAN', font('black', 40), INK)
+    # barra de la meta
+    bx0, bx1 = M + 450, M + 540; by0, by1 = y + 10, y + bh
+    d.rounded_rectangle([bx0 + 6, by0 + 8, bx1 + 6, by1 + 8], 24, fill=(0, 0, 0, 35))
+    d.rounded_rectangle([bx0, by0, bx1, by1], 24, fill=(244, 232, 206), outline=INK, width=5)
+    val = s.get('value')
+    if val is None:   # sin dato: rayado y un signo de pregunta
+        lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+        for t in range(-200, 400, 26):
+            ld.line([(bx0, by1 - 60 - t), (bx1, by1 - t)], fill=MUTED + (110,), width=6)
+        m = Image.new('L', (W, H), 0); ImageDraw.Draw(m).rounded_rectangle([bx0 + 5, by0 + 5, bx1 - 5, by1 - 5], 20, fill=255)
+        im.paste(lay, (0, 0), Image.composite(lay, Image.new('RGBA', (W, H)), m).getchannel('A'))
+        d = ImageDraw.Draw(im)
+        centered(d, (bx0 + bx1) / 2, by1 - 170, '?', font('black', 110), INK)
+    goal = s['goal'] / 100; yg = by1 - (by1 - by0) * goal
+    for x in range(int(bx0 - 26), int(bx1 + 40), 22):
+        d.line([(x, yg), (x + 12, yg)], fill=RED, width=7)
+    d.polygon([(bx1 + 40, yg - 30), (bx1 + 86, yg - 15), (bx1 + 40, yg)], fill=RED, outline=INK, width=3)
+    d.line([(bx1 + 40, yg - 32), (bx1 + 40, yg + 4)], fill=INK, width=5)
+    fz = font('semi', 26)
+    d.text((bx0 - 70, by1 - 18), '0%', font=fz, fill=MUTED); d.text((bx0 - 92, by0 - 4), '100%', font=fz, fill=MUTED)
+    xr = bx1 + 104
+    hero(d, s['goal_label'], yg - 92, size=140, x=xr, maxw=W - M - xr)
+    fl = font('bold', 32); yy = yg + 70
+    for l in wrap(d, s['goal_text'], fl, W - M - xr):
+        d.text((xr, yy), l, font=fl, fill=BROWN); yy += 42
+    fq = font('black', 32); yy = max(yy + 40, by1 - 120)
+    for l in wrap(d, s['now_text'], fq, W - M - xr):
+        d.text((xr, yy), l, font=fq, fill=TEAL); yy += 42
+    # puntos
+    y = by1 + 44; fb = font('bold', 34); lh = 42
+    for k2, b in enumerate(s['bullets']):
+        d.rounded_rectangle([M + 8, y - 2, M + 60, y + 50], 13, fill=GOLD, outline=INK, width=4)
+        centered(d, M + 34, y + 9, str(k2 + 1), font('black', 30), INK)
+        for j, l in enumerate(wrap(d, b, fb, W - 2 * M - 100)):
+            d.text((M + 88, y + j * lh), l, font=fb, fill=INK)
+        y += len(wrap(d, b, fb, W - 2 * M - 100)) * lh + 22
+    footer(ImageDraw.Draw(im), s['source'], maxw=W - 2 * M)
+    return im
+
+def slide_ticket(s, i, n):
+    """Entrada con la fecha de cierre en el talón, sobre fondo cobre."""
+    im = Image.new('RGBA', (W, H), COPPER + (255,))
+    topo(im, seed=11, alpha=60)
+    d = ImageDraw.Draw(im); header(d, i, n, dark=True)
+    pill(d, M, 150, s['kicker'], INK)
+    f = font('black', s.get('title_size', 66)); y = 252
+    for line in s['title']:
+        rich_line(d, M, y, line, f, stroke=6); y += round(f.size * 1.18)
+    tx0, tx1, ty0 = M - 16, W - M + 16, y + 34
+    sw = 250; px = tx1 - sw
+    fsm, ft, flb, ftx = font('black', 28), font('black', 50), font('black', 24), font('bold', 33)
+    mw = px - tx0 - 80
+    blocks = [(r['label'], wrap(d, r['text'], ftx, mw)) for r in s['rows']]
+    th = 40 + 40 + 68 + sum(34 + len(ls) * 42 + 22 for _, ls in blocks) + 20
+    th = max(th, 520)
+    d.rounded_rectangle([tx0 + 8, ty0 + 12, tx1 + 8, ty0 + th + 12], 30, fill=(0, 0, 0, 80))
+    d.rounded_rectangle([tx0, ty0, tx1, ty0 + th], 30, fill=CREAM, outline=INK, width=6)
+    for yy in (ty0, ty0 + th):   # muescas del troquel
+        d.ellipse([px - 28, yy - 28, px + 28, yy + 28], fill=COPPER, outline=INK, width=6)
+        d.rectangle([px - 30, yy - 31 if yy == ty0 else yy, px + 30, yy if yy == ty0 else yy + 31], fill=COPPER)
+    for yy in range(ty0 + 44, ty0 + th - 40, 26):
+        d.line([(px, yy), (px, yy + 13)], fill=INK, width=5)
+    x = tx0 + 40; yy = ty0 + 36
+    d.text((x, yy), s['brand'], font=fsm, fill=COPPER); yy += 40
+    d.text((x, yy), s['headline'], font=ft, fill=INK); yy += 68
+    for lab, ls in blocks:
+        d.text((x, yy), lab, font=flb, fill=MUTED); yy += 34
+        for l in ls: d.text((x, yy), l, font=ftx, fill=INK); yy += 42
+        yy += 22
+    cx = px + sw / 2; yy = ty0 + 60
+    yy += centered(d, cx, yy, s['stub_top'], font('black', 30), COPPER) + 22
+    yy += centered(d, cx, yy, s['stub_big'], font('black', 170), INK) + 18
+    yy += centered(d, cx, yy, s['stub_mid'], font('black', 56), INK) + 24
+    centered(d, cx, yy, s['stub_note'], fit(d, s['stub_note'], 'bold', 28, sw - 30), BROWN)
+    if s.get('pose'):
+        p = pepa(s['pose'], s.get('pose_height', 330))
+        ppx, ppy = W - 30 - p.width, H - 36 - p.height
+        shadowed(im, p, (ppx, ppy), blur=12, alpha=100)
+        if s.get('bubble'): say(im, s, ppx, ppy, p, s.get('bubble_dy', 40))
+        fw = ppx - M - 30
+    else:
+        fw = W - 2 * M
+    footer(ImageDraw.Draw(im), s['source'], maxw=fw, label=True)
+    return im
+
+def phone(w, h, screen):
+    """Celular dibujado: cuerpo tinta, pantalla crema. screen(d, x0, y0, x1, y1, layer) dibuja adentro."""
+    lay = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.rounded_rectangle([0, 0, w - 1, h - 1], 60, fill=INK)
+    d.rounded_rectangle([16, 16, w - 17, h - 17], 46, fill=(252, 249, 242))
+    screen(d, 16, 16, w - 17, h - 17, lay)
+    d.rounded_rectangle([w / 2 - 60, 26, w / 2 + 60, 52], 13, fill=INK)        # cámara
+    return lay
+
+def comment_card(text, w, col, angle):
+    f = font('bold', 34); scratch = ImageDraw.Draw(Image.new('RGB', (10, 10)))
+    lines = wrap(scratch, text, f, w - 140)
+    h = 74 + len(lines) * 42 + 34
+    lay = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.rounded_rectangle([0, 0, w - 1, h - 1], 30, fill='white', outline=INK, width=5)
+    d.ellipse([22, 22, 82, 82], fill=col, outline=INK, width=4)
+    d.ellipse([42, 32, 62, 52], fill=CREAM); d.chord([32, 52, 72, 92], 180, 360, fill=CREAM)   # silueta genérica
+    d.rounded_rectangle([102, 28, 102 + 150, 44], 8, fill=(222, 214, 200))
+    for k, l in enumerate(lines): d.text((102, 56 + k * 42), l, font=f, fill=INK)
+    d.text((102, 56 + len(lines) * 42 + 4), 'Responder', font=font('semi', 22), fill=MUTED)
+    return lay.rotate(angle, resample=Image.BICUBIC, expand=True)
+
+def slide_hook(s, i, n):
+    """Tapa de gancho: fondo amarillo casco con franjas negras, un celular y los comentarios que salen de él."""
+    im = Image.new('RGBA', (W, H), GOLD + (255,))
+    topo(im, seed=5, alpha=46)
+    d = ImageDraw.Draw(im)
+    for x in range(-200, W + 200, 64):                               # franja ancha de seguridad abajo
+        d.polygon([(x, H), (x + 32, H), (x + 32 + 70, H - 70), (x + 70, H - 70)], fill=INK)
+    d.rectangle([0, H - 74, W, H - 70], fill=INK)
+    hazard(d, 0)
+    pill(d, M, 70, s['kicker'], INK)
+    f = font('black', s.get('title_size', 112)); y = 168
+    for line in s['title']:
+        rich_line(d, M, y, line, f, base=INK, hl=CREAM, stroke=8, stroke_base=0); y += round(f.size * 1.14)
+    def screen(dd, x0, y0, x1, y1, lay):
+        yy = y0 + 64
+        dd.ellipse([x0 + 22, yy, x0 + 66, yy + 44], fill=GOLD, outline=INK, width=3)
+        dd.text((x0 + 80, yy + 8), 'pepaminera', font=font('black', 24), fill=INK); yy += 62
+        src = Image.open(P(f"assets/backgrounds/{s.get('post_bg', 'mina_sanjuan')}.png")).convert('RGB')
+        ph = round((x1 - x0) * 0.9); pw = x1 - x0
+        cw = min(src.width, round(src.height * pw / ph)); ch = round(cw * ph / pw); cx0 = (src.width - cw) // 2
+        crop = src.crop((cx0, src.height - ch, cx0 + cw, src.height)).resize((pw, ph), Image.LANCZOS)
+        lay.paste(crop, (x0, yy)); yy += ph + 20
+        dd.text((x0 + 22, yy), 'EMPLEO MINERO', font=font('black', 26), fill=COPPER); yy += 40
+        for wdt in (0.8, 0.6): dd.rounded_rectangle([x0 + 22, yy, x0 + 22 + (x1 - x0 - 44) * wdt, yy + 14], 7, fill=(222, 214, 200)); yy += 26
+    ph_im = phone(400, 800, screen).rotate(-6, resample=Image.BICUBIC, expand=True)
+    shadowed(im, ph_im, (W - ph_im.width - 20, y + 10), blur=18, off=(10, 16), alpha=120)
+    yc = y + s.get('comments_dy', 60)
+    cols = [TEAL, COPPER, BROWN, RED]
+    for k, (t, dx, ang) in enumerate(zip(s['comments'], (0, 60, 10), (2, -2, 1.5))):
+        c = comment_card(t, s.get('comment_w', 600), cols[k % 4], ang)
+        shadowed(im, c, (M - 10 + dx, yc), blur=10, off=(6, 10), alpha=110)
+        yc += c.height - 6
+    p = pepa(s['pose'], s.get('pose_height', 360))
+    shadowed(im, p, (s.get('pose_x', 40), H - 78 - p.height), blur=14, alpha=110)
+    if 'sticker' in s: sticker(im, s['sticker'], *s.get('sticker_at', (860, 1120)), r=s.get('sticker_r', 150))
+    d = ImageDraw.Draw(im)
+    fs = font('semi', 24); t = s['source']; tw, _ = tsize(d, t, fs)
+    d.rounded_rectangle([W - M - tw - 20, H - 122, W - M + 12, H - 84], 12, fill=CREAM, outline=INK, width=3)
+    d.text((W - M - tw - 4, H - 117), t, font=fs, fill=INK)
+    return im
+
+def slide_chat(s, i, n):
+    """Alerta de estafa: los pasos a la izquierda, el chat de ejemplo en un celular y el consejo grande abajo."""
+    im = Image.new('RGBA', (W, H), (40, 28, 24, 255))
+    topo(im, seed=13, alpha=70)
+    d = ImageDraw.Draw(im); header(d, i, n, dark=True)
+    pill(d, M, 150, s['kicker'], RED)
+    f = font('black', s.get('title_size', 62)); y = 252
+    for line in s['title']:
+        rich_line(d, M, y, line, f, stroke=6); y += round(f.size * 1.18)
+    def screen(dd, x0, y0, x1, y1, lay):
+        dd.rectangle([x0, y0 + 50, x1, y0 + 118], fill=(214, 204, 186))
+        dd.ellipse([x0 + 18, y0 + 62, x0 + 62, y0 + 106], fill=MUTED)
+        dd.text((x0 + 76, y0 + 64), s.get('chat_name', 'Reclutador'), font=font('black', 24), fill=INK)
+        dd.text((x0 + 76, y0 + 92), 'cuenta de empresa', font=font('semi', 18), fill=BROWN)
+        yy = y0 + 140; fm = font('bold', 24)
+        for m in s['chat']:
+            me = m.get('me'); ls = wrap(dd, m['text'], fm, (x1 - x0) * 0.72)
+            bw = max(tsize(dd, l, fm)[0] for l in ls) + 34; bh = len(ls) * 31 + 22
+            bx = x1 - 16 - bw if me else x0 + 16
+            dd.rounded_rectangle([bx, yy, bx + bw, yy + bh], 18, fill=(214, 240, 206) if me else 'white', outline=(170, 160, 146), width=2)
+            for k, l in enumerate(ls): dd.text((bx + 17, yy + 10 + k * 31), l, font=fm, fill=INK)
+            yy += bh + 16
+    pw, phh = s.get('phone_w', 370), s.get('phone_h', 660)
+    ph_im = phone(pw, phh, screen)
+    st = Image.new('RGBA', (pw, phh), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
+    fs = font('black', 74); tw, th = tsize(sd, s['stamp'], fs)
+    sx, sy = (pw - tw) / 2, phh * 0.66
+    sd.rounded_rectangle([sx - 22, sy - 14, sx + tw + 22, sy + th + 34], 16, outline=RED + (235,), width=9)
+    sd.text((sx, sy), s['stamp'], font=fs, fill=RED + (235,))
+    ph_im.alpha_composite(st.rotate(18, resample=Image.BICUBIC))
+    ph_im = ph_im.rotate(-4, resample=Image.BICUBIC, expand=True)
+    phx, phy = W - ph_im.width - 26, y + 26
+    shadowed(im, ph_im, (phx, phy), blur=18, off=(10, 16), alpha=150)
+    d = ImageDraw.Draw(im)
+    tag = s.get('tag', 'EJEMPLO'); ft = font('black', 26); tw, _ = tsize(d, tag, ft)
+    d.rounded_rectangle([phx + 40, phy - 20, phx + 40 + tw + 36, phy + 22], 21, fill=GOLD, outline=INK, width=4)
+    d.text((phx + 58, phy - 12), tag, font=ft, fill=INK)
+    # pasos
+    x0, x1 = M, phx - 20; yy = y + 40; fb = font('bold', 34)
+    for k, t in enumerate(s['steps'], 1):
+        d.ellipse([x0, yy - 4, x0 + 54, yy + 50], fill=RED, outline=CREAM, width=4)
+        centered(d, x0 + 27, yy + 8, str(k), font('black', 30), CREAM)
+        ls = wrap(d, t, fb, x1 - x0 - 80)
+        for j, l in enumerate(ls): d.text((x0 + 76, yy + j * 42), l, font=fb, fill=CREAM)
+        yy += len(ls) * 42 + 30
+    fe = font('bold', 32)
+    for l in wrap(d, s['explain'], fe, x1 - x0):
+        d.text((x0, yy), l, font=fe, fill=GOLD); yy += 42
+    # consejo grande en la columna de la izquierda, bajo los pasos
+    yb = yy + 26
+    fn = font('black', s.get('big_size', 124))
+    b = d.textbbox((0, 0), s['big'], font=fn, stroke_width=9)
+    d.text((M - b[0], yb - b[1]), s['big'], font=fn, fill=GOLD, stroke_width=9, stroke_fill=INK)
+    yb += b[3] - b[1] + 12
+    for l in wrap(d, s['big_sub'], font('black', 54), x1 - x0):
+        d.text((M, yb), l, font=font('black', 54), fill=CREAM); yb += 62
+    # el dato útil, en una franja dorada abajo
+    ft2 = font('black', 34); tl = wrap(d, s['tip'], ft2, W - 2 * M - 60)
+    hb = len(tl) * 44 + 36; yt = H - 100 - hb
+    d.rounded_rectangle([M - 16, yt, W - M + 16, yt + hb], 26, fill=GOLD, outline=INK, width=5)
+    for j, l in enumerate(tl): d.text((M + 14, yt + 18 + j * 44), l, font=ft2, fill=INK)
+    footer(ImageDraw.Draw(im), s['source'], maxw=W - 2 * M - 30, label=True)
+    return im
+
 RENDER = {'job': slide_job, 'timeline': slide_timeline, 'points': slide_points, 'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta,
-          'bars': slide_bars, 'versus': slide_versus, 'calendar': slide_calendar}
+          'bars': slide_bars, 'versus': slide_versus, 'calendar': slide_calendar,
+          'feature': slide_feature, 'goal': slide_goal, 'ticket': slide_ticket, 'hook': slide_hook, 'chat': slide_chat}
 
 def main(post_path, out_dir):
     post = json.load(open(post_path)); os.makedirs(out_dir, exist_ok=True)
     slides = post['slides']; n = len(slides); ims = []
     for i, s in enumerate(slides, 1):
-        bg = None if s['type'] == 'cover' else s.get('bg', post.get('inner_bg'))
+        bg = None if s['type'] in ('cover', 'hook', 'feature', 'ticket', 'chat') else s.get('bg', post.get('inner_bg'))
         CTX.update(measure=False, bg=None, panel=None, grade=post.get('grade'))
         if bg and s['type'] == 'job':
             CTX['bg'] = bg      # el aviso arma su propio banner

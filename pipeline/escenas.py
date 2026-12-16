@@ -799,13 +799,173 @@ def bodega_tanques():
     return granito(out, 42)
 
 
+def volcan(d, cx, base, w, h, col, nieve=0.0, seed=0, sombra=0.82):
+    """Cono volcánico de laderas cóncavas, con la cara derecha en sombra y la cumbre nevada."""
+    rng = np.random.default_rng(seed)
+    ts = np.linspace(-1, 1, 61)
+    prof = [(cx + t * w, base - h * min(1, (1 - abs(t)) ** 1.7 / 0.86) + rng.uniform(-2, 2)) for t in ts]
+    d.polygon(prof + [(cx + w, base), (cx - w, base)], fill=col)
+    osc = tuple(int(c * sombra) for c in col)
+    der = [p for p in prof if p[0] >= cx - w * 0.04]
+    d.polygon(der + [(cx + w, base), (cx + w * 0.1, base)], fill=osc)
+    for q in rng.uniform(-0.8, 0.8, 9):                     # quebradas que bajan de la cumbre
+        x0 = cx + q * w * 0.18; y0 = base - h * 0.8
+        x1 = cx + q * w * 1.05; c = tuple(int(v * (0.9 if q < 0 else 0.74)) for v in col)
+        d.line([(x0, y0), ((x0 + x1) / 2 + rng.uniform(-8, 8), (y0 + base) / 2), (x1, base)], fill=c, width=2)
+    if nieve:
+        lim = base - h * (1 - nieve)
+        cap = [(x, y) for x, y in prof if y < lim]
+        if len(cap) > 2:
+            borde = [(x, lim + rng.uniform(-6, 10) + 14 * np.sin(x / 9)) for x, _ in cap[::-1]]
+            d.polygon(cap + borde, fill=(240, 242, 248))
+            mitad = [(x, y) for x, y in cap if x >= cx - w * 0.04]
+            if len(mitad) > 2:
+                d.polygon(mitad + [(x, y) for x, y in borde if x >= cx - w * 0.04], fill=(204, 210, 228))
+
+
+def cordon_suave(d, y0, amp, col, seed, paso=24):
+    """Serranía baja y suave, rellena hasta abajo."""
+    rng = np.random.default_rng(seed)
+    xs = np.arange(-paso, SW + paso + 1, paso)
+    fase = rng.uniform(0, 6.3, 3)
+    pts = [(x, y0 - amp * (0.55 * np.sin(x / 260 + fase[0]) + 0.3 * np.sin(x / 97 + fase[1]) + 0.15 * np.sin(x / 41 + fase[2]))) for x in xs]
+    d.polygon(pts + [(SW, SH), (0, SH)], fill=col)
+
+
+def matas(im, y0, y1, n, seed, evitar=None, col=(198, 170, 98)):
+    """Paja brava: matas de pasto duro, más grandes cuanto más cerca."""
+    rng = np.random.default_rng(seed); d = ImageDraw.Draw(im)
+    pts = sorted(((rng.uniform(-40, SW + 40), y0 + (y1 - y0) * rng.uniform(0, 1) ** 1.8) for _ in range(n)), key=lambda p: p[1])
+    for x, y in pts:
+        if evitar and evitar(x, y): continue
+        k = 0.15 + 0.85 * (y - y0) / (y1 - y0)
+        r = 34 * k; hgt = 46 * k
+        d.ellipse([x - r, y - 4 * k, x + r, y + 6 * k], fill=(120, 104, 84))       # sombra en el suelo
+        for b in range(int(14 + 20 * k)):
+            a = rng.uniform(-1.2, 1.2); L = hgt * rng.uniform(0.6, 1.1)
+            tono = rng.uniform(0.78, 1.12)
+            c = tuple(int(np.clip(v * tono, 0, 255)) for v in col)
+            d.line([(x + a * r * 0.3, y), (x + a * r * 0.95, y - L)], fill=c, width=max(1, round(2.4 * k)))
+
+
+def cielo_puna(im, seed, y_hor):
+    """Nubes lenticulares (típicas del viento de altura) y bruma sobre el horizonte."""
+    rng = np.random.default_rng(seed)
+    lay = Image.new('RGBA', (SW, SH), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    for _ in range(3):
+        cx, cy, w = rng.uniform(150, 1450), rng.uniform(60, 200), rng.uniform(220, 420)
+        for k in range(4):
+            ww = w * (1 - 0.18 * k); hh = 16 + 5 * k
+            d.ellipse([cx - ww, cy - hh - 9 * k, cx + ww, cy + hh - 9 * k], fill=(246, 246, 252, 120 + 25 * k))
+    im.alpha_composite(lay.filter(ImageFilter.GaussianBlur(5)))
+    bruma = np.zeros((SH, SW, 4), np.uint8); bruma[..., :3] = (222, 222, 236)
+    yy = np.arange(SH)[:, None]
+    bruma[..., 3] = np.clip(150 * np.exp(-((yy - y_hor) / 70.0) ** 2), 0, 255).astype(np.uint8)
+    return bruma
+
+
+def puna_ruta():
+    """La Puna: una ruta de ripio vacía que se pierde entre volcanes, con paja brava a los costados."""
+    y_hor = 560
+    im = grad((96, 140, 196), (214, 214, 226))
+    d = ImageDraw.Draw(im)
+    for x, w, h, c, nv, sd in ((1180, 300, 190, (160, 158, 188), 0.0, 7), (230, 360, 230, (150, 150, 182), 0.3, 1),
+                               (760, 460, 360, (138, 136, 170), 0.24, 2), (1420, 330, 280, (146, 144, 176), 0.3, 3)):
+        volcan(d, x, y_hor + 10, w, h, c, nieve=nv, seed=sd)
+    bruma = cielo_puna(im, 3, y_hor)
+    im.alpha_composite(Image.fromarray(bruma, 'RGBA')); d = ImageDraw.Draw(im)
+    cordon_suave(d, y_hor + 4, 26, (168, 150, 150), 5)
+    cordon_suave(d, y_hor + 30, 18, (182, 160, 140), 6)
+    # el llano: frío lejos, ocre cerca
+    llano = grad((196, 182, 162), (176, 146, 110), h=SH - y_hor - 40)
+    im.paste(llano, (0, y_hor + 40))
+    d = ImageDraw.Draw(im)
+    rng = np.random.default_rng(8)
+    for _ in range(260):                                   # vetas de tierra y piedritas
+        y = y_hor + 44 + (SH - y_hor) * rng.uniform(0, 1) ** 1.7; k = (y - y_hor) / (SH - y_hor)
+        x = rng.uniform(0, SW); L = 40 + 140 * k
+        d.line([(x, y), (x + L, y + rng.uniform(-2, 2))], fill=(164, 136, 104) if rng.uniform() < 0.6 else (206, 188, 160), width=max(1, round(3 * k)))
+    # la ruta de ripio hacia el punto de fuga
+    vx, vy = 830, y_hor + 42
+    def borde(t, lado):
+        return (vx + (lado * 330 + (800 - vx) * 0) * t + (800 - vx) * t * 0, vy + (SH + 20 - vy) * t)
+    izq = [(vx - 4 + (470 - vx) * t ** 1.0, vy + (SH + 20 - vy) * t) for t in np.linspace(0, 1, 30)]
+    der = [(vx + 4 + (1190 - vx) * t ** 1.0, vy + (SH + 20 - vy) * t) for t in np.linspace(0, 1, 30)]
+    d.polygon(izq + der[::-1], fill=(214, 194, 160))
+    for f, c in ((0.3, (196, 172, 136)), (0.7, (196, 172, 136))):   # huellas de ruedas
+        hu = [(a[0] + (b[0] - a[0]) * f, a[1]) for a, b in zip(izq, der)]
+        for j in range(len(hu) - 1):
+            t = j / len(hu)
+            d.line([hu[j], hu[j + 1]], fill=c, width=max(1, round(16 * t)))
+    for j in range(0, 30, 1):                               # piedras sueltas sobre la ruta
+        t = rng.uniform(0.1, 1); a = izq[int(t * 29)]; b = der[int(t * 29)]
+        x = a[0] + (b[0] - a[0]) * rng.uniform(0.05, 0.95); y = a[1]; r = 2 + 6 * t
+        d.ellipse([x - r, y - r * 0.6, x + r, y + r * 0.6], fill=(170, 150, 124))
+    def en_ruta(x, y):
+        t = (y - vy) / (SH + 20 - vy)
+        return vx + (470 - vx) * t - 30 * t < x < vx + (1190 - vx) * t + 30 * t
+    matas(im, y_hor + 46, SH + 30, 420, 9, evitar=en_ruta)
+    out = im.filter(ImageFilter.GaussianBlur(0.6))
+    return granito(out, 51)
+
+
+def salar_jujuy():
+    """Salar de la Puna jujeña: costra blanca, piletas turquesa y cerros rojizos con nieve."""
+    y_hor = 500
+    im = grad((60, 118, 190), (206, 222, 236))
+    d = ImageDraw.Draw(im)
+    for x, w, h, c, nv, sd in ((1000, 280, 160, (160, 136, 146), 0.0, 9), (180, 320, 210, (150, 128, 140), 0.22, 4),
+                               (640, 420, 290, (140, 120, 136), 0.25, 5), (1360, 400, 240, (150, 126, 136), 0.2, 6)):
+        volcan(d, x, y_hor + 6, w, h, c, nieve=nv, seed=sd)
+    bruma = cielo_puna(im, 4, y_hor)
+    im.alpha_composite(Image.fromarray(bruma, 'RGBA')); d = ImageDraw.Draw(im)
+    cordon_suave(d, y_hor + 4, 30, (184, 122, 92), 7)
+    cordon_suave(d, y_hor + 24, 16, (204, 146, 104), 8)
+    # costra de sal
+    sal = grad((236, 236, 234), (248, 246, 240), h=SH - y_hor - 30)
+    im.paste(sal, (0, y_hor + 30))
+    d = ImageDraw.Draw(im)
+    rng = np.random.default_rng(12)
+    vx, vy = 800, y_hor + 30
+    # polígonos de la costra: filas que se abren hacia adelante, con bordes levantados
+    filas = [vy + (SH + 40 - vy) * (k / 16) ** 1.9 for k in range(1, 17)]
+    for k, y in enumerate(filas):
+        t = (y - vy) / (SH - vy)
+        pts = [(x, y + rng.uniform(-3, 3) * (0.3 + t) + 5 * t * np.sin(x / (30 + 90 * t) + k)) for x in range(0, SW + 21, 20)]
+        d.line(pts, fill=(208, 206, 198), width=max(1, round(1 + 4 * t)))
+        if k:
+            y0 = filas[k - 1]; paso = 40 + 260 * t
+            for x in np.arange(rng.uniform(0, paso), SW, paso):
+                xb = vx + (x - vx) * 1.0; xt = vx + (x - vx) * ((y0 - vy) / max(1, y - vy))
+                d.line([(xt + rng.uniform(-6, 6), y0), (xb + rng.uniform(-8, 8), y)], fill=(212, 210, 202), width=max(1, round(1 + 3 * t)))
+    # piletas turquesa en perspectiva, separadas por bordos blancos
+    tonos = [(64, 190, 196), (104, 208, 204), (40, 156, 178), (132, 214, 200), (52, 176, 190), (90, 200, 206)]
+    yA, yB = y_hor + 60, y_hor + 150
+    for j, x0 in enumerate(range(120, 1500, 230)):
+        a = (vx + (x0 - vx) * 0.55, yA); b = (vx + (x0 + 205 - vx) * 0.55, yA)
+        c = (vx + (x0 + 205 - vx) * 0.9, yB); e = (vx + (x0 - vx) * 0.9, yB)
+        d.polygon([a, b, c, e], fill=tonos[j % len(tonos)], outline=(246, 246, 242))
+        d.line([a, b], fill=(246, 246, 242), width=3); d.line([e, c], fill=(246, 246, 242), width=5)
+        d.line([(a[0] + 8, a[1] + 10), (b[0] - 10, b[1] + 10)], fill=(200, 238, 236), width=2)   # brillo
+    yC = y_hor + 168
+    for j, x0 in enumerate(range(-80, 1700, 300)):
+        a = (vx + (x0 - vx) * 0.95, yC); b = (vx + (x0 + 270 - vx) * 0.95, yC)
+        c = (vx + (x0 + 270 - vx) * 1.45, yC + 120); e = (vx + (x0 - vx) * 1.45, yC + 120)
+        d.polygon([a, b, c, e], fill=tonos[(j + 3) % len(tonos)])
+        d.line([a, b], fill=(246, 246, 242), width=4); d.line([e, c], fill=(246, 246, 242), width=7)
+        d.line([(a[0] + 12, a[1] + 16), (b[0] - 14, b[1] + 16)], fill=(200, 238, 236), width=3)
+    out = im.filter(ImageFilter.GaussianBlur(0.6))
+    return granito(out, 52)
+
+
 ESCENAS = {'salud_107': salud_107, 'oficina_contable': oficina_contable, 'mantenimiento': mantenimiento,
            'deposito': deposito, 'diseno': diseno,
            'taller': taller, 'cocina': cocina, 'telecom': telecom, 'laboratorio': laboratorio,
            'crecida': crecida, 'veladero_nieve': veladero_nieve, 'ruta20_autopista': ruta20_autopista,
            'cobre_mercado': cobre_mercado, 'aula_minera': aula_minera, 'planta_minera': planta_minera,
            'antofagasta_empleo': antofagasta_empleo, 'cordillera_tratado': cordillera_tratado,
-           'crecida_noche': crecida_noche, 'vinedo_sanjuan': vinedo_sanjuan, 'bodega_tanques': bodega_tanques}
+           'crecida_noche': crecida_noche, 'vinedo_sanjuan': vinedo_sanjuan, 'bodega_tanques': bodega_tanques,
+           'puna_ruta': puna_ruta, 'salar_jujuy': salar_jujuy}
 
 if __name__ == '__main__':
     for name in sys.argv[1:] or ESCENAS:
