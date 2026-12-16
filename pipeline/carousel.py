@@ -416,7 +416,8 @@ def slide_timeline(s, i, n):
 FOCO = {'mina_sanjuan': 0.56, 'mina_oro_sanjuan': 0.56, 'ruta_camiones_pacifico': 0.64, 'agua_cordillera': 0.5,
         'salud_107': 0.64, 'oficina_contable': 0.5, 'mantenimiento': 0.62, 'deposito': 0.56, 'diseno': 0.46,
         'taller': 0.55, 'cocina': 0.5, 'telecom': 0.52, 'laboratorio': 0.52, 'crecida': 0.66,
-        'vinedo_sanjuan': 0.55, 'bodega_tanques': 0.6}
+        'vinedo_sanjuan': 0.55, 'bodega_tanques': 0.6, 'calle_sanjuan': 0.56, 'obra_ciudad': 0.46,
+        'deposito_racks': 0.5}
 
 def banner_bg(name, band, fy, vis=None):
     """Fondo de aviso: la imagen nítida arriba (alto 'band') y la misma, desenfocada y oscura, abajo.
@@ -442,8 +443,12 @@ def job_content(d, s, y):
     y += 6; fe = font('bold', 34)
     for l in wrap(d, s['empresa'], fe, W - 2 * M):
         d.text((M, y), l, font=fe, fill=BROWN); y += 44
+    if s.get('tarea'):   # qué se hace en el puesto, en una o dos líneas
+        y += 8; ft = font('semi', 30)
+        for l in wrap(d, s['tarea'], ft, W - 2 * M):
+            d.text((M, y), l, font=ft, fill=INK); y += 40
     y += 16; x = M; fc = font('bold', 30)
-    for c in [c for c in (s.get('lugar'), s.get('jornada')) if c]:
+    for c in [c for c in (s.get('lugar'), s.get('jornada'), *s.get('extra', [])) if c]:
         tw, _ = tsize(d, c, fc)
         if x + tw + 44 > W - M: x = M; y += 64
         d.rounded_rectangle([x, y, x + tw + 44, y + 52], 26, fill=PAPER, outline=INK, width=4)
@@ -488,8 +493,13 @@ def slide_job(s, i, n):
     d.rounded_rectangle([M - 18, 38, M + 40 + tsize(d, 'PEPA MINERA', f)[0] + 18, 92], 27, fill=CREAM, outline=INK, width=4)
     d.ellipse([M, 52, M + 26, 78], fill=GOLD, outline=INK, width=4)
     d.text((M + 40, 48), 'PEPA MINERA', font=f, fill=INK)
-    d.rounded_rectangle([W - M - tw - 18, 38, W - M + 18, 92], 27, fill=CREAM, outline=INK, width=4)
-    d.text((W - M - tw, 48), t, font=fb, fill=BROWN)
+    if s.get('progress'):   # barra de avance (diseño nuevo) en una pastilla crema
+        pw = (n - 1) * (18 + 8) + 46
+        d.rounded_rectangle([W - M - pw - 22, 38, W - M + 22, 92], 27, fill=CREAM, outline=INK, width=4)
+        progress(d, i, n, W - M, 57)
+    else:
+        d.rounded_rectangle([W - M - tw - 18, 38, W - M + 18, 92], 27, fill=CREAM, outline=INK, width=4)
+        d.text((W - M - tw, 48), t, font=fb, fill=BROWN)
     bottom = top + hc + 2 * pad
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(sh).rounded_rectangle([28, top + 8, W - 28, bottom + 14], 44, fill=(0, 0, 0, 110))

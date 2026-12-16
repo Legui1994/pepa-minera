@@ -958,6 +958,199 @@ def salar_jujuy():
     return granito(out, 52)
 
 
+# --- Escenas de ciudad y depósito (sin íconos), para avisos que no son de minería ---
+
+def persp(vx, vy, yn):
+    """Proyección de un punto: x0 lateral en el plano cercano, z profundidad (1 = adelante), alto h."""
+    def f(x0, z, h=0.0):
+        return (vx + (x0 - vx) / z, vy + (yn - vy) / z - h / z)
+    return f
+
+
+def arbol(im, x, y, alto, r, seed, verde=(80, 116, 56)):
+    d = ImageDraw.Draw(im)
+    d.line([(x, y), (x + r * 0.05, y - alto * 0.65)], fill=(92, 70, 52), width=max(2, round(r * 0.14)))
+    pts = [(x + r * np.cos(a) * (1 + 0.12 * np.sin(5 * a + seed)), y - alto * 0.7 - r * 0.75 * np.sin(a) * (1 + 0.1 * np.cos(4 * a)))
+           for a in np.linspace(0, 2 * np.pi, 40)]
+    follaje(im, [(round(a), round(b)) for a, b in pts], min(1.0, r / 120), seed, verde=verde)
+
+
+def calle_sanjuan():
+    """Una avenida de San Juan: árboles, casas bajas, la cordillera al fondo y un auto que sale a recorrer clientes."""
+    vx, vy, yn = 800, 540, SH + 80
+    im = valle(90)
+    d = ImageDraw.Draw(im)
+    P = persp(vx, vy, yn)
+    d.polygon([(0, vy), (SW, vy), (SW, SH), (0, SH)], fill=(210, 200, 182))                 # veredas
+    d.polygon([P(360, 1), P(1240, 1), P(1240, 60), P(360, 60)], fill=(104, 104, 112))        # asfalto
+    for a, b in ((P(360, 1), P(360, 60)), (P(1240, 1), P(1240, 60))):
+        d.line([a, b], fill=(236, 232, 220), width=10)                                       # cordones
+    z = 1.05
+    while z < 40:                                                                             # línea discontinua
+        d.polygon([P(792, z), P(808, z), P(808, z * 1.25), P(792, z * 1.25)], fill=(244, 214, 90)); z *= 1.6
+    # casas bajas a los dos lados, con frentes de colores
+    rng = np.random.default_rng(21)
+    colores = [(236, 214, 176), (214, 160, 120), (232, 228, 214), (196, 182, 150), (226, 190, 150), (206, 214, 206)]
+    for lado in (-1, 1):
+        x0 = vx + lado * 900
+        zs = [1.0]
+        while zs[-1] < 30: zs.append(zs[-1] * rng.uniform(1.25, 1.45))
+        for k in range(len(zs) - 1, 0, -1):
+            za, zb = zs[k - 1], zs[k]; h = rng.choice([280, 300, 420])
+            c = colores[k % len(colores)]
+            quad = [P(x0, za), P(x0, zb), P(x0, zb, h), P(x0, za, h)]
+            d.polygon(quad, fill=c, outline=LINEA)
+            for wz in np.linspace(za, zb, 4)[1:-1]:                                          # ventanas
+                a, b = P(x0, wz, 110), P(x0, wz * 1.06, 230)
+                d.polygon([a, (b[0], a[1] - (P(x0, wz, 110)[1] - P(x0, wz * 1.06, 110)[1]) * 0), b, (a[0], b[1])], fill=(96, 120, 140), outline=LINEA)
+            d.line([P(x0, za, h), P(x0, zb, h)], fill=LINEA, width=max(1, round(5 / za)))
+    # árboles de vereda, de atrás para adelante
+    for lado, x0 in ((-1, 250), (1, 1350)):
+        for z in sorted([1.15 * 1.42 ** k for k in range(9)], reverse=True):
+            bx, by = P(x0, z)
+            arbol(im, bx, by, 520 / z, 170 / z, int(z * 100) + (lado > 0) * 7)
+    # el auto, de atrás, en el carril derecho
+    d = ImageDraw.Draw(im)
+    z = 1.55; cx, cy = P(1010, z); w, h = 400 / z, 190 / z
+    d.ellipse([cx - w * 0.62, cy - h * 0.12, cx + w * 0.62, cy + h * 0.16], fill=(70, 70, 76))
+    d.rounded_rectangle([cx - w / 2, cy - h * 0.62, cx + w / 2, cy - h * 0.08], round(h * 0.12), fill=(178, 40, 36), outline=LINEA, width=3)
+    d.polygon([(cx - w * 0.38, cy - h * 0.6), (cx + w * 0.38, cy - h * 0.6), (cx + w * 0.3, cy - h), (cx - w * 0.3, cy - h)], fill=(160, 34, 32), outline=LINEA)
+    d.polygon([(cx - w * 0.33, cy - h * 0.64), (cx + w * 0.33, cy - h * 0.64), (cx + w * 0.27, cy - h * 0.94), (cx - w * 0.27, cy - h * 0.94)], fill=(120, 150, 170))
+    for sx in (-1, 1):
+        d.rounded_rectangle([cx + sx * w * 0.46 - w * 0.06, cy - h * 0.5, cx + sx * w * 0.46 + w * 0.06, cy - h * 0.38], 3, fill=(250, 120, 90), outline=LINEA)
+        d.rounded_rectangle([cx + sx * w * 0.36 - w * 0.08, cy - h * 0.12, cx + sx * w * 0.36 + w * 0.08, cy + h * 0.08], 4, fill=(30, 30, 34))
+    d.rectangle([cx - w * 0.12, cy - h * 0.36, cx + w * 0.12, cy - h * 0.24], fill=(240, 240, 236), outline=LINEA)
+    out = im.filter(ImageFilter.GaussianBlur(0.5))
+    return granito(out, 61)
+
+
+def ladrillos(d, x, y, w, h, filas=6):
+    d.rectangle([x, y, x + w, y + h], fill=(184, 92, 60), outline=LINEA, width=2)
+    for k in range(1, filas):
+        yy = y + h * k / filas; d.line([(x, yy), (x + w, yy)], fill=(214, 186, 160), width=2)
+        off = (k % 2) * w / 8
+        for xx in np.arange(x + off, x + w, w / 4):
+            d.line([(xx, yy - h / filas), (xx, yy)], fill=(214, 186, 160), width=2)
+
+
+def obra_ciudad():
+    """Una obra en la ciudad: estructura de hormigón con ladrillos, andamio, grúa torre y materiales al pie."""
+    y_hor = 600
+    im = valle(70)
+    suelo(im, y_hor, (206, 186, 150), (176, 146, 108))
+    d = ImageDraw.Draw(im)
+    # el edificio en construcción
+    bx0, bx1, base, fl, pisos = 520, 1120, y_hor + 70, 82, 5
+    for f in range(pisos):
+        y1 = base - f * fl; y0 = y1 - fl
+        if f < 2:
+            ladrillos(d, bx0, y0 + 14, bx1 - bx0, fl - 14, filas=5)
+            for wx in range(bx0 + 50, bx1 - 60, 140):
+                d.rectangle([wx, y0 + 32, wx + 70, y1 - 14], fill=(74, 62, 56))
+        else:
+            d.rectangle([bx0, y0 + 14, bx1, y1], fill=(98, 86, 78))
+        for cx in range(bx0, bx1 + 1, 120):
+            d.rectangle([cx - 9, y0, cx + 9, y1], fill=(196, 194, 188), outline=LINEA)
+        d.rectangle([bx0 - 16, y0, bx1 + 16, y0 + 16], fill=(210, 208, 202), outline=LINEA, width=2)
+    for cx in range(bx0, bx1 + 1, 120):                                     # hierros que asoman arriba
+        for dx in (-5, 5): d.line([(cx + dx, base - pisos * fl), (cx + dx, base - pisos * fl - 34)], fill=(110, 80, 60), width=3)
+    # andamio adelante del edificio, a la izquierda
+    for x in range(380, 560, 60):
+        d.line([(x, base), (x, base - 4 * fl)], fill=(124, 128, 136), width=4)
+    for k in range(5):
+        yy = base - k * fl; d.line([(370, yy), (560, yy)], fill=(124, 128, 136), width=4)
+        if k: d.rectangle([370, yy - 8, 560, yy], fill=(186, 140, 90), outline=LINEA)
+        d.line([(380, yy), (440, yy - fl)], fill=(124, 128, 136), width=2)
+    # grúa torre
+    mx = 1290; top = 150
+    for k in range(int((base - top) / 30)):
+        y0 = base - k * 30
+        d.line([(mx - 18, y0), (mx + 18, y0 - 30)], fill=(214, 170, 40), width=3)
+        d.line([(mx + 18, y0), (mx - 18, y0 - 30)], fill=(214, 170, 40), width=3)
+    d.line([(mx - 18, base), (mx - 18, top)], fill=(200, 150, 30), width=6); d.line([(mx + 18, base), (mx + 18, top)], fill=(200, 150, 30), width=6)
+    d.line([(860, top), (1580, top)], fill=(200, 150, 30), width=8); d.line([(860, top + 22), (1290, top + 22)], fill=(200, 150, 30), width=4)
+    for x in range(880, 1290, 40): d.line([(x, top + 22), (x + 20, top)], fill=(214, 170, 40), width=2)
+    d.polygon([(mx - 26, top), (mx + 26, top), (mx, top - 70)], outline=(200, 150, 30), width=5)
+    d.line([(mx, top - 70), (880, top)], fill=(90, 90, 96), width=2); d.line([(mx, top - 70), (1580, top)], fill=(90, 90, 96), width=2)
+    d.rectangle([1480, top - 6, 1580, top + 44], fill=(150, 150, 156), outline=LINEA)                     # contrapeso
+    d.line([(980, top), (980, 330)], fill=(60, 60, 66), width=2)
+    ladrillos(d, 945, 330, 70, 44, filas=3)                                                              # carga en el gancho
+    # materiales al pie
+    d.polygon([(120, SH - 60), (260, 820), (330, 800), (480, SH - 60)], fill=(222, 196, 150), outline=LINEA)   # arena
+    for x, y in ((620, 930), (760, 930), (690, 880)):
+        d.rectangle([x - 8, y + 2, x + 128, y + 14], fill=(176, 132, 84), outline=LINEA)
+        ladrillos(d, x, y - 60, 120, 62, filas=4)
+    for x in (1060, 1130, 1200):                                                                         # bolsas de cemento
+        for k in range(3):
+            d.rounded_rectangle([x + k * 6, 900 - k * 34, x + 64 + k * 6, 934 - k * 34], 8, fill=(196, 196, 192), outline=LINEA)
+    out = im.filter(ImageFilter.GaussianBlur(0.5))
+    return granito(out, 62)
+
+
+def deposito_racks():
+    """Depósito de un corralón grande: pasillo con racks de materiales a los dos lados y el portón abierto al fondo."""
+    vx, vy, yn = 800, 470, SH + 60
+    P = persp(vx, vy, yn)
+    im = grad((70, 72, 80), (150, 150, 154))
+    d = ImageDraw.Draw(im)
+    d.polygon([(0, vy), (SW, vy), (SW, SH), (0, SH)], fill=(176, 176, 172))                       # piso
+    piso = grad((196, 196, 192), (150, 150, 146), h=SH - vy)
+    im.paste(piso, (0, vy)); d = ImageDraw.Draw(im)
+    zf = 7.0
+    # paredes laterales de chapa y vigas del techo
+    for x0, col in ((-500, (176, 172, 162)), (2100, (164, 160, 150))):
+        d.polygon([P(x0, 1), P(x0, zf), P(x0, zf, 1300), P(x0, 1, 1300)], fill=col, outline=LINEA)
+        for z in np.linspace(1, zf, 18):
+            d.line([P(x0, z), P(x0, z, 1300)], fill=tuple(int(c * 0.9) for c in col), width=max(1, round(4 / z)))
+    d.polygon([P(-500, 1, 1300), P(2100, 1, 1300), P(2100, zf, 1300), P(-500, zf, 1300)], fill=(92, 94, 102))
+    for z in (1.3, 1.9, 2.8, 4.1, 6.0):
+        d.line([P(-500, z, 1300), P(2100, z, 1300)], fill=(66, 68, 76), width=max(2, round(26 / z)))
+    # pared del fondo con el portón y la cordillera
+    a, b = P(-200, zf, 1300), P(1800, zf)
+    d.rectangle([a[0], a[1], b[0], b[1]], fill=(214, 208, 194), outline=LINEA)
+    ga, gb = P(560, zf, 900), P(1040, zf)
+    im.paste(paisaje('agua_cordillera', int(gb[0] - ga[0]), int(gb[1] - ga[1]), fy=0.2), (int(ga[0]), int(ga[1])))
+    d = ImageDraw.Draw(im)
+    d.rectangle([ga[0], ga[1], gb[0], gb[1]], outline=LINEA, width=3)
+    # líneas amarillas del pasillo
+    for x0 in (520, 1080):
+        d.polygon([P(x0 - 14, 1), P(x0 + 14, 1), P(x0 + 14, zf), P(x0 - 14, zf)], fill=(238, 196, 52))
+    # lámparas del techo
+    for z in (1.6, 2.4, 3.6, 5.2):
+        x, y = P(800, z, 1500); r = 90 / z
+        glow = Image.new('RGBA', (SW, SH), (0, 0, 0, 0)); ImageDraw.Draw(glow).ellipse([x - r * 2.2, y - r, x + r * 2.2, y + r * 1.4], fill=(255, 246, 210, 90))
+        im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(12)))
+        d = ImageDraw.Draw(im); d.rectangle([x - r * 1.4, y - r * 0.15, x + r * 1.4, y + r * 0.15], fill=(250, 246, 226), outline=LINEA)
+    # racks: parantes azules, largueros naranjas y mercadería
+    rng = np.random.default_rng(31)
+    niveles = [0, 330, 660, 990]
+    for lado, xf, xb in ((-1, 470, 120), (1, 1130, 1480)):
+        bahias = [1.0, 1.45, 2.05, 2.85, 3.9, 5.3, 7.0]
+        for k in range(len(bahias) - 1, 0, -1):
+            za, zb = bahias[k - 1], bahias[k]
+            for lv in range(3):
+                h0, h1 = niveles[lv] + 30, niveles[lv + 1] - 10
+                kind = rng.integers(0, 3)
+                for j in range(3):
+                    z0 = za + (zb - za) * (0.06 + 0.31 * j); z1 = z0 + (zb - za) * 0.27
+                    if kind == 0:   # cajas de cerámica
+                        col = (196, 150, 104) if j % 2 else (182, 136, 92); hh = h0 + (h1 - h0) * rng.uniform(0.55, 0.9)
+                    elif kind == 1:  # bolsas de cemento
+                        col = (204, 204, 198); hh = h0 + (h1 - h0) * rng.uniform(0.4, 0.6)
+                    else:            # baldes de pintura
+                        col = (236, 236, 232) if j % 2 else (120, 160, 196); hh = h0 + (h1 - h0) * 0.45
+                    q = [P(xf, z0, h0), P(xf, z1, h0), P(xf, z1, hh), P(xf, z0, hh)]
+                    d.polygon(q, fill=col, outline=LINEA)
+                    if kind == 0:
+                        d.line([P(xf, (z0 + z1) / 2, h0), P(xf, (z0 + z1) / 2, hh)], fill=(150, 110, 74), width=max(1, round(3 / z0)))
+            for h in niveles[1:]:
+                d.polygon([P(xf, za, h - 14), P(xf, zb, h - 14), P(xf, zb, h + 14), P(xf, za, h + 14)], fill=(232, 120, 40), outline=LINEA)
+        for z in bahias:
+            d.line([P(xf, z), P(xf, z, niveles[-1] + 20)], fill=(44, 84, 156), width=max(2, round(22 / z)))
+    out = im.filter(ImageFilter.GaussianBlur(0.5))
+    return granito(out, 63)
+
+
 ESCENAS = {'salud_107': salud_107, 'oficina_contable': oficina_contable, 'mantenimiento': mantenimiento,
            'deposito': deposito, 'diseno': diseno,
            'taller': taller, 'cocina': cocina, 'telecom': telecom, 'laboratorio': laboratorio,
@@ -965,7 +1158,8 @@ ESCENAS = {'salud_107': salud_107, 'oficina_contable': oficina_contable, 'manten
            'cobre_mercado': cobre_mercado, 'aula_minera': aula_minera, 'planta_minera': planta_minera,
            'antofagasta_empleo': antofagasta_empleo, 'cordillera_tratado': cordillera_tratado,
            'crecida_noche': crecida_noche, 'vinedo_sanjuan': vinedo_sanjuan, 'bodega_tanques': bodega_tanques,
-           'puna_ruta': puna_ruta, 'salar_jujuy': salar_jujuy}
+           'puna_ruta': puna_ruta, 'salar_jujuy': salar_jujuy, 'calle_sanjuan': calle_sanjuan,
+           'obra_ciudad': obra_ciudad, 'deposito_racks': deposito_racks}
 
 if __name__ == '__main__':
     for name in sys.argv[1:] or ESCENAS:

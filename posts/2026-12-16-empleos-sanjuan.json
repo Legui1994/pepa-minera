@@ -1,0 +1,232 @@
+{
+ "id": "2026-12-16-empleos-sanjuan",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "calle_sanjuan",
+   "grade": "amanecer",
+   "pose": "pala",
+   "pose_height": 600,
+   "pose_dx": 250,
+   "kicker": "EMPLEOS · SAN JUAN",
+   "title": [
+    "5 trabajos",
+    "para *postularte*"
+   ],
+   "title_size": 108,
+   "sub": "Minería, ventas y logística",
+   "sticker": [
+    [
+     "2 EN",
+     34
+    ],
+    [
+     "MINERÍA",
+     30
+    ]
+   ],
+   "sticker_at": [
+    185,
+    1060
+   ],
+   "sticker_r": 150
+  },
+  {
+   "type": "job",
+   "progress": true,
+   "pose": "senalando",
+   "bg": "mina_sanjuan",
+   "kicker": "MINERÍA · CALINGASTA · 1 DE 5",
+   "puesto": "Geólogo/a (geotecnia)",
+   "empresa": "Eficiencia Empresaria",
+   "tarea": "Puesto técnico en geotecnia, radicado en Calingasta",
+   "lugar": "Calingasta, San Juan",
+   "jornada": "Por turnos",
+   "extra": [
+    "Contrato eventual",
+    "Sueldo a convenir"
+   ],
+   "requisitos": [
+    "El aviso no publica los requisitos: los ves cuando te postulás"
+   ],
+   "postular": "En Computrabajo, buscá «Geólogo/a (Geotecnia)» en San Juan",
+   "postular_nota": "Fijate que siga abierto antes de postularte",
+   "source": "Aviso en Computrabajo · Datos del aviso"
+  },
+  {
+   "type": "job",
+   "progress": true,
+   "pose": "senalando",
+   "bg": "mina_oro_sanjuan",
+   "kicker": "MINERÍA · PROYECTO EN OBRA · 2 DE 5",
+   "puesto": "Gestor/a de servicios generales",
+   "empresa": "Fluor, para un proyecto minero en construcción",
+   "tarea": "Coordinar campamento, comida, limpieza y transporte en el sitio",
+   "lugar": "En el sitio del proyecto",
+   "jornada": "El aviso no dice dónde",
+   "requisitos": [
+    "Gestión de contratistas en industria",
+    "Acuerdos de servicio (SLA), reportes y normas de seguridad (HSE)",
+    "Suma: inglés básico y vivir en Argentina"
+   ],
+   "postular": "En LinkedIn, buscá «Gestor de Servicios Generales» de Fluor",
+   "postular_nota": "Fijate que siga abierto antes de postularte",
+   "source": "Aviso en LinkedIn · Datos del aviso",
+   "title_size": 54
+  },
+  {
+   "type": "job",
+   "progress": true,
+   "pose": "senalando",
+   "bg": "calle_sanjuan",
+   "kicker": "VENTAS · SAN JUAN · 3 DE 5",
+   "puesto": "Ejecutivo/a de ventas en calle",
+   "empresa": "Würth Argentina",
+   "tarea": "Vender en la calle, con cartera propia de clientes",
+   "lugar": "San Juan",
+   "jornada": "Por tiempo indeterminado",
+   "extra": [
+    "Básico + comisiones",
+    "Pagan nafta y desgaste del auto"
+   ],
+   "requisitos": [
+    "Experiencia en ventas de calle (el aviso pide 2 o 3 años)",
+    "Secundario completo, con el analítico",
+    "Auto 2016 o más nuevo (excluyente) y poder viajar"
+   ],
+   "postular": "En Computrabajo, buscá «Ejecutivo de ventas en calle» de Würth en San Juan",
+   "postular_nota": "Fijate que siga abierto antes de postularte",
+   "source": "Aviso en Computrabajo · Datos del aviso"
+  },
+  {
+   "type": "job",
+   "progress": true,
+   "pose": "senalando",
+   "bg": "obra_ciudad",
+   "kicker": "COMERCIO · CAPITAL · 4 DE 5",
+   "puesto": "Asesor/a comercial",
+   "empresa": "Estudio Artusi-Espínola, para una franquicia",
+   "tarea": "Visitar obras, estudios y clientes: asesorar en diseño y materiales, y cerrar ventas",
+   "lugar": "Capital, San Juan",
+   "jornada": "100% presencial",
+   "extra": [
+    "Lunes a viernes y sábados según agenda"
+   ],
+   "requisitos": [
+    "Terciario completo, como mínimo",
+    "2 años de experiencia comercial",
+    "Auto propio (excluyente) y manejo de Word, Excel y redes"
+   ],
+   "postular": "En Computrabajo, buscá «Asesor/a Comercial» en San Juan",
+   "postular_nota": "Fijate que siga abierto antes de postularte",
+   "source": "Aviso en Computrabajo · Datos del aviso"
+  },
+  {
+   "type": "job",
+   "progress": true,
+   "pose": "senalando",
+   "bg": "deposito_racks",
+   "kicker": "LOGÍSTICA · CAPITAL · 5 DE 5",
+   "puesto": "Armador/a de pedidos",
+   "empresa": "Suministra SRL, para un hipermercado de la construcción",
+   "tarea": "Picking: armar los pedidos en el depósito",
+   "lugar": "San Juan Capital",
+   "jornada": "Jornada completa",
+   "extra": [
+    "Eventual por temporada",
+    "Sueldo a convenir"
+   ],
+   "requisitos": [
+    "Secundario completo, con el analítico en mano",
+    "1 año de experiencia",
+    "Suma: depósito, reposición y control de stock"
+   ],
+   "postular": "En Computrabajo, buscá «Armador de pedidos» en San Juan",
+   "postular_nota": "Fijate que siga abierto antes de postularte",
+   "source": "Aviso en Computrabajo · Datos del aviso"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "kicker": "OJO CON LAS ESTAFAS",
+   "title": "Antes de mandar tu CV",
+   "bullets": [
+    "Postulate solo por el canal del aviso",
+    "Nadie te puede cobrar por una entrevista",
+    "No pases claves, códigos ni datos de tu tarjeta",
+    "Guardalo y compartilo"
+   ],
+   "wrap": 860,
+   "pose_height": 420,
+   "bubble": "¡Suerte!",
+   "bubble_dy": 60,
+   "bg": "mina_sanjuan"
+  }
+ ],
+ "caption": "💼 5 trabajos en San Juan para postularte: minería, ventas y logística\n\nTe dejo cada aviso con dónde postularte 👇\n\n1. Geólogo/a (geotecnia) · Eficiencia Empresaria\n📍 Calingasta · por turnos · contrato eventual\n✉️ En Computrabajo, buscá «Geólogo/a (Geotecnia)» en San Juan\n\n2. Gestor/a de servicios generales · Fluor, para un proyecto minero en construcción\n📍 En el sitio del proyecto (el aviso no dice dónde)\n✉️ En LinkedIn, buscá «Gestor de Servicios Generales» de Fluor\n\n3. Ejecutivo/a de ventas en calle · Würth Argentina\n📍 San Juan · básico + comisiones · auto 2016 o más nuevo\n✉️ En Computrabajo, buscá «Ejecutivo de ventas en calle» de Würth en San Juan\n\n4. Asesor/a comercial · Estudio Artusi-Espínola, para una franquicia\n📍 Capital · 100% presencial · auto propio\n✉️ En Computrabajo, buscá «Asesor/a Comercial» en San Juan\n\n5. Armador/a de pedidos · Suministra SRL, para un hipermercado de la construcción\n📍 San Juan Capital · jornada completa · eventual por temporada\n✉️ En Computrabajo, buscá «Armador de pedidos» en San Juan\n\n📌 Son avisos publicados en Computrabajo y LinkedIn. Fijate que sigan abiertos antes de mandar tus datos.\n\n⚠️ Ojo con las estafas: ninguna empresa seria te cobra por una entrevista ni te pide claves o códigos.\n\n#empleo #trabajo #SanJuan #mineria #Calingasta",
+ "alt_text": [
+  "Pepa Minera, una pepita de oro con casco y una pala, saluda en una avenida de San Juan con árboles a los costados, un auto rojo y la cordillera nevada al fondo. Texto: 5 trabajos para postularte. Minería, ventas y logística. Un sello dice: 2 en minería.",
+  "Aviso 1 de 5. Minería, Calingasta. Geólogo/a (geotecnia). Eficiencia Empresaria. Puesto técnico en geotecnia, radicado en Calingasta. Calingasta, San Juan · Por turnos · Contrato eventual · Sueldo a convenir. Qué piden: el aviso no publica los requisitos: los ves cuando te postulás. Cómo postularte: En Computrabajo, buscá «Geólogo/a (Geotecnia)» en San Juan.",
+  "Aviso 2 de 5. Minería, proyecto en obra. Gestor/a de servicios generales. Fluor, para un proyecto minero en construcción. Coordinar campamento, comida, limpieza y transporte en el sitio. En el sitio del proyecto · El aviso no dice dónde. Qué piden: Gestión de contratistas en industria; Acuerdos de servicio (SLA), reportes y normas de seguridad (HSE); Suma: inglés básico y vivir en Argentina. Cómo postularte: En LinkedIn, buscá «Gestor de Servicios Generales» de Fluor.",
+  "Aviso 3 de 5. Ventas, San Juan. Ejecutivo/a de ventas en calle. Würth Argentina. Vender en la calle, con cartera propia de clientes. San Juan · Por tiempo indeterminado · Básico + comisiones · Pagan nafta y desgaste del auto. Qué piden: Experiencia en ventas de calle (el aviso pide 2 o 3 años); Secundario completo, con el analítico; Auto 2016 o más nuevo (excluyente) y poder viajar. Cómo postularte: En Computrabajo, buscá «Ejecutivo de ventas en calle» de Würth en San Juan.",
+  "Aviso 4 de 5. Comercio, Capital. Asesor/a comercial. Estudio Artusi-Espínola, para una franquicia. Visitar obras, estudios y clientes: asesorar en diseño y materiales, y cerrar ventas. Capital, San Juan · 100% presencial · Lunes a viernes y sábados según agenda. Qué piden: Terciario completo, como mínimo; 2 años de experiencia comercial; Auto propio (excluyente) y manejo de Word, Excel y redes. Cómo postularte: En Computrabajo, buscá «Asesor/a Comercial» en San Juan.",
+  "Aviso 5 de 5. Logística, Capital. Armador/a de pedidos. Suministra SRL, para un hipermercado de la construcción. Picking: armar los pedidos en el depósito. San Juan Capital · Jornada completa · Eventual por temporada · Sueldo a convenir. Qué piden: Secundario completo, con el analítico en mano; 1 año de experiencia; Suma: depósito, reposición y control de stock. Cómo postularte: En Computrabajo, buscá «Armador de pedidos» en San Juan.",
+  "Ojo con las estafas. Antes de mandar tu CV: 1, postulate solo por el canal del aviso. 2, nadie te puede cobrar por una entrevista. 3, no pases claves, códigos ni datos de tu tarjeta. 4, guardalo y compartilo. Pepa saluda y dice: ¡Suerte!"
+ ],
+ "fact_check": [
+  {
+   "claim": "Geólogo/a (geotecnia), Eficiencia Empresaria, Calingasta",
+   "status": "aportado",
+   "sources": [
+    "Aviso de Computrabajo, pasado por la usuaria el 16/12",
+    "WebSearch 16/12: «Geólogo/a (Geotecnia)» en Calingasta, publicado hace 3 días"
+   ],
+   "note": "La búsqueda confirma el aviso y la fecha, pero no muestra la empresa. Requisitos no publicados en el aviso."
+  },
+  {
+   "claim": "Gestor/a de servicios generales, Fluor, proyecto minero en construcción",
+   "status": "aportado",
+   "sources": [
+    "Aviso de LinkedIn, pasado por la usuaria el 16/12"
+   ],
+   "note": "LinkedIn no se puede abrir desde acá. El aviso no dice en qué provincia está el proyecto."
+  },
+  {
+   "claim": "Ejecutivo/a de ventas en calle, Würth Argentina, San Juan",
+   "status": "aportado",
+   "sources": [
+    "Aviso de Computrabajo, pasado por la usuaria el 16/12",
+    "WebSearch 16/12: Würth publica el mismo puesto en varias ciudades"
+   ],
+   "note": "No vi la versión de San Juan. El aviso pide 3 años en el texto y 2 en la ficha: se dice «2 o 3»."
+  },
+  {
+   "claim": "Asesor/a comercial, Estudio Artusi-Espínola, Capital",
+   "status": "aportado",
+   "sources": [
+    "Aviso de Computrabajo, pasado por la usuaria el 16/12"
+   ],
+   "note": "Sin confirmación por búsqueda."
+  },
+  {
+   "claim": "Armador/a de pedidos, Suministra SRL, San Juan Capital",
+   "status": "aportado",
+   "sources": [
+    "Aviso de Computrabajo, pasado por la usuaria el 16/12",
+    "WebSearch 16/12: «Armador de pedidos» de Suministra SRL en San Juan, publicado hace 2 días"
+   ],
+   "note": "Suministra es una consultora de RRHH; contrata para un hipermercado de la construcción."
+  }
+ ],
+ "dropped": [
+  {
+   "claim": "Vendedor de calle, «Empresa confidencial», $1.400.000",
+   "why": "No dice qué empresa busca. Regla de Pepa: no se difunden avisos sin empresa ni consultora con nombre."
+  }
+ ]
+}
