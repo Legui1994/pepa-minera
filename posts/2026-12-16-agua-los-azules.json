@@ -1,0 +1,253 @@
+{
+  "id": "2026-12-16-agua-los-azules",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "agua_cordillera",
+  "horario": "16/12 a las 19:00",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "agua_cordillera",
+      "pose": "pensando",
+      "kicker": "CALINGASTA · AGUA",
+      "title": [
+        "Agua para",
+        "*Los Azules*:",
+        "sigue sin respuesta"
+      ],
+      "title_size": 96,
+      "sub": "Qué pasó y qué sigue",
+      "sticker": [
+        [
+          "3 a 3",
+          70
+        ],
+        [
+          "EMPATE",
+          26
+        ]
+      ],
+      "sticker_r": 150,
+      "sticker_at": [
+        205,
+        1080
+      ],
+      "pose_height": 600,
+      "pose_dx": 170
+    },
+    {
+      "type": "versus",
+      "bg": null,
+      "pose": "sorprendida",
+      "kicker": "LA VOTACIÓN",
+      "title": "El Consejo de Hidráulica, dividido",
+      "left": {
+        "title": "Consejeros de los regantes",
+        "color": [
+          32,
+          118,
+          116
+        ],
+        "count": 3,
+        "mark": "no",
+        "label": "en contra"
+      },
+      "right": {
+        "title": "Consejeros del Gobierno",
+        "color": [
+          196,
+          98,
+          45
+        ],
+        "count": 3,
+        "mark": "si",
+        "label": "a favor"
+      },
+      "verdict": "Empate: no hay decisión",
+      "bubble": "¡Tres y tres!",
+      "pose_height": 300,
+      "bubble_dy": 90,
+      "source": "Fuente: Tiempo de San Juan, 0264 Noticias y Diario Huarpe"
+    },
+    {
+      "type": "points",
+      "pose": "explicando",
+      "kicker": "MARTES 15/12",
+      "title": "Otra reunión, sin definición",
+      "bullets": [
+        {
+          "text": "El Consejo se reunió toda la mañana, a puertas cerradas, y no decidió"
+        },
+        {
+          "text": "El director de Hidráulica podía desempatar con su voto doble, pero no lo usó"
+        },
+        {
+          "text": "Sigue en cuarto intermedio y no hay fecha para la próxima reunión",
+          "warn": true
+        }
+      ],
+      "bubble": "Hay que esperar",
+      "pose_height": 380,
+      "bubble_dy": 60,
+      "source": "Fuente: Tiempo de San Juan, 0264 Noticias y Canal 13 San Juan (15/12)"
+    },
+    {
+      "type": "versus",
+      "bg": null,
+      "kicker": "LAS DOS POSTURAS",
+      "title": "¿Qué pide cada uno?",
+      "left": {
+        "title": "Piden que se apruebe",
+        "color": [
+          196,
+          98,
+          45
+        ],
+        "items": [
+          "Las cámaras de proveedores mineros y la Unión Industrial",
+          "La Cámara de la Construcción",
+          "El intendente de Calingasta, con controles públicos del agua"
+        ]
+      },
+      "right": {
+        "title": "Piden más controles",
+        "color": [
+          32,
+          118,
+          116
+        ],
+        "items": [
+          "La Junta de Riego de Calingasta dice que no se opone a la minería",
+          "Pide más controles en alta montaña",
+          "Y una comisión con la comunidad"
+        ]
+      },
+      "pose": "pensando",
+      "pose_height": 260,
+      "bubble": "Las dos miradas",
+      "bubble_dy": 30,
+      "source": "Fuente: Diario Huarpe (14 y 15/12) y Tiempo de San Juan (11 y 15/12)"
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "QUÉ ESTÁ EN JUEGO",
+      "title": "¿Para qué es el permiso?",
+      "bullets": [
+        {
+          "text": "Los Azules pide usar hasta unos 244 litros de agua por segundo"
+        },
+        {
+          "text": "Rio Tinto anunció el 14/12 que quiere duplicar su parte en el proyecto"
+        },
+        {
+          "text": "Sin este permiso, Los Azules no puede empezar a construir",
+          "warn": true
+        }
+      ],
+      "bubble": "¡Es clave!",
+      "pose_height": 380,
+      "bubble_dy": 60,
+      "source": "Fuente: Diario Huarpe, 0264 Noticias y Tiempo de San Juan"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿QUÉ OPINÁS?",
+      "title": "¿Cómo lo resolverías?",
+      "bullets": [
+        "Contame en los comentarios, con respeto",
+        "Compartilo con alguien de Calingasta",
+        "Seguí a Pepa para saber cómo sigue"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "💧 Agua para Los Azules: sigue sin respuesta\n\nEl Consejo de Hidráulica de San Juan volvió a reunirse el martes 15/12 por el permiso de agua del proyecto de cobre Los Azules, en Calingasta. Fue toda la mañana, a puertas cerradas, y terminó sin decisión.\n\n🗳️ Cómo está la votación:\n• Los 3 consejeros de los regantes votaron en contra.\n• Los 3 consejeros del Gobierno votaron a favor.\n• El director de Hidráulica podía desempatar con su voto doble, pero no lo usó.\n\n⏸️ El expediente sigue en cuarto intermedio y no hay fecha para la próxima reunión.\n\n⚖️ Las dos posturas:\n• Las cámaras de proveedores mineros, la Unión Industrial, la Cámara de la Construcción y el intendente de Calingasta piden que se apruebe. El intendente pide controles públicos del agua.\n• La Junta de Riego de Calingasta dice que no se opone a la minería, pero pide más controles en alta montaña y una comisión con la comunidad.\n\nLos Azules pide hasta unos 244 litros de agua por segundo. Sin este permiso no puede empezar a construir.\n\n¿Cómo lo resolverías? Te leo en los comentarios, con respeto 👇\n\nFuentes: Tiempo de San Juan, 0264 Noticias, Canal 13 San Juan y Diario Huarpe.\n\n#LosAzules #SanJuan #Calingasta #agua #mineria",
+  "alt_text": [
+    "Pepa Minera, pensativa, frente a un río que baja de la cordillera nevada. Texto: Agua para Los Azules: sigue sin respuesta. Un sello dice: 3 a 3, empate.",
+    "La votación en el Consejo de Hidráulica: tres consejeros de los regantes votaron en contra y tres consejeros del Gobierno votaron a favor. Empate: no hay decisión.",
+    "Martes 15/12, otra reunión sin definición: el Consejo se reunió toda la mañana a puertas cerradas y no decidió; el director de Hidráulica podía desempatar con su voto doble pero no lo usó; sigue en cuarto intermedio y no hay fecha para la próxima reunión.",
+    "Las dos posturas. Piden que se apruebe: las cámaras de proveedores mineros y la Unión Industrial, la Cámara de la Construcción y el intendente de Calingasta, con controles públicos del agua. Piden más controles: la Junta de Riego de Calingasta dice que no se opone a la minería, pide más controles en alta montaña y una comisión con la comunidad.",
+    "Qué está en juego: Los Azules pide usar hasta unos 244 litros de agua por segundo; Rio Tinto anunció el 14/12 que quiere duplicar su parte en el proyecto; sin este permiso, Los Azules no puede empezar a construir.",
+    "¿Cómo lo resolverías? Contame en los comentarios, con respeto; compartilo con alguien de Calingasta y seguí a Pepa para saber cómo sigue."
+  ],
+  "fact_check": [
+    {
+      "claim": "Votación empatada: 3 consejeros agrícolas en contra, 3 estatales a favor",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/mineria/agua-para-los-azules-reunion-extensa-un-cambio-de-nombres-y-una-definicion-pendiente-en-hidraulica_1797365201",
+        "https://www.0264noticias.com.ar/noticias/2026/12/15/120922-tras-una-nueva-reunion-sigue-sin-resolverse-la-concesion-de-agua-para-los-azules-y-se-retrasa-una-resolucion",
+        "https://www.diariohuarpe.com/nota/industriales-piden-a-hidraulica-aprobar-la-concesion-de-agua-para-los-azules-20261214210000"
+      ]
+    },
+    {
+      "claim": "Reunión del 15/12 toda la mañana, a puertas cerradas, sin decisión; el director no usó el voto doble; sigue en cuarto intermedio",
+      "status": "ok",
+      "sources": [
+        "Tiempo de San Juan (15/12)",
+        "0264 Noticias (15/12)"
+      ]
+    },
+    {
+      "claim": "Sin fecha para una nueva reunión",
+      "status": "ok",
+      "sources": [
+        "Tiempo de San Juan: «No trascendió cuándo volverán a reunirse»",
+        "Canal 13 San Juan y 0264 Noticias (15/12), según la otra sesión"
+      ],
+      "note": "Sin novedades el 16/12 (revisado a la tarde en 0264 y Tiempo de San Juan). Volver a mirar antes de las 19:00."
+    },
+    {
+      "claim": "Hasta unos 244 litros por segundo",
+      "status": "ok",
+      "sources": [
+        "Diario Huarpe (244,2 l/s)",
+        "0264 Noticias («hasta 244 litros de agua por segundo»)"
+      ]
+    },
+    {
+      "claim": "Piden aprobarlo: cámaras de proveedores, UISJ, Camarco e intendente (con controles públicos)",
+      "status": "ok",
+      "sources": [
+        "https://www.diariohuarpe.com/nota/industriales-piden-a-hidraulica-aprobar-la-concesion-de-agua-para-los-azules-20261214210000",
+        "https://www.diariohuarpe.com/nota/los-azules-camarco-pidio-a-los-regantes-aprobar-la-concesion-de-agua-20261215112900",
+        "Tiempo de San Juan (15/12)"
+      ],
+      "note": "Cada pedido es la postura de quien lo hace: se atribuye."
+    },
+    {
+      "claim": "Junta de Riego de Calingasta: no se opone a la minería, pide más controles en alta montaña y una comisión con la comunidad",
+      "status": "ok",
+      "sources": [
+        "https://www.tiempodesanjuan.com/mineria/la-junta-de-riego-de-calingasta-no-aprobo-el-permiso-de-agua-para-los-azules-y-las-camaras-mineras-salieron-al-cruce_1797028685"
+      ],
+      "note": "Ya usado en el carrusel de Rio Tinto (15/12)."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Cambio del consejero de los regantes de la tercera zona",
+      "why": "Solo Tiempo de San Juan, y nombra a personas: no lo usamos."
+    },
+    {
+      "claim": "«El Gobierno busca consenso»",
+      "why": "Trascendido de «sectores cercanos al Gobierno» (Tiempo de San Juan)."
+    },
+    {
+      "claim": "El expediente está en el Consejo desde fines de agosto",
+      "why": "Solo Diario Huarpe."
+    },
+    {
+      "claim": "El agua se usaría en una etapa posterior del proyecto",
+      "why": "Solo 0264 Noticias."
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "2026-12-16-cobre-22",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "mina_sanjuan",
+  "grade": "cobre",
+  "horario": "16/12 a la tarde",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "sorprendida",
+      "kicker": "CHILE · PRECIO DEL COBRE",
+      "title": [
+        "El cobre *cayó 22%*",
+        "desde su récord",
+        "de agosto"
+      ],
+      "title_size": 96,
+      "sub": "De US$ 6,74 a US$ 5,22 la libra",
+      "pose_height": 600,
+      "pose_dx": 170
+    },
+    {
+      "type": "bars",
+      "bg": null,
+      "pose": "pensando",
+      "kicker": "EN NÚMEROS",
+      "title": "Del récord al último cierre",
+      "lead": "Dólares por libra (unos 450 gramos) en la Bolsa de Metales de Londres",
+      "bars": [
+        {
+          "name": "17/8",
+          "note": "récord",
+          "value": 6.74,
+          "label": "6,74"
+        },
+        {
+          "name": "14/12",
+          "value": 5.31,
+          "label": "5,31"
+        },
+        {
+          "name": "15/12",
+          "note": "último cierre",
+          "value": 5.22,
+          "label": "5,22",
+          "hl": true
+        }
+      ],
+      "delta": "−22%",
+      "bubble": "¿Y ahora?",
+      "pose_height": 250,
+      "bubble_dy": 20,
+      "source": "Fuente: Cochilco, vía Reporte Minero, Portal Minero y Redimin; La Tercera"
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "LA OTRA CARA",
+      "lead": "Aunque bajó, el promedio de 2026 sigue muy arriba del año pasado",
+      "value": "+36,6%",
+      "sub": "promedio de 2026 contra el de 2025",
+      "bubble": "¡Sigue alto!",
+      "pose_height": 470,
+      "bubble_dy": 40,
+      "source": "Fuente: Cochilco, vía Redimin y Reporte Minero"
+    },
+    {
+      "type": "points",
+      "pose": "senalando",
+      "kicker": "CHILE Y SAN JUAN",
+      "title": "¿Por qué importa?",
+      "bullets": [
+        {
+          "text": "En Chile, el cobre es la primera exportación y una parte grande de la plata del Estado"
+        },
+        {
+          "text": "En San Juan, Vicuña, Los Azules y El Pachón son proyectos de cobre: es el precio que miran para invertir"
+        },
+        {
+          "text": "Las mineras deciden mirando varios años de precios, no una sola semana",
+          "warn": true
+        }
+      ],
+      "bubble": "¡A seguirlo!",
+      "pose_height": 380,
+      "bubble_dy": 60,
+      "bullet_size": 36,
+      "source": "Fuente: La Tercera y Cochilco"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿QUÉ OPINÁS?",
+      "title": "¿Seguís el precio del cobre?",
+      "bullets": [
+        "Contame en los comentarios",
+        "Guardalo para comparar la semana que viene",
+        "Seguí a Pepa: minería de Chile y Argentina"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "📉 El cobre cayó 22% desde su récord de agosto\n\nEl 17 de agosto el cobre marcó su récord: US$ 6,74 la libra en la Bolsa de Metales de Londres. El martes 15/12 cerró en US$ 5,22: más de un 22% menos.\n\n📌 En números (dólares por libra):\n• 17/8: 6,74 (récord)\n• 14/12: 5,31\n• 15/12: 5,22\n\n🔄 La otra cara: aunque bajó, el promedio de 2026 está un 36,6% arriba del de 2025, según Cochilco.\n\n🇨🇱 En Chile, el cobre pesa en la plata del Estado.\n🇦🇷 En San Juan, es el precio que miran Vicuña, Los Azules y El Pachón.\n\nUna libra son unos 450 gramos.\n\n¿Seguís el precio del cobre? Te leo en los comentarios 👇\n\nFuentes: Cochilco, vía Reporte Minero, Portal Minero y Redimin; La Tercera.\n\n#cobre #mineria #Chile #SanJuan #PrecioDelCobre",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, sorprendida frente a una mina a cielo abierto con luz de atardecer cobrizo. Texto: El cobre cayó 22% desde su récord de agosto. De 6,74 a 5,22 dólares la libra.",
+    "Gráfico de columnas del precio del cobre en dólares por libra en la Bolsa de Metales de Londres: 6,74 el 17 de agosto (récord), 5,31 el 14 de diciembre y 5,22 el 15 de diciembre, último cierre. Una flecha roja marca la caída: menos 22%.",
+    "La otra cara: aunque bajó, el promedio de 2026 está un 36,6% arriba del promedio de 2025.",
+    "Por qué importa: en Chile, el cobre es la primera exportación y una parte grande de la plata del Estado; en San Juan, Vicuña, Los Azules y El Pachón son proyectos de cobre; las mineras deciden mirando varios años de precios, no una sola semana.",
+    "¿Seguís el precio del cobre? Contame en los comentarios, guardalo para comparar la semana que viene y seguí a Pepa: minería de Chile y Argentina."
+  ],
+  "fact_check": [
+    {
+      "claim": "Récord de US$ 6,74/lb el 17/8/2026 (673,585 ¢/lb, Cochilco)",
+      "status": "ok",
+      "sources": [
+        "https://www.reporteminero.cl/noticia/noticias/2026/08/cobre-maximo-historico-us-673-libra-cochilco-londres-bml",
+        "https://www.latercera.com/pulso/noticia/el-cobre-pierde-8-en-2026-y-alcanza-su-menor-nivel-en-doce-meses/"
+      ],
+      "note": "Emol y Portal Innova dan 6,73-6,736 según la hora del cierre; usamos el de Cochilco."
+    },
+    {
+      "claim": "Cierre del 15/12: US$ 5,22/lb (522,108 ¢/lb)",
+      "status": "ok",
+      "sources": [
+        "Portal Minero (522,108 ¢/lb)",
+        "Redimin, citando el reporte diario de Cochilco"
+      ],
+      "note": "Verificado en la otra sesión; no pude abrir esas dos páginas desde acá (Redimin carga con JavaScript y Portal Minero no está en la red permitida)."
+    },
+    {
+      "claim": "Cierre del 14/12: US$ 5,31/lb",
+      "status": "ok",
+      "sources": [
+        "https://www.reporteminero.cl/noticia/noticias/2026/12/cobre-cae-2-59-porciento-5-31-libra-minimo-dos-semanas-lme",
+        "https://www.redimin.cl/el-cobre-cae-a-us-5-31-la-libra-pero-su-promedio-de-2026-supera-en-36-6-al-de-2025"
+      ]
+    },
+    {
+      "claim": "Caída de 22% desde el récord",
+      "status": "ok",
+      "note": "(673,585 − 522,108) / 673,585 = 22,5%. Título: «cayó 22%», como pidió la otra sesión; en la descripción, «más de un 22%»."
+    },
+    {
+      "claim": "El promedio de 2026 supera en 36,6% al de 2025",
+      "status": "ok",
+      "sources": [
+        "https://www.redimin.cl/el-cobre-cae-a-us-5-31-la-libra-pero-su-promedio-de-2026-supera-en-36-6-al-de-2025",
+        "https://www.reporteminero.cl/noticia/noticias/2026/12/cobre-cae-2-59-porciento-5-31-libra-minimo-dos-semanas-lme"
+      ],
+      "note": "Los dos citan a Cochilco (36,61% interanual)."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "«El precio más bajo en un año»",
+      "why": "Reporte Minero llama al 5,31 «mínimo en dos semanas»: se contradice con La Tercera."
+    },
+    {
+      "claim": "Promedio 2026 de unos US$ 6,10",
+      "why": "Una sola fuente (Cochilco en X)."
+    },
+    {
+      "claim": "Cierre del 11/12 (5,44 o 5,45)",
+      "why": "Cochilco semanal y Reporte Minero redondean distinto; no hace falta para el gráfico."
+    },
+    {
+      "claim": "Causas de la baja (inventarios, China)",
+      "why": "Sin dos fuentes para el 14 y 15/12."
+    }
+  ]
+}

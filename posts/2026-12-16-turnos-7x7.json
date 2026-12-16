@@ -1,0 +1,173 @@
+{
+  "id": "2026-12-16-turnos-7x7",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "ruta_camiones_pacifico",
+  "grade": "amanecer",
+  "horario": "16/12 a las 21:00",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "ruta_camiones_pacifico",
+      "pose": "explicando",
+      "kicker": "CHILE · TRABAJO MINERO",
+      "title": [
+        "Turnos *7x7*:",
+        "nuevas reglas",
+        "para tramitarlos"
+      ],
+      "title_size": 100,
+      "sub": "Rigen desde el 14/12",
+      "pose_height": 600,
+      "pose_dx": 170
+    },
+    {
+      "type": "calendar",
+      "bg": null,
+      "pose": "senalando",
+      "kicker": "¿QUÉ ES?",
+      "title": "Un turno 7x7",
+      "blocks": [
+        {
+          "label": "7 DÍAS DE TRABAJO",
+          "days": 7,
+          "day": "DÍA"
+        },
+        {
+          "label": "7 DÍAS DE DESCANSO",
+          "days": 7,
+          "start": 8,
+          "light": true,
+          "day": "DÍA"
+        }
+      ],
+      "note": "La ley lo llama «jornada excepcional»: la Dirección del Trabajo (DT) tiene que autorizarlo.",
+      "note_w": 560,
+      "bubble": "¡7 y 7!",
+      "pose_height": 380,
+      "bubble_dy": 30,
+      "source": "Fuente: Dirección del Trabajo y Reporte Minero"
+    },
+    {
+      "type": "stat",
+      "pose": "explicando",
+      "kicker": "EN LA MINERÍA",
+      "lead": "Según el Consejo Minero, el gremio de las grandes mineras, el 7x7 es el turno del",
+      "value": "85%",
+      "sub": "del trabajo minero (documento de septiembre)",
+      "bubble": "¡El más común!",
+      "pose_height": 470,
+      "bubble_dy": 40,
+      "source": "Fuente: Consejo Minero (septiembre de 2026)"
+    },
+    {
+      "type": "versus",
+      "bg": null,
+      "kicker": "LA NUEVA ORDEN DE LA DT",
+      "title": "Qué cambia y qué no",
+      "left": {
+        "title": "Lo que cambia",
+        "color": [
+          196,
+          98,
+          45
+        ],
+        "items": [
+          "Trámites más simples para autorizar, renovar o cambiar el turno",
+          "Los resuelve la Dirección Regional del Trabajo de la zona de la faena",
+          "Lo que estaba en trámite al 14/12 sigue las reglas nuevas"
+        ]
+      },
+      "right": {
+        "title": "Lo que no cambia",
+        "color": [
+          32,
+          118,
+          116
+        ],
+        "items": [
+          "Hace falta el acuerdo de los trabajadores",
+          "Los límites de horas son los mismos",
+          "Se tramita por los canales oficiales de la DT"
+        ]
+      },
+      "pose": "senalando",
+      "pose_height": 280,
+      "bubble": "¡Tu acuerdo cuenta!",
+      "bubble_dy": 30,
+      "source": "Fuente: Dirección del Trabajo (Orden de Servicio 2000-30/2026) y Reporte Minero (9/12)"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "¿TENÉS DUDAS?",
+      "title": "¿Trabajás por turnos?",
+      "bullets": [
+        "Consultá en la Dirección del Trabajo: dt.gob.cl",
+        "Contame en los comentarios qué turno tenés",
+        "Compartilo con tu compañero de turno"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Te leo!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "⛏️ Turnos 7x7: nuevas reglas para tramitarlos\n\nDesde el lunes 14/12, la Dirección del Trabajo (DT) de Chile aplica una nueva Orden de Servicio (n.º 2000-30/2026) para las jornadas excepcionales, como el 7x7: siete días de trabajo y siete de descanso.\n\n✅ Lo que cambia:\n• Los trámites para autorizar, renovar o cambiar estos turnos son más simples.\n• Los resuelve la Dirección Regional del Trabajo de la zona donde está la faena.\n• Lo que estaba en trámite al 14/12 se resuelve con las reglas nuevas.\n\n🔒 Lo que no cambia:\n• Sigue haciendo falta el acuerdo de los trabajadores.\n• Los límites de horas son los mismos.\n\n📊 Según el Consejo Minero, el gremio de las grandes mineras, el 7x7 es el turno del 85% del trabajo minero.\n\n¿Tenés dudas? Consultá en dt.gob.cl o en tu sindicato.\n¿Qué turno tenés vos? Contame 👇\n\nFuentes: Dirección del Trabajo, Reporte Minero y Consejo Minero.\n\n#turnos7x7 #mineria #Chile #trabajo #DireccionDelTrabajo",
+  "alt_text": [
+    "Pepa Minera explicando, frente a un camino de montaña con camiones que bajan hacia el mar, con luz de amanecer. Texto: Turnos 7x7: nuevas reglas para tramitarlos. Rigen desde el 14/12.",
+    "Qué es un turno 7x7: una fila de 7 días de trabajo, del 1 al 7, y otra de 7 días de descanso, del 8 al 14. La ley lo llama jornada excepcional: la Dirección del Trabajo tiene que autorizarlo.",
+    "Según el Consejo Minero, el gremio de las grandes mineras, el 7x7 es el turno del 85% del trabajo minero.",
+    "Qué cambia y qué no con la nueva orden de la DT. Cambia: trámites más simples para autorizar, renovar o cambiar el turno; los resuelve la Dirección Regional del Trabajo de la zona de la faena; lo que estaba en trámite al 14/12 sigue las reglas nuevas. No cambia: hace falta el acuerdo de los trabajadores; los límites de horas son los mismos; se tramita por los canales oficiales de la DT.",
+    "¿Trabajás por turnos? Consultá en la Dirección del Trabajo, dt.gob.cl; contame en los comentarios qué turno tenés y compartilo con tu compañero de turno."
+  ],
+  "fact_check": [
+    {
+      "claim": "Orden de Servicio 2000-30/2026 de la DT sobre jornadas excepcionales; rige desde el 14/12",
+      "status": "ok",
+      "sources": [
+        "https://reporteminero.cl/noticia/noticias/2026/12/chile-nuevas-reglas-turnos-7x7-jornadas-excepcionales",
+        "https://dt.gob.cl/portal/1627/w3-article-129988.html"
+      ],
+      "note": "La DT dice que lo que esté en trámite al 14/12 se resuelve con la orden nueva. La fecha de firma (1 o 2/12) no se usa."
+    },
+    {
+      "claim": "Lo resuelve la Dirección Regional del Trabajo de la zona de la faena",
+      "status": "ok",
+      "sources": [
+        "https://dt.gob.cl/portal/1627/w3-article-129988.html",
+        "https://reporteminero.cl/noticia/noticias/2026/12/chile-nuevas-reglas-turnos-7x7-jornadas-excepcionales"
+      ]
+    },
+    {
+      "claim": "Sigue haciendo falta el acuerdo de los trabajadores; mismos límites de horas",
+      "status": "ok",
+      "sources": [
+        "https://reporteminero.cl/noticia/noticias/2026/12/chile-nuevas-reglas-turnos-7x7-jornadas-excepcionales",
+        "https://dt.gob.cl/portal/1627/w3-article-129988.html"
+      ],
+      "note": "DT: «la exigencia es la misma que fija la ley; lo que cambia es el procedimiento»."
+    },
+    {
+      "claim": "El 7x7 es el turno del 85% del trabajo minero",
+      "status": "atribuido",
+      "sources": [
+        "https://consejominero.cl/wp-content/uploads/2026/09/2026.09.01-PDL-Adaptabilidad-Laboral.pdf"
+      ],
+      "note": "No aparece en la nota de Reporte Minero: va atribuido al Consejo Minero."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "El Consejo Minero propone que estos turnos ya no necesiten autorización de la DT",
+      "why": "Es la postura de un solo lado; no tenemos la de los sindicatos para mostrar las dos."
+    },
+    {
+      "claim": "Debate sobre el cómputo de 42 horas semanales",
+      "why": "Interpretación técnica con una sola fuente."
+    }
+  ]
+}

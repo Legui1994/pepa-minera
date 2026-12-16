@@ -17,7 +17,7 @@ W, H = 1080, 1350
 M = 64                                    # margen lateral
 FONTDIR = '/usr/share/fonts/opentype/inter/'
 INK = (38, 22, 16); CREAM = (250, 238, 210); GOLD = (255, 196, 40); COPPER = (196, 98, 45); RED = (200, 55, 40)
-BROWN = (110, 70, 45); MUTED = (140, 110, 85); PAPER = (255, 246, 226)
+BROWN = (110, 70, 45); MUTED = (140, 110, 85); PAPER = (255, 246, 226); TEAL = (32, 118, 116)
 
 def P(p): return os.path.join(ROOT, p)
 def font(w, size): return ImageFont.truetype(FONTDIR + {'black': 'Inter-Black.otf', 'bold': 'Inter-Bold.otf', 'semi': 'Inter-SemiBold.otf'}[w], size)
@@ -80,8 +80,17 @@ def header(d, i, n):
     f = font('black', 30)
     d.ellipse([M, 52, M + 26, 78], fill=GOLD, outline=INK, width=4)
     d.text((M + 40, 48), 'PEPA MINERA', font=f, fill=INK)
-    t = f'{i}/{n}'; fb = font('bold', 30); tw, _ = tsize(d, t, fb)
-    d.text((W - M - tw, 48), t, font=fb, fill=MUTED)
+    progress(d, i, n, W - M, 56)
+
+def progress(d, i, n, right, y):
+    """Avance del carrusel: un segmento por lámina; las vistas en dorado, la actual más larga."""
+    sw, cw, gap, h = 18, 46, 8, 16
+    x = right - (n - 1) * sw - cw - (n - 1) * gap
+    for k in range(1, n + 1):
+        w = cw if k == i else sw
+        fill = COPPER if k == i else GOLD if k < i else (236, 220, 188)
+        d.rounded_rectangle([x, y, x + w, y + h], h // 2, fill=fill, outline=INK if k <= i else MUTED, width=3)
+        x += w + gap
 
 def bubble(base, text, box_right, y, maxw=520):
     """Globo de diálogo con la cola hacia la derecha (hacia Pepa)."""
@@ -120,14 +129,14 @@ def hero(d, text, y, size=230, color=INK, x=None, maxw=W - 2 * M, mark=True):
 # Fondo temático en las láminas interiores ("bg" en la lámina o "inner_bg" en el post).
 # Se dibuja en dos pasadas: la primera mide hasta dónde llega el texto (CTX['measure']) y la
 # segunda pone la imagen, un panel crema detrás del texto y a Pepa parada sobre el fondo.
-CTX = {'measure': False, 'bg': None, 'panel': None}
+CTX = {'measure': False, 'bg': None, 'panel': None, 'grade': None}
 
 def scene_bg(name):
     bg = Image.open(P(f"assets/backgrounds/{name}.png")).convert('RGB')
     sc = max(W / bg.width, H / bg.height)
     bg = bg.resize((round(bg.width * sc), round(bg.height * sc)), Image.LANCZOS)
     x0 = (bg.width - W) // 2; y0 = bg.height - H          # anclado abajo: ahí está el piso para Pepa
-    im = bg.crop((x0, y0, x0 + W, y0 + H)).convert('RGBA')
+    im = grade(bg.crop((x0, y0, x0 + W, y0 + H)), CTX.get('grade'))
     im.alpha_composite(Image.new('RGBA', (W, H), CREAM + (40,)))   # lo entona con la paleta
     bottom = CTX['panel']
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
@@ -138,15 +147,47 @@ def scene_bg(name):
     im.alpha_composite(pn)
     return im
 
-def paper_bg():
+def paper_bg(sun=True):
     if CTX['measure']:
         return Image.new('RGBA', (W, H), CREAM + (255,))
     if CTX['bg']:
         return scene_bg(CTX['bg'])
     im = Image.new('RGBA', (W, H), CREAM + (255,))
     d = ImageDraw.Draw(im)
-    d.ellipse([560, 760, 1240, 1440], fill=(246, 224, 178))   # sol detrás de Pepa
+    if sun: d.ellipse([560, 760, 1240, 1440], fill=(246, 224, 178))   # sol detrás de Pepa
+    topo(im)
     return im
+
+_topo = {}
+def topo(im, seed=7, alpha=34):
+    """Curvas de nivel finas, como un plano topográfico de mina, apenas marcadas sobre el papel."""
+    if seed not in _topo:
+        rng = np.random.default_rng(seed)
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        f = np.zeros((H, W), np.float32)
+        for _ in range(6):
+            fx, fy = rng.uniform(0.0018, 0.0062, 2); px, py = rng.uniform(0, 6.3, 2)
+            f += rng.uniform(0.5, 1.2) * np.sin(xx * fx + px) * np.cos(yy * fy + py)
+        v = f * 3.2
+        dist = np.abs(v - np.round(v)) / (np.hypot(*np.gradient(v)) + 1e-6)   # distancia en px a la curva
+        _topo[seed] = np.clip(1.6 - dist, 0, 1)
+    lay = np.zeros((H, W, 4), np.uint8); lay[..., :3] = BROWN
+    lay[..., 3] = (_topo[seed] * alpha).astype(np.uint8)
+    im.alpha_composite(Image.fromarray(lay, 'RGBA'))
+
+GRADES = {   # luz de color (arriba, abajo) que se funde en "luz suave" sobre el fondo pintado
+    'cobre': ((255, 128, 52), (150, 70, 60), 0.75),       # atardecer cobrizo
+    'amanecer': ((255, 170, 120), (70, 96, 150), 0.6),    # primera luz del turno
+}
+def grade(im, kind):
+    if not kind: return im.convert('RGBA')
+    top, bot, k = GRADES[kind]
+    a = np.asarray(im.convert('RGB')).astype(np.float32) / 255
+    t = np.linspace(0, 1, a.shape[0])[:, None, None]
+    b = (np.array(top) * (1 - t) + np.array(bot) * t) / 255
+    soft = (1 - 2 * b) * a ** 2 + 2 * b * a
+    out = a * (1 - k) + soft * k
+    return Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8)).convert('RGBA')
 
 def text_block(d, s, y):
     acc = RED if s.get('style') == 'warning' else COPPER
@@ -181,7 +222,7 @@ def slide_cover(s, i, n):
     sc = max(W / bg.width, H / bg.height)   # cubre toda la lámina, también con fondos apaisados
     bg = bg.resize((round(bg.width * sc), round(bg.height * sc)), Image.LANCZOS)
     x0 = round((bg.width - W) * s.get('bg_fx', 0.5)); top = round((bg.height - H) * 0.15)
-    im = bg.crop((x0, top, x0 + W, top + H)).convert('RGBA')
+    im = grade(bg.crop((x0, top, x0 + W, top + H)), s.get('grade', CTX.get('grade')))
     # degradado oscuro arriba para que el título se lea
     g = np.zeros((H, W, 4), np.uint8); g[..., :3] = INK
     g[..., 3] = (np.clip(1 - np.arange(H) / 700, 0, 1) ** 1.3 * 215).astype(np.uint8)[:, None]
@@ -460,14 +501,187 @@ def slide_job(s, i, n):
     footer(ImageDraw.Draw(im), s['source'], maxw=W - 2 * M - 40)
     return im
 
-RENDER = {'job': slide_job, 'timeline': slide_timeline, 'points': slide_points, 'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta}
+def title_area(im, d, s, i, n):
+    """Encabezado común de las láminas de datos: pill, título y bajada opcional. Devuelve y."""
+    header(d, i, n)
+    pill(d, M, 150, s['kicker'], COPPER)
+    f = font('black', s.get('title_size', 60)); y = 254
+    for l in wrap(d, s['title'], f, W - 2 * M):
+        d.text((M, y), l, font=f, fill=INK); y += round(f.size * 1.2)
+    if s.get('lead'):
+        fl = font('bold', 36); y += 8
+        for l in wrap(d, s['lead'], fl, W - 2 * M):
+            d.text((M, y), l, font=fl, fill=BROWN); y += 46
+    return y
+
+def centered(d, cx, y, text, f, fill, **kw):
+    b = d.textbbox((0, 0), text, font=f); d.text((cx - (b[2] - b[0]) / 2 - b[0], y - b[1]), text, font=f, fill=fill, **kw)
+    return b[3] - b[1]
+
+def slide_bars(s, i, n):
+    """Columnas desde cero (sin cortar el eje): fecha abajo, valor arriba. 'hl' resalta una columna;
+    'delta' marca la distancia entre la primera y la última."""
+    im = paper_bg(sun=s.get('sun', False)); d = ImageDraw.Draw(im)
+    y = title_area(im, d, s, i, n)
+    bars = s['bars']; k = len(bars); vmax = max(b['value'] for b in bars)
+    top, base = y + 110, s.get('base_y', 960)
+    bw = s.get('bar_w', 190); x0 = M + 10; x1 = W - M - 10
+    gap = (x1 - x0 - k * bw) / max(1, k - 1)
+    xs = [x0 + j * (bw + gap) for j in range(k)]
+    tops = [base - (base - top) * b['value'] / vmax for b in bars]
+    # guía punteada a la altura de la primera columna y flecha de la caída hasta la última
+    if s.get('delta'):
+        yr, yl = tops[0], tops[-1]; xe = xs[-1] + bw / 2
+        for x in range(int(xs[0] + bw), int(xe), 26):
+            d.line([(x, yr), (min(x + 14, xe), yr)], fill=RED, width=5)
+        d.line([(xe, yr), (xe, yl - 34)], fill=RED, width=7)
+        d.polygon([(xe - 20, yl - 40), (xe + 20, yl - 40), (xe, yl - 12)], fill=RED)
+    fv, fn, fs = font('black', 46), font('black', 32), font('bold', 28)
+    for j, (b, x, t) in enumerate(zip(bars, xs, tops)):
+        hl = b.get('hl')
+        col = COPPER if hl else b.get('color') and tuple(b['color']) or (236, 196, 120)
+        d.rounded_rectangle([x + 6, t + 8, x + bw + 6, base], 22, fill=(0, 0, 0, 40), corners=(True, True, False, False))
+        d.rounded_rectangle([x, t, x + bw, base], 22, fill=col, outline=INK, width=5, corners=(True, True, False, False))
+        vy = t - 64 if not (s.get('delta') and j == k - 1) else t - 64
+        lab = b['label']
+        if s.get('delta') and j == k - 1:   # el valor de la última va adentro de la columna, en crema
+            centered(d, x + bw / 2, t + 26, lab, fv, CREAM)
+        else:
+            centered(d, x + bw / 2, vy, lab, fv, INK)
+        centered(d, x + bw / 2, base + 22, b['name'], fn, INK)
+        if b.get('note'): centered(d, x + bw / 2, base + 64, b['note'], fs, BROWN)
+    d.line([(M - 6, base), (W - M + 6, base)], fill=INK, width=7)
+    if s.get('delta'):   # sello con la caída, al lado de la flecha
+        xe = xs[-1] + bw / 2; yc = (tops[0] + tops[-1]) / 2; r = 74
+        cx = xe - bw / 2 - r - 22
+        d.ellipse([cx - r + 6, yc - r + 8, cx + r + 6, yc + r + 8], fill=(0, 0, 0, 45))
+        d.ellipse([cx - r, yc - r, cx + r, yc + r], fill=RED, outline=INK, width=6)
+        f = fit(d, s['delta'], 'black', 54, 2 * r - 24)
+        b = d.textbbox((0, 0), s['delta'], font=f)
+        d.text((cx - (b[2] - b[0]) / 2 - b[0], yc - (b[3] - b[1]) / 2 - b[1]), s['delta'], font=f, fill=CREAM)
+    if s.get('pose'):
+        px, py, p = place_pepa(im, s, height=s.get('pose_height', 270))
+        if s.get('bubble'): say(im, s, px, py, p, s.get('bubble_dy', 30))
+        fw = px - M - 20
+    else:
+        fw = W - 2 * M
+    footer(ImageDraw.Draw(im), s['source'], maxw=fw)
+    return im
+
+def vote_mark(d, cx, cy, r, yes, col):
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=col, outline=INK, width=5)
+    w = max(6, r // 5)
+    if yes:
+        d.line([(cx - r * 0.45, cy + r * 0.02), (cx - r * 0.1, cy + r * 0.36), (cx + r * 0.5, cy - r * 0.34)], fill=CREAM, width=w, joint='curve')
+    else:
+        q = r * 0.38
+        d.line([(cx - q, cy - q), (cx + q, cy + q)], fill=CREAM, width=w); d.line([(cx - q, cy + q), (cx + q, cy - q)], fill=CREAM, width=w)
+
+def side_card(d, x0, x1, y, side, measure=False):
+    """Una columna del 'versus': franja de color con el título, votos opcionales y puntos."""
+    col = tuple(side.get('color', COPPER)); cw = x1 - x0
+    ft = font('black', 38); tl = wrap(d, side['title'], ft, cw - 40)
+    yy = y + 24 + len(tl) * 46 + 18
+    body = []
+    if side.get('count'):
+        body += [('num', 150), ('votes', 124)]
+        if side.get('label'): body.append(('label', 56))
+    fi = font('bold', side.get('item_size', 34)); lh = round(fi.size * 1.22)
+    items = [wrap(d, t, fi, cw - 74) for t in side.get('items', [])]
+    for it in items: body.append(('item', len(it) * lh + 26))
+    bottom = yy + 22 + sum(h for _, h in body) + 10
+    if measure: return bottom
+    d.rounded_rectangle([x0 + 6, y + 8, x1 + 6, bottom + 8], 30, fill=(0, 0, 0, 40))
+    d.rounded_rectangle([x0, y, x1, bottom], 30, fill=PAPER, outline=INK, width=5)
+    d.rounded_rectangle([x0, y, x1, yy], 30, fill=col, outline=INK, width=5, corners=(True, True, False, False))
+    for k, l in enumerate(tl): centered(d, (x0 + x1) / 2, y + 24 + k * 46, l, ft, CREAM)
+    y2 = yy + 22; j = 0
+    for kind, h in body:
+        if kind == 'num':
+            centered(d, (x0 + x1) / 2, y2 + 4, str(side['count']), font('black', 140), col)
+        elif kind == 'votes':
+            c = side['count']; r = 50; span = c * 2 * r + (c - 1) * 18; cx = (x0 + x1) / 2 - span / 2 + r
+            for v in range(c): vote_mark(d, cx + v * (2 * r + 18), y2 + r + 4, r, side.get('mark') == 'si', col)
+        elif kind == 'label':
+            centered(d, (x0 + x1) / 2, y2, side['label'], font('black', 38), INK)
+        else:
+            d.ellipse([x0 + 24, y2 + 12, x0 + 46, y2 + 34], fill=col, outline=INK, width=3)
+            for q, l in enumerate(items[j]): d.text((x0 + 62, y2 + q * lh), l, font=fi, fill=INK)
+            j += 1
+        y2 += h
+    return bottom
+
+def slide_versus(s, i, n):
+    """Dos columnas enfrentadas (una votación, dos posturas, lo que cambia y lo que no)."""
+    im = paper_bg(); d = ImageDraw.Draw(im)
+    y = title_area(im, d, s, i, n) + 34
+    g = 26; xm = W / 2
+    L, R = s['left'], s['right']
+    hb = max(side_card(d, M, xm - g, y, L, True), side_card(d, xm + g, W - M, y, R, True))
+    if CTX['measure']:   # en la medición las dos tarjetas ocupan lo mismo
+        d.rectangle([M, y, W - M, hb], fill=INK)
+    else:
+        side_card(d, M, xm - g, y, L); side_card(d, xm + g, W - M, y, R)
+    if s.get('center'):
+        r = 54; cy = y + 70
+        d.ellipse([xm - r, cy - r, xm + r, cy + r], fill=GOLD, outline=INK, width=6)
+        f = fit(d, s['center'], 'black', 40, 2 * r - 20); b = d.textbbox((0, 0), s['center'], font=f)
+        d.text((xm - (b[2] - b[0]) / 2 - b[0], cy - (b[3] - b[1]) / 2 - b[1]), s['center'], font=f, fill=INK)
+    y = hb + 34
+    if s.get('verdict'):
+        fv = font('black', 40); tw, _ = tsize(d, s['verdict'], fv)
+        x = (W - tw - 64) / 2
+        d.rounded_rectangle([x + 6, y + 8, x + tw + 70, y + 86], 39, fill=(0, 0, 0, 40))
+        d.rounded_rectangle([x, y, x + tw + 64, y + 78], 39, fill=GOLD, outline=INK, width=6)
+        d.text((x + 32, y + 16), s['verdict'], font=fv, fill=INK)
+    if s.get('pose'):
+        px, py, p = place_pepa(im, s, height=s.get('pose_height', 300))
+        if s.get('bubble'): say(im, s, px, py, p, s.get('bubble_dy', 30))
+        fw = px - M - 20
+    else:
+        fw = W - 2 * M
+    footer(ImageDraw.Draw(im), s['source'], maxw=fw)
+    return im
+
+def slide_calendar(s, i, n):
+    """Ciclo de turno en fichas de días: cada tramo es una fila con su rótulo (7 de trabajo, 7 de descanso)."""
+    im = paper_bg(); d = ImageDraw.Draw(im)
+    y = title_area(im, d, s, i, n) + 30
+    cols = 7; gap = 14; t = (W - 2 * M - (cols - 1) * gap) / cols
+    fl, fn, fd = font('black', 32), font('black', 50), font('bold', 22)
+    for blk in s['blocks']:
+        col = tuple(blk.get('color', COPPER)); light = blk.get('light', False)
+        d.text((M, y), blk['label'], font=fl, fill=col if not light else TEAL); y += 50
+        for k in range(blk['days']):
+            r, c = divmod(k, cols); x = M + c * (t + gap); yy = y + r * (t + gap)
+            fill = (206, 232, 226) if light else col
+            d.rounded_rectangle([x + 5, yy + 7, x + t + 5, yy + t + 7], 20, fill=(0, 0, 0, 35))
+            d.rounded_rectangle([x, yy, x + t, yy + t], 20, fill=fill, outline=INK, width=5)
+            centered(d, x + t / 2, yy + t * 0.2, str(blk.get('start', 1) + k), fn, TEAL if light else CREAM)
+            centered(d, x + t / 2, yy + t * 0.68, blk.get('day', 'DÍA'), fd, TEAL if light else CREAM)
+        y += ((blk['days'] - 1) // cols + 1) * (t + gap) + 26
+    if s.get('note'):
+        fb = font('bold', 36); y += 6
+        for l in wrap(d, s['note'], fb, s.get('note_w', W - 2 * M)):
+            d.text((M, y), l, font=fb, fill=INK); y += 46
+    if s.get('pose'):
+        px, py, p = place_pepa(im, s, height=s.get('pose_height', 300))
+        if s.get('bubble'): say(im, s, px, py, p, s.get('bubble_dy', 30))
+        fw = px - M - 20
+    else:
+        fw = W - 2 * M
+    footer(ImageDraw.Draw(im), s['source'], maxw=fw)
+    return im
+
+RENDER = {'job': slide_job, 'timeline': slide_timeline, 'points': slide_points, 'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta,
+          'bars': slide_bars, 'versus': slide_versus, 'calendar': slide_calendar}
 
 def main(post_path, out_dir):
     post = json.load(open(post_path)); os.makedirs(out_dir, exist_ok=True)
     slides = post['slides']; n = len(slides); ims = []
     for i, s in enumerate(slides, 1):
         bg = None if s['type'] == 'cover' else s.get('bg', post.get('inner_bg'))
-        CTX.update(measure=False, bg=None, panel=None)
+        CTX.update(measure=False, bg=None, panel=None, grade=post.get('grade'))
         if bg and s['type'] == 'job':
             CTX['bg'] = bg      # el aviso arma su propio banner
         elif bg:   # primera pasada: hasta dónde llega el texto
