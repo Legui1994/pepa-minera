@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-17-centinela",
+  "tipo": "carrusel",
+  "cuando": null,
+  "aprobado": false,
+  "aprobado_en": null,
+  "imagenes": [
+    "publish/2026-12-17-centinela/01.jpg",
+    "publish/2026-12-17-centinela/02.jpg",
+    "publish/2026-12-17-centinela/03.jpg",
+    "publish/2026-12-17-centinela/04.jpg",
+    "publish/2026-12-17-centinela/05.jpg",
+    "publish/2026-12-17-centinela/06.jpg"
+  ],
+  "video": "publish/2026-12-17-centinela/reel_animado.mp4",
+  "caption": "publish/2026-12-17-centinela/caption.txt",
+  "redes": {
+    "instagram": {
+      "estado": "pendiente",
+      "intentos": 0
+    },
+    "youtube": {
+      "estado": "pendiente",
+      "intentos": 0
+    },
+    "tiktok": {
+      "estado": "pendiente",
+      "intentos": 0
+    }
+  },
+  "agregado_en": "2026-12-17T19:57:31-03:00",
+  "portada": "publish/2026-12-17-centinela/portada_reel.jpg"
+}
