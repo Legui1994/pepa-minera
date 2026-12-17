@@ -455,10 +455,9 @@ class TikTok:
         return {}
 
     def cuenta(self):
-        r = self.http.request('GET', f'{TIKTOK}/v2/user/info/', params={'fields': 'display_name,follower_count'},
+        r = self.http.request('GET', f'{TIKTOK}/v2/user/info/', params={'fields': 'display_name'},
                               headers={'Authorization': f'Bearer {self.token()}'}).json()
-        u = r.get('data', {}).get('user', {})
-        return {'nombre': u.get('display_name'), 'seguidores': u.get('follower_count')}
+        return {'nombre': r.get('data', {}).get('user', {}).get('display_name')}
 
 
 def guardar_secreto(nombre, valor):
@@ -540,6 +539,11 @@ def cmd_agregar(a):
         if r not in ('instagram', 'instagram_reel', 'youtube', 'tiktok'):
             sys.exit(f'Red desconocida: {r}')
     video = a.video
+    if video:       # siempre relativo al repo: GitHub Actions lo baja de ahí
+        v = Path(video).resolve()
+        if not v.exists() or ROOT.resolve() not in v.parents:
+            sys.exit(f'El video tiene que estar dentro del repo: {video}')
+        video = v.relative_to(ROOT.resolve()).as_posix()
     if not imgs and 'instagram' in redes:          # un video suelto va a Instagram como reel
         redes = ['instagram_reel' if r == 'instagram' else r for r in redes]
     necesita_video = any(r in redes for r in ('instagram_reel', 'youtube', 'tiktok'))
