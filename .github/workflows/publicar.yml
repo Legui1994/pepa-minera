@@ -54,6 +54,7 @@ jobs:
         with:
           ref: claude/pepa-pipeline
           fetch-depth: 1
+          filter: blob:none          # baja solo lo que hace falta: las carpetas de publish/ se piden al publicar
           sparse-checkout: |
             cola
             pipeline
