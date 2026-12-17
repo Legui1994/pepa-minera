@@ -1151,6 +1151,129 @@ def deposito_racks():
     return granito(out, 63)
 
 
+def caja(d, x0, y0, x1, y1, dx, dy, frente, lado, techo, nervios=0):
+    """Galpón en 2,5D: frente plano, lateral a la derecha que se aleja (dx, dy) y techo."""
+    d.polygon([(x1, y0), (x1 + dx, y0 - dy), (x1 + dx, y1 - dy), (x1, y1)], fill=lado, outline=LINEA)
+    d.polygon([(x0, y0), (x1, y0), (x1 + dx, y0 - dy), (x0 + dx, y0 - dy)], fill=techo, outline=LINEA)
+    d.rectangle([x0, y0, x1, y1], fill=frente, outline=LINEA, width=2)
+    for k in range(1, nervios):   # chapa acanalada
+        x = x0 + (x1 - x0) * k / nervios
+        d.line([(x, y0 + 2), (x, y1 - 1)], fill=tuple(int(c * 0.92) for c in frente), width=1)
+
+
+def espesador(d, cx, cy, rx, ry, alto):
+    """Espesador: tanque circular bajo y ancho, visto desde arriba en ángulo, con el puente rastrillo."""
+    d.rectangle([cx - rx, cy, cx + rx, cy + alto], fill=(170, 172, 176))
+    d.ellipse([cx - rx, cy + alto - ry, cx + rx, cy + alto + ry], fill=(150, 152, 158), outline=LINEA)
+    d.rectangle([cx - rx + 1, cy, cx + rx - 1, cy + alto], fill=(176, 178, 182))
+    for k in range(6):
+        x = cx - rx + 2 * rx * (k + 0.5) / 6
+        d.line([(x, cy + 3), (x, cy + alto - 2)], fill=(156, 158, 164), width=1)
+    d.line([(cx - rx, cy), (cx - rx, cy + alto)], fill=LINEA, width=2); d.line([(cx + rx, cy), (cx + rx, cy + alto)], fill=LINEA, width=2)
+    d.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=(196, 198, 200), outline=LINEA, width=2)
+    d.ellipse([cx - rx * 0.9, cy - ry * 0.86, cx + rx * 0.9, cy + ry * 0.86], fill=(112, 132, 128))
+    d.ellipse([cx - rx * 0.5, cy - ry * 0.46, cx + rx * 0.5, cy + ry * 0.46], fill=(124, 146, 140))
+    d.line([(cx - rx * 0.9, cy), (cx + rx * 0.9, cy)], fill=(214, 120, 40), width=4)    # puente
+    d.ellipse([cx - 8, cy - 5, cx + 8, cy + 5], fill=(214, 120, 40), outline=LINEA)
+
+
+def correa(d, pts, ancho, paso=46, piso=None):
+    """Correa transportadora cubierta sobre caballetes, siguiendo la polilínea pts."""
+    for (xa, ya), (xb, yb) in zip(pts, pts[1:]):
+        L = int(np.hypot(xb - xa, yb - ya))
+        for t in np.arange(0, 1, paso / max(L, 1)):
+            x, y = xa + (xb - xa) * t, ya + (yb - ya) * t
+            base = piso(x) if piso else y + 80
+            if base - y > 6:
+                d.line([(x - ancho * 0.25, y), (x - ancho * 0.6, base)], fill=(96, 100, 108), width=max(1, round(ancho / 7)))
+                d.line([(x + ancho * 0.25, y), (x + ancho * 0.6, base)], fill=(96, 100, 108), width=max(1, round(ancho / 7)))
+        d.line([(xa, ya + ancho * 0.25), (xb, yb + ancho * 0.25)], fill=(120, 124, 132), width=max(2, round(ancho * 0.55)))
+        d.line([(xa, ya - ancho * 0.1), (xb, yb - ancho * 0.1)], fill=(222, 224, 226), width=max(2, round(ancho * 0.5)))
+        d.line([(xa, ya - ancho * 0.38), (xb, yb - ancho * 0.38)], fill=LINEA, width=1)
+
+
+def domo(d, cx, base, rx, ry):
+    """Acopio cubierto: domo geodésico gris claro."""
+    d.pieslice([cx - rx, base - ry, cx + rx, base + ry], 180, 360, fill=(214, 216, 220), outline=LINEA, width=2)
+    for k in range(1, 8):   # costillas
+        a = np.pi * k / 8; x = cx - rx * np.cos(a)
+        d.line([(x, base), (cx - rx * np.cos(a) * 0.15, base - ry * 0.99)], fill=(176, 180, 186), width=2)
+    for f in (0.35, 0.68):
+        d.arc([cx - rx * (1 - f * 0.25), base - ry * (1 - f * 0.4) , cx + rx * (1 - f * 0.25), base + ry * (1 - f * 0.4)], 180, 360,
+              fill=(184, 188, 194), width=2)
+    d.pieslice([cx, base - ry, cx + rx, base + ry], 270, 360, fill=(188, 192, 198), outline=LINEA, width=2)
+
+
+def torre_alta(d, x, base, h):
+    """Torre de alta tensión liviana."""
+    d.line([(x - 14, base), (x - 3, base - h)], fill=(110, 110, 116), width=2); d.line([(x + 14, base), (x + 3, base - h)], fill=(110, 110, 116), width=2)
+    for f in (0.3, 0.55, 0.8):
+        w = 14 - 11 * f
+        d.line([(x - w, base - h * f), (x + w, base - h * f)], fill=(110, 110, 116), width=1)
+    d.line([(x - 22, base - h * 0.92), (x + 22, base - h * 0.92)], fill=(110, 110, 116), width=2)
+
+
+def atacama_concentradora():
+    """Desierto de Atacama: la planta concentradora con su domo de acopio, la correa larga y los espesadores."""
+    y_hor = 520
+    im = grad((60, 112, 186), (232, 214, 196)); d = ImageDraw.Draw(im)
+    for x, w, h, c, nv, sd in ((1300, 280, 150, (176, 150, 160), 0.14, 3), (380, 240, 118, (182, 156, 162), 0.1, 6)):
+        volcan(d, x, y_hor + 10, w, h, c, nieve=nv, seed=sd)
+    bruma = np.zeros((SH, SW, 4), np.uint8); bruma[..., :3] = (236, 222, 206)
+    yy = np.arange(SH)[:, None]
+    bruma[..., 3] = np.clip(170 * np.exp(-((yy - y_hor) / 60.0) ** 2), 0, 255).astype(np.uint8)
+    im.alpha_composite(Image.fromarray(bruma, 'RGBA')); d = ImageDraw.Draw(im)
+    cordon_suave(d, y_hor + 8, 34, (192, 142, 104), 11)
+    cordon_suave(d, y_hor + 34, 20, (204, 158, 114), 12)
+    im.paste(grad((214, 172, 124), (188, 136, 92), h=SH - y_hor - 52), (0, y_hor + 52)); d = ImageDraw.Draw(im)
+    rng = np.random.default_rng(21)
+    for _ in range(300):                                    # vetas de la pampa
+        y = y_hor + 56 + (SH - y_hor) * rng.uniform(0, 1) ** 1.6; k = (y - y_hor) / (SH - y_hor)
+        x = rng.uniform(0, SW); L = 30 + 160 * k
+        d.line([(x, y), (x + L, y + rng.uniform(-2, 2))], fill=(176, 128, 88) if rng.uniform() < 0.6 else (222, 186, 140), width=max(1, round(3 * k)))
+    base = 664
+    # tendido eléctrico al fondo
+    for x in (90, 300, 1460, 1580): torre_alta(d, x, y_hor + 64, 70)
+    d.line([(68, y_hor + 0), (1600, y_hor - 6)], fill=(120, 116, 118), width=1)
+    # la correa larga que llega desde la mina (izquierda) hasta el domo
+    piso = lambda x: base - 6 + (x < 420) * 0
+    correa(d, [(-40, 560), (300, 586), (520, 548)], 16, piso=lambda x: 600 + 40 * (x / 520))
+    domo(d, 560, base, 175, 150)
+    # correa corta del domo a la molienda
+    correa(d, [(640, 560), (790, 470)], 14, piso=lambda x: base)
+    # edificio de molienda (alto) y flotación (largo)
+    caja(d, 760, 430, 980, base, 70, 44, (226, 228, 232), (178, 184, 194), (150, 156, 168), nervios=12)
+    caja(d, 930, 520, 1230, base, 60, 36, (206, 210, 216), (166, 172, 182), (140, 146, 158), nervios=14)
+    for x in (790, 850, 910):                               # ventanas altas
+        d.rectangle([x, 470, x + 34, 486], fill=(120, 150, 176), outline=LINEA)
+    d.rectangle([1020, 600, 1090, base], fill=(96, 100, 110), outline=LINEA)        # portón
+    d.rectangle([780, 395, 800, 432], fill=(196, 92, 46), outline=LINEA)           # chimenea / ducto
+    tanque(d, 1250, base - 4, 40, 70); tanque(d, 1300, base - 4, 40, 70)
+    # espesadores adelante a la derecha
+    espesador(d, 1190, 712, 120, 30, 22)
+    espesador(d, 1430, 742, 140, 34, 24)
+    # camino de servicio y una camioneta blanca
+    d.polygon([(0, 860), (700, 724), (760, 724), (180, 1000), (0, 1000)], fill=(222, 190, 148))
+    for f in (0.35, 0.7):
+        d.line([(0 + 180 * f, 860 + 140 * f), (700 + 60 * f, 724)], fill=(200, 164, 122), width=3)
+    cx, cy = 420, 812
+    d.rounded_rectangle([cx - 46, cy - 26, cx + 46, cy], 6, fill=(246, 246, 244), outline=LINEA, width=2)
+    d.polygon([(cx - 40, cy - 26), (cx - 26, cy - 46), (cx + 4, cy - 46), (cx + 10, cy - 26)], fill=(246, 246, 244), outline=LINEA)
+    d.polygon([(cx - 30, cy - 28), (cx - 22, cy - 42), (cx - 2, cy - 42), (cx + 2, cy - 28)], fill=(120, 150, 176))
+    for wx in (cx - 28, cx + 28):
+        d.ellipse([wx - 11, cy - 10, wx + 11, cy + 12], fill=(54, 50, 50), outline=LINEA)
+    d.line([(cx - 40, cy - 20), (cx + 46, cy - 20)], fill=(214, 120, 40), width=3)
+    # piedras del desierto
+    for _ in range(70):
+        y = 760 + 240 * rng.uniform(0, 1) ** 1.3; k = (y - 700) / 300; x = rng.uniform(0, SW)
+        if 1050 < x < 1600 and y < 800: continue
+        r = 3 + 12 * k
+        d.ellipse([x - r, y - r * 0.55, x + r, y + r * 0.5], fill=(150, 108, 76))
+        d.ellipse([x - r * 0.8, y - r * 0.6, x + r * 0.5, y + r * 0.2], fill=(178, 132, 94))
+    out = im.filter(ImageFilter.GaussianBlur(0.6))
+    return granito(out, 77)
+
+
 ESCENAS = {'salud_107': salud_107, 'oficina_contable': oficina_contable, 'mantenimiento': mantenimiento,
            'deposito': deposito, 'diseno': diseno,
            'taller': taller, 'cocina': cocina, 'telecom': telecom, 'laboratorio': laboratorio,
@@ -1159,7 +1282,8 @@ ESCENAS = {'salud_107': salud_107, 'oficina_contable': oficina_contable, 'manten
            'antofagasta_empleo': antofagasta_empleo, 'cordillera_tratado': cordillera_tratado,
            'crecida_noche': crecida_noche, 'vinedo_sanjuan': vinedo_sanjuan, 'bodega_tanques': bodega_tanques,
            'puna_ruta': puna_ruta, 'salar_jujuy': salar_jujuy, 'calle_sanjuan': calle_sanjuan,
-           'obra_ciudad': obra_ciudad, 'deposito_racks': deposito_racks}
+           'obra_ciudad': obra_ciudad, 'deposito_racks': deposito_racks,
+           'atacama_concentradora': atacama_concentradora}
 
 if __name__ == '__main__':
     for name in sys.argv[1:] or ESCENAS:

@@ -417,7 +417,7 @@ FOCO = {'mina_sanjuan': 0.56, 'mina_oro_sanjuan': 0.56, 'ruta_camiones_pacifico'
         'salud_107': 0.64, 'oficina_contable': 0.5, 'mantenimiento': 0.62, 'deposito': 0.56, 'diseno': 0.46,
         'taller': 0.55, 'cocina': 0.5, 'telecom': 0.52, 'laboratorio': 0.52, 'crecida': 0.66,
         'vinedo_sanjuan': 0.55, 'bodega_tanques': 0.6, 'calle_sanjuan': 0.56, 'obra_ciudad': 0.46,
-        'deposito_racks': 0.5}
+        'deposito_racks': 0.5, 'atacama_concentradora': 0.6}
 
 def banner_bg(name, band, fy, vis=None):
     """Fondo de aviso: la imagen nítida arriba (alto 'band') y la misma, desenfocada y oscura, abajo.

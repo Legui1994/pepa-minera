@@ -1,0 +1,251 @@
+{
+ "id": "2026-12-17-centinela",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "atacama_concentradora",
+   "bg_fx": 0.42,
+   "pose": "festejando",
+   "pose_height": 520,
+   "pose_dx": 230,
+   "kicker": "MINERÍA · CHILE · ANTOFAGASTA",
+   "title": [
+    "La planta que",
+    "suma *144.000 t*",
+    "de cobre"
+   ],
+   "title_size": 96,
+   "sub": "Arrancaron las pruebas de Centinela",
+   "sticker": [
+    [
+     "90,6%",
+     46
+    ],
+    [
+     "DE AVANCE",
+     24
+    ]
+   ],
+   "sticker_at": [
+    190,
+    1080
+   ],
+   "sticker_r": 145
+  },
+  {
+   "type": "feature",
+   "background": "atacama_concentradora",
+   "bg_fx": 0.72,
+   "grade": "cobre",
+   "kicker": "LA CIFRA",
+   "title": [
+    "Cobre nuevo",
+    "*por año*"
+   ],
+   "number": "144.000",
+   "number_label": "toneladas más de cobre por año, cuando la planta nueva funcione a pleno",
+   "label_w": 900,
+   "chips": [
+    "Sierra Gorda, Antofagasta",
+    "Antofagasta Minerals (grupo Luksic)"
+   ],
+   "bullets": [
+    {
+     "text": "La mina extiende su vida útil hasta 2051"
+    },
+    {
+     "text": "Inversión: más de US$ 4.000 millones (dólares)"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 250,
+   "source": "Fuente: Antofagasta Minerals, vía BioBioChile, Redimin y Antofagasta Online"
+  },
+  {
+   "type": "bars",
+   "pose": "sorprendida",
+   "kicker": "EN NÚMEROS",
+   "title": "Casi el doble de mineral por día",
+   "lead": "Toneladas de mineral que se procesan por día en Centinela",
+   "bars": [
+    {
+     "name": "Hoy",
+     "note": "una planta",
+     "value": 107000,
+     "label": "107.000"
+    },
+    {
+     "name": "Planta nueva",
+     "note": "capacidad total, desde 2027",
+     "value": 202000,
+     "label": "202.000",
+     "hl": true
+    }
+   ],
+   "bar_w": 280,
+   "pose_height": 250,
+   "bubble": "¡+95.000 por día!",
+   "bubble_dy": 10,
+   "source": "Fuente: Antofagasta Minerals, vía Redimin y BNamericas"
+  },
+  {
+   "type": "timeline",
+   "pose": "senalando",
+   "kicker": "LOS TIEMPOS",
+   "title": "De la obra al cobre",
+   "events": [
+    {
+     "year": "NOV 2026",
+     "title": "90,6% de avance",
+     "sub": "en plazo y presupuesto, según la empresa"
+    },
+    {
+     "year": "16/12",
+     "title": "Pruebas con Kast",
+     "sub": "chancador y correa de 6 km"
+    },
+    {
+     "year": "2027",
+     "title": "Arranca de a poco",
+     "sub": "sube la producción por etapas"
+    },
+    {
+     "year": "A PLENO",
+     "title": "+144.000 t por año",
+     "sub": "y la mina sigue hasta 2051",
+     "highlight": true
+    }
+   ],
+   "pose_height": 330,
+   "bubble": "¡Anotá!",
+   "bubble_dy": 30,
+   "source": "Fuente: Antofagasta Minerals, vía BioBioChile, Redimin y Antofagasta Online"
+  },
+  {
+   "type": "versus",
+   "kicker": "LA OTRA CARA",
+   "title": "Más cobre, pero no todo es nuevo",
+   "title_size": 54,
+   "left": {
+    "title": "Lo que suma",
+    "color": [
+     32,
+     118,
+     116
+    ],
+    "items": [
+     "Cerca de 1.000 empleos permanentes más, según el ministro de Minería",
+     "Hoy ya trabajan más de 10.000 personas en Centinela, según el mismo ministro",
+     "La planta nueva casi duplica lo que procesa la mina"
+    ]
+   },
+   "right": {
+    "title": "Lo que hay que mirar",
+    "color": [
+     196,
+     98,
+     45
+    ],
+    "items": [
+     "Un tercio de lo nuevo repone lo que la mina dejó de producir, según Infominería",
+     "En 2027 no produce a pleno: sube de a poco",
+     "La minería chilena cayó 14,7% en el 3.er trimestre"
+    ]
+   },
+   "verdict": "Buena noticia, con letra chica",
+   "source": "BioBioChile, Redimin, Infominería y Banco Central de Chile (vía Emol)"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "kicker": "TE LEO",
+   "title": "¿Trabajás en la minería de Antofagasta?",
+   "bullets": [
+    "Contanos en los comentarios",
+    "Guardalo y compartilo",
+    "Seguí a Pepa: noticias mineras de Chile y San Juan"
+   ],
+   "wrap": 860,
+   "pose_height": 400,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "bg": "atacama_concentradora"
+  }
+ ],
+ "caption": "⛏️🇨🇱 Centinela: arrancaron las pruebas de la planta que suma 144.000 toneladas de cobre por año\n\nEn Sierra Gorda, Región de Antofagasta, Minera Centinela (Antofagasta Minerals, del grupo Luksic) probó su segunda concentradora. El miércoles 16/12 el presidente José Antonio Kast vio las pruebas del chancador y de la correa transportadora de 6 km.\n\n📊 Los números:\n• 90,6% de avance a fines de noviembre\n• 95.000 toneladas de mineral por día más: la mina pasa de 107.000 a 202.000\n• +144.000 toneladas de cobre por año, cuando funcione a pleno\n• La mina sigue operando hasta 2051\n• Inversión: más de US$ 4.000 millones (dólares)\n\n👷 Empleo: según el ministro de Minería, suma cerca de 1.000 empleos permanentes. Hoy ya trabajan más de 10.000 personas en Centinela.\n\n⚖️ La letra chica: arranca de a poco en 2027, no a pleno desde el primer día. Y según Infominería, un tercio de ese cobre nuevo repone lo que la mina dejó de producir.\n\n¿Trabajás en la minería de Antofagasta? Te leo en los comentarios 👇\n\nFuentes: Antofagasta Minerals, vía BioBioChile, Redimin, Antofagasta Online, BNamericas e Infominería.\n\n#mineria #Chile #Antofagasta #cobre #empleo",
+ "alt_text": [
+  "Pepa Minera, una pepita de oro con casco, festeja frente a una planta concentradora en el desierto de Atacama, con un domo de acopio, una correa transportadora y volcanes al fondo. Texto: La planta que suma 144.000 toneladas de cobre. Arrancaron las pruebas de Centinela. Un sello dice: 90,6% de avance.",
+  "La cifra: cobre nuevo por año. 144.000 toneladas más de cobre por año, cuando la planta nueva funcione a pleno. Sierra Gorda, Antofagasta. Antofagasta Minerals, del grupo Luksic. 1, la mina extiende su vida útil hasta 2051. 2, inversión de más de 4.000 millones de dólares.",
+  "Casi el doble de mineral por día. Gráfico de barras: hoy, con una planta, 107.000 toneladas de mineral por día. Con la planta nueva, capacidad total desde 2027, 202.000 toneladas. Pepa, sorprendida, dice: ¡más 95.000 por día!",
+  "Los tiempos, de la obra al cobre. Noviembre de 2026: 90,6% de avance, en plazo y presupuesto según la empresa. 16 de diciembre: pruebas con Kast del chancador y la correa de 6 kilómetros. 2027: arranca de a poco, la producción sube por etapas. A pleno: más 144.000 toneladas por año, y la mina sigue hasta 2051.",
+  "La otra cara: más cobre, pero no todo es nuevo. Lo que suma: cerca de 1.000 empleos permanentes más, según el ministro de Minería; hoy ya trabajan más de 10.000 personas en Centinela; la planta nueva casi duplica lo que procesa la mina. Lo que hay que mirar: un tercio de lo nuevo repone lo que la mina dejó de producir, según Infominería; en 2027 no produce a pleno; la minería chilena cayó 14,7% en el tercer trimestre. Conclusión: buena noticia, con letra chica.",
+  "¿Trabajás en la minería de Antofagasta? 1, contanos en los comentarios. 2, guardalo y compartilo. 3, seguí a Pepa: noticias mineras de Chile y San Juan. Pepa saluda frente a la planta y dice: ¡Te leo!"
+ ],
+ "fact_check": [
+  {
+   "claim": "Visita de Kast el 16/12 y pruebas del chancador y la correa de 6 km",
+   "status": "ok",
+   "sources": [
+    "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/16/minera-centinela-de-los-luksic-inicio-pruebas-de-su-proyecto-de-expansion-y-lleva-un-90-de-avance.shtml",
+    "https://www.antofagastaonline.cl/post/presidente-kast-visit%C3%B3-la-segunda-concentradora-de-minera-centinela-durante-importantes-pruebas-del",
+    "https://www.bnamericas.com/en/features/kast-holds-up-90-complete-nueva-centinela-as-blueprint-for-chile-copper-revival"
+   ]
+  },
+  {
+   "claim": "90,6% de avance a fines de noviembre; 144.000 t de cobre por año; 95.000 + 107.000 = 202.000 t de mineral por día; arranque gradual en 2027; vida útil hasta 2051",
+   "status": "ok",
+   "sources": [
+    "https://www.redimin.cl/nueva-centinela-inicia-pruebas-con-mineral-y-se-acerca-a-producir-144-mil-toneladas-adicionales-de-cobre",
+    "https://www.redimin.cl/mas-de-200-000-toneladas-de-mineral-al-dia-la-gigantesca-expansion-de-minera-centinela-en-el-desierto-de-atacama",
+    "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/16/minera-centinela-de-los-luksic-inicio-pruebas-de-su-proyecto-de-expansion-y-lleva-un-90-de-avance.shtml",
+    "https://reporteminero.cl/noticia/noticias/2026/11/minera-centinela-expansion-90-avance-nueva-concentradora"
+   ],
+   "note": "Leídos por búsqueda (los sitios no se pueden abrir desde acá)."
+  },
+  {
+   "claim": "Inversión de más de US$ 4.000 millones",
+   "status": "ok",
+   "sources": [
+    "BioBioChile (US$ 4.000 millones)",
+    "BNamericas (US$ 4.400 millones)"
+   ],
+   "note": "Se usa «más de US$ 4.000 millones» por la diferencia."
+  },
+  {
+   "claim": "Cerca de 1.000 empleos permanentes; más de 10.000 personas trabajan hoy",
+   "status": "atribuido",
+   "sources": [
+    "https://www.redimin.cl/nueva-centinela-inicia-sus-pruebas-y-sumara-cerca-de-1-000-empleos-permanentes-en-chile",
+    "BioBioChile"
+   ],
+   "note": "Dichos del ministro de Minería: se atribuyen."
+  },
+  {
+   "claim": "Un tercio de lo nuevo repone producción perdida",
+   "status": "atribuido",
+   "sources": [
+    "https://infomineria.cl/minera-centinela-segunda-concentradora-produccion-cobre-2027/"
+   ],
+   "note": "Una sola fuente: se atribuye a Infominería."
+  },
+  {
+   "claim": "La minería chilena cayó 14,7% en el tercer trimestre",
+   "status": "ok",
+   "sources": [
+    "https://www.emol.com/noticias/Economia/2026/11/18/1217423/pib-banco-central-cuentas-nacionales.html",
+    "https://www.redimin.cl/pib-de-chile-cae-1-1-en-el-tercer-trimestre-mineria-se-desploma-14-7-y-arrastra-a-la-economia"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "claim": "Producción de 900.000 t por año desde 2027 (Chile País Minero)",
+   "why": "No aparece en las notas recientes y parece ser otra cosa (cobre equivalente de toda la operación). No se usa."
+  }
+ ]
+}
