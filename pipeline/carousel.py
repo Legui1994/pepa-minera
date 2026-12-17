@@ -1017,9 +1017,88 @@ def slide_chat(s, i, n):
     footer(ImageDraw.Draw(im), s['source'], maxw=W - 2 * M - 30, label=True)
     return im
 
+MEDAL = {1: (255, 205, 60), 2: (206, 210, 216), 3: (205, 127, 70)}
+
+def slide_podium(s, i, n):
+    """Podio de tres (2.º a la izquierda, 1.º al centro, 3.º a la derecha). Un escalón con hl va en cobre
+    y Pepa se para arriba. Las alturas marcan el puesto, no el valor: el valor va escrito."""
+    im = paper_bg(); d = ImageDraw.Draw(im)
+    title_area(im, d, s, i, n)
+    base = s.get('base_y', 1205); sw, g = 300, 18; x0 = (W - 3 * sw - 2 * g) / 2
+    hs = s.get('heights', {1: 470, 2: 350, 3: 265}); hs = {int(k): v for k, v in hs.items()}
+    order = sorted(s['podium'], key=lambda e: [2, 1, 3].index(e['rank']))
+    fr, fn, fv = font('black', 58), font('black', 38), font('black', 54)
+    for k, e in enumerate(order):
+        x = x0 + k * (sw + g); t = base - hs[e['rank']]; hl = e.get('hl')
+        col = COPPER if hl else PAPER; txt = CREAM if hl else INK
+        d.rectangle([x + 8, t + 10, x + sw + 8, base], fill=(0, 0, 0, 40))
+        d.rounded_rectangle([x, t, x + sw, base + 20], 26, fill=col, outline=INK, width=6, corners=(True, True, False, False))
+        cx = x + sw / 2; r = 46; cy = t + 62
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=MEDAL[e['rank']], outline=INK, width=5)
+        centered(d, cx, cy - 26, str(e['rank']), fr, INK)
+        y = cy + r + 22
+        for l in wrap(d, e['name'], fn, sw - 30):
+            centered(d, cx, y, l, fn, txt); y += 46
+        centered(d, cx, y + 8, e['label'], fit(d, e['label'], 'black', 54, sw - 30), txt)
+        if e.get('note'): centered(d, cx, y + 78, e['note'], font('bold', 26), txt)
+        if hl and s.get('pose'):
+            pp = pepa(s['pose'], s.get('pose_height', 300))
+            shadowed(im, pp, (round(cx - pp.width / 2), t - pp.height + 6), blur=10, alpha=80)
+            hl_top = (cx, t - pp.height)
+    d = ImageDraw.Draw(im)
+    d.line([(M - 20, base + 20), (W - M + 20, base + 20)], fill=INK, width=7)
+    footer(d, s['source'], maxw=W - 2 * M)
+    return im
+
+def slide_hbars(s, i, n):
+    """Barras horizontales desde cero, positivas y negativas. 'rows': [{name, value, hl}].
+    El valor de las negativas va del lado derecho del cero, para no pisar los nombres."""
+    im = paper_bg(); d = ImageDraw.Draw(im)
+    y0 = title_area(im, d, s, i, n) + s.get('gap', 30)
+    rows = s['rows']; k = len(rows); y1 = s.get('bottom', 1232)
+    rh = min(s.get('max_row', 120), (y1 - y0) / k)
+    fs = round(min(44, max(23, rh * s.get('font_k', 0.62)))); fn, fb = font('bold', fs), font('black', fs)
+    namew = max(tsize(d, r['name'], fb)[0] for r in rows) + 26
+    xl, xr = M + namew, W - M - s.get('right_pad', 110)
+    vmin = min(0, min(r['value'] for r in rows)); vmax = max(0, max(r['value'] for r in rows))
+    sx = (xr - xl) / (vmax - vmin); xz = xl - vmin * sx
+    bh = rh * s.get('bar_k', 0.64); pos, neg = tuple(s.get('pos', TEAL)), tuple(s.get('neg', (214, 104, 78)))
+    split = s.get('split')
+    for j, r in enumerate(rows):
+        y = y0 + j * rh; cy = y + rh / 2; v = r['value']; hl = r.get('hl')
+        if hl:
+            d.rounded_rectangle([M - 16, y + 1, W - M + 16, y + rh - 1], rh / 2, fill=(255, 226, 150), outline=INK, width=4)
+        f = fb if hl else fn
+        tw, _ = tsize(d, r['name'], f); bb = d.textbbox((0, 0), r['name'], font=f)
+        d.text((xl - 18 - tw - bb[0], cy - (bb[3] - bb[1]) / 2 - bb[1]), r['name'], font=f, fill=INK)
+        xe = xz + v * sx; a, b = sorted((xz, xe))
+        col = COPPER if hl else pos if v >= 0 else neg
+        if b - a >= 2:
+            d.rounded_rectangle([a, cy - bh / 2, b, cy + bh / 2], min(bh / 2, 10), fill=col, outline=INK, width=3 if not hl else 4)
+        lab = r.get('label', (('+' if v > 0 else '') + f"{v:.1f}").replace('.', ',').replace('-', '−') + s.get('unit', ''))
+        lf = font('black', fs + (4 if hl else 0)); lw, _ = tsize(d, lab, lf); lb = d.textbbox((0, 0), lab, font=lf)
+        lx = (xe + 12) if v >= 0 else (xz + 12)
+        d.text((lx - lb[0], cy - (lb[3] - lb[1]) / 2 - lb[1]), lab, font=lf, fill=INK)
+        if split and j == split - 1:   # línea entre los que crecieron y los que cayeron
+            yy = y + rh
+            for x in range(int(M - 10), int(W - M + 10), 24): d.line([(x, yy), (x + 12, yy)], fill=MUTED, width=3)
+    d.line([(xz, y0 - 6), (xz, y0 + k * rh + 6)], fill=INK, width=4)
+    for t in s.get('tags', []):   # carteles al costado: [texto, fila, color]
+        text, row, c = t; ty = y0 + row * rh; ft = font('black', 30); tw, _ = tsize(d, text, ft)
+        x = W - M - tw - 40
+        d.rounded_rectangle([x, ty, x + tw + 40, ty + 50], 25, fill=tuple(c), outline=INK, width=4)
+        d.text((x + 20, ty + 8), text, font=ft, fill=CREAM)
+    if s.get('pose'):
+        pp = pepa(s['pose'], s.get('pose_height', 260)); px, py = s['pose_at']
+        shadowed(im, pp, (px, py), blur=10, alpha=80)
+        if s.get('bubble'): bubble(im, s['bubble'], px - 10, py + s.get('bubble_dy', 0), maxw=s.get('bubble_w', 420))
+    footer(ImageDraw.Draw(im), s['source'], maxw=W - 2 * M)
+    return im
+
 RENDER = {'job': slide_job, 'timeline': slide_timeline, 'points': slide_points, 'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta,
           'bars': slide_bars, 'versus': slide_versus, 'calendar': slide_calendar,
-          'feature': slide_feature, 'goal': slide_goal, 'ticket': slide_ticket, 'hook': slide_hook, 'chat': slide_chat}
+          'feature': slide_feature, 'goal': slide_goal, 'ticket': slide_ticket, 'hook': slide_hook, 'chat': slide_chat,
+          'podium': slide_podium, 'hbars': slide_hbars}
 
 def main(post_path, out_dir):
     post = json.load(open(post_path)); os.makedirs(out_dir, exist_ok=True)
