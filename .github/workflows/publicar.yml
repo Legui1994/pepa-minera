@@ -3,6 +3,9 @@
 name: Publicar Pepa
 
 on:
+  push:                        # al aprobar o cambiar la cola, revisa en el momento
+    branches: [claude/pepa-pipeline]
+    paths: ['cola/**', 'pipeline/redes.py', '.github/workflows/publicar.yml']
   schedule:
     - cron: '7,37 * * * *'     # cada 30 minutos
     - cron: '23 13 * * 1'      # lunes 10:23 (Argentina): métricas de la semana
