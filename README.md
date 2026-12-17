@@ -68,3 +68,15 @@ Cada post es un JSON en `posts/` con las láminas, el texto para Instagram, los 
 - Cada cifra con dos fuentes. Lo que no se confirma, se marca "a confirmar" en la revisión.
 - Pepa solo anuncia vacantes con fuente oficial.
 - "Versión Pepa" de un tema en tendencia = la idea, nunca el video o el audio de otra persona.
+
+## Publicación automática (Instagram, YouTube y TikTok)
+
+Cada post listo entra a una cola (`cola/`) sin aprobar; cuando Legui dice «dale», se aprueba con su horario y GitHub Actions lo sube solo (cada 30 minutos revisa la cola). Los lunes junta las métricas en `metricas/redes.json`.
+
+```bash
+python3 pipeline/redes.py agregar ID --cuando "2026-12-18 12:30"   # a la cola, sin aprobar (arma el video si falta)
+python3 pipeline/redes.py aprobar ID                               # sale a la hora fijada
+python3 pipeline/redes.py estado                                   # qué salió, con links
+```
+
+Guía completa (cómo conectar cada red, seguridad, límites): [docs/automatizacion.md](docs/automatizacion.md). Ideas para el canal: [docs/ideas-canal.md](docs/ideas-canal.md).

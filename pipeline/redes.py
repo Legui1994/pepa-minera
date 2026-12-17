@@ -786,6 +786,9 @@ def cmd_publicar(a):
     hechos = publicar(HTTP(), ya=a.ya)
     if not hechos:
         print('Nada para publicar ahora.')
+    fallas = [f'{pid} en {red}' for pid, red, est in hechos if est == 'error']
+    if fallas:      # el workflow sale en rojo y GitHub le manda un mail a Legui
+        sys.exit('No se pudo publicar después de 3 intentos: ' + ', '.join(fallas))
 
 
 def cmd_metricas(a):
