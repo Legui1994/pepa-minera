@@ -122,8 +122,8 @@ Para la primera vez de verdad, conviene aprobar un post con `YT_PRIVACIDAD` en `
 
 ## El día a día
 
-- **8:00**: llega el informe y, un rato después, las vistas previas de los 3 carruseles, cada uno con su horario sugerido.
-- **Vos**: «dale 1 y 3», «dale el 2 pero a las 20:00» o «el 3 no». Nada más.
+- **8:00**: llega el informe y, un rato después, las vistas previas de los 3 carruseles, cada uno con su horario sugerido, más «El laburo del día» para la mañana siguiente a las 7:30.
+- **Vos**: «dale 1, 3 y 4», «dale el 2 pero a las 20:00» o «el 3 no». Nada más.
 - **A la hora**: sale en Instagram y YouTube. TikTok te llega como borrador hasta que aprueben la app.
 - **Videos de Google Flow**: mandámelos por el chat con la idea del texto. Les hago descripción y título, y los pongo en la cola marcados como hechos con IA, para que las redes lo indiquen.
 - **Facebook**: sin código. En la app de Instagram, en el **Centro de cuentas**, activá compartir automáticamente en Facebook.

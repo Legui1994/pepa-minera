@@ -5,6 +5,9 @@ Uso (desde la raíz del repo):
   python3 pipeline/empleos.py estado     muestra cuántos avisos están listos para el próximo carrusel
   python3 pipeline/empleos.py carrusel   arma posts/AAAA-MM-DD-empleos-sanjuan.json con 10 avisos listos y lo dibuja
   python3 pipeline/empleos.py oficio ID [clave]   suma a un carrusel ya armado la lámina «Pepa explica · el oficio»
+  python3 pipeline/empleos.py dia [--fecha AAAA-MM-DD] [--url URL] [--sin-cola]
+                                         «El laburo del día»: un aviso en 3 láminas + video para mañana 7:30,
+                                         a la cola sin aprobar
 
 El carrusel suma solo una lámina «Pepa explica · el oficio» (empleos/oficios.json) antes del cierre,
 si alguno de los puestos coincide con un oficio: es la puerta de entrada de los empleos a la minería.
@@ -228,11 +231,157 @@ def carrusel(minimo=POR_CARRUSEL):
     return pid
 
 
+PINTADOS = {'mina_sanjuan', 'mina_oro_sanjuan', 'agua_cordillera', 'ruta_camiones_pacifico', 'vinedo_sanjuan',
+            'bodega_tanques', 'puna_ruta', 'salar_jujuy', 'calle_sanjuan', 'obra_ciudad', 'deposito_racks',
+            'atacama_concentradora'}
+DIAS = ['LUN', 'MAR', 'MIÉ', 'JUE', 'VIE', 'SÁB', 'DOM']
+HORA_DIA = '07:30'
+RUBROS = [   # (palabras del puesto o la empresa, fondo pintado, rubro para el título de la lámina)
+    (('miner', 'mina', 'yacimiento', 'geólog', 'geolog', 'perfora', 'topograf', 'campamento', 'zlato'), 'mina_sanjuan', 'MINERÍA'),
+    (('pedidos', 'depósito', 'deposito', 'logístic', 'logistic', 'chofer', 'repart', 'armador'), 'deposito_racks', 'LOGÍSTICA'),
+    (('bodega', 'viñedo', 'vinedo', 'cosecha', 'enólog', 'agro', 'finca'), 'vinedo_sanjuan', 'AGRO'),
+    (('obra', 'construc', 'eléctric', 'electric', 'mecánic', 'mecanic', 'técnic', 'tecnic', 'generación', 'soldad',
+      'mantenimiento', 'higiene y seguridad', 'calidad'), 'obra_ciudad', 'OFICIOS Y TÉCNICOS'),
+]
+
+
+def rubro(a):
+    txt = (a['puesto'] + ' ' + a['empresa']).lower()
+    for claves, fondo, nombre in RUBROS:
+        if any(c in txt for c in claves):
+            return fondo, nombre
+    return 'calle_sanjuan', 'COMERCIO Y SERVICIOS'
+
+
+def lamina_curada(a):
+    """Si el aviso ya salió en un carrusel, reusa su lámina (tiene tarea, extras y fondo ya revisados)."""
+    pid = a.get('carrusel')
+    path = os.path.join(ROOT, 'posts', f'{pid}.json') if pid else ''
+    if not pid or not os.path.exists(path):
+        return {}
+    for sl in json.load(open(path, encoding='utf-8'))['slides']:
+        if sl.get('type') == 'job' and sl.get('puesto') == a['puesto'] and sl.get('empresa') == a['empresa']:
+            return dict(sl)
+    return {}
+
+
+def titulo_tapa(puesto):
+    """Reparte «Buscan» + el puesto en renglones que entren en la tapa, achicando la letra si hace falta."""
+    sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
+    import carousel as C
+    from PIL import Image, ImageDraw
+    d = ImageDraw.Draw(Image.new('RGB', (10, 10)))
+    limpio = re.sub(r'\s*\(.*?\)', '', puesto).strip()
+    for size in (104, 96, 88, 80):
+        f = C.font('black', size)
+        lineas, cur = [], ''
+        for w in limpio.split():
+            prueba = (cur + ' ' + w).strip()
+            if d.textlength(prueba, font=f) <= C.W - 2 * C.M - 20:
+                cur = prueba
+            else:
+                lineas.append(cur); cur = w
+        lineas.append(cur)
+        if len(lineas) <= 3 and all(lineas):
+            return ['Buscan'] + [f'*{l}*' for l in lineas], size
+    return ['Buscan', '*personal*', 'en San Juan'], 104
+
+
+def dia(fecha=None, url=None, cola=True):
+    """El laburo del día: un aviso por día, en 3 láminas + video, para la mañana siguiente a las 7:30.
+    Elige un aviso listo y abierto que todavía no haya sido «laburo del día» (primero los que no salieron
+    en ningún carrusel, después los más nuevos) y lo deja en la cola SIN aprobar."""
+    f = date.fromisoformat(fecha) if fecha else date.today() + timedelta(days=1)
+    if os.path.exists(os.path.join(ROOT, 'posts', f'{f.isoformat()}-laburo-del-dia.json')):
+        print(f'El laburo del día del {f.isoformat()} ya está armado: no lo piso.'); return None
+    reg = cargar()
+    usados = {a.get('empresa') for a in reg if a.get('dia') and a['dia'] >= (f - timedelta(days=3)).isoformat()}
+    cand = [a for a in reg if a['estado'] == 'listo' and not a.get('dia') and vigente(a, f)
+            and a.get('requisitos') and (url is None or a['url'] == url)]
+    if url is None:
+        cand = [a for a in cand if a.get('empresa') not in usados] or cand
+    if not cand:
+        print('No hay avisos listos y abiertos para el laburo del día.'); return None
+    cand.sort(key=lambda a: a['publicado'], reverse=True)          # primero los más nuevos; antes, los que tienen
+    a = sorted(cand, key=lambda a: (not a['url'].startswith('http'), bool(a.get('carrusel'))))[0]   # link y no salieron
+    pid = f'{f.isoformat()}-laburo-del-dia'
+    fondo, nombre_rubro = rubro(a)
+    job = lamina_curada(a)
+    if job.get('bg') in PINTADOS:      # solo fondos pintados: nunca las escenas viejas con íconos pegados
+        fondo = job['bg']
+    dm = lambda iso: f'{int(iso[8:10])}/{int(iso[5:7])}'
+    con_link = a['url'].startswith('http')
+    fuente = re.sub(r'\s*\(.*?\)', '', a['fuente']).replace(' + WebSearch', '').strip()
+    postular = job.get('postular') or a['postular']
+    titulo, tsize = titulo_tapa(a['puesto'])
+    empresa_corta = a['empresa'].split(',')[0]
+    lugar = job.get('lugar') or a.get('lugar', 'San Juan')
+    jornada = job.get('jornada') or a.get('jornada_txt', '')
+    slides = [
+        {'type': 'cover', 'background': fondo, 'grade': 'amanecer', 'pose': 'senalando', 'pose_height': 560,
+         'pose_dx': 250, 'kicker': f'EL LABURO DEL DÍA · {DIAS[f.weekday()]} {dm(f.isoformat())}',
+         'title': titulo, 'title_size': tsize, 'sub': f'{empresa_corta} · {lugar}',
+         'sticker': [['LINK', 44], ['OFICIAL', 30]], 'sticker_at': [185, 1080], 'sticker_r': 140},
+        {**{k: v for k, v in job.items() if k not in ('progress', 'kicker')},
+         'type': 'job', 'pose': 'senalando', 'bg': fondo,
+         'kicker': (job.get('kicker', '').split(' · ')[0] or nombre_rubro) + ' · QUÉ PIDEN',
+         'puesto': a['puesto'], 'empresa': a['empresa'], 'lugar': lugar, 'jornada': jornada,
+         'requisitos': job.get('requisitos') or a['requisitos'][:4],
+         'postular': postular,
+         'postular_nota': 'Fijate que siga abierto antes de postularte',
+         'source': job.get('source') or f'Publicado el {dm(a["publicado"])} · Fuente: {fuente}'},
+        {'type': 'cta', 'bg': fondo, 'pose': 'saludo', 'kicker': 'CÓMO POSTULARTE',
+         'title': 'Postulate solo por el canal oficial',
+         'bullets': ['El link está en la descripción del post' if con_link else 'Cómo encontrarlo: en la lámina anterior y en la descripción',
+                     'Nunca pagues ni pases códigos por un trabajo',
+                     f'Mañana a las {HORA_DIA.lstrip("0")}, otro laburo'],
+         'wrap': 860, 'pose_height': 470, 'bubble': '¡Suerte!', 'bubble_dy': 60},
+    ]
+    minero = nombre_rubro == 'MINERÍA'
+    req = job.get('requisitos') or a['requisitos'][:4]
+    caption = '\n'.join([
+        f'💼 El laburo del día: {a["puesto"]} en {empresa_corta}',
+        f'📍 {lugar}' + (f' · {jornada}' if jornada else ''), '',
+        'Qué piden:', *[f'• {r}' for r in req], '',
+        f'👉 Postulate solo por el canal oficial: {a["url"] if con_link else postular}',
+        f'(Publicado el {dm(a["publicado"])} · fuente: {fuente}. Fijate que siga abierto.)', '',
+        '⚠️ Ninguna empresa seria te pide plata ni códigos para darte trabajo.', '',
+        f'Mañana a las {HORA_DIA.lstrip("0")}, otro laburo. Guardalo y pasáselo a quien esté buscando 👇', '',
+        '#empleo #trabajo #SanJuan #busquedalaboral ' + ('#mineria' if minero else '#Argentina')])
+    alt = [f'Pepa Minera, una pepita de oro con casco, señalando. Texto: El laburo del día, {DIAS[f.weekday()]} '
+           f'{dm(f.isoformat())}. Buscan {a["puesto"]}. {empresa_corta}, {lugar}. Un sello dice: link oficial.',
+           f'Qué piden: {a["puesto"]} en {a["empresa"]}. {lugar}. {jornada}. Requisitos: {"; ".join(req)}. '
+           f'Cómo postularte: {postular}',
+           'Cómo postularte: postulate solo por el canal oficial, que está en la descripción. Nunca pagues ni pases '
+           f'códigos por un trabajo. Mañana a las {HORA_DIA.lstrip("0")}, otro laburo. Pepa saluda y dice: ¡Suerte!']
+    post = {'id': pid, 'format': 'instagram_carousel', 'size': [1080, 1350], 'serie': 'laburo-del-dia',
+            'slides': slides, 'caption': caption, 'alt_text': alt,
+            'fact_check': [{'claim': f'{a["puesto"]} ({a["empresa"]}), publicado el {a["publicado"]}, '
+                                     f'abierto el {f.isoformat()} según vence/15 días',
+                            'status': 'ok', 'sources': [a['url']], 'note': a.get('nota', '')}],
+            'dropped': []}
+    path = os.path.join(ROOT, 'posts', pid + '.json')
+    json.dump(post, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+    subprocess.run([sys.executable, os.path.join(ROOT, 'pipeline', 'carousel.py'), path,
+                    os.path.join(ROOT, 'out', pid)], check=True)
+    subprocess.run([sys.executable, os.path.join(ROOT, 'pipeline', 'publicar.py'), pid], cwd=ROOT, check=True)
+    a['dia'] = f.isoformat()
+    guardar(reg)
+    print(f'Laburo del día: {a["puesto"]} · {a["empresa"]} -> posts/{pid}.json')
+    if cola:
+        subprocess.run([sys.executable, os.path.join(ROOT, 'pipeline', 'redes.py'), 'agregar', pid, '--forzar',
+                        '--cuando', f'{f.isoformat()} {HORA_DIA}'], cwd=ROOT, check=True)
+    return pid
+
+
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'estado'
     if '--dias' in sys.argv:   # p. ej. buscar --dias 21 para traer también avisos abiertos más viejos
         FRESCO = int(sys.argv[sys.argv.index('--dias') + 1])
     if cmd == 'oficio':
         oficio(*sys.argv[2:4])
+    elif cmd == 'dia':    # dia [--fecha AAAA-MM-DD] [--url URL] [--sin-cola]
+        opt = lambda k: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else None
+        dia(opt('--fecha'), opt('--url'), '--sin-cola' not in sys.argv)
     else:
         {'buscar': buscar, 'estado': estado, 'carrusel': carrusel}[cmd]()

@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-18-laburo-del-dia",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "serie": "laburo-del-dia",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "obra_ciudad",
+      "grade": "amanecer",
+      "pose": "senalando",
+      "pose_height": 560,
+      "pose_dx": 250,
+      "kicker": "EL LABURO DEL DÍA · VIE 18/12",
+      "title": [
+        "Buscan",
+        "*Técnico/a*",
+        "*electrónico/a*",
+        "*industrial*"
+      ],
+      "title_size": 104,
+      "sub": "Randstad · San Juan",
+      "sticker": [
+        [
+          "LINK",
+          44
+        ],
+        [
+          "OFICIAL",
+          30
+        ]
+      ],
+      "sticker_at": [
+        185,
+        1080
+      ],
+      "sticker_r": 140
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "bg": "obra_ciudad",
+      "puesto": "Técnico/a electrónico/a industrial",
+      "empresa": "Randstad, para una importante empresa",
+      "lugar": "San Juan",
+      "jornada": "Abierto hasta el 8/1",
+      "requisitos": [
+        "Título técnico o superior en electrónica o afines",
+        "Experiencia en mantenimiento electrónico en industria",
+        "Lectura de planos, sensores, variadores y PLC"
+      ],
+      "postular": "En randstad.com.ar, buscá «Técnico/a Electrónico Industria» en San Juan",
+      "source": "Aviso en randstad.com.ar · Datos tal cual el aviso",
+      "postular_nota": "Fijate que siga abierto antes de postularte",
+      "kicker": "INDUSTRIA · QUÉ PIDEN"
+    },
+    {
+      "type": "cta",
+      "bg": "obra_ciudad",
+      "pose": "saludo",
+      "kicker": "CÓMO POSTULARTE",
+      "title": "Postulate solo por el canal oficial",
+      "bullets": [
+        "El link está en la descripción del post",
+        "Nunca pagues ni pases códigos por un trabajo",
+        "Mañana a las 7:30, otro laburo"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Suerte!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "💼 El laburo del día: Técnico/a electrónico/a industrial en Randstad\n📍 San Juan · Abierto hasta el 8/1\n\nQué piden:\n• Título técnico o superior en electrónica o afines\n• Experiencia en mantenimiento electrónico en industria\n• Lectura de planos, sensores, variadores y PLC\n\n👉 Postulate solo por el canal oficial: https://www.randstad.com.ar/trabajos/tecnicoa-electronico-industria_san-juan_47890128/\n(Publicado el 10/12 · fuente: Randstad. Fijate que siga abierto.)\n\n⚠️ Ninguna empresa seria te pide plata ni códigos para darte trabajo.\n\nMañana a las 7:30, otro laburo. Guardalo y pasáselo a quien esté buscando 👇\n\n#empleo #trabajo #SanJuan #busquedalaboral #Argentina",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, señalando. Texto: El laburo del día, VIE 18/12. Buscan Técnico/a electrónico/a industrial. Randstad, San Juan. Un sello dice: link oficial.",
+    "Qué piden: Técnico/a electrónico/a industrial en Randstad, para una importante empresa. San Juan. Abierto hasta el 8/1. Requisitos: Título técnico o superior en electrónica o afines; Experiencia en mantenimiento electrónico en industria; Lectura de planos, sensores, variadores y PLC. Cómo postularte: En randstad.com.ar, buscá «Técnico/a Electrónico Industria» en San Juan",
+    "Cómo postularte: postulate solo por el canal oficial, que está en la descripción. Nunca pagues ni pases códigos por un trabajo. Mañana a las 7:30, otro laburo. Pepa saluda y dice: ¡Suerte!"
+  ],
+  "fact_check": [
+    {
+      "claim": "Técnico/a electrónico/a industrial (Randstad, para una importante empresa), publicado el 2026-12-10, abierto el 2026-12-18 según vence/15 días",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/tecnicoa-electronico-industria_san-juan_47890128/"
+      ],
+      "note": "Consultora con nombre y canal oficial; no dice qué empresa contrata. Vence 8/1/2027."
+    }
+  ],
+  "dropped": []
+}

@@ -40,14 +40,25 @@ En la "nota" queda anotada la razón de cada descarte.
 | `estado` | `revisar`, `listo` o `descartado` |
 | `nota` | comentario o razón del descarte |
 | `carrusel` | id del post donde salió |
+| `dia` | fecha en que salió como «El laburo del día» |
 
 ## Comandos
 
 ```
 python3 pipeline/empleos.py buscar      # trae avisos nuevos (de 5 días o menos)
 python3 pipeline/empleos.py estado      # cuántos hay listos
-python3 pipeline/empleos.py carrusel    # con 10 listos, arma y dibuja el post
+python3 pipeline/empleos.py carrusel    # con 10 listos, arma y dibuja el post (resumen semanal)
+python3 pipeline/empleos.py dia         # «El laburo del día» de mañana: 3 láminas + video, a la cola para las 7:30
 python3 pipeline/publicar.py ID         # arma la carpeta publish/ID
 ```
 
 `buscar --dias 21` trae también avisos abiertos más viejos, si se decide aflojar la regla de los 5 días.
+
+## «El laburo del día»
+
+Un aviso por día, en 3 láminas (tapa, qué piden y cómo postularte) y su video animado, para que la cuenta tenga todos los días el tema que más rinde. Lo arma el informe de las 7:36 para la mañana siguiente a las 7:30, y queda en la cola sin aprobar hasta el «dale».
+
+- Elige entre los avisos `listo` que siguen abiertos ese día y que nunca fueron laburo del día: primero los que tienen link oficial, después los que no salieron en ningún carrusel, y entre esos, los más nuevos. No repite empresa en 3 días.
+- Si el aviso ya salió en un carrusel, reusa su lámina revisada (tarea, extras y fondo), pero siempre con un fondo pintado.
+- Antes de armarlo, si el link se puede abrir (Randstad, CareerMine o el sitio de la empresa), se confirma que siga publicado.
+- El carrusel de 10 sigue como resumen semanal.
