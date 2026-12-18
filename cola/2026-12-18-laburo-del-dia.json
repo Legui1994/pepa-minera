@@ -13,19 +13,19 @@
   "caption": "publish/2026-12-18-laburo-del-dia/caption.txt",
   "redes": {
     "instagram": {
-      "estado": "pendiente",
+      "estado": "vencido",
       "intentos": 0,
-      "nota": "faltan las claves de Instagram en GitHub"
+      "nota": "no salió a tiempo (más de 3 h tarde); se puede reaprobar"
     },
     "youtube": {
-      "estado": "pendiente",
+      "estado": "vencido",
       "intentos": 0,
-      "nota": "faltan las claves de YouTube en GitHub"
+      "nota": "no salió a tiempo (más de 3 h tarde); se puede reaprobar"
     },
     "tiktok": {
-      "estado": "pendiente",
+      "estado": "vencido",
       "intentos": 0,
-      "nota": "faltan las claves de TikTok en GitHub"
+      "nota": "no salió a tiempo (más de 3 h tarde); se puede reaprobar"
     }
   },
   "agregado_en": "2026-12-17T20:59:13-03:00",
