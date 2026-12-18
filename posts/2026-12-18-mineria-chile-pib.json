@@ -1,0 +1,213 @@
+{
+ "id": "2026-12-18-mineria-chile-pib",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "atacama_concentradora",
+   "bg_fx": 0.42,
+   "grade": "cobre",
+   "pose": "pensando",
+   "pose_height": 520,
+   "pose_dx": 200,
+   "kicker": "MINERÍA · CHILE · ECONOMÍA",
+   "title": [
+    "La minería,",
+    "lo que más",
+    "*pesó*"
+   ],
+   "title_size": 100,
+   "sub": "en la economía chilena este año",
+   "sticker": [
+    [
+     "−14,7%",
+     46
+    ],
+    [
+     "3.er TRIM.",
+     24
+    ]
+   ],
+   "sticker_at": [
+    190,
+    1080
+   ],
+   "sticker_r": 145
+  },
+  {
+   "type": "hbars",
+   "kicker": "EN NÚMEROS",
+   "title": "Sin la minería, Chile crecía",
+   "title_size": 56,
+   "lead": "3.er trimestre de 2026 contra el mismo trimestre de 2025",
+   "rows": [
+    {
+     "name": "Minería",
+     "value": -14.7,
+     "hl": true
+    },
+    {
+     "name": "PIB total",
+     "value": -1.1
+    },
+    {
+     "name": "PIB sin minería",
+     "value": 1.0
+    }
+   ],
+   "max_row": 130,
+   "bottom": 1150,
+   "gap": 60,
+   "right_pad": 200,
+   "unit": "%",
+   "pose": "sorprendida",
+   "pose_height": 250,
+   "pose_at": [
+    830,
+    1000
+   ],
+   "source": "Fuente: Banco Central de Chile, vía Emol y Redimin"
+  },
+  {
+   "type": "points",
+   "kicker": "¿POR QUÉ IMPORTA?",
+   "title": "El cobre mueve a Chile",
+   "bullets": [
+    {
+     "text": "En Chile, el cobre es empleo en el norte y plata para el Estado"
+    },
+    {
+     "text": "El Banco Central dice en su informe de diciembre que la minería es el sector que más le restó al PIB"
+    },
+    {
+     "text": "Codelco produjo 853.000 t de enero a septiembre, contra 937.000 t en 2025"
+    }
+   ],
+   "bullet_size": 40,
+   "pose": "explicando",
+   "pose_height": 360,
+   "source": "Fuentes: Banco Central (IPoM), vía Diario Financiero; Codelco, vía Redimin"
+  },
+  {
+   "type": "versus",
+   "kicker": "¿Y LO QUE VIENE?",
+   "title": "Hay cobre nuevo, pero tarda",
+   "title_size": 54,
+   "left": {
+    "title": "Lo que suma",
+    "color": [
+     32,
+     118,
+     116
+    ],
+    "items": [
+     "Centinela: +144.000 t de cobre por año, desde 2027 y de a poco",
+     "Cochilco proyecta el cobre a US$ 5,95 la libra en 2027"
+    ]
+   },
+   "right": {
+    "title": "Lo que falta",
+    "color": [
+     196,
+     98,
+     45
+    ],
+    "items": [
+     "Según el Diario Financiero, la minería cerraría 2026 con −7,5%",
+     "Según Redimin, no recuperaría hasta 2028 lo perdido este año"
+    ]
+   },
+   "verdict": "2026 fue un año flojo para el cobre chileno",
+   "source": "Fuentes: Cochilco, vía CNN Chile y Portal Minero; Antofagasta Minerals, vía Redimin; Diario Financiero; Redimin"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "kicker": "TE LEO",
+   "title": "¿Lo notás en el norte?",
+   "bullets": [
+    "Contanos en los comentarios",
+    "Guardalo para tener el dato",
+    "Seguí a Pepa: minería de Chile y San Juan"
+   ],
+   "wrap": 860,
+   "pose_height": 420,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "bg": "atacama_concentradora"
+  }
+ ],
+ "caption": "📉 La minería, lo que más le pesó a la economía chilena este año\n\nEn el tercer trimestre de 2026, la minería de Chile cayó 14,7% contra el mismo trimestre de 2025, según el Banco Central. Arrastró a toda la economía: el PIB bajó 1,1%. Sin la minería, habría crecido 1%.\n\nEn su informe de diciembre (IPoM), el Banco Central dice que la minería es el sector que más le restó al PIB. Codelco, por ejemplo, produjo 853.000 toneladas de enero a septiembre, contra 937.000 en 2025.\n\n⛏️ ¿Y lo que viene? Hay cobre nuevo, como la planta de Centinela (+144.000 toneladas por año desde 2027, de a poco), y Cochilco proyecta el precio a US$ 5,95 la libra para 2027.\n\n⚖️ Pero tarda: según el Diario Financiero, la minería cerraría 2026 con una caída del 7,5%, y según Redimin, no recuperaría hasta 2028 lo perdido este año.\n\n¿Lo notás en el norte? Te leo 👇\n\nFuentes: Banco Central de Chile, vía Emol, Redimin y Diario Financiero; Cochilco, vía CNN Chile.\n\n#Chile #mineria #cobre #economia #Antofagasta",
+ "alt_text": [
+  "Pepa Minera, una pepita de oro con casco, piensa frente a una planta minera en el desierto de Atacama con luz cobriza. Texto: La minería, lo que más pesó en la economía chilena este año. Un sello dice: −14,7%, tercer trimestre.",
+  "Gráfico de barras del tercer trimestre de 2026 contra el de 2025: minería −14,7%, PIB total −1,1%, PIB sin minería +1%. Título: Sin la minería, Chile crecía.",
+  "El cobre mueve a Chile. El cobre es empleo en el norte y plata para el Estado. El Banco Central dice que la minería es el sector que más le restó al PIB. Codelco produjo 853.000 toneladas de enero a septiembre, contra 937.000 en 2025.",
+  "Comparación. Lo que suma: Centinela, 144.000 toneladas más de cobre por año desde 2027; Cochilco proyecta el cobre a 5,95 dólares la libra en 2027. Lo que falta: según el Diario Financiero, la minería cerraría 2026 con −7,5%; según Redimin, no recuperaría hasta 2028. Conclusión: 2026 fue un año flojo para el cobre chileno.",
+  "Pepa saluda. Texto: ¿Lo notás en el norte? Contanos en los comentarios, guardalo y seguí a Pepa."
+ ],
+ "fact_check": [
+  {
+   "claim": "Minería −14,7%, PIB −1,1%, PIB sin minería +1% (3.er trimestre)",
+   "status": "ok",
+   "sources": [
+    "https://www.redimin.cl/pib-de-chile-cae-1-1-en-el-tercer-trimestre-mineria-se-desploma-14-7-y-arrastra-a-la-economia",
+    "https://www.emol.com/noticias/Economia/2026/11/18/1217423/pib-banco-central-cuentas-nacionales.html"
+   ]
+  },
+  {
+   "claim": "La minería es el sector que más restó al PIB (IPoM de diciembre)",
+   "status": "ok",
+   "sources": [
+    "https://www.df.cl/economia-y-politica/macro/ipom-advierte-que-la-mineria-es-el-sector-que-mas-ha-restado-al-pib-chileno",
+    "https://www.redimin.cl/mineria-chilena-no-recuperaria-hasta-2028-lo-perdido-en-2026-pese-a-las-nuevas-inversiones"
+   ]
+  },
+  {
+   "claim": "Minería −7,5% en 2026",
+   "status": "atribuido",
+   "sources": [
+    "https://www.df.cl/economia-y-politica/macro/ipom-advierte-que-la-mineria-es-el-sector-que-mas-ha-restado-al-pib-chileno"
+   ]
+  },
+  {
+   "claim": "No recuperaría hasta 2028",
+   "status": "atribuido",
+   "sources": [
+    "https://www.redimin.cl/mineria-chilena-no-recuperaria-hasta-2028-lo-perdido-en-2026-pese-a-las-nuevas-inversiones"
+   ]
+  },
+  {
+   "claim": "Codelco 853.000 t ene-sep 2026 contra 937.000 t",
+   "status": "ok",
+   "sources": [
+    "https://www.redimin.cl/por-que-codelco-registra-perdidas-mientras-el-cobre-alcanza-precios-historicamente-elevados"
+   ],
+   "note": "Informe de resultados de Codelco al 3.er trimestre, citado por varios medios."
+  },
+  {
+   "claim": "Cochilco: US$ 5,95/lb en 2027",
+   "status": "ok",
+   "sources": [
+    "https://www.cnnchile.com/negocios/cochilco-eleva-proyeccion-cobre-2026-618-2027-595/",
+    "https://portalminero.com/cochilco-eleva-proyeccion-del-precio-del-cobre-a-us595-para-2027"
+   ]
+  },
+  {
+   "claim": "Centinela: +144.000 t/año desde 2027, gradual",
+   "status": "ok",
+   "sources": [
+    "https://www.redimin.cl/nueva-centinela-inicia-pruebas-con-mineral-y-se-acerca-a-producir-144-mil-toneladas-adicionales-de-cobre"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "claim": "Tasa del Banco Central al 4,75%",
+   "why": "Confirmada, pero no hace falta para la historia minera."
+  }
+ ]
+}

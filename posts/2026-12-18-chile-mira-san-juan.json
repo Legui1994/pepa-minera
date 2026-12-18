@@ -1,0 +1,194 @@
+{
+ "id": "2026-12-18-chile-mira-san-juan",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "ruta_camiones_pacifico",
+   "grade": "amanecer",
+   "pose": "senalando",
+   "pose_height": 520,
+   "pose_dx": 190,
+   "kicker": "MINERÍA · CHILE Y SAN JUAN",
+   "title": [
+    "Chile mira",
+    "a *San Juan*"
+   ],
+   "title_size": 112,
+   "sub": "Sus proveedores van por Vicuña",
+   "sticker": [
+    [
+     "VICUÑA",
+     34
+    ],
+    [
+     "US$ 8.700 M",
+     22
+    ]
+   ],
+   "sticker_at": [
+    190,
+    1080
+   ],
+   "sticker_r": 145
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ PASÓ",
+   "title": "Un seminario en Las Condes",
+   "bullets": [
+    {
+     "text": "La Cámara Chilena de la Construcción, la Corporación de Bienes de Capital y la Cámara Chileno Argentina de Comercio hablaron de minería binacional"
+    },
+    {
+     "text": "Coincidieron: lo que viene es tan grande que ningún país puede solo"
+    },
+    {
+     "text": "El motor: Vicuña (BHP y Lundin) arranca la 1.ª etapa en San Juan, US$ 8.700 millones"
+    }
+   ],
+   "bullet_size": 38,
+   "pose": "explicando",
+   "pose_height": 340,
+   "source": "Fuente: Tiempo de San Juan"
+  },
+  {
+   "type": "points",
+   "kicker": "LA LISTA",
+   "title": "Qué necesita una mina gigante",
+   "bullets": [
+    {
+     "text": "Construcción y obras"
+    },
+    {
+     "text": "Transporte y logística"
+    },
+    {
+     "text": "Maquinaria y servicios especializados"
+    },
+    {
+     "text": "Infraestructura e insumos"
+    }
+   ],
+   "bullet_size": 44,
+   "pose": "senalando",
+   "pose_height": 360,
+   "source": "Fuente: Tiempo de San Juan"
+  },
+  {
+   "type": "versus",
+   "kicker": "LAS DOS CARAS",
+   "title": "Oportunidad, con reglas",
+   "title_size": 56,
+   "left": {
+    "title": "Lo que ve Chile",
+    "color": [
+     32,
+     118,
+     116
+    ],
+    "items": [
+     "Según un abogado de Montt Group, citado por Reporte Minero, la demanda va a superar la oferta local",
+     "Todavía hay trabas: trámites y normas distintas en cada país"
+    ]
+   },
+   "right": {
+    "title": "Lo que pide San Juan",
+    "color": [
+     196,
+     98,
+     45
+    ],
+    "items": [
+     "La Ley 2827-M fija metas: 80% de empleo local y 60% de proveedores sanjuaninos",
+     "Hay malestar por la mano de obra chilena en Vicuña"
+    ]
+   },
+   "verdict": "Son metas, no cupos obligatorios",
+   "source": "Fuentes: Reporte Minero, Tiempo de San Juan y Ámbito"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "kicker": "TE LEO",
+   "title": "¿De qué lado de la cordillera estás?",
+   "bullets": [
+    "Contanos en los comentarios",
+    "Si sos proveedor, guardalo",
+    "Seguí a Pepa: minería de Chile y San Juan"
+   ],
+   "wrap": 860,
+   "pose_height": 420,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "bg": "mina_sanjuan"
+  }
+ ],
+ "caption": "🇨🇱🤝🇦🇷 Chile mira a San Juan: los proveedores quieren cruzar la cordillera\n\nEn un seminario en Las Condes, la Cámara Chilena de la Construcción, la Corporación de Bienes de Capital y la Cámara Chileno Argentina de Comercio hablaron de la minería binacional. Coincidieron en algo: lo que viene es tan grande que ningún país puede solo.\n\n⛏️ El motor es Vicuña (BHP y Lundin), que arranca la primera etapa en San Juan por US$ 8.700 millones. Una mina así necesita construcción, transporte, maquinaria, servicios especializados, infraestructura e insumos.\n\n🇨🇱 Lo que ve Chile: según un abogado de Montt Group citado por Reporte Minero, la ley sanjuanina de desarrollo local es una oportunidad, porque la demanda va a superar la oferta local. Pero todavía hay trabas: trámites y normas distintas en cada país.\n\n🇦🇷 Lo que pide San Juan: la Ley 2827-M fija metas de 80% de empleo local y 60% de proveedores sanjuaninos (son metas, no cupos obligatorios). Y en la provincia hay malestar por la mano de obra chilena en Vicuña.\n\n¿De qué lado de la cordillera estás? Te leo 👇\n\nFuentes: Tiempo de San Juan, Reporte Minero y Ámbito.\n\n#mineria #Chile #SanJuan #proveedores #Vicuna",
+ "alt_text": [
+  "Pepa Minera, una pepita de oro con casco, señala una ruta de montaña con camiones que cruzan la cordillera al amanecer. Texto: Chile mira a San Juan. Sus proveedores van por Vicuña. Un sello dice: Vicuña, 8.700 millones de dólares.",
+  "Un seminario en Las Condes. Tres cámaras empresarias chilenas hablaron de minería binacional. Coincidieron en que lo que viene es tan grande que ningún país puede solo. El motor es Vicuña, que arranca su primera etapa en San Juan por 8.700 millones de dólares.",
+  "Qué necesita una mina gigante: construcción y obras; transporte y logística; maquinaria y servicios especializados; infraestructura e insumos.",
+  "Las dos caras. Lo que ve Chile: según un abogado citado por Reporte Minero, la demanda va a superar la oferta local; todavía hay trabas de trámites y normas. Lo que pide San Juan: la Ley 2827-M fija metas de 80% de empleo local y 60% de proveedores sanjuaninos; hay malestar por la mano de obra chilena en Vicuña. Conclusión: son metas, no cupos obligatorios.",
+  "Pepa saluda. Texto: ¿De qué lado de la cordillera estás? Contanos en los comentarios."
+ ],
+ "fact_check": [
+  {
+   "claim": "Seminario en Las Condes con CChC, CBC y Cámara Chileno Argentina; «ningún país puede solo»; lista de necesidades",
+   "status": "atribuido",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/los-empresarios-chilenos-ponen-la-mira-en-san-juan-por-el-boom-minero-que-se-viene_1797350887"
+   ]
+  },
+  {
+   "claim": "Oportunidad para proveedores chilenos con la ley sanjuanina (Montt Group)",
+   "status": "atribuido",
+   "sources": [
+    "https://reporteminero.cl/noticia/noticias/2026/12/nueva-ley-minera-san-juan-oportunidad-proveedores-chilenos"
+   ]
+  },
+  {
+   "claim": "Idea central: empresas chilenas ven oportunidad en los proyectos de San Juan",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/los-empresarios-chilenos-ponen-la-mira-en-san-juan-por-el-boom-minero-que-se-viene_1797350887",
+    "https://reporteminero.cl/noticia/noticias/2026/12/nueva-ley-minera-san-juan-oportunidad-proveedores-chilenos"
+   ]
+  },
+  {
+   "claim": "Ley 2827-M: metas de 80% de empleo local y 60% de proveedores; no son cupos obligatorios",
+   "status": "ok",
+   "sources": [
+    "https://www.ambito.com/energia/san-juan-endurece-el-compre-local-minero-nueva-ley-y-vicuna-acelera-la-incorporacion-proveedores-n6297090",
+    "https://www.diariodecuyo.com.ar/cuyo-minero/ley-desarrollo-local-minero-que-pasara-los-proveedores-sanjuaninos-si-no-hay-obligacion-cumplir-un-cupo-local-n6569672"
+   ],
+   "note": "Las metas, según Tiempo de San Juan y Ámbito; Diario de Cuyo, que no hay cupo obligatorio."
+  },
+  {
+   "claim": "Malestar por mano de obra chilena en Vicuña",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/el-ministro-perea-y-el-lider-asijemin-preocupados-la-mano-obra-chilena-vicuna-n407887/amp",
+    "https://www.tiempodesanjuan.com/mineria/vicuna-cruzo-la-cordillera-el-malestar-minero-san-juan-los-empleos-ya-genera-repercusiones-chile-n407449"
+   ]
+  },
+  {
+   "claim": "Vicuña: US$ 8.700 M para la 1.ª etapa (BHP y Lundin)",
+   "status": "ok",
+   "sources": [
+    "https://reporteminero.cl/noticia/noticias/2026/12/lundin-mining-bhp-aprueban-8700-millones-etapa-1-vicuna-josemaria",
+    "https://www.tiempodesanjuan.com/mineria/los-empresarios-chilenos-ponen-la-mira-en-san-juan-por-el-boom-minero-que-se-viene_1797350887"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "claim": "Nombre del abogado de Montt Group",
+   "why": "No hace falta nombrar a la persona; se cita al estudio y al medio."
+  }
+ ]
+}

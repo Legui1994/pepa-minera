@@ -233,7 +233,7 @@ def carrusel(minimo=POR_CARRUSEL):
 
 PINTADOS = {'mina_sanjuan', 'mina_oro_sanjuan', 'agua_cordillera', 'ruta_camiones_pacifico', 'vinedo_sanjuan',
             'bodega_tanques', 'puna_ruta', 'salar_jujuy', 'calle_sanjuan', 'obra_ciudad', 'deposito_racks',
-            'atacama_concentradora'}
+            'atacama_concentradora', 'veladero_nevado'}
 DIAS = ['LUN', 'MAR', 'MIÉ', 'JUE', 'VIE', 'SÁB', 'DOM']
 HORA_DIA = '07:30'
 RUBROS = [   # (palabras del puesto o la empresa, fondo pintado, rubro para el título de la lámina)

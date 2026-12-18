@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-18-chile-mira-san-juan",
+  "tipo": "carrusel",
+  "cuando": "2026-12-18T21:00:00-03:00",
+  "aprobado": false,
+  "aprobado_en": null,
+  "imagenes": [
+    "publish/2026-12-18-chile-mira-san-juan/01.jpg",
+    "publish/2026-12-18-chile-mira-san-juan/02.jpg",
+    "publish/2026-12-18-chile-mira-san-juan/03.jpg",
+    "publish/2026-12-18-chile-mira-san-juan/04.jpg",
+    "publish/2026-12-18-chile-mira-san-juan/05.jpg"
+  ],
+  "video": "publish/2026-12-18-chile-mira-san-juan/reel_animado.mp4",
+  "caption": "publish/2026-12-18-chile-mira-san-juan/caption.txt",
+  "redes": {
+    "instagram": {
+      "estado": "pendiente",
+      "intentos": 0
+    },
+    "youtube": {
+      "estado": "pendiente",
+      "intentos": 0
+    },
+    "tiktok": {
+      "estado": "pendiente",
+      "intentos": 0
+    }
+  },
+  "agregado_en": "2026-12-18T07:45:47-03:00",
+  "portada": "publish/2026-12-18-chile-mira-san-juan/portada_reel.jpg"
+}

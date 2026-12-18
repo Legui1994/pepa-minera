@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-18-el-nino-oro",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "veladero_nevado",
+   "grade": "frio",
+   "pose": "sorprendida",
+   "pose_height": 540,
+   "pose_dx": 170,
+   "kicker": "MINERÍA · SAN JUAN · ORO",
+   "title": [
+    "El Niño le",
+    "pegó al *oro*"
+   ],
+   "title_size": 112,
+   "sub": "Noviembre, en rojo para San Juan",
+   "sticker": [
+    [
+     "−43,5%",
+     46
+    ],
+    [
+     "NOVIEMBRE",
+     24
+    ]
+   ],
+   "sticker_at": [
+    190,
+    1070
+   ],
+   "sticker_r": 145
+  },
+  {
+   "type": "bars",
+   "pose": "pensando",
+   "kicker": "EN NÚMEROS",
+   "title": "Noviembre contra noviembre",
+   "lead": "Exportaciones mineras de San Juan, en millones de dólares",
+   "bars": [
+    {
+     "name": "Nov. 2025",
+     "note": "un año atrás",
+     "value": 136,
+     "label": "US$ 136 M"
+    },
+    {
+     "name": "Nov. 2026",
+     "note": "el último dato",
+     "value": 77,
+     "label": "US$ 77 M",
+     "hl": true
+    }
+   ],
+   "bar_w": 280,
+   "pose_height": 250,
+   "bubble": "¡Casi la mitad!",
+   "bubble_dy": 10,
+   "source": "Fuente: Dirección Nacional de Promoción y Economía Minera (datos de Aduana), vía Tiempo de San Juan"
+  },
+  {
+   "type": "points",
+   "kicker": "¿QUÉ PASÓ?",
+   "title": "La nieve frenó a Veladero",
+   "bullets": [
+    {
+     "text": "Veladero tuvo que estirar dos meses su operativo de invierno: no pasaba desde que abrió, hace 21 años"
+    },
+    {
+     "text": "Barrick informó que produjo 25% menos oro en el 3.er trimestre que en el 2.º"
+    },
+    {
+     "text": "Procesó menos mineral y tuvo que parar varias veces por las tormentas"
+    }
+   ],
+   "bullet_size": 40,
+   "pose": "explicando",
+   "pose_height": 360,
+   "source": "Fuente: Barrick, vía Tiempo de San Juan y 0264 Noticias"
+  },
+  {
+   "type": "versus",
+   "kicker": "LA OTRA CARA",
+   "title": "Un mes malo, un año casi igual",
+   "title_size": 54,
+   "left": {
+    "title": "Lo que cayó",
+    "color": [
+     196,
+     98,
+     45
+    ],
+    "items": [
+     "Noviembre: −43,5% contra 2025",
+     "La minería pasó del 87% al 73,9% de todo lo que exporta San Juan"
+    ]
+   },
+   "right": {
+    "title": "Lo que se sostiene",
+    "color": [
+     32,
+     118,
+     116
+    ],
+    "items": [
+     "Enero a noviembre: US$ 1.593 millones, apenas −1,4%",
+     "Barrick esperaba recuperar en el último trimestre lo que frenó la nieve"
+    ]
+   },
+   "verdict": "Casi todo es oro: 97,5%",
+   "source": "Fuente: Dirección Nacional de Promoción y Economía Minera (datos de Aduana), vía Tiempo de San Juan"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "kicker": "TE LEO",
+   "title": "¿Trabajaste en la cordillera este invierno?",
+   "bullets": [
+    "Contanos cómo fue en los comentarios",
+    "Guardalo para tener el dato",
+    "Compartilo con alguien de San Juan"
+   ],
+   "wrap": 860,
+   "pose_height": 420,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "bg": "mina_oro_sanjuan"
+  }
+ ],
+ "caption": "❄️ El Niño le pegó al oro sanjuanino\n\nSegún el último informe oficial de exportaciones mineras por provincia (Dirección Nacional de Promoción y Economía Minera, con datos de Aduana), San Juan exportó US$ 77 millones en minería en noviembre. En noviembre de 2025 habían sido US$ 136 millones: una caída del 43,5%.\n\n🏔️ ¿Qué pasó? Las nevadas. Veladero tuvo que estirar dos meses su operativo de invierno, algo que no pasaba en sus 21 años. Barrick informó que produjo 25% menos oro en el tercer trimestre que en el segundo.\n\n⚖️ La otra cara: de enero a noviembre, San Juan suma US$ 1.593 millones, apenas 1,4% menos que en 2025. Fue un mes muy malo, no un año.\n\n🥇 El dato que queda: el oro es el 97,5% de lo que exporta la minería sanjuanina. Por eso, cuando Veladero frena, se nota en toda la provincia.\n\n¿Trabajaste en la cordillera este invierno? Te leo 👇\n\nFuentes: informe oficial de exportaciones mineras, vía Tiempo de San Juan; Barrick, vía 0264 Noticias.\n\n#SanJuan #mineria #oro #Veladero #exportaciones",
+ "alt_text": [
+  "Pepa Minera, una pepita de oro con casco, mira sorprendida una mina a cielo abierto cubierta de nieve mientras nieva. Texto: El Niño le pegó al oro. Noviembre, en rojo para San Juan. Un sello dice: −43,5%, noviembre.",
+  "Gráfico de dos barras con las exportaciones mineras de San Juan: noviembre de 2025, 136 millones de dólares; noviembre de 2026, 77 millones de dólares. Pepa dice: ¡Casi la mitad!",
+  "La nieve frenó a Veladero. Veladero estiró dos meses su operativo de invierno, algo que no pasaba en 21 años. Barrick produjo 25% menos oro en el tercer trimestre que en el segundo. Procesó menos mineral y paró varias veces por las tormentas.",
+  "Comparación. Lo que cayó: noviembre −43,5%; la minería pasó del 87% al 73,9% de las exportaciones de San Juan. Lo que se sostiene: enero a noviembre, 1.593 millones de dólares, apenas −1,4%; Barrick esperaba recuperar en el último trimestre. Conclusión: casi todo es oro, el 97,5% de lo que exporta la minería sanjuanina.",
+  "Pepa saluda. Texto: ¿Trabajaste en la cordillera este invierno? Contanos en los comentarios, guardalo y compartilo."
+ ],
+ "fact_check": [
+  {
+   "claim": "US$ 77 M en nov. 2026 contra US$ 136 M en nov. 2025 (−43,5%); ene-nov US$ 1.593 M (−1,4%); 87% → 73,9%; oro 97,5%",
+   "status": "atribuido",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/el-nino-le-paso-factura-al-oro-sanjuanino-veladero-produjo-menos-y-san-juan-en-noviembre-cerro-en-rojo_1797522694"
+   ],
+   "note": "Datos del informe oficial de Origen Provincial de las Exportaciones Mineras; solo leído vía Tiempo de San Juan. Va atribuido."
+  },
+  {
+   "claim": "El Niño y las nevadas bajaron la producción de Veladero",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/el-nino-le-paso-factura-al-oro-sanjuanino-veladero-produjo-menos-y-san-juan-en-noviembre-cerro-en-rojo_1797522694",
+    "https://www.0264noticias.com.ar/noticias/2026/11/09/116675-barrick-reconocio-que-el-nino-afecto-veladero-y-provoco-una-fuerte-baja-en-la-produccion-de-oro-para-este-ano"
+   ]
+  },
+  {
+   "claim": "Veladero −25% en el 3.er trimestre contra el 2.º; operativo de invierno dos meses más largo, primera vez en 21 años",
+   "status": "atribuido",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/el-nino-le-paso-factura-al-oro-sanjuanino-veladero-produjo-menos-y-san-juan-en-noviembre-cerro-en-rojo_1797522694"
+   ],
+   "note": "Dato de Barrick citado por Tiempo de San Juan; 0264 confirma la baja fuerte."
+  }
+ ],
+ "dropped": [
+  {
+   "claim": "«Diez nevadas» en el invierno",
+   "why": "Aparece solo en un subtítulo de Tiempo de San Juan, sin otra fuente. No se usa."
+  }
+ ]
+}
