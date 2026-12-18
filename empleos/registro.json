@@ -1054,5 +1054,48 @@
     "estado": "descartado",
     "nota": "«Empresa confidencial»: no dice qué empresa ni qué consultora busca. Regla de Pepa: no se difunden avisos sin empresa.",
     "carrusel": ""
+  },
+  {
+    "url": "https://www.randstad.com.ar/trabajos/ayudante_san-juan_47920967/",
+    "fuente": "Randstad",
+    "puesto": "Ayudante de terreno / muestreo",
+    "empresa": "Randstad, para un proyecto de exploración minera",
+    "lugar": "San Juan",
+    "jornada": "FULL_TIME",
+    "publicado": "2026-12-17",
+    "vence": "2027-01-15",
+    "visto": "2026-12-18",
+    "descripcion": "¡Esta propuesta te puede interesar! \n En Randstad nos moviliza ayudar a las personas y a las organizaciones a desarrollar todo su potencial. Ese es el compromiso que asumimos como compañía en todo el mundo, un compromiso que nos impulsa a ir más allá para lograr que nuestros clientes y candidatos alcancen el éxito. ¿Cómo lo hacemos?, combinando nuestra pasión por las personas con el poder de la tecnología, creando experiencias más humanas, que nos permitan ser una fuente de inspiración y apoyo para quienes nos eligen. Porque estamos convencidos de que mejores personas hacen mejores empresas.\n Se busca: Ayudante de Terreno / Muestreo (Turno 14x14)\n Apoyo operativo en exploración geológica/minera, enfocado en muestreo y logística de campo.\n Tareas principales:\n Recolectar, clasificar y trasladar muestras, cajas de sondaje y equipos (a mano o en carretilla).\n Usar herramientas manuales (pala, picota, martillo/mazo geológico) y mantener el orden ( housekeeping).\n Conducir camioneta 4x4 en caminos de alta montaña.\n Requisitos:\n Disponibilidad para trabajo eventual y régimen 14x14.\n Aptitud física y adaptabilidad para cerros, trincheras, zonas de maquinaria y clima variable/alta montaña.\n Compromiso con la seguridad y prevención de riesgos.\n Si consideras que reunís los requisitos para el puesto y te gustan los desafíos, no lo dudes…. ¡Envíanos tu CV!\n Nos esforzamos todos los días en crear un entorno diverso y nos enorgullece ser una empresa con igualdad de oportunidades para todas las personas, independientemente de su raza, color, religión, sexo, identidad sexual u orientación sexual, país de origen, genética, discapacidad o edad. \n educación\n Secundario completo",
+    "requisitos": [
+      "Disponibilidad para régimen 14x14",
+      "Aptitud física para alta montaña",
+      "Manejo de camioneta 4x4 en cordillera"
+    ],
+    "postular": "Postulate en la web de Randstad (link en la descripción)",
+    "estado": "listo",
+    "nota": "Revisado 18/12: Randstad, link oficial, vence 15/01.",
+    "jornada_txt": "Eventual, turno 14x14",
+    "dia": "2026-12-19"
+  },
+  {
+    "url": "https://www.randstad.com.ar/trabajos/cortadora-de-muestras_san-juan_47920969/",
+    "fuente": "Randstad",
+    "puesto": "Ayudante y cortador/a de muestras diamantinas",
+    "empresa": "Randstad, para una empresa de servicios mineros",
+    "lugar": "San Juan",
+    "jornada": "FULL_TIME",
+    "publicado": "2026-12-17",
+    "vence": "2027-01-15",
+    "visto": "2026-12-18",
+    "descripcion": "¡Esta propuesta te puede interesar! \n En Randstad nos moviliza ayudar a las personas y a las organizaciones a desarrollar todo su potencial. Ese es el compromiso que asumimos como compañía en todo el mundo, un compromiso que nos impulsa a ir más allá para lograr que nuestros clientes y candidatos alcancen el éxito. ¿Cómo lo hacemos?, combinando nuestra pasión por las personas con el poder de la tecnología, creando experiencias más humanas, que nos permitan ser una fuente de inspiración y apoyo para quienes nos eligen. Porque estamos convencidos de que mejores personas hacen mejores empresas.\n Ayudante y Cortador de Muestras Diamantinas (Proyecto Minero) \n Importante empresa de servicios mineros busca incorporar Ayudantes y Cortadores con Guillotina y Máquina Circular para sumarse a un destacado proyecto en Cordillera.\n Principales Responsabilidades:\n Corte, etiquetado y registro de testigos / muestras diamantinas utilizando guillotina y máquina cortadora circular.\n Verificación previa (check-list) de los equipos de corte antes de su operación.\n Manipulación y levantamiento de cajas de sondaje y muestras.\n Mantenimiento del orden y limpieza (housekeeping) en el sector de trabajo, cumpliendo estrictamente con las normas de Seguridad y Salud Ocupacional. \n Requisitos Excluyentes:\n Experiencia: Mínima de 2 años acreditables en corte de muestras diamantinas con guillotina y cortadora circular.\n Disponibilidad inmediata para trabajar bajo régimen de turno 14x14.\n Condiciones de Contratación:\n Modalidad: Contratación eventual.\n Diagrama: Roster 14x14.\n Lugar de trabajo: Proyecto Minero (en ambiente controlado / sala de corte).\n Si consideras que reunís los requisitos para el puesto y te gustan los desafíos, no lo dudes…. ¡Envíanos tu CV!\n Nos esforzamos todos los días en crear un entorno diverso y nos enorgullece ser una empresa con igualdad de oportunidades para todas las personas, independientemente de su raza, color, religión, sexo, identidad sexual u orientación sexual, país de origen, genética, discapacidad o edad. \n educación\n Secundario completo",
+    "requisitos": [
+      "Corte de testigos con guillotina y máquina circular",
+      "Check-list de equipos antes de operar",
+      "Manejo de cajas de sondaje"
+    ],
+    "postular": "Postulate en la web de Randstad (link en la descripción)",
+    "estado": "listo",
+    "nota": "Revisado 18/12: Randstad, link oficial, vence 15/01.",
+    "jornada_txt": "Proyecto en cordillera"
   }
 ]

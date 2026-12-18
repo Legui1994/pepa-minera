@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-19-laburo-del-dia",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "serie": "laburo-del-dia",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "grade": "amanecer",
+      "pose": "senalando",
+      "pose_height": 560,
+      "pose_dx": 250,
+      "kicker": "EL LABURO DEL DÍA · SÁB 19/12",
+      "title": [
+        "Buscan",
+        "*Ayudante de*",
+        "*terreno /*",
+        "*muestreo*"
+      ],
+      "title_size": 104,
+      "sub": "Randstad · San Juan",
+      "sticker": [
+        [
+          "LINK",
+          44
+        ],
+        [
+          "OFICIAL",
+          30
+        ]
+      ],
+      "sticker_at": [
+        185,
+        1080
+      ],
+      "sticker_r": 140
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "bg": "mina_sanjuan",
+      "kicker": "MINERÍA · QUÉ PIDEN",
+      "puesto": "Ayudante de terreno / muestreo",
+      "empresa": "Randstad, para un proyecto de exploración minera",
+      "lugar": "San Juan",
+      "jornada": "Eventual, turno 14x14",
+      "requisitos": [
+        "Disponibilidad para régimen 14x14",
+        "Aptitud física para alta montaña",
+        "Manejo de camioneta 4x4 en cordillera"
+      ],
+      "postular": "Postulate en la web de Randstad (link en la descripción)",
+      "postular_nota": "Fijate que siga abierto antes de postularte",
+      "source": "Publicado el 17/12 · Fuente: Randstad"
+    },
+    {
+      "type": "cta",
+      "bg": "mina_sanjuan",
+      "pose": "saludo",
+      "kicker": "CÓMO POSTULARTE",
+      "title": "Postulate solo por el canal oficial",
+      "bullets": [
+        "El link está en la descripción del post",
+        "Nunca pagues ni pases códigos por un trabajo",
+        "Mañana a las 7:30, otro laburo"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Suerte!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "💼 El laburo del día: Ayudante de terreno / muestreo en Randstad\n📍 San Juan · Eventual, turno 14x14\n\nQué piden:\n• Disponibilidad para régimen 14x14\n• Aptitud física para alta montaña\n• Manejo de camioneta 4x4 en cordillera\n\n👉 Postulate solo por el canal oficial: https://www.randstad.com.ar/trabajos/ayudante_san-juan_47920967/\n(Publicado el 17/12 · fuente: Randstad. Fijate que siga abierto.)\n\n⚠️ Ninguna empresa seria te pide plata ni códigos para darte trabajo.\n\nMañana a las 7:30, otro laburo. Guardalo y pasáselo a quien esté buscando 👇\n\n#empleo #trabajo #SanJuan #busquedalaboral #mineria",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, señalando. Texto: El laburo del día, SÁB 19/12. Buscan Ayudante de terreno / muestreo. Randstad, San Juan. Un sello dice: link oficial.",
+    "Qué piden: Ayudante de terreno / muestreo en Randstad, para un proyecto de exploración minera. San Juan. Eventual, turno 14x14. Requisitos: Disponibilidad para régimen 14x14; Aptitud física para alta montaña; Manejo de camioneta 4x4 en cordillera. Cómo postularte: Postulate en la web de Randstad (link en la descripción)",
+    "Cómo postularte: postulate solo por el canal oficial, que está en la descripción. Nunca pagues ni pases códigos por un trabajo. Mañana a las 7:30, otro laburo. Pepa saluda y dice: ¡Suerte!"
+  ],
+  "fact_check": [
+    {
+      "claim": "Ayudante de terreno / muestreo (Randstad, para un proyecto de exploración minera), publicado el 2026-12-17, abierto el 2026-12-19 según vence/15 días",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/ayudante_san-juan_47920967/"
+      ],
+      "note": "Revisado 18/12: Randstad, link oficial, vence 15/01."
+    }
+  ],
+  "dropped": []
+}
