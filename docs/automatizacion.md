@@ -30,9 +30,28 @@ Bots semanales del chat del proyecto: competencia (lunes), ideas de diseño (mi�
 - El sistema guarda en qué paso va cada subida, así un reintento no publica dos veces lo mismo.
 - El repo es público: las claves van **solo** en los secretos de GitHub, nunca en el chat ni en archivos. El programa no las muestra nunca.
 
-## Qué tenés que hacer vos (una sola vez)
+## Camino fácil (recomendado): Upload-Post
 
-Hacelo desde una computadora, con el navegador. Todo es gratis.
+Upload-Post (upload-post.com) es un servicio intermediario: conectás Instagram, YouTube y TikTok **una sola vez**, con el login normal de cada red, y el sistema publica a través de él con **una sola clave**. No hace falta página de Facebook, ni app de Meta, ni app de TikTok, ni proyecto de Google.
+
+1. **Instagram, cuenta profesional** (2 minutos, desde el celular): Instagram → tu perfil → ☰ → *Configuración y actividad* → *Tipo de cuenta y herramientas* → *Cambiar a cuenta profesional* → **Creador** → categoría (por ejemplo, «Creador de contenido digital»). Si te ofrece unir una página de Facebook, tocá **Omitir**: no hace falta.
+2. **Crear la cuenta en Upload-Post** (en la compu): entrá a app.upload-post.com y registrate con tu Google.
+3. **Crear el perfil** llamado `pepaminera` y, dentro de él, tocar *Conectar* en **Instagram**, **YouTube** y **TikTok**. Cada red abre su login normal: entrás con tu usuario y aceptás.
+4. **Copiar la clave**: en Upload-Post, sección *API Keys* → generar clave → copiar.
+5. **Pegarla en GitHub** (no en el chat): abrí https://github.com/Legui1994/pepa-minera/settings/secrets/actions/new → *Name*: `UPLOADPOST_API_KEY` → *Secret*: pegás la clave → *Add secret*.
+6. Avisale a Claude «listo»: corre `chequear` y una prueba.
+
+Si el perfil no se llama `pepaminera`, cargá su nombre en la variable `UPLOADPOST_USER` (Settings → Secrets and variables → Actions → Variables).
+
+**Costo:** el plan gratis sirve para probar (10 subidas por mes) pero no incluye TikTok. Para publicar todos los días en las tres redes hace falta el plan pago más barato (según su web, US$ 24 por mes, o US$ 16 por mes pagando el año).
+
+**TikTok:** por Upload-Post sale publicado directo. Si preferís que quede en borradores para revisarlo, cargá la variable `TIKTOK_MODO` = `borrador`.
+
+Si alguna red tiene cargadas sus claves directas (los pasos de abajo), esa red usa la conexión directa y las demás, Upload-Post.
+
+## Camino largo (gratis): conexión directa con cada red
+
+Hacelo desde una computadora, con el navegador. Todo es gratis, pero Instagram exige una página de Facebook y una app de Meta.
 
 ### 1. Instagram (unos 20 minutos)
 

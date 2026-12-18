@@ -195,5 +195,49 @@ class Utilidades(unittest.TestCase):
         self.assertEqual(R.leer_hora('2026-12-18T15:30:00+00:00'), '2026-12-18T12:30:00-03:00')
 
 
+class UploadPostPruebas(Base):
+    """Con solo UPLOADPOST_API_KEY (sin claves directas) las tres redes salen por Upload-Post."""
+    SIN = {k: '' for k in CLAVES if k != 'PEPA_SHA'}
+
+    def test_publica_por_upload_post(self):
+        self.aprobar()
+        with mock.patch.dict(os.environ, dict(self.SIN, UPLOADPOST_API_KEY='up-clave-secreta-larga')):
+            http, hechos = self.correr()
+        it = self.item()
+        self.assertEqual({r: st['estado'] for r, st in it['redes'].items()},
+                         {'instagram': 'publicado', 'youtube': 'publicado', 'tiktok': 'publicado'})
+        self.assertEqual(it['redes']['instagram']['link'], 'https://www.instagram.com/p/UPSIM/')
+        caminos = [c[1] for c in http.llamadas]
+        self.assertEqual(caminos.count('api.upload-post.com/api/upload_photos'), 1)
+        self.assertEqual(caminos.count('api.upload-post.com/api/upload'), 2)
+        self.assertNotIn('up-clave-secreta-larga', json.dumps(it))
+
+    def test_sin_ninguna_clave_queda_pendiente(self):
+        self.aprobar()
+        with mock.patch.dict(os.environ, self.SIN):
+            self.correr()
+        self.assertTrue(all('faltan las claves' in st['nota'] for st in self.item()['redes'].values()))
+
+    def test_error_de_upload_post_se_anota(self):
+        self.aprobar()
+
+        class Falla(R.HTTPSimulada):
+            def request(s, method, url, **kw):
+                r = super().request(method, url, **kw)
+                return R.Respuesta(200, {}, json.dumps({'success': False, 'error': 'cuenta desconectada'}).encode())
+        with mock.patch.dict(os.environ, dict(self.SIN, UPLOADPOST_API_KEY='up-clave-secreta-larga')):
+            self.correr(Falla())
+        ig = self.item()['redes']['instagram']
+        self.assertEqual(ig['estado'], 'pendiente')
+        self.assertIn('cuenta desconectada', ig['error'])
+
+    def test_multipart(self):
+        cuerpo, tipo = R.multipart([('user', 'pepaminera'), ('platform[]', 'tiktok')],
+                                   [('video', R.ROOT / 'publish/p1/reel_animado.mp4')])
+        self.assertIn(b'name="platform[]"\r\n\r\ntiktok', cuerpo)
+        self.assertIn(b'filename="reel_animado.mp4"', cuerpo)
+        self.assertTrue(tipo.startswith('multipart/form-data; boundary='))
+
+
 if __name__ == '__main__':
     unittest.main()

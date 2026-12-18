@@ -29,7 +29,7 @@ Uso (desde la raíz del repo):
 Redes: instagram (carrusel), instagram_reel (el video como reel), youtube (Short), tiktok (video).
 Solo usa la biblioteca estándar de Python, para que corra igual acá y en GitHub Actions.
 """
-import argparse, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request, uuid
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -45,7 +45,7 @@ GRAPH = f'https://graph.facebook.com/{GRAPH_VER}'
 TIKTOK = 'https://open.tiktokapis.com'
 EN_ACTIONS = os.environ.get('GITHUB_ACTIONS') == 'true'
 SECRETOS = ('IG_TOKEN', 'YT_CLIENT_SECRET', 'YT_REFRESH_TOKEN', 'TIKTOK_CLIENT_SECRET', 'TIKTOK_REFRESH_TOKEN',
-            'GH_PAT_SECRETOS')
+            'GH_PAT_SECRETOS', 'UPLOADPOST_API_KEY')
 _tapados = set()
 
 
@@ -460,6 +460,173 @@ class TikTok:
         return {'nombre': r.get('data', {}).get('user', {}).get('display_name')}
 
 
+UPLOADPOST = 'https://api.upload-post.com/api'
+
+
+def multipart(campos, archivos):
+    """Arma un cuerpo multipart/form-data. campos: [(nombre, valor)]; archivos: [(nombre, ruta)]."""
+    borde = 'pepa' + uuid.uuid4().hex
+    partes = []
+    for k, v in campos:
+        partes.append(f'--{borde}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
+    for k, p in archivos:
+        p = Path(p)
+        tipo = 'video/mp4' if p.suffix == '.mp4' else 'image/jpeg'
+        partes.append(f'--{borde}\r\nContent-Disposition: form-data; name="{k}"; filename="{p.name}"\r\n'
+                      f'Content-Type: {tipo}\r\n\r\n'.encode() + p.read_bytes() + b'\r\n')
+    partes.append(f'--{borde}--\r\n'.encode())
+    return b''.join(partes), f'multipart/form-data; boundary={borde}'
+
+
+def buscar_link(d, red):
+    """Busca el link del post en la respuesta de Upload-Post (la forma exacta varía según la red)."""
+    if isinstance(d, dict):
+        for k in ('post_url', 'url', 'permalink', 'link'):
+            v = d.get(k)
+            if isinstance(v, str) and v.startswith('http') and 'upload-post.com' not in v:
+                return v
+        orden = sorted(d.items(), key=lambda kv: kv[0] != red)        # primero lo que dice la red
+        for _, v in orden:
+            r = buscar_link(v, red)
+            if r:
+                return r
+    elif isinstance(d, list):
+        for v in d:
+            r = buscar_link(v, red)
+            if r:
+                return r
+    return ''
+
+
+def fallo_en(d, red):
+    """Devuelve el error si la respuesta dice que esa red falló."""
+    if not isinstance(d, dict):
+        return ''
+    if d.get('success') is False:
+        return str(d.get('error') or d.get('message') or d)[:300]
+    res = d.get('results') or d.get('result') or {}
+    sub = res.get(red) if isinstance(res, dict) else None
+    if isinstance(sub, dict) and (sub.get('success') is False or sub.get('error')):
+        return str(sub.get('error') or sub.get('message') or sub)[:300]
+    return ''
+
+
+class UploadPost:
+    """Publica en Instagram, YouTube y TikTok a través de Upload-Post (upload-post.com).
+    Las cuentas se conectan una vez en la web de Upload-Post, con el login normal de cada red:
+    no hace falta app de Meta, ni página de Facebook, ni app de TikTok.
+    Secreto: UPLOADPOST_API_KEY. Variable opcional: UPLOADPOST_USER (el perfil; por defecto pepaminera)."""
+    nombre = 'Upload-Post'
+    RED = {'instagram': 'instagram', 'instagram_reel': 'instagram', 'youtube': 'youtube', 'tiktok': 'tiktok'}
+
+    def __init__(self, http, espera=5):
+        self.http, self.espera = http, espera
+        self.key = os.environ.get('UPLOADPOST_API_KEY', '')
+        self.user = os.environ.get('UPLOADPOST_USER') or 'pepaminera'
+        tapar(self.key)
+
+    def configurado(self):
+        return bool(self.key)
+
+    def _h(self, extra=None):
+        return {'Authorization': f'Apikey {self.key}', **(extra or {})}
+
+    def publicar(self, item, red, st, guardar):
+        plat = self.RED[red]
+        cap = texto(item)
+        campos = [('user', self.user), ('platform[]', plat), ('async_upload', 'false')]
+        archivos = []
+        if red == 'instagram' and item.get('imagenes'):
+            camino = '/upload_photos'
+            campos += [('title', cap)]
+            alt = ROOT / Path(item['caption']).with_name('alt_text.txt')
+            if alt.exists():
+                campos.append(('alt_text', alt.read_text(encoding='utf-8').strip().splitlines()[0][:1000]))
+            archivos = [('photos[]', ROOT / i) for i in item['imagenes'][:10]]
+        else:
+            camino = '/upload'
+            archivos = [('video', ROOT / item['video'])]
+            if plat == 'youtube':
+                campos += [('title', titulo_yt(item)), ('description', cap), ('categoryId', '25'),
+                           ('privacyStatus', os.environ.get('YT_PRIVACIDAD') or 'public')]
+                campos += [('tags[]', t) for t in hashtags(cap)[:5]]
+            else:
+                campos += [('title', cap)]
+            if plat == 'instagram':
+                campos.append(('media_type', 'REELS'))
+                if item.get('portada'):
+                    campos.append(('cover_url', raw_url(item['portada'])))
+            if plat == 'tiktok':
+                if (os.environ.get('TIKTOK_MODO') or 'directo') == 'borrador':
+                    campos.append(('upload_to_draft', 'true'))
+                else:
+                    campos.append(('privacy_level', os.environ.get('TIKTOK_PRIVACIDAD') or 'PUBLIC_TO_EVERYONE'))
+                if item.get('ia'):
+                    campos.append(('is_aigc', 'true'))
+        if item.get('ia') and plat == 'instagram':
+            campos.append(('is_ai_generated', 'true'))
+        cuerpo, tipo = multipart(campos, archivos)
+        # la misma clave en un reintento evita que salga dos veces
+        h = self._h({'Content-Type': tipo, 'Idempotency-Key': f'{item["id"]}-{red}'})
+        d = self.http.request('POST', UPLOADPOST + camino, body=cuerpo, headers=h, timeout=900).json()
+        st['respuesta'] = limpio(json.dumps(d, ensure_ascii=False))[:600]
+        if d.get('request_id'):
+            st['request_id'] = d['request_id']
+        error = fallo_en(d, plat)
+        if error:
+            raise ErrorAPI(f'Upload-Post: {error}')
+        if d.get('pending_approval'):
+            st.update(estado='borrador', nota='quedó esperando aprobación en Upload-Post')
+            return
+        link = buscar_link(d.get('results', d), plat)
+        if not link and st.get('request_id'):        # todavía procesando: se espera el resultado
+            try:
+                s = esperar(self.espera, 600, lambda: self._estado(st['request_id'], plat))
+                link = buscar_link(s, plat)
+            except ErrorAPI as e:
+                st['nota'] = f'Upload-Post lo recibió; el link llega después ({e})'
+        if plat == 'tiktok' and (os.environ.get('TIKTOK_MODO') or 'directo') == 'borrador':
+            st.update(estado='borrador', nota='está en tus borradores de TikTok: abrilo y tocá Publicar')
+            return
+        st.update(estado='publicado', link=link)
+
+    def _estado(self, rid, plat):
+        d = self.http.request('GET', UPLOADPOST + '/uploadposts/status', params={'request_id': rid},
+                              headers=self._h()).json()
+        error = fallo_en(d, plat)
+        if error:
+            raise ErrorAPI(f'Upload-Post: {error}')
+        txt = json.dumps(d).lower()
+        if any(s in txt for s in ('"pending"', '"processing"', '"in_progress"', '"queued"')):
+            return None
+        return d
+
+    def metricas(self, st):
+        rid = st.get('request_id')
+        if not rid:
+            return {}
+        try:
+            d = self.http.request('GET', f'{UPLOADPOST}/uploadposts/post-analytics/{rid}',
+                                  headers=self._h()).json()
+        except ErrorAPI:
+            return {}
+        out = {}
+        for k in ('views', 'likes', 'comments', 'shares', 'saves', 'reach', 'impressions'):
+            v = re.search(rf'"{k}"\s*:\s*(\d+)', json.dumps(d))
+            if v:
+                out[k] = int(v.group(1))
+        return out
+
+    def cuenta(self):
+        d = self.http.request('GET', UPLOADPOST + '/uploadposts/users', headers=self._h()).json()
+        perfiles = d.get('profiles') or d.get('users') or []
+        for p in perfiles if isinstance(perfiles, list) else []:
+            if isinstance(p, dict) and p.get('username') == self.user:
+                redes = [k for k, v in (p.get('social_accounts') or {}).items() if v]
+                return {'perfil': self.user, 'redes_conectadas': redes}
+        return {'perfil': self.user, 'aviso': 'no encontré el perfil en Upload-Post: revisá UPLOADPOST_USER'}
+
+
 def guardar_secreto(nombre, valor):
     """TikTok a veces renueva su clave: la guarda en los secretos del repo (necesita GH_PAT_SECRETOS)."""
     pat = os.environ.get('GH_PAT_SECRETOS')
@@ -474,8 +641,11 @@ def guardar_secreto(nombre, valor):
 
 
 def clientes(http, espera=5):
+    """Cada red usa su conexión directa si tiene las claves; si no, Upload-Post (si está su clave)."""
     ig, yt, tt = Instagram(http, espera), YouTube(http), TikTok(http, espera)
-    return {'instagram': ig, 'instagram_reel': ig, 'youtube': yt, 'tiktok': tt}
+    up = UploadPost(http, espera)
+    directos = {'instagram': ig, 'instagram_reel': ig, 'youtube': yt, 'tiktok': tt}
+    return {r: c if (c.configurado() or not up.configurado()) else up for r, c in directos.items()}
 
 
 # ---------------------------------------------------------------- cola
@@ -740,6 +910,18 @@ class HTTPSimulada:
             j = {'items': []}
         elif p.path.endswith('/youtube/v3/videos'):
             j = {'items': [{'statistics': {'viewCount': '300', 'likeCount': '12', 'commentCount': '2'}}]}
+        elif 'upload-post.com' in p.netloc:
+            plat = re.search(rb'name="platform\[\]"\r\n\r\n(\w+)', body or b'')
+            plat = plat.group(1).decode() if plat else 'instagram'
+            if p.path.endswith('/uploadposts/users'):
+                j = {'profiles': [{'username': 'pepaminera', 'social_accounts': {'instagram': 'pepaminera'}}]}
+            elif '/post-analytics/' in p.path:
+                j = {'instagram': {'views': 80, 'likes': 7}}
+            else:
+                links = {'instagram': 'https://www.instagram.com/p/UPSIM/', 'youtube': 'https://youtube.com/shorts/UPSIM',
+                         'tiktok': 'https://www.tiktok.com/@pepa.minera/video/1'}
+                j = {'success': True, 'request_id': f'req{self.n}',
+                     'results': {plat: {'success': True, 'url': links[plat]}}}
         elif 'tiktokapis.com' in p.netloc:
             if p.path.endswith('/init/'):
                 j = {'data': {'publish_id': f'v_inbox_{self.n}', 'upload_url': 'https://open-upload.tiktokapis.com/up?x=1'},
@@ -852,7 +1034,7 @@ def cmd_chequear(a):
             print(f'{c.nombre}: OK -> {c.cuenta()}')
         except Exception as e:
             print(f'{c.nombre}: las claves no andan: {limpio(e)[:300]}')
-    print('Modo TikTok:', os.environ.get('TIKTOK_MODO') or 'borrador')
+    print('Modo TikTok:', os.environ.get('TIKTOK_MODO') or ('directo' if isinstance(cs['tiktok'], UploadPost) else 'borrador'))
 
 
 def cmd_tiktok_canjear(a):
