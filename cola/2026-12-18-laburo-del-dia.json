@@ -14,15 +14,18 @@
   "redes": {
     "instagram": {
       "estado": "pendiente",
-      "intentos": 0
+      "intentos": 0,
+      "nota": "faltan las claves de Instagram en GitHub"
     },
     "youtube": {
       "estado": "pendiente",
-      "intentos": 0
+      "intentos": 0,
+      "nota": "faltan las claves de YouTube en GitHub"
     },
     "tiktok": {
       "estado": "pendiente",
-      "intentos": 0
+      "intentos": 0,
+      "nota": "faltan las claves de TikTok en GitHub"
     }
   },
   "agregado_en": "2026-12-17T20:59:13-03:00",
