@@ -2,8 +2,8 @@
   "id": "2026-12-18-laburo-del-dia",
   "tipo": "carrusel",
   "cuando": "2026-12-18T07:30:00-03:00",
-  "aprobado": false,
-  "aprobado_en": null,
+  "aprobado": true,
+  "aprobado_en": "2026-12-17T21:01:45-03:00",
   "imagenes": [
     "publish/2026-12-18-laburo-del-dia/01.jpg",
     "publish/2026-12-18-laburo-del-dia/02.jpg",
