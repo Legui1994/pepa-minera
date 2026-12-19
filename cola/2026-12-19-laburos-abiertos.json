@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-19-laburos-abiertos",
+  "tipo": "carrusel",
+  "cuando": "2026-12-19T20:00:00-03:00",
+  "aprobado": false,
+  "aprobado_en": null,
+  "imagenes": [
+    "publish/2026-12-19-laburos-abiertos/01.jpg",
+    "publish/2026-12-19-laburos-abiertos/02.jpg",
+    "publish/2026-12-19-laburos-abiertos/03.jpg",
+    "publish/2026-12-19-laburos-abiertos/04.jpg",
+    "publish/2026-12-19-laburos-abiertos/05.jpg",
+    "publish/2026-12-19-laburos-abiertos/06.jpg",
+    "publish/2026-12-19-laburos-abiertos/07.jpg",
+    "publish/2026-12-19-laburos-abiertos/08.jpg",
+    "publish/2026-12-19-laburos-abiertos/09.jpg"
+  ],
+  "video": "publish/2026-12-19-laburos-abiertos/reel_animado.mp4",
+  "caption": "publish/2026-12-19-laburos-abiertos/caption.txt",
+  "redes": {
+    "instagram": {
+      "estado": "pendiente",
+      "intentos": 0
+    },
+    "youtube": {
+      "estado": "pendiente",
+      "intentos": 0
+    },
+    "tiktok": {
+      "estado": "pendiente",
+      "intentos": 0
+    }
+  },
+  "agregado_en": "2026-12-19T12:18:21-03:00",
+  "portada": "publish/2026-12-19-laburos-abiertos/portada_reel.jpg"
+}

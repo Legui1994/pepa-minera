@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-19-laburos-abiertos",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "inner_bg": "mina_sanjuan",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "pose": "senalando",
+      "kicker": "SAN JUAN · EMPLEO",
+      "title": [
+        "*7 laburos*",
+        "abiertos en",
+        "San Juan"
+      ],
+      "title_size": 112,
+      "sub": "Minería, bodegas, comercio y técnicos",
+      "sticker": [
+        [
+          "SOLO",
+          30
+        ],
+        [
+          "LINKS",
+          60
+        ],
+        [
+          "oficiales",
+          34
+        ]
+      ],
+      "sticker_at": [
+        235,
+        1045
+      ],
+      "sticker_r": 200
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "kicker": "MINERÍA · EMPLEO 1 DE 7",
+      "puesto": "Ayudante de terreno / muestreo",
+      "empresa": "Randstad, para un proyecto de exploración minera",
+      "lugar": "San Juan",
+      "jornada": "Eventual, turno 14x14",
+      "requisitos": [
+        "Disponibilidad para régimen 14x14",
+        "Aptitud física para alta montaña",
+        "Manejo de camioneta 4x4 en cordillera"
+      ],
+      "postular": "Postulate en la web de Randstad (link en la descripción)",
+      "source": "Publicado el 17/12 · Fuente: Randstad",
+      "bg": "mina_sanjuan"
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "kicker": "MINERÍA · EMPLEO 2 DE 7",
+      "puesto": "Ayudante y cortador/a de muestras diamantinas",
+      "empresa": "Randstad, para una empresa de servicios mineros",
+      "lugar": "San Juan",
+      "jornada": "Proyecto en cordillera",
+      "requisitos": [
+        "Corte de testigos con guillotina y máquina circular",
+        "Check-list de equipos antes de operar",
+        "Manejo de cajas de sondaje"
+      ],
+      "postular": "Postulate en la web de Randstad (link en la descripción)",
+      "source": "Publicado el 17/12 · Fuente: Randstad",
+      "bg": "mina_sanjuan"
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "kicker": "OFICIOS Y TÉCNICOS · EMPLEO 3 DE 7",
+      "puesto": "Técnico/a electrónico/a industrial",
+      "empresa": "Randstad, para una importante empresa",
+      "lugar": "San Juan",
+      "jornada": "Full time · movilidad propia",
+      "requisitos": [
+        "Título técnico o superior en electrónica o afines",
+        "Experiencia en mantenimiento electrónico en industria",
+        "Lectura de planos, sensores, variadores y PLC"
+      ],
+      "postular": "En randstad.com.ar, buscando «Técnico/a Electrónico Industria» en San Juan",
+      "source": "Publicado el 10/12 · Fuente: Randstad",
+      "bg": "obra_ciudad"
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "kicker": "MINERÍA · EMPLEO 4 DE 7",
+      "puesto": "Ingeniero/a de Proyecto Jr.",
+      "empresa": "Randstad, para una empresa minera",
+      "lugar": "Yacimiento en San Juan",
+      "jornada": "Por diagrama",
+      "requisitos": [
+        "Ingeniería Mecánica, Electromecánica, Industrial o afín",
+        "De 1 a 3 años en obras industriales o mineras",
+        "Manejo de SAP, seguimiento de obra y commissioning"
+      ],
+      "postular": "En randstad.com.ar, buscá «Ingeniero/a de Proyecto Jr.» en San Juan",
+      "source": "Publicado el 4/12 · Fuente: Randstad",
+      "bg": "mina_sanjuan"
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "kicker": "AGRO · EMPLEO 5 DE 7",
+      "puesto": "Conductor/a de autoelevador (clarkista)",
+      "empresa": "Randstad, para una importante bodega",
+      "lugar": "San Juan",
+      "jornada": "Full time, horario fijo · eventual · cierra el 23/12",
+      "requisitos": [
+        "Secundario completo",
+        "1 año reciente manejando autoelevador, con referencias",
+        "Control de stock y armado de pedidos"
+      ],
+      "postular": "En randstad.com.ar, buscá «Manejo de autoelevador» en San Juan",
+      "source": "Publicado el 24/11 · Fuente: Randstad",
+      "bg": "vinedo_sanjuan"
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "kicker": "AGRO · EMPLEO 6 DE 7",
+      "puesto": "Analista o técnico/a de aseguramiento de calidad",
+      "empresa": "Randstad, para una importante bodega",
+      "lugar": "San Juan · presencial en la bodega",
+      "jornada": "Full time · cierra el 23/12",
+      "requisitos": [
+        "Técnico/a enólogo/a, en alimentos o afines (terciario o universitario)",
+        "Deseable: 1 año en aseguramiento de calidad",
+        "Control de envasado, etiquetado e insumos"
+      ],
+      "postular": "En randstad.com.ar, buscá «Técnico/a Enólogo/a» en San Juan",
+      "source": "Publicado el 24/11 · Fuente: Randstad",
+      "bg": "vinedo_sanjuan"
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "kicker": "COMERCIO Y SERVICIOS · EMPLEO 7 DE 7",
+      "puesto": "Preventista / activador (canal mayorista)",
+      "empresa": "Randstad, para una importante cadena de hipermercados",
+      "lugar": "San Juan · ingreso inmediato",
+      "jornada": "Full time, turnos rotativos · cierra el 30/12",
+      "requisitos": [
+        "Secundario completo, con el analítico",
+        "6 meses o más en preventa",
+        "Perfil comercial y buena negociación"
+      ],
+      "postular": "En randstad.com.ar, buscá «Preventista / Activador» en San Juan",
+      "source": "Publicado el 13/11 · Fuente: Randstad",
+      "bg": "calle_sanjuan"
+    },
+    {
+      "type": "cta",
+      "pose": "saludo",
+      "kicker": "OJO CON LAS ESTAFAS",
+      "title": "¿Te sirvió? Pasáselo a quien busca trabajo",
+      "bullets": [
+        "Postulate solo por el link oficial",
+        "Nunca pagues ni pases códigos por un trabajo",
+        "Seguí a Pepa: cada semana, más empleos"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Suerte!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "💼 7 laburos abiertos en San Juan\n\nTodos siguen publicados hoy (lo revisé el 19/12), con empresa o consultora con nombre y link oficial para postularte. Guardalo y compartilo con quien esté buscando 👇\n\n1. Ayudante de terreno / muestreo · Randstad, para un proyecto de exploración minera\n📍 San Juan · publicado el 17/12\n👉 https://www.randstad.com.ar/trabajos/ayudante_san-juan_47920967/\n\n2. Ayudante y cortador/a de muestras diamantinas · Randstad, para una empresa de servicios mineros\n📍 San Juan · publicado el 17/12\n👉 https://www.randstad.com.ar/trabajos/cortadora-de-muestras_san-juan_47920969/\n\n3. Técnico/a electrónico/a industrial · Randstad, para una importante empresa\n📍 San Juan · publicado el 10/12\n👉 https://www.randstad.com.ar/trabajos/tecnicoa-electronico-industria_san-juan_47890128/\n\n4. Ingeniero/a de Proyecto Jr. · Randstad, para una empresa minera\n📍 Yacimiento en San Juan · publicado el 4/12\n👉 https://www.randstad.com.ar/trabajos/ingenieroa-de-proyecto-jr_san-juan_47863105/\n\n5. Conductor/a de autoelevador (clarkista) · Randstad, para una importante bodega\n📍 San Juan · publicado el 24/11\n👉 https://www.randstad.com.ar/trabajos/manejo-de-autoelevador_san-juan_47812139/\n\n6. Analista o técnico/a de aseguramiento de calidad · Randstad, para una importante bodega\n📍 San Juan · presencial en la bodega · publicado el 24/11\n👉 https://www.randstad.com.ar/trabajos/tecnicoa-enologoa-tecnicoa-en-alimento_san-juan_47812141/\n\n7. Preventista / activador (canal mayorista) · Randstad, para una importante cadena de hipermercados\n📍 San Juan · ingreso inmediato · publicado el 13/11\n👉 https://www.randstad.com.ar/trabajos/preventista-activador-canal-mayorista_san-juan_47757255/\n\n⚠️ Ojo con las estafas: ninguna empresa seria te pide plata ni códigos para darte trabajo. Desconfiá de los avisos sin nombre de empresa que solo dan un Gmail o un WhatsApp.\n\n#empleo #trabajo #SanJuan #busquedalaboral #mineria",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, señalando. Texto: 7 laburos abiertos en San Juan: minería, bodegas, comercio y técnicos, con el link oficial para postularte.",
+    "Empleo 1 de 7: Ayudante de terreno / muestreo. Randstad, para un proyecto de exploración minera. San Juan. Qué piden: Disponibilidad para régimen 14x14; Aptitud física para alta montaña; Manejo de camioneta 4x4 en cordillera. Cómo postularte: Postulate en la web de Randstad (link en la descripción)",
+    "Empleo 2 de 7: Ayudante y cortador/a de muestras diamantinas. Randstad, para una empresa de servicios mineros. San Juan. Qué piden: Corte de testigos con guillotina y máquina circular; Check-list de equipos antes de operar; Manejo de cajas de sondaje. Cómo postularte: Postulate en la web de Randstad (link en la descripción)",
+    "Empleo 3 de 7: Técnico/a electrónico/a industrial. Randstad, para una importante empresa. San Juan. Qué piden: Título técnico o superior en electrónica o afines; Experiencia en mantenimiento electrónico en industria; Lectura de planos, sensores, variadores y PLC. Cómo postularte: En randstad.com.ar, buscando «Técnico/a Electrónico Industria» en San Juan",
+    "Empleo 4 de 7: Ingeniero/a de Proyecto Jr.. Randstad, para una empresa minera. Yacimiento en San Juan. Qué piden: Ingeniería Mecánica, Electromecánica, Industrial o afín; De 1 a 3 años en obras industriales o mineras; Manejo de SAP, seguimiento de obra y commissioning. Cómo postularte: En randstad.com.ar, buscá «Ingeniero/a de Proyecto Jr.» en San Juan",
+    "Empleo 5 de 7: Conductor/a de autoelevador (clarkista). Randstad, para una importante bodega. San Juan. Qué piden: Secundario completo; 1 año reciente manejando autoelevador, con referencias; Control de stock y armado de pedidos. Cómo postularte: En randstad.com.ar, buscá «Manejo de autoelevador» en San Juan",
+    "Empleo 6 de 7: Analista o técnico/a de aseguramiento de calidad. Randstad, para una importante bodega. San Juan · presencial en la bodega. Qué piden: Técnico/a enólogo/a, en alimentos o afines (terciario o universitario); Deseable: 1 año en aseguramiento de calidad; Control de envasado, etiquetado e insumos. Cómo postularte: En randstad.com.ar, buscá «Técnico/a Enólogo/a» en San Juan",
+    "Empleo 7 de 7: Preventista / activador (canal mayorista). Randstad, para una importante cadena de hipermercados. San Juan · ingreso inmediato. Qué piden: Secundario completo, con el analítico; 6 meses o más en preventa; Perfil comercial y buena negociación. Cómo postularte: En randstad.com.ar, buscá «Preventista / Activador» en San Juan",
+    "¿Te sirvió? Pasáselo a quien busca trabajo. Postulate solo por el link oficial, nunca pagues ni pases códigos por un trabajo y seguí a Pepa Minera."
+  ],
+  "fact_check": [
+    {
+      "claim": "Ayudante de terreno / muestreo (Randstad, para un proyecto de exploración minera), publicado el 2026-12-17",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/ayudante_san-juan_47920967/"
+      ],
+      "note": "Revisado 18/12: Randstad, link oficial, vence 15/01."
+    },
+    {
+      "claim": "Ayudante y cortador/a de muestras diamantinas (Randstad, para una empresa de servicios mineros), publicado el 2026-12-17",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/cortadora-de-muestras_san-juan_47920969/"
+      ],
+      "note": "Revisado 18/12: Randstad, link oficial, vence 15/01."
+    },
+    {
+      "claim": "Técnico/a electrónico/a industrial (Randstad, para una importante empresa), publicado el 2026-12-10",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/tecnicoa-electronico-industria_san-juan_47890128/"
+      ],
+      "note": "Consultora con nombre y canal oficial; no dice qué empresa contrata. Vence 8/1/2027."
+    },
+    {
+      "claim": "Ingeniero/a de Proyecto Jr. (Randstad, para una empresa minera), publicado el 2026-12-04",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/ingenieroa-de-proyecto-jr_san-juan_47863105/"
+      ],
+      "note": "Consultora con nombre y postulación en su sitio oficial. Abierto hasta el 31/1/2027."
+    },
+    {
+      "claim": "Conductor/a de autoelevador (clarkista) (Randstad, para una importante bodega), publicado el 2026-11-24",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/manejo-de-autoelevador_san-juan_47812139/"
+      ],
+      "note": "Publicado hace más de 24 h; abierto al 15/12 según validThrough del aviso."
+    },
+    {
+      "claim": "Analista o técnico/a de aseguramiento de calidad (Randstad, para una importante bodega), publicado el 2026-11-24",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/tecnicoa-enologoa-tecnicoa-en-alimento_san-juan_47812141/"
+      ],
+      "note": "Publicado hace más de 24 h; abierto al 15/12 según validThrough del aviso."
+    },
+    {
+      "claim": "Preventista / activador (canal mayorista) (Randstad, para una importante cadena de hipermercados), publicado el 2026-11-13",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/preventista-activador-canal-mayorista_san-juan_47757255/"
+      ],
+      "note": "Publicado hace más de 24 h; abierto al 15/12 según validThrough del aviso."
+    }
+  ],
+  "dropped": []
+}
