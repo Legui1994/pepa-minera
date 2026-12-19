@@ -241,6 +241,36 @@ class UploadPostPruebas(Base):
         self.assertEqual(it['instagram']['estado'], 'publicado')
         self.assertIn('faltan las claves', it['tiktok']['nota'])
 
+    def test_chequear_deja_el_resultado_sin_la_clave(self):
+        import argparse
+        with mock.patch.dict(os.environ, dict(self.SIN, UPLOADPOST_API_KEY='up-clave-secreta-larga')):
+            R.cmd_chequear(argparse.Namespace(guardar='cola/CONEXION.md'), http=R.HTTPSimulada())
+        txt = (R.ROOT / 'cola' / 'CONEXION.md').read_text(encoding='utf-8')
+        self.assertIn('| Instagram | Upload-Post | OK: perfil pepaminera, Instagram conectado |', txt)
+        self.assertIn('| TikTok | directo | faltan las claves |', txt)
+        self.assertNotIn('up-clave-secreta-larga', txt)
+        self.assertNotIn('"pepaminera"', txt)          # la forma va sin valores
+
+    def test_chequear_perfil_con_otro_nombre(self):
+        import argparse
+        env = dict(self.SIN, UPLOADPOST_API_KEY='up-clave-secreta-larga', UPLOADPOST_USER='otro')
+        with mock.patch.dict(os.environ, env):
+            R.cmd_chequear(argparse.Namespace(guardar='cola/CONEXION.md'), http=R.HTTPSimulada())
+        txt = (R.ROOT / 'cola' / 'CONEXION.md').read_text(encoding='utf-8')
+        self.assertIn('no encontré el perfil «otro»', txt)
+        self.assertIn('perfiles: pepaminera', txt)
+
+    def test_aprobar_solo_instagram(self):
+        R.main(['aprobar', 'p1', '--cuando', (self.ahora - timedelta(minutes=5)).strftime('%Y-%m-%d %H:%M'),
+                '--solo', 'instagram'])
+        redes = self.item()['redes']
+        self.assertEqual(redes['instagram']['estado'], 'pendiente')
+        self.assertEqual(redes['tiktok']['estado'], 'manual')
+        with mock.patch.dict(os.environ, dict(self.SIN, UPLOADPOST_API_KEY='up-clave-secreta-larga')):
+            http, hechos = self.correr()
+        self.assertEqual(hechos, [('p1', 'instagram', 'publicado')])
+        self.assertEqual(self.item()['redes']['youtube']['estado'], 'manual')
+
     def test_multipart(self):
         cuerpo, tipo = R.multipart([('user', 'pepaminera'), ('platform[]', 'tiktok')],
                                    [('video', R.ROOT / 'publish/p1/reel_animado.mp4')])

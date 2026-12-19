@@ -619,12 +619,57 @@ class UploadPost:
 
     def cuenta(self):
         d = self.http.request('GET', UPLOADPOST + '/uploadposts/users', headers=self._h()).json()
-        perfiles = d.get('profiles') or d.get('users') or []
-        for p in perfiles if isinstance(perfiles, list) else []:
-            if isinstance(p, dict) and p.get('username') == self.user:
-                redes = [k for k, v in (p.get('social_accounts') or {}).items() if v]
-                return {'perfil': self.user, 'redes_conectadas': redes}
-        return {'perfil': self.user, 'aviso': 'no encontré el perfil en Upload-Post: revisá UPLOADPOST_USER'}
+        self.forma = forma(d)
+        perfiles = []
+
+        def juntar(x):          # todos los dicts con "username", de afuera hacia adentro
+            if isinstance(x, dict):
+                if isinstance(x.get('username'), str):
+                    perfiles.append(x)
+                for v in x.values():
+                    juntar(v)
+            elif isinstance(x, list):
+                for v in x:
+                    juntar(v)
+        juntar(d)
+        p = next((p for p in perfiles if p['username'] == self.user), None)
+        if not p:
+            return {'perfil': self.user, 'aviso': f'no encontré el perfil «{self.user}» en Upload-Post',
+                    'perfiles': sorted({q['username'] for q in perfiles})[:10]}
+        return {'perfil': self.user, 'redes_conectadas': conectadas(p)}
+
+
+PLATAFORMAS = ('instagram', 'youtube', 'tiktok', 'facebook', 'threads', 'x', 'linkedin', 'pinterest')
+
+
+def conectadas(perfil):
+    """Qué redes figuran conectadas en un perfil de Upload-Post."""
+    hay = set()
+
+    def ver(x):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if k in PLATAFORMAS and v:
+                    apagada = isinstance(v, dict) and (v.get('connected') is False or v.get('is_connected') is False)
+                    if not apagada:
+                        hay.add(k)
+                ver(v)
+        elif isinstance(x, list):
+            for v in x:
+                ver(v)
+    ver(perfil)
+    return sorted(hay)
+
+
+def forma(x, prof=0):
+    """La forma de una respuesta (claves y tipos), sin ningún valor: sirve para ajustar el código sin exponer datos."""
+    if isinstance(x, dict):
+        if prof >= 4:
+            return 'dict'
+        return {('…' if '@' in str(k) else str(k)): forma(v, prof + 1) for k, v in list(x.items())[:20]}
+    if isinstance(x, list):
+        return [forma(x[0], prof + 1)] if x else []
+    return type(x).__name__
 
 
 def guardar_secreto(nombre, valor):
@@ -762,9 +807,13 @@ def cmd_aprobar(a):
         item['cuando'] = leer_hora(a.cuando)
     if not item.get('cuando'):
         sys.exit('Falta el horario: aprobar ID --cuando "AAAA-MM-DD HH:MM"')
-    for st in item['redes'].values():
-        if st['estado'] == 'vencido':
+    solo = {r.strip() for r in (a.solo or '').split(',') if r.strip()}
+    for r, st in item['redes'].items():
+        if solo and r not in solo and st['estado'] in ('pendiente', 'vencido'):
+            st.update(estado='manual', nota='se sube a mano (video y texto en publish/)')
+        elif st['estado'] in ('vencido', 'manual') and (not solo or r in solo):
             st.update(estado='pendiente', intentos=0)
+            st.pop('nota', None)
     item.update(aprobado=True, aprobado_en=ahora().isoformat(timespec='seconds'))
     guardar_item(item)
     print(f'Aprobado: {a.id}, sale el {item["cuando"][:16].replace("T", " ")} (hora Argentina)')
@@ -792,7 +841,7 @@ def cmd_simple(a):
     print(f'{a.cmd}: {a.id}')
 
 
-MARCAS = {'pendiente': '·', 'publicado': '✔', 'borrador': '✎', 'error': '✘', 'vencido': '⌛'}
+MARCAS = {'pendiente': '·', 'publicado': '✔', 'borrador': '✎', 'error': '✘', 'vencido': '⌛', 'manual': '✋'}
 
 
 def cmd_estado(a):
@@ -1026,18 +1075,50 @@ def cmd_metricas(a):
     print(f'Métricas: {len(filas)} valores de {len(datos["posts"])} posts -> metricas/redes.json')
 
 
-def cmd_chequear(a):
-    cs = clientes(HTTP())
-    for red in ('instagram', 'youtube', 'tiktok'):
+def cmd_chequear(a, http=None):
+    """Prueba las claves de cada red sin publicar nada. Con --guardar deja el resultado en un archivo
+    (sin claves ni datos personales), para verlo sin entrar a los registros de GitHub Actions."""
+    cs = clientes(http or HTTP())
+    filas, formas = [], {}
+    for red, nombre in (('instagram', 'Instagram'), ('youtube', 'YouTube'), ('tiktok', 'TikTok')):
         c = cs[red]
+        via = 'Upload-Post' if isinstance(c, UploadPost) else 'directo'
         if not c.configurado():
-            print(f'{c.nombre}: faltan las claves (ver docs/automatizacion.md)')
-            continue
-        try:
-            print(f'{c.nombre}: OK -> {c.cuenta()}')
-        except Exception as e:
-            print(f'{c.nombre}: las claves no andan: {limpio(e)[:300]}')
-    print('Modo TikTok:', os.environ.get('TIKTOK_MODO') or ('directo' if isinstance(cs['tiktok'], UploadPost) else 'borrador'))
+            est = 'faltan las claves'
+        else:
+            try:
+                info = c.cuenta()
+                if isinstance(c, UploadPost):
+                    formas['GET /uploadposts/users'] = c.forma
+                    if 'aviso' in info:
+                        est = f'la clave anda, pero {info["aviso"]} (perfiles: {", ".join(info["perfiles"]) or "ninguno"})'
+                    elif UploadPost.RED[red] in info['redes_conectadas']:
+                        est = f'OK: perfil {info["perfil"]}, {nombre} conectado'
+                    else:
+                        est = (f'la clave anda, pero {nombre} no figura conectado en el perfil {info["perfil"]} '
+                               f'(conectadas: {", ".join(info["redes_conectadas"]) or "ninguna"})')
+                else:
+                    est = 'OK: ' + ', '.join(f'{k}: {v}' for k, v in info.items())
+            except Exception as e:
+                est = 'las claves no andan: ' + limpio(e)[:300]
+        filas.append((nombre, via, est))
+        print(f'{nombre} ({via}): {est}')
+    modo = os.environ.get('TIKTOK_MODO') or ('directo' if isinstance(cs['tiktok'], UploadPost) else 'borrador')
+    print('Modo TikTok:', modo)
+    if getattr(a, 'guardar', None):
+        out = [f'# Conexión con las redes', '',
+               f'Revisado el {ahora():%Y-%m-%d %H:%M} (hora Argentina) por `redes.py chequear`. No se publicó nada.', '',
+               '| Red | Por dónde | Estado |', '|---|---|---|']
+        out += [f'| {n} | {v} | {limpio(e).replace("|", "/")} |' for n, v, e in filas]
+        if formas:
+            out += ['', '<details><summary>Forma de las respuestas (solo claves y tipos, sin datos)</summary>', '']
+            for k, v in formas.items():
+                out += [f'`{k}`', '', '```json', json.dumps(v, ensure_ascii=False, indent=1), '```', '']
+            out += ['</details>']
+        destino = ROOT / a.guardar
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text('\n'.join(out) + '\n', encoding='utf-8')
+        print(f'Guardado en {a.guardar}')
 
 
 def cmd_tiktok_canjear(a):
@@ -1069,10 +1150,12 @@ def main(argv=None):
     p.add_argument('--ia', action='store_true', help='video hecho con IA (Flow): lo marca en Instagram y TikTok')
     p.add_argument('--forzar', action='store_true')
     p = sub.add_parser('aprobar'); p.add_argument('id'); p.add_argument('--cuando')
+    p.add_argument('--solo', help='redes que salen solas (ej. instagram); las demás quedan para subir a mano')
     for c in ('desaprobar', 'quitar', 'reintentar'):
         sub.add_parser(c).add_argument('id')
-    for c in ('pausar-todo', 'reanudar-todo', 'estado', 'chequear'):
+    for c in ('pausar-todo', 'reanudar-todo', 'estado'):
         sub.add_parser(c)
+    sub.add_parser('chequear').add_argument('--guardar', help='archivo donde dejar el resultado (ej. cola/CONEXION.md)')
     p = sub.add_parser('publicar'); p.add_argument('--simular', action='store_true'); p.add_argument('--ya')
     sub.add_parser('vence').add_argument('--ya')
     p = sub.add_parser('metricas'); p.add_argument('--simular', action='store_true')

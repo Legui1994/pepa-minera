@@ -66,6 +66,11 @@ jobs:
             pipeline
             metricas
 
+      - name: Revisar la conexión con las redes
+        if: github.event_name == 'push'
+        continue-on-error: true
+        run: python3 pipeline/redes.py chequear --guardar cola/CONEXION.md
+
       - name: Correr
         run: |
           if [ "$PROGRAMA" = "23 13 * * 1" ]; then ACCION=metricas; fi
@@ -80,7 +85,7 @@ jobs:
               else
                 python3 pipeline/redes.py publicar ${ID:+--ya "$ID"}
               fi ;;
-            chequear) python3 pipeline/redes.py chequear ;;
+            chequear) python3 pipeline/redes.py chequear --guardar cola/CONEXION.md ;;
             metricas) python3 pipeline/redes.py metricas ;;
             tiktok-canjear) python3 pipeline/redes.py tiktok-canjear "$CODIGO" ;;
           esac

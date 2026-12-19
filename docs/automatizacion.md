@@ -148,7 +148,7 @@ Mientras TikTok no apruebe la app, los videos llegan a tu **bandeja de TikTok co
 
 En **Actions → Publicar Pepa → Run workflow**:
 
-- acción `chequear`: muestra el nombre de cada cuenta conectada, o qué clave falta, sin publicar nada;
+- acción `chequear`: muestra el nombre de cada cuenta conectada, o qué clave falta, sin publicar nada. El resultado queda en `cola/CONEXION.md` (también se actualiza solo con cada cambio en la cola), sin claves ni datos personales;
 - acción `simular` con un ID aprobado: recorre todo el camino sin subir nada.
 
 Para la primera vez de verdad, conviene aprobar un post con `YT_PRIVACIDAD` en `private` y mirarlo antes de ponerlo público.
