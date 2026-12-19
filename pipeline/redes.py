@@ -1116,6 +1116,10 @@ def cmd_chequear(a, http=None):
                 out += [f'`{k}`', '', '```json', json.dumps(v, ensure_ascii=False, indent=1), '```', '']
             out += ['</details>']
         destino = ROOT / a.guardar
+        if getattr(a, 'si_cambia', False) and destino.exists():
+            antes = destino.read_text(encoding='utf-8').splitlines()
+            if antes[3:] == out[3:]:           # mismo resultado: no se reescribe (evita un commit por vuelta)
+                return print('Sin cambios en la conexión.')
         destino.parent.mkdir(parents=True, exist_ok=True)
         destino.write_text('\n'.join(out) + '\n', encoding='utf-8')
         print(f'Guardado en {a.guardar}')
@@ -1155,7 +1159,9 @@ def main(argv=None):
         sub.add_parser(c).add_argument('id')
     for c in ('pausar-todo', 'reanudar-todo', 'estado'):
         sub.add_parser(c)
-    sub.add_parser('chequear').add_argument('--guardar', help='archivo donde dejar el resultado (ej. cola/CONEXION.md)')
+    p = sub.add_parser('chequear')
+    p.add_argument('--guardar', help='archivo donde dejar el resultado (ej. cola/CONEXION.md)')
+    p.add_argument('--si-cambia', action='store_true', help='con --guardar: reescribe solo si cambió el resultado')
     p = sub.add_parser('publicar'); p.add_argument('--simular', action='store_true'); p.add_argument('--ya')
     sub.add_parser('vence').add_argument('--ya')
     p = sub.add_parser('metricas'); p.add_argument('--simular', action='store_true')

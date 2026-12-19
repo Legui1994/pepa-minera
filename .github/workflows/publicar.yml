@@ -67,9 +67,17 @@ jobs:
             metricas
 
       - name: Revisar la conexión con las redes
-        if: github.event_name == 'push'
+        # en cada cambio de la cola; y, mientras falte alguna clave, también en cada vuelta programada
+        # (solo se reescribe cola/CONEXION.md si el resultado cambió)
         continue-on-error: true
-        run: python3 pipeline/redes.py chequear --guardar cola/CONEXION.md
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            python3 pipeline/redes.py chequear --guardar cola/CONEXION.md
+          elif [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            if [ ! -f cola/CONEXION.md ] || grep -qE '^\| [A-Za-z]+ \| [^|]+ \| (faltan|la clave|las claves)' cola/CONEXION.md; then
+              python3 pipeline/redes.py chequear --guardar cola/CONEXION.md --si-cambia
+            fi
+          fi
 
       - name: Correr
         run: |

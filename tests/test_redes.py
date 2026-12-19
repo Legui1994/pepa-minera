@@ -251,6 +251,21 @@ class UploadPostPruebas(Base):
         self.assertNotIn('up-clave-secreta-larga', txt)
         self.assertNotIn('"pepaminera"', txt)          # la forma va sin valores
 
+    def test_chequear_si_cambia_no_reescribe(self):
+        import argparse
+        dest = R.ROOT / 'cola' / 'CONEXION.md'
+        with mock.patch.dict(os.environ, self.SIN):
+            R.cmd_chequear(argparse.Namespace(guardar='cola/CONEXION.md', si_cambia=False))
+            dest.write_text(dest.read_text(encoding='utf-8').replace('Revisado el', 'Revisado ayer el'), encoding='utf-8')
+            R.cmd_chequear(argparse.Namespace(guardar='cola/CONEXION.md', si_cambia=True))
+            self.assertIn('Revisado ayer el', dest.read_text(encoding='utf-8'))     # igual: no lo tocó
+            with mock.patch.dict(os.environ, {'UPLOADPOST_API_KEY': 'up-clave-secreta-larga'}), \
+                    mock.patch.object(R, 'HTTP', R.HTTPSimulada):
+                R.cmd_chequear(argparse.Namespace(guardar='cola/CONEXION.md', si_cambia=True))
+        txt = dest.read_text(encoding='utf-8')
+        self.assertNotIn('Revisado ayer el', txt)                                     # cambió: lo reescribió
+        self.assertIn('Instagram | Upload-Post | OK', txt)
+
     def test_chequear_perfil_con_otro_nombre(self):
         import argparse
         env = dict(self.SIN, UPLOADPOST_API_KEY='up-clave-secreta-larga', UPLOADPOST_USER='otro')
