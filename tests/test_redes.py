@@ -231,6 +231,15 @@ class UploadPostPruebas(Base):
         self.assertEqual(ig['estado'], 'pendiente')
         self.assertIn('cuenta desconectada', ig['error'])
 
+    def test_solo_instagram_por_upload_post(self):
+        self.aprobar()
+        env = dict(self.SIN, UPLOADPOST_API_KEY='up-clave-secreta-larga', UPLOADPOST_REDES='instagram')
+        with mock.patch.dict(os.environ, env):
+            self.correr()
+        it = self.item()['redes']
+        self.assertEqual(it['instagram']['estado'], 'publicado')
+        self.assertIn('faltan las claves', it['tiktok']['nota'])
+
     def test_multipart(self):
         cuerpo, tipo = R.multipart([('user', 'pepaminera'), ('platform[]', 'tiktok')],
                                    [('video', R.ROOT / 'publish/p1/reel_animado.mp4')])

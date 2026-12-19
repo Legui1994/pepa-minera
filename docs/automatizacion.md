@@ -49,6 +49,20 @@ Si el perfil no se llama `pepaminera`, cargá su nombre en la variable `UPLOADPO
 
 Si alguna red tiene cargadas sus claves directas (los pasos de abajo), esa red usa la conexión directa y las demás, Upload-Post.
 
+## Camino gratis (combinado)
+
+Sin pagar nada y sin Facebook:
+
+| Red | Cómo sale | Límite |
+|---|---|---|
+| Instagram | Upload-Post, plan gratis (pasos 1 a 5 de arriba) | 10 publicaciones por mes |
+| YouTube | Conexión directa con Google (paso 2 de abajo) | 100 por día |
+| TikTok | Lo subís vos desde el celular, con el video y el texto que deja listos Claude | ninguno |
+
+Para que Upload-Post se use solo para Instagram, cargá la variable `UPLOADPOST_REDES` = `instagram` (Settings → Secrets and variables → Actions → Variables → New repository variable).
+
+Con 10 por mes en Instagram, conviene aprobar ahí los 2 o 3 mejores de cada semana; el resto puede salir solo en YouTube y TikTok.
+
 ## Camino largo (gratis): conexión directa con cada red
 
 Hacelo desde una computadora, con el navegador. Todo es gratis, pero Instagram exige una página de Facebook y una app de Meta.
