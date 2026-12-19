@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-20-laburo-del-dia",
+  "format": "instagram_carousel",
+  "size": [
+    1080,
+    1350
+  ],
+  "serie": "laburo-del-dia",
+  "slides": [
+    {
+      "type": "cover",
+      "background": "mina_sanjuan",
+      "grade": "amanecer",
+      "pose": "senalando",
+      "pose_height": 560,
+      "pose_dx": 250,
+      "kicker": "EL LABURO DEL DÍA · DOM 20/12",
+      "title": [
+        "Buscan",
+        "*Ayudante y cortador/a*",
+        "*de muestras*",
+        "*diamantinas*"
+      ],
+      "title_size": 80,
+      "sub": "Randstad · San Juan",
+      "sticker": [
+        [
+          "LINK",
+          44
+        ],
+        [
+          "OFICIAL",
+          30
+        ]
+      ],
+      "sticker_at": [
+        185,
+        1080
+      ],
+      "sticker_r": 140
+    },
+    {
+      "type": "job",
+      "pose": "senalando",
+      "bg": "mina_sanjuan",
+      "kicker": "MINERÍA · QUÉ PIDEN",
+      "puesto": "Ayudante y cortador/a de muestras diamantinas",
+      "empresa": "Randstad, para una empresa de servicios mineros",
+      "lugar": "San Juan",
+      "jornada": "Proyecto en cordillera",
+      "requisitos": [
+        "Corte de testigos con guillotina y máquina circular",
+        "Check-list de equipos antes de operar",
+        "Manejo de cajas de sondaje"
+      ],
+      "postular": "Postulate en la web de Randstad (link en la descripción)",
+      "postular_nota": "Fijate que siga abierto antes de postularte",
+      "source": "Publicado el 17/12 · Fuente: Randstad"
+    },
+    {
+      "type": "cta",
+      "bg": "mina_sanjuan",
+      "pose": "saludo",
+      "kicker": "CÓMO POSTULARTE",
+      "title": "Postulate solo por el canal oficial",
+      "bullets": [
+        "El link está en la descripción del post",
+        "Nunca pagues ni pases códigos por un trabajo",
+        "Mañana a las 7:30, otro laburo"
+      ],
+      "wrap": 860,
+      "pose_height": 470,
+      "bubble": "¡Suerte!",
+      "bubble_dy": 60
+    }
+  ],
+  "caption": "💼 El laburo del día: Ayudante y cortador/a de muestras diamantinas en Randstad\n📍 San Juan · Proyecto en cordillera\n\nQué piden:\n• Corte de testigos con guillotina y máquina circular\n• Check-list de equipos antes de operar\n• Manejo de cajas de sondaje\n\n👉 Postulate solo por el canal oficial: https://www.randstad.com.ar/trabajos/cortadora-de-muestras_san-juan_47920969/\n(Publicado el 17/12 · fuente: Randstad. Fijate que siga abierto.)\n\n⚠️ Ninguna empresa seria te pide plata ni códigos para darte trabajo.\n\nMañana a las 7:30, otro laburo. Guardalo y pasáselo a quien esté buscando 👇\n\n#empleo #trabajo #SanJuan #busquedalaboral #mineria",
+  "alt_text": [
+    "Pepa Minera, una pepita de oro con casco, señalando. Texto: El laburo del día, DOM 20/12. Buscan Ayudante y cortador/a de muestras diamantinas. Randstad, San Juan. Un sello dice: link oficial.",
+    "Qué piden: Ayudante y cortador/a de muestras diamantinas en Randstad, para una empresa de servicios mineros. San Juan. Proyecto en cordillera. Requisitos: Corte de testigos con guillotina y máquina circular; Check-list de equipos antes de operar; Manejo de cajas de sondaje. Cómo postularte: Postulate en la web de Randstad (link en la descripción)",
+    "Cómo postularte: postulate solo por el canal oficial, que está en la descripción. Nunca pagues ni pases códigos por un trabajo. Mañana a las 7:30, otro laburo. Pepa saluda y dice: ¡Suerte!"
+  ],
+  "fact_check": [
+    {
+      "claim": "Ayudante y cortador/a de muestras diamantinas (Randstad, para una empresa de servicios mineros), publicado el 2026-12-17, abierto el 2026-12-20 según vence/15 días",
+      "status": "ok",
+      "sources": [
+        "https://www.randstad.com.ar/trabajos/cortadora-de-muestras_san-juan_47920969/"
+      ],
+      "note": "Revisado 18/12: Randstad, link oficial, vence 15/01."
+    }
+  ],
+  "dropped": []
+}
