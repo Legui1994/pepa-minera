@@ -59,7 +59,7 @@ Sin pagar nada y sin Facebook:
 | YouTube | Conexión directa con Google (paso 2 de abajo) | 100 por día |
 | TikTok | Lo subís vos desde el celular, con el video y el texto que deja listos Claude | ninguno |
 
-Para que Upload-Post se use solo para Instagram, cargá la variable `UPLOADPOST_REDES` = `instagram` (Settings → Secrets and variables → Actions → Variables → New repository variable).
+Por defecto, Upload-Post se usa solo para Instagram. Si pasás a un plan pago, cargá la variable `UPLOADPOST_REDES` = `instagram,youtube,tiktok` (Settings → Secrets and variables → Actions → Variables) para que también suba a YouTube y TikTok.
 
 Con 10 por mes en Instagram, conviene aprobar ahí los 2 o 3 mejores de cada semana; el resto puede salir solo en YouTube y TikTok.
 

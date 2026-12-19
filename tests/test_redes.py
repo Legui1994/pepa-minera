@@ -201,7 +201,8 @@ class UploadPostPruebas(Base):
 
     def test_publica_por_upload_post(self):
         self.aprobar()
-        with mock.patch.dict(os.environ, dict(self.SIN, UPLOADPOST_API_KEY='up-clave-secreta-larga')):
+        with mock.patch.dict(os.environ, dict(self.SIN, UPLOADPOST_API_KEY='up-clave-secreta-larga',
+                                                 UPLOADPOST_REDES='instagram,youtube,tiktok')):
             http, hechos = self.correr()
         it = self.item()
         self.assertEqual({r: st['estado'] for r, st in it['redes'].items()},
@@ -233,7 +234,7 @@ class UploadPostPruebas(Base):
 
     def test_solo_instagram_por_upload_post(self):
         self.aprobar()
-        env = dict(self.SIN, UPLOADPOST_API_KEY='up-clave-secreta-larga', UPLOADPOST_REDES='instagram')
+        env = dict(self.SIN, UPLOADPOST_API_KEY='up-clave-secreta-larga')   # por defecto, solo Instagram
         with mock.patch.dict(os.environ, env):
             self.correr()
         it = self.item()['redes']

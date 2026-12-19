@@ -646,7 +646,7 @@ def clientes(http, espera=5):
     up = UploadPost(http, espera)
     directos = {'instagram': ig, 'instagram_reel': ig, 'youtube': yt, 'tiktok': tt}
     # UPLOADPOST_REDES limita qué redes van por Upload-Post (el plan gratis no incluye TikTok)
-    por_up = {r.strip() for r in (os.environ.get('UPLOADPOST_REDES') or 'instagram,youtube,tiktok').split(',')}
+    por_up = {r.strip() for r in (os.environ.get('UPLOADPOST_REDES') or 'instagram').split(',')}
     return {r: up if (up.configurado() and not c.configurado() and UploadPost.RED[r] in por_up) else c
             for r, c in directos.items()}
 
