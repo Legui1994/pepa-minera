@@ -1,5 +1,7 @@
 # Pepa Minera
 
+> **Conectar Instagram (para Claude en la compu de Legui):** si Legui te pidió conectar Instagram, seguí [docs/conectar-con-la-compu.md](docs/conectar-con-la-compu.md) paso por paso.
+
 Pipeline para producir los videos verticales (1080×1920) y los carruseles de Instagram (1080×1350) de **Pepa Minera**, la pepita de oro que cuenta noticias de minería y empleo.
 
 ## Qué hace
