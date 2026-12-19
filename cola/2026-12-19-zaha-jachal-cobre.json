@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-19-zaha-jachal-cobre",
+  "tipo": "carrusel",
+  "cuando": "2026-12-19T21:00:00-03:00",
+  "aprobado": false,
+  "aprobado_en": null,
+  "imagenes": [
+    "publish/2026-12-19-zaha-jachal-cobre/01.jpg",
+    "publish/2026-12-19-zaha-jachal-cobre/02.jpg",
+    "publish/2026-12-19-zaha-jachal-cobre/03.jpg",
+    "publish/2026-12-19-zaha-jachal-cobre/04.jpg",
+    "publish/2026-12-19-zaha-jachal-cobre/05.jpg"
+  ],
+  "video": "publish/2026-12-19-zaha-jachal-cobre/reel_animado.mp4",
+  "caption": "publish/2026-12-19-zaha-jachal-cobre/caption.txt",
+  "redes": {
+    "instagram": {
+      "estado": "pendiente",
+      "intentos": 0
+    },
+    "youtube": {
+      "estado": "pendiente",
+      "intentos": 0
+    },
+    "tiktok": {
+      "estado": "pendiente",
+      "intentos": 0
+    }
+  },
+  "agregado_en": "2026-12-19T07:42:29-03:00",
+  "portada": "publish/2026-12-19-zaha-jachal-cobre/portada_reel.jpg"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-19-chuquicamata-no-cierra",
+  "tipo": "carrusel",
+  "cuando": "2026-12-19T12:30:00-03:00",
+  "aprobado": false,
+  "aprobado_en": null,
+  "imagenes": [
+    "publish/2026-12-19-chuquicamata-no-cierra/01.jpg",
+    "publish/2026-12-19-chuquicamata-no-cierra/02.jpg",
+    "publish/2026-12-19-chuquicamata-no-cierra/03.jpg",
+    "publish/2026-12-19-chuquicamata-no-cierra/04.jpg",
+    "publish/2026-12-19-chuquicamata-no-cierra/05.jpg"
+  ],
+  "video": "publish/2026-12-19-chuquicamata-no-cierra/reel_animado.mp4",
+  "caption": "publish/2026-12-19-chuquicamata-no-cierra/caption.txt",
+  "redes": {
+    "instagram": {
+      "estado": "pendiente",
+      "intentos": 0
+    },
+    "youtube": {
+      "estado": "pendiente",
+      "intentos": 0
+    },
+    "tiktok": {
+      "estado": "pendiente",
+      "intentos": 0
+    }
+  },
+  "agregado_en": "2026-12-19T07:42:01-03:00",
+  "portada": "publish/2026-12-19-chuquicamata-no-cierra/portada_reel.jpg"
+}

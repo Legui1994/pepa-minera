@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-19-agua-negra-la-serena",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "agua_negra_nevado",
+   "grade": "frio",
+   "pose": "sorprendida",
+   "pose_height": 520,
+   "pose_dx": 190,
+   "kicker": "FRONTERA · SAN JUAN Y COQUIMBO",
+   "title": [
+    "Agua Negra,",
+    "*tapada de nieve*"
+   ],
+   "title_size": 104,
+   "sub": "Y La Serena se queda sin sanjuaninos",
+   "sticker": [
+    [
+     "+2 m",
+     40
+    ],
+    [
+     "DE NIEVE",
+     22
+    ]
+   ],
+   "sticker_at": [
+    190,
+    1080
+   ],
+   "sticker_r": 145
+  },
+  {
+   "type": "points",
+   "kicker": "EL CAMINO",
+   "title": "Vialidad sigue despejando",
+   "bullets": [
+    {
+     "text": "Trabajan en la Ruta 150, que lleva al Paso de Agua Negra"
+    },
+    {
+     "text": "En algunos tramos, la nieve y el hielo pasan los 2 metros"
+    },
+    {
+     "text": "Las cuadrillas están a 12 km del límite con Chile"
+    }
+   ],
+   "bullet_size": 42,
+   "pose": "explicando",
+   "pose_height": 340,
+   "source": "Fuente: Vialidad Nacional, vía 0264 Noticias"
+  },
+  {
+   "type": "bars",
+   "kicker": "DEL LADO CHILENO",
+   "title": "Las reservas se cayeron",
+   "lead": "Reservas de sanjuaninos de un operador de La Serena",
+   "bars": [
+    {
+     "name": "En noviembre",
+     "note": "confirmadas",
+     "value": 30,
+     "label": "30"
+    },
+    {
+     "name": "Hoy",
+     "note": "las que quedan",
+     "value": 5,
+     "label": "5",
+     "hl": true
+    }
+   ],
+   "source": "Según Ocaranza Propiedades, a Tiempo de San Juan"
+  },
+  {
+   "type": "points",
+   "kicker": "POR QUÉ",
+   "title": "¿Por qué no van?",
+   "bullets": [
+    {
+     "text": "El paso cerrado por los temporales de nieve"
+    },
+    {
+     "text": "No hay vuelos entre San Juan y La Serena"
+    },
+    {
+     "text": "La situación económica argentina"
+    },
+    {
+     "text": "Otra inmobiliaria tiene 40% de ocupación para enero y febrero; solía tener 80%"
+    }
+   ],
+   "bullet_size": 38,
+   "pose": "senalando",
+   "pose_height": 340,
+   "source": "Según operadores de La Serena, a Tiempo de San Juan"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "kicker": "TE LEO",
+   "title": "¿Ibas a cruzar a Chile este verano?",
+   "bullets": [
+    "Contanos en los comentarios",
+    "Compartilo con quien viaja a La Serena",
+    "Seguí a Pepa: Chile y San Juan"
+   ],
+   "wrap": 860,
+   "pose_height": 420,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "bg": "agua_negra_nevado"
+  }
+ ],
+ "caption": "❄️🇦🇷🇨🇱 Agua Negra, tapada de nieve: La Serena se queda sin sanjuaninos\n\nVialidad Nacional sigue despejando la Ruta 150 hacia el Paso de Agua Negra. En algunos tramos, la nieve y el hielo pasan los 2 metros, y las cuadrillas están a 12 km del límite con Chile. Van a seguir sin parar hasta habilitarlo.\n\n🏖️ Del otro lado lo sienten: un operador de La Serena contó que tenía 30 reservas de sanjuaninos y hoy le quedan 5. Otra inmobiliaria tiene 40% de ocupación para enero y febrero, cuando solía tener 80%.\n\n¿Por qué? Según los operadores: el paso cerrado, la falta de vuelos San Juan–La Serena y la economía argentina. Igual esperan un repunte después del 5 de enero.\n\n¿Ibas a cruzar este verano? Te leo 👇\n\nFuentes: Vialidad Nacional (vía 0264 Noticias) y Tiempo de San Juan.\n\n#AguaNegra #SanJuan #LaSerena #Chile #cordillera",
+ "alt_text": [
+  "Pepa Minera, sorprendida, frente a una ruta de montaña cubierta de nieve con camiones. Texto: Agua Negra, tapada de nieve. Y La Serena se queda sin sanjuaninos. Un sello dice: más de 2 metros de nieve.",
+  "El camino. Vialidad sigue despejando la Ruta 150 hacia el Paso de Agua Negra. En algunos tramos la nieve y el hielo pasan los 2 metros. Las cuadrillas están a 12 kilómetros del límite con Chile.",
+  "Gráfico de barras: un operador de La Serena tenía 30 reservas de sanjuaninos en noviembre y hoy le quedan 5.",
+  "Por qué no van: el paso cerrado por la nieve, no hay vuelos entre San Juan y La Serena y la situación económica argentina. Otra inmobiliaria tiene 40% de ocupación para enero y febrero; solía tener 80%.",
+  "Pepa saluda y pregunta: ¿Ibas a cruzar a Chile este verano? Contanos en los comentarios."
+ ],
+ "fact_check": [
+  {
+   "claim": "Agua Negra sigue cerrado por la nieve; Vialidad despeja la RN 150",
+   "status": "ok",
+   "sources": [
+    "https://www.0264noticias.com.ar/noticias/2026/12/18/121309-vialidad-avanza-con-los-trabajos-de-despeje-y-reparacion-para-habilitar-el-paso-de-agua-negra",
+    "https://www.tiempodesanjuan.com/economia/la-serena-casi-sin-sanjuaninos-los-motivos-detras-de-la-fuerte-caida-de-las-reservas-para-este-verano_1797633943"
+   ]
+  },
+  {
+   "claim": "Nieve y hielo de más de 2 m; cuadrillas a 12 km del límite",
+   "status": "atribuido",
+   "sources": [
+    "https://www.0264noticias.com.ar/noticias/2026/12/18/121309-vialidad-avanza-con-los-trabajos-de-despeje-y-reparacion-para-habilitar-el-paso-de-agua-negra"
+   ],
+   "note": "Dato de Vialidad Nacional publicado por 0264 Noticias."
+  },
+  {
+   "claim": "De 30 reservas quedan 5; 40% de ocupación contra 80% habitual",
+   "status": "atribuido",
+   "sources": [
+    "https://www.tiempodesanjuan.com/economia/la-serena-casi-sin-sanjuaninos-los-motivos-detras-de-la-fuerte-caida-de-las-reservas-para-este-verano_1797633943"
+   ],
+   "note": "Lo dicen operadores de La Serena (Ocaranza Propiedades y La Serena Propiedades) a Tiempo de San Juan."
+  }
+ ],
+ "dropped": [
+  "Fecha de reapertura de Agua Negra: ninguna fuente da una fecha."
+ ]
+}

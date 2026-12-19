@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-19-zaha-jachal-cobre",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "mina_oro_sanjuan",
+   "grade": "amanecer",
+   "pose": "pensando",
+   "pose_height": 520,
+   "pose_dx": 190,
+   "kicker": "MINERÍA · JÁCHAL · COBRE",
+   "title": [
+    "*Zaha*: Jáchal",
+    "quiere cobre"
+   ],
+   "title_size": 108,
+   "sub": "Chico y rápido, según la empresa",
+   "sticker": [
+    [
+     "US$ 40 M",
+     32
+    ],
+    [
+     "INVERSIÓN",
+     22
+    ]
+   ],
+   "sticker_at": [
+    190,
+    1080
+   ],
+   "sticker_r": 145
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ ES",
+   "title": "Un nombre huarpe",
+   "bullets": [
+    {
+     "text": "Moxico Resources, del Reino Unido, juntó dos proyectos de Huachi, en Jáchal: Esperanza y Huachi"
+    },
+    {
+     "text": "Les puso Zaha, que en huarpe quiere decir «corazón»"
+    },
+    {
+     "text": "Es cobre con algo de oro"
+    }
+   ],
+   "bullet_size": 40,
+   "pose": "explicando",
+   "pose_height": 340,
+   "source": "Fuente: Tiempo de San Juan"
+  },
+  {
+   "type": "versus",
+   "kicker": "OTRA ESCALA",
+   "title": "No es un Vicuña",
+   "title_size": 64,
+   "left": {
+    "title": "Vicuña (Iglesia)",
+    "color": [
+     32,
+     118,
+     116
+    ],
+    "items": [
+     "Primera etapa: US$ 8.700 millones",
+     "Construcción desde 2027, producción en 2030"
+    ]
+   },
+   "right": {
+    "title": "Zaha (Jáchal)",
+    "color": [
+     196,
+     98,
+     45
+    ],
+    "items": [
+     "Inversión estimada: US$ 40 millones",
+     "La empresa apunta a producir en un año y crecer por etapas"
+    ]
+   },
+   "verdict": "Más chico, pero más rápido",
+   "source": "Fuente: Tiempo de San Juan"
+  },
+  {
+   "type": "versus",
+   "kicker": "LAS DOS CARAS",
+   "title": "Promesa y letra chica",
+   "title_size": 60,
+   "left": {
+    "title": "La promesa",
+    "color": [
+     32,
+     118,
+     116
+    ],
+    "items": [
+     "Empleo y movimiento para Jáchal",
+     "Producir rápido y seguir explorando"
+    ]
+   },
+   "right": {
+    "title": "Lo que falta",
+    "color": [
+     196,
+     98,
+     45
+    ],
+    "items": [
+     "Está en exploración: todavía no se sabe si hay mina",
+     "Para perforar necesita aprobar su informe de impacto ambiental"
+    ]
+   },
+   "verdict": "Por ahora, los números los da la empresa",
+   "source": "Fuente: Tiempo de San Juan, con directivos de Moxico"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "kicker": "TE LEO",
+   "title": "¿Sos de Jáchal?",
+   "bullets": [
+    "Contanos qué esperás en los comentarios",
+    "Compartilo con alguien de Huachi",
+    "Seguí a Pepa: minería de San Juan y Chile"
+   ],
+   "wrap": 860,
+   "pose_height": 420,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "bg": "mina_oro_sanjuan"
+  }
+ ],
+ "caption": "⛏️🇦🇷 Zaha: Jáchal quiere entrar al mapa del cobre\n\nMoxico Resources, una empresa del Reino Unido, juntó dos proyectos de Huachi, en Jáchal (Esperanza y Huachi), bajo un nombre nuevo: Zaha, que en huarpe quiere decir «corazón». Es cobre con algo de oro.\n\n📏 Otra escala: no es un Vicuña (US$ 8.700 millones en su primera etapa). Según la empresa, Zaha tendría una inversión estimada de US$ 40 millones y apunta a una primera producción en un año, para después crecer por etapas.\n\n⚖️ La letra chica: todavía está en exploración. Para perforar necesita que aprueben su informe de impacto ambiental, que ya presentó. Recién ahí se sabrá si hay una mina.\n\n¿Sos de Jáchal? Contanos qué esperás 👇\n\nFuente: Tiempo de San Juan, con directivos de Moxico.\n\n#mineria #SanJuan #Jachal #cobre #Zaha",
+ "alt_text": [
+  "Pepa Minera, pensativa, frente a una mina de San Juan al amanecer. Texto: Zaha: Jáchal quiere cobre. Un proyecto chico y rápido, según la empresa. Un sello dice: 40 millones de dólares de inversión.",
+  "Qué es. Moxico Resources, del Reino Unido, juntó dos proyectos de Huachi, en Jáchal: Esperanza y Huachi. Les puso Zaha, que en huarpe quiere decir corazón. Es cobre con algo de oro.",
+  "Otra escala. Vicuña, en Iglesia: primera etapa de 8.700 millones de dólares, producción en 2030. Zaha, en Jáchal: inversión estimada de 40 millones y la empresa apunta a producir en un año. Más chico, pero más rápido.",
+  "Las dos caras. La promesa: empleo para Jáchal y producir rápido. Lo que falta: está en exploración y necesita aprobar su informe de impacto ambiental para perforar. Por ahora, los números los da la empresa.",
+  "Pepa saluda y pregunta: ¿Sos de Jáchal? Contanos qué esperás en los comentarios."
+ ],
+ "fact_check": [
+  {
+   "claim": "Zaha (Moxico Resources) reúne Esperanza y Huachi; cobre con algo de oro; US$ 40 M; producción en un año; en exploración con la DIA presentada",
+   "status": "atribuido",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/zaha-el-proyecto-minero-que-busca-poner-a-jachal-en-el-mapa-del-cobre-una-mina-mas-chica-y-en-tiempo-record_1797442946"
+   ],
+   "note": "Una sola fuente: lo cuentan los directivos de la empresa a Tiempo de San Juan. Va atribuido."
+  },
+  {
+   "claim": "Vicuña: decisión de inversión por US$ 8.700 M, construcción 2027, producción 2030",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/la-mineria-sanjuanina-ante-su-mayor-oportunidad-que-tiene-a-favor-y-que-puede-complicar-el-boom_1797604010"
+   ],
+   "note": "Ya verificado con dos fuentes el 02/12."
+  }
+ ],
+ "dropped": [
+  "Cantidad de empleos de Zaha: la nota no da una cifra."
+ ]
+}

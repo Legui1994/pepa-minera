@@ -231,7 +231,7 @@ def carrusel(minimo=POR_CARRUSEL):
     return pid
 
 
-PINTADOS = {'mina_sanjuan', 'mina_oro_sanjuan', 'agua_cordillera', 'ruta_camiones_pacifico', 'vinedo_sanjuan',
+PINTADOS = {'mina_sanjuan', 'agua_negra_nevado', 'mina_oro_sanjuan', 'agua_cordillera', 'ruta_camiones_pacifico', 'vinedo_sanjuan',
             'bodega_tanques', 'puna_ruta', 'salar_jujuy', 'calle_sanjuan', 'obra_ciudad', 'deposito_racks',
             'atacama_concentradora', 'veladero_nevado'}
 DIAS = ['LUN', 'MAR', 'MIÉ', 'JUE', 'VIE', 'SÁB', 'DOM']

@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-19-chuquicamata-no-cierra",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "atacama_concentradora",
+   "grade": "cobre",
+   "pose": "senalando",
+   "pose_height": 520,
+   "pose_dx": 190,
+   "kicker": "MINERÍA · CHILE · CODELCO",
+   "title": [
+    "Chuquicamata",
+    "*no se cierra*"
+   ],
+   "title_size": 104,
+   "sub": "Codelco lo dijo en el Congreso",
+   "sticker": [
+    [
+     "70.000 t",
+     34
+    ],
+    [
+     "POR DÍA",
+     22
+    ]
+   ],
+   "sticker_at": [
+    190,
+    1080
+   ],
+   "sticker_r": 145
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ PASÓ",
+   "title": "Codelco fue a la Cámara",
+   "bullets": [
+    {
+     "text": "En la Comisión de Minería de Diputados, Codelco descartó cerrar la División Chuquicamata"
+    },
+    {
+     "text": "Lo dijo Lindor Quiroga, vicepresidente de Operaciones Norte"
+    },
+    {
+     "text": "A fines de noviembre se había publicado que el rajo podía cerrar en 2028"
+    }
+   ],
+   "bullet_size": 40,
+   "pose": "explicando",
+   "pose_height": 340,
+   "source": "Fuentes: Codelco, Minería Chilena y Emol"
+  },
+  {
+   "type": "bars",
+   "kicker": "EN NÚMEROS",
+   "title": "La subterránea, a media máquina",
+   "lead": "Mineral que procesa por día, en toneladas",
+   "bars": [
+    {
+     "name": "Lo previsto",
+     "note": "el plan original",
+     "value": 140000,
+     "label": "140.000 t"
+    },
+    {
+     "name": "Hoy",
+     "note": "la mitad",
+     "value": 70000,
+     "label": "70.000 t",
+     "hl": true
+    }
+   ],
+   "source": "Fuentes: Codelco y Minería Chilena"
+  },
+  {
+   "type": "versus",
+   "kicker": "LAS DOS CARAS",
+   "title": "¿Y ahora qué?",
+   "title_size": 60,
+   "left": {
+    "title": "Lo que dice Codelco",
+    "color": [
+     32,
+     118,
+     116
+    ],
+    "items": [
+     "No hay plan de cierre: busca cómo hacer más competitiva la división",
+     "Según The Clinic, evalúa estirar el rajo hasta 2038 con dos fases más"
+    ]
+   },
+   "right": {
+    "title": "Lo que preocupa",
+    "color": [
+     196,
+     98,
+     45
+    ],
+    "items": [
+     "La mina subterránea rinde la mitad de lo previsto",
+     "Por eso Codelco revisa su planificación"
+    ]
+   },
+   "verdict": "El rajo hasta 2038, todavía a confirmar",
+   "source": "Fuentes: Codelco, Minería Chilena, Emol y The Clinic"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "kicker": "TE LEO",
+   "title": "¿Trabajaste en Chuqui o en Calama?",
+   "bullets": [
+    "Contanos en los comentarios",
+    "Guardalo para tener el dato",
+    "Seguí a Pepa: minería de Chile y San Juan"
+   ],
+   "wrap": 860,
+   "pose_height": 420,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "bg": "atacama_concentradora"
+  }
+ ],
+ "caption": "⛏️🇨🇱 Chuquicamata no se cierra: Codelco lo dijo en el Congreso\n\nAnte la Comisión de Minería y Energía de la Cámara de Diputados, Codelco descartó el cierre de la División Chuquicamata. Lo dijo Lindor Quiroga, vicepresidente de Operaciones Norte. A fines de noviembre se había publicado que el rajo podía cerrar en 2028.\n\n📉 El problema: la mina subterránea procesa hoy 70.000 toneladas de mineral por día, la mitad de las 140.000 previstas. Por eso Codelco revisa su planificación.\n\n🔎 Según The Clinic, la empresa evalúa estirar el rajo hasta 2038 con dos fases más. Otro medio, Portal Innova, habla del primer semestre de 2029 según el plan 2026: ese plazo todavía está a confirmar.\n\n¿Trabajaste en Chuqui o en Calama? Te leo 👇\n\nFuentes: Codelco, Minería Chilena, Emol y The Clinic.\n\n#mineria #Chile #Codelco #Chuquicamata #cobre",
+ "alt_text": [
+  "Pepa Minera, una pepita de oro con casco, señala una planta minera en el desierto de Atacama. Texto: Chuquicamata no se cierra. Codelco lo dijo en el Congreso. Un sello dice: 70.000 toneladas por día.",
+  "Qué pasó. En la Comisión de Minería de Diputados, Codelco descartó cerrar la División Chuquicamata. Lo dijo Lindor Quiroga, vicepresidente de Operaciones Norte. A fines de noviembre se había publicado que el rajo podía cerrar en 2028.",
+  "Gráfico de barras: la mina subterránea debía procesar 140.000 toneladas de mineral por día y hoy procesa 70.000, la mitad.",
+  "Las dos caras. Codelco dice que no hay plan de cierre y, según The Clinic, evalúa estirar el rajo hasta 2038. Lo que preocupa: la subterránea rinde la mitad de lo previsto. El plazo de 2038 está a confirmar.",
+  "Pepa saluda y pregunta: ¿Trabajaste en Chuqui o en Calama? Contanos en los comentarios."
+ ],
+ "fact_check": [
+  {
+   "claim": "Codelco descartó el cierre de Chuquicamata ante la Comisión de Minería y Energía de Diputados (Lindor Quiroga)",
+   "status": "ok",
+   "sources": [
+    "https://www.codelco.com/prensa/2026/codelco-descarta-cierre-de-division-chuquicamata-y-reafirma-compromiso",
+    "https://www.mch.cl/codelco-descarta-cierre-de-division-chuquicamata-y-reafirma-compromiso-con-su-desarrollo-de-largo-plazo/",
+    "https://www.emol.com/noticias/Economia/2026/12/17/1220260/chuqicamata-codelco-descarta-cierre.html"
+   ]
+  },
+  {
+   "claim": "La subterránea procesa 70.000 t/día, la mitad de las 140.000 previstas",
+   "status": "ok",
+   "sources": [
+    "https://www.codelco.com/prensa/2026/codelco-descarta-cierre-de-division-chuquicamata-y-reafirma-compromiso",
+    "https://www.mch.cl/codelco-descarta-cierre-de-division-chuquicamata-y-reafirma-compromiso-con-su-desarrollo-de-largo-plazo/"
+   ]
+  },
+  {
+   "claim": "Evalúa extender el rajo hasta 2038 con dos fases más",
+   "status": "a confirmar",
+   "sources": [
+    "https://www.theclinic.cl/2026/12/17/codelco-descarta-cierre-de-chuquicamata-y-evalua-extender-operaciones-del-rajo-hasta-2038/",
+    "https://portalinnova.cl/codelco-descarta-cierre-de-chuquicamata/"
+   ],
+   "note": "Lo publica The Clinic; Portal Innova habla del fin del rajo en el primer semestre de 2029 según el PND 2026. Va atribuido."
+  }
+ ],
+ "dropped": [
+  "Cifras de dotación de Chuquicamata: no encontré un dato reciente en dos fuentes."
+ ]
+}
