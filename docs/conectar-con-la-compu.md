@@ -1,6 +1,8 @@
 # Conectar Instagram a Upload-Post desde la compu
 
-Estas son instrucciones para **Claude con uso de la computadora** (la app de Claude en la compu de Legui), para hacer la conexión con él. Legui está al lado: aprueba los permisos y escribe sus contraseñas.
+Estas son instrucciones para **Claude en la app de la compu de Legui**, para hacer la conexión con él. Legui está al lado y escribe sus contraseñas.
+
+**Usá tu navegador integrado** (el navegador propio de la app de Claude), **no el control de la computadora**. Así Legui inicia sesión una sola vez en cada sitio (Google, Instagram, Upload-Post, GitHub), las sesiones quedan guardadas, y no tiene que aprobar cada app ni cada clic. Si el navegador pide aprobar un sitio, pedile a Legui que lo apruebe **para todo el sitio**, no para una sola vez. Cuando haga falta que Legui escriba algo en el navegador, decile que lo abra con el ícono del globo (o Ctrl+Shift+B en Windows, Cmd+Shift+B en Mac).
 
 ## Para qué es
 
