@@ -213,7 +213,13 @@ def say(im, s, px, py, p, dy):
     right = free_right(p, px, py, y, y + 140) - 50
     bubble(im, s['bubble'], right, y, maxw=min(620, right - 40))
 
+class Hueco:   # sin pose: queda una esquina libre abajo a la derecha para pegar a Pepa a mano
+    def __init__(self, w, h): self.width, self.height = w, h
+
 def place_pepa(im, s, height=530, right=W - 30):
+    if not s.get('pose'):
+        p = Hueco(*s.get('hueco', (300, 360)))
+        return right - p.width, H - 40 - p.height, p
     p = pepa(s['pose'], height)
     x, y = right - p.width, H - 40 - p.height
     if not CTX['measure']: shadowed(im, p, (x, y))
@@ -245,8 +251,9 @@ def slide_cover(s, i, n):
     t = s['sub'] + '  →'; tw, _ = tsize(d, t, fs)
     d.rounded_rectangle([M, y + 26, M + tw + 56, y + 26 + 82], 41, fill=GOLD, outline=INK, width=6)
     d.text((M + 28, y + 40), t, font=fs, fill=INK)
-    p = pepa(s['pose'], s.get('pose_height', 640))
-    shadowed(im, p, ((W - p.width) // 2 + s.get('pose_dx', 150), H - p.height - 30), blur=18, alpha=110)
+    if s.get('pose'):
+        p = pepa(s['pose'], s.get('pose_height', 640))
+        shadowed(im, p, ((W - p.width) // 2 + s.get('pose_dx', 150), H - p.height - 30), blur=18, alpha=110)
     if 'sticker' in s: sticker(im, s['sticker'], *s.get('sticker_at', (220, 1060)), r=s.get('sticker_r', 175))
     return im
 

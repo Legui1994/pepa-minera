@@ -1,0 +1,206 @@
+{
+ "id": "2026-12-20-runa-ciudadano",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "runa_avenida",
+   "bg_fx": 0.62,
+   "grade": "amanecer",
+   "kicker": "AUTOS · TRÁMITES · ARGENTINA",
+   "title": [
+    "Transferí tu auto",
+    "*sin ir al Registro*"
+   ],
+   "title_size": 96,
+   "sub": "Llega RUNA Ciudadano",
+   "sticker": [
+    [
+     "-20%",
+     52
+    ],
+    [
+     "EN EL ARANCEL",
+     20
+    ]
+   ],
+   "sticker_at": [
+    200,
+    1110
+   ],
+   "sticker_r": 150
+  },
+  {
+   "type": "points",
+   "bg": "runa_vereda",
+   "kicker": "QUÉ ES",
+   "title": "Una plataforma para transferir sin turno",
+   "bullets": [
+    {
+     "text": "Es del Gobierno nacional, para pasar autos y motos usados entre particulares 100% online"
+    },
+    {
+     "text": "Según el anuncio del 18/12, arranca el lunes 4 de enero"
+    },
+    {
+     "text": "Es opcional: el trámite en el Registro sigue existiendo"
+    },
+    {
+     "text": "También sirve para patentar un 0 km"
+    }
+   ],
+   "bullet_size": 36,
+   "source": "Fuente: anuncio oficial · runa-ciudadano.jus.gob.ar"
+  },
+  {
+   "type": "points",
+   "bg": "runa_autos_vendo",
+   "kicker": "PASO A PASO",
+   "title": "Así se hace",
+   "bullets": [
+    {
+     "text": "Vendedor y comprador validan identidad con DNI y selfie"
+    },
+    {
+     "text": "El vendedor carga el vehículo y el precio; el comprador completa lo suyo"
+    },
+    {
+     "text": "Firman digital el Formulario 08: primero el vendedor, después el comprador"
+    },
+    {
+     "text": "El comprador paga el arancel online"
+    },
+    {
+     "text": "Recibe el título digital a su nombre. La revisión de la DNRPA puede tardar hasta 24 h"
+    }
+   ],
+   "bullet_size": 35,
+   "source": "Fuente: anuncio oficial de RUNA Ciudadano"
+  },
+  {
+   "type": "bars",
+   "bg": "runa_avenida",
+   "kicker": "CUÁNTO SALE",
+   "title": "Un auto de $20 millones",
+   "lead": "Arancel del Registro (solo la tasa nacional)",
+   "bars": [
+    {
+     "name": "En el Registro",
+     "note": "1% del valor",
+     "value": 200000,
+     "label": "$200.000"
+    },
+    {
+     "name": "Por RUNA",
+     "note": "0,8% del valor",
+     "value": 160000,
+     "label": "$160.000",
+     "hl": true
+    }
+   ],
+   "source": "Ahorrás $40.000 · Fuentes: Ministerio de Justicia, Infozona y Cronista",
+   "base_y": 840,
+   "bar_w": 270,
+   "delta": "-20%"
+  },
+  {
+   "type": "points",
+   "bg": "runa_atardecer",
+   "kicker": "OJO",
+   "title": "El 20% es solo en una parte",
+   "bullets": [
+    {
+     "text": "La rebaja es en el arancel nacional del Registro, no en todo el trámite",
+     "warn": true
+    },
+    {
+     "text": "El impuesto de sellos de cada provincia y otros tributos se pagan aparte"
+    },
+    {
+     "text": "En muchas provincias los sellos pesan bastante más que el 0,2% que te ahorrás"
+    }
+   ],
+   "bullet_size": 36,
+   "source": "Consultá los sellos de tu provincia antes de cerrar el precio"
+  },
+  {
+   "type": "points",
+   "bg": "runa_registro",
+   "kicker": "ANTES DE USARLO",
+   "title": "Que lo digital no te apure",
+   "bullets": [
+    {
+     "text": "Pedí un informe de dominio: prenda, inhibición o pedido de robo"
+    },
+    {
+     "text": "Exigí la verificación policial: según lo anunciado, sería opcional, a pedido del comprador"
+    },
+    {
+     "text": "No entregues el auto hasta ver el título a nombre del comprador"
+    },
+    {
+     "text": "Quedan dudas: firma digital, deudas de patentes y multas, y cómo se pagan los sellos en cada provincia",
+     "n": "?"
+    }
+   ],
+   "bullet_size": 33,
+   "source": "Fuente: anuncio oficial · lo pendiente, a confirmar"
+  },
+  {
+   "type": "cta",
+   "bg": "runa_autos_vendo",
+   "kicker": "TE LEO",
+   "title": "¿Lo harías online o preferís ir al Registro?",
+   "bullets": [
+    "Contanos en los comentarios",
+    "Guardalo para cuando lo necesites",
+    "Compartilo con alguien que esté por vender o comprar un auto"
+   ],
+   "wrap": 860
+  }
+ ],
+ "caption": "🚗 Transferí tu auto sin ir al Registro: llega RUNA Ciudadano\n\nEl Gobierno nacional presentó el 18/12 RUNA Ciudadano, una plataforma para transferir autos y motos usados entre particulares 100% online. Según el anuncio, arranca el lunes 4 de enero. Es opcional: el trámite en el Registro sigue. También sirve para patentar un 0 km. 👉 runa-ciudadano.jus.gob.ar\n\n📝 Paso a paso\n1️⃣ Vendedor y comprador validan identidad con DNI y selfie\n2️⃣ El vendedor carga el vehículo y el precio; el comprador completa lo suyo\n3️⃣ Firman digital el Formulario 08: primero el vendedor, después el comprador\n4️⃣ El comprador paga el arancel online\n5️⃣ Recibe el título digital a su nombre (la revisión de la DNRPA puede tardar hasta 24 h)\n\n💰 El arancel del Registro baja del 1% al 0,8% del valor del vehículo. Con un auto de $20.000.000: $200.000 en el Registro contra $160.000 por RUNA. Te ahorrás $40.000.\n\n⚠️ Ojo: la rebaja es solo en la tasa nacional. Los sellos provinciales y otros impuestos van aparte, y en muchas provincias pesan bastante más que lo que te ahorrás.\n\n✅ Antes de usarlo: pedí un informe de dominio (prenda, inhibición, robo), exigí la verificación policial (según lo anunciado sería opcional, a pedido del comprador) y no entregues el auto hasta ver el título a nombre del comprador. Todavía quedan dudas sobre la firma digital, las deudas de patentes y multas, y cómo se pagan los sellos en cada provincia.\n\n¿Lo harías online o preferís ir al Registro? Te leo 👇 Guardalo y compartilo con alguien que esté por vender o comprar un auto.\n\nFuentes: anuncio oficial, Ministerio de Justicia, Infozona y Cronista. La fecha de inicio va según el anuncio: hay que confirmarla en el Boletín Oficial.\n\n#autos #RUNA #RegistroAutomotor #transferencia #SanJuan",
+ "alt_text": [
+  "Avenida pintada de San Juan con la cordillera nevada y autos usados estacionados, uno con un cartel que dice VENDO. Texto: Transferí tu auto sin ir al Registro. Llega RUNA Ciudadano. Un sello dice: menos 20% en el arancel.",
+  "Qué es. Una plataforma del Gobierno nacional para transferir autos y motos usados entre particulares 100% online. Según el anuncio del 18/12, arranca el lunes 4 de enero. Es opcional y también sirve para patentar un 0 km.",
+  "Paso a paso: validar identidad con DNI y selfie, cargar el vehículo y el precio, firmar digital el Formulario 08, pagar el arancel online y recibir el título digital; la revisión de la DNRPA puede tardar hasta 24 horas.",
+  "Gráfico de barras: para un auto de 20 millones de pesos, el arancel del Registro es de 200.000 pesos en forma presencial (1%) y de 160.000 por RUNA (0,8%), un 20% menos. Te ahorrás 40.000 pesos.",
+  "Ojo: la rebaja es solo en el arancel nacional. El impuesto de sellos de cada provincia y otros tributos se pagan aparte y en muchas provincias pesan más que el 0,2% que se ahorra.",
+  "Antes de usarlo: pedí un informe de dominio, exigí la verificación policial, no entregues el auto hasta ver el título a nombre del comprador. Quedan dudas sobre firma digital, deudas y sellos.",
+  "Pregunta: ¿Lo harías online o preferís ir al Registro? Contanos en los comentarios, guardalo y compartilo."
+ ],
+ "fact_check": [
+  {
+   "claim": "Arancel de inscripción por RUNA: 0,8% del valor contra 1% en el Registro",
+   "status": "ok",
+   "sources": [
+    "https://www.infozona.com.ar/transferir-auto-rebaja-arancel-digital-runa-diciembre-2026/",
+    "https://www.cronista.com/economia-politica/vuelve-el-cero-kilometro-como-es-el-sistema-para-pagar-menos-por-un-auto-nuevo",
+    "https://www.iprofesional.com/autos/440055-patentar-autos-online-como-funciona-el-nuevo-metodo-y-que-ahorros-ofrece"
+   ]
+  },
+  {
+   "claim": "Cuenta: 1% de $20.000.000 = $200.000; 0,8% = $160.000; ahorro $40.000",
+   "status": "ok",
+   "sources": [],
+   "note": "Cálculo propio"
+  },
+  {
+   "claim": "Nombre RUNA Ciudadano, presentación del 18/12 e inicio el lunes 4 de enero",
+   "status": "a confirmar",
+   "sources": [],
+   "note": "Viene del video que vio Legui; no lo encontré en dos fuentes. Va atribuido al anuncio oficial."
+  },
+  {
+   "claim": "Verificación policial opcional a pedido del comprador",
+   "status": "a confirmar",
+   "sources": [],
+   "note": "Va como 'según lo anunciado'."
+  }
+ ],
+ "dropped": []
+}
