@@ -1,0 +1,207 @@
+{
+ "id": "2026-12-20-desempleo-san-juan",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "runa_avenida",
+   "bg_fx": 0.45,
+   "grade": "amanecer",
+   "pose": "guino",
+   "pose_height": 560,
+   "pose_dx": 240,
+   "kicker": "TRABAJO · INDEC · DESEMPLEO",
+   "title": [
+    "El país: 8,3%",
+    "*San Juan: 4,5%*"
+   ],
+   "title_size": 104,
+   "sub": "Casi la mitad del promedio",
+   "sticker": [
+    [
+     "CASI",
+     26
+    ],
+    [
+     "LA MITAD",
+     34
+    ]
+   ],
+   "sticker_at": [
+    200,
+    1110
+   ],
+   "sticker_r": 150
+  },
+  {
+   "type": "points",
+   "bg": "runa_vereda",
+   "kicker": "QUÉ DIJO EL INDEC",
+   "title": "El desempleo, el más alto en cinco años",
+   "pose": "explicando",
+   "pose_height": 390,
+   "bullet_size": 36,
+   "bullets": [
+    {
+     "text": "La desocupación subió a 8,3% en el tercer trimestre de 2026"
+    },
+    {
+     "text": "Un año antes era 6,6%: subió 1,7 puntos"
+    },
+    {
+     "text": "Son unas 1,84 millones de personas sin trabajo en todo el país"
+    }
+   ],
+   "source": "Fuentes: INDEC, Chequeado, El Sol y Diario de Cuyo"
+  },
+  {
+   "type": "bars",
+   "bg": "jub_bancos",
+   "kicker": "CIUDAD POR CIUDAD",
+   "title": "Desocupación, en %",
+   "lead": "Tercer trimestre de 2026",
+   "pose": "senalando",
+   "pose_height": 270,
+   "bars": [
+    {
+     "name": "Gran Córdoba",
+     "note": "",
+     "value": 10.9,
+     "label": "10,9%"
+    },
+    {
+     "name": "País",
+     "note": "",
+     "value": 8.3,
+     "label": "8,3%"
+    },
+    {
+     "name": "Gran Mendoza",
+     "note": "",
+     "value": 8.1,
+     "label": "8,1%"
+    },
+    {
+     "name": "Gran San Juan",
+     "note": "",
+     "value": 4.5,
+     "label": "4,5%",
+     "hl": true
+    }
+   ],
+   "base_y": 860,
+   "bar_w": 190,
+   "source": "INDEC, vía Diario de Cuyo y El Sol · el dato de San Juan, según Diario de Cuyo"
+  },
+  {
+   "type": "points",
+   "bg": "jub_edificio",
+   "kicker": "LOS MÁS GOLPEADOS",
+   "title": "Los jóvenes, lejos",
+   "pose": "preocupada",
+   "pose_height": 390,
+   "bullet_size": 36,
+   "bullets": [
+    {
+     "text": "Mujeres de 14 a 29 años: 17,5% sin trabajo (un año antes, 12,7%)",
+     "warn": true
+    },
+    {
+     "text": "Varones de 14 a 29 años: 15,4% (antes, 11,7%)"
+    },
+    {
+     "text": "Además, 11,5% trabaja menos horas de las que quiere"
+    }
+   ],
+   "source": "Fuentes: INDEC, vía Diario de Cuyo"
+  },
+  {
+   "type": "points",
+   "bg": "mono_negocio",
+   "kicker": "CÓMO LEER EL DATO",
+   "title": "Buena noticia, con letra chica",
+   "pose": "pensando",
+   "pose_height": 390,
+   "bullet_size": 36,
+   "bullets": [
+    {
+     "text": "Mide el Gran San Juan, no toda la provincia"
+    },
+    {
+     "text": "Una tasa baja no dice si el trabajo es en blanco o en negro"
+    },
+    {
+     "text": "Es una encuesta por trimestre: el próximo dato puede cambiar"
+    }
+   ],
+   "source": "Fuente: metodología de la EPH del INDEC"
+  },
+  {
+   "type": "cta",
+   "bg": "runa_avenida",
+   "pose": "saltando",
+   "pose_height": 440,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "kicker": "TE LEO",
+   "title": "¿Conseguiste laburo este año?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos en qué rubro",
+    "Si estás buscando, mirá los laburos que subimos",
+    "Compartilo con alguien que esté buscando"
+   ]
+  }
+ ],
+ "caption": "📊 Desempleo: el país, 8,3%. San Juan, 4,5%\n\n📈 Según el INDEC, la desocupación en Argentina subió a 8,3% en el tercer trimestre de 2026, la más alta en cinco años. Un año antes era 6,6%. Son unas 1,84 millones de personas sin trabajo.\n\n🟢 El Gran San Juan marcó 4,5%: casi la mitad del promedio del país. Gran Mendoza, 8,1%, y Gran Córdoba, 10,9%.\n\n⚠️ Los más golpeados son los jóvenes: entre las mujeres de 14 a 29 años, el desempleo llegó a 17,5%, y entre los varones, a 15,4%. Además, 11,5% trabaja menos horas de las que quiere.\n\n🔎 Letra chica: el dato mide el Gran San Juan, no toda la provincia, y no dice si el trabajo es en blanco o en negro.\n\n¿Conseguiste laburo este año? Te leo 👇 Si estás buscando, mirá los laburos abiertos que subimos.\n\nFuentes: INDEC, Chequeado, El Sol y Diario de Cuyo. El dato de San Juan sale del informe del INDEC citado por Diario de Cuyo.\n\n#empleo #trabajo #SanJuan #INDEC #desempleo",
+ "alt_text": [
+  "Pepa Minera guiña un ojo frente a una avenida pintada de San Juan. Texto: El país 8,3%, San Juan 4,5%. Casi la mitad del promedio. Sello: casi la mitad.",
+  "Qué dijo el INDEC: la desocupación subió a 8,3% en el tercer trimestre de 2026; un año antes era 6,6%. Son unas 1,84 millones de personas.",
+  "Gráfico de desocupación: Gran Córdoba 10,9%, país 8,3%, Gran Mendoza 8,1% y Gran San Juan 4,5%.",
+  "Los más golpeados: mujeres de 14 a 29 años, 17,5%; varones, 15,4%. Además, 11,5% trabaja menos horas de las que quiere.",
+  "Cómo leer el dato: mide el Gran San Juan, no dice si el trabajo es formal o informal y puede cambiar el próximo trimestre.",
+  "Pepa salta: ¿Conseguiste laburo este año?"
+ ],
+ "fact_check": [
+  {
+   "claim": "Desocupación 8,3% 3T2026, 6,6% un año antes, 1,84 millones",
+   "status": "ok",
+   "sources": [
+    "https://chequeado.com/el-explicador/la-desocupacion-aumento-al-83-en-el-tercer-trimestre-de-2026-el-valor-mas-alto-en-5-anos",
+    "https://www.elsol.com.ar/el-pais/el-desempleo-subio-a-83-y-es-el-mas-alto-en-cinco-anos/",
+    "https://www.diariodecuyo.com.ar/economia/el-desempleo-argentina-escalo-al-83-y-supero-el-nivel-prepandemia-n6591565",
+    "https://www.indec.gob.ar/uploads/informesdeprensa/mercado_trabajo_eph_3trim26391DC18BAC.pdf"
+   ]
+  },
+  {
+   "claim": "Gran San Juan 4,5%",
+   "status": "atribuido",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/economia/el-mapa-del-desempleo-argentina-el-dato-que-posiciona-san-juan-muy-debajo-la-media-n6591575"
+   ],
+   "note": "Sale del informe del INDEC; solo lo leí en Diario de Cuyo. Va atribuido."
+  },
+  {
+   "claim": "Gran Mendoza 8,1%, Gran Córdoba 10,9%",
+   "status": "ok",
+   "sources": [
+    "https://www.elsol.com.ar/mendoza/el-desempleo-en-mendoza-se-mantuvo-en-81-hay-45-000-personas-sin-trabajo/",
+    "https://www.diariodecuyo.com.ar/economia/el-mapa-del-desempleo-argentina-el-dato-que-posiciona-san-juan-muy-debajo-la-media-n6591575"
+   ]
+  },
+  {
+   "claim": "Jóvenes 17,5% y 15,4%; subocupación 11,5%",
+   "status": "ok",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/economia/el-desempleo-argentina-escalo-al-83-y-supero-el-nivel-prepandemia-n6591565",
+    "https://www.diariodecuyo.com.ar/economia/el-mapa-del-desempleo-argentina-el-dato-que-posiciona-san-juan-muy-debajo-la-media-n6591575"
+   ],
+   "note": "Mismo medio, dos notas: atribuido al INDEC."
+  }
+ ],
+ "dropped": []
+}

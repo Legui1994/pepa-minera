@@ -1,0 +1,222 @@
+{
+ "id": "2026-12-20-sanjuanina-le-gano-a-china",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "mina_oro_sanjuan",
+   "bg_fx": 0.5,
+   "grade": "cobre",
+   "pose": "festejando_brillos",
+   "pose_height": 580,
+   "pose_dx": 200,
+   "kicker": "MINERÍA · VICUÑA · HOY",
+   "title": [
+    "Una empresa",
+    "de San Juan",
+    "*le ganó a China*"
+   ],
+   "title_size": 106,
+   "sub": "Lo contó Sturzenegger",
+   "sticker": [
+    [
+     "OFERTA",
+     24
+    ],
+    [
+     "MÁS",
+     34
+    ],
+    [
+     "BARATA",
+     34
+    ]
+   ],
+   "sticker_at": [
+    200,
+    1110
+   ],
+   "sticker_r": 150
+  },
+  {
+   "type": "points",
+   "bg": "veladero_nevado",
+   "kicker": "QUÉ PASÓ",
+   "title": "La licitación de los campamentos",
+   "pose": "explicando",
+   "pose_height": 390,
+   "bullet_size": 35,
+   "bullets": [
+    {
+     "text": "Para su primer campamento, Vicuña había traído módulos de China: unas 2.000 camas"
+    },
+    {
+     "text": "Para los siguientes, MH Evolution (de San Juan) y BMI Constructora (de Salta) ofertaron más barato que la empresa china"
+    },
+    {
+     "text": "Hoy el ministro Federico Sturzenegger lo contó en X como «la historia más linda que vas a escuchar hoy»"
+    }
+   ],
+   "source": "Fuentes: Diario Huarpe (cita el posteo de Sturzenegger) y Tiempo de San Juan"
+  },
+  {
+   "type": "points",
+   "bg": "agua_negra_nevado",
+   "kicker": "LOS CAMPAMENTOS NUEVOS",
+   "title": "Lugar para 1.350 trabajadores",
+   "pose": "senalando",
+   "pose_height": 380,
+   "bullet_size": 35,
+   "bullets": [
+    {
+     "text": "Son tres campamentos en el Corredor Norte: Piedras Pintadas, La Jarilla y La Majadita"
+    },
+    {
+     "text": "Cada uno, para 450 personas"
+    },
+    {
+     "text": "Tienen que estar funcionando en el primer semestre de 2027"
+    }
+   ],
+   "source": "Fuentes: iProfesional y Reporte Minero"
+  },
+  {
+   "type": "bars",
+   "bg": "vicuna_tarde",
+   "kicker": "EL OTRO LADO",
+   "title": "¿Dónde se fabrican los módulos?",
+   "lead": "Metros cuadrados adjudicados por Vicuña, según Perfil",
+   "pose": "pensando",
+   "pose_height": 270,
+   "bars": [
+    {
+     "name": "China",
+     "note": "",
+     "value": 30000,
+     "label": "30.000 m²"
+    },
+    {
+     "name": "Chile",
+     "note": "",
+     "value": 10000,
+     "label": "10.000 m²"
+    },
+    {
+     "name": "Argentina",
+     "note": "",
+     "value": 5000,
+     "label": "5.000 m²",
+     "hl": true
+    }
+   ],
+   "base_y": 900,
+   "bar_w": 230,
+   "source": "Fuente: Perfil · la cámara CACMI dice que las firmas locales hacen obra y montaje"
+  },
+  {
+   "type": "versus",
+   "bg": "mina_sanjuan",
+   "kicker": "LAS DOS CARAS",
+   "title": "¿Compre local o lo más barato?",
+   "title_size": 56,
+   "pose": "guino_senalando",
+   "pose_height": 290,
+   "left": {
+    "title": "Lo que celebra el Gobierno",
+    "color": [
+     32,
+     118,
+     116
+    ],
+    "items": [
+     "Empresas argentinas ganaron por precio",
+     "Una fabrica todo en San Juan; la otra suma módulos chinos a partes locales"
+    ]
+   },
+   "right": {
+    "title": "Lo que advierten",
+    "color": [
+     196,
+     98,
+     45
+    ],
+    "items": [
+     "La mayor parte de los módulos se hace afuera",
+     "Lo local queda en la obra civil y el montaje"
+    ]
+   },
+   "verdict": "Gana trabajo local, pero la fábrica sigue afuera",
+   "source": "Fuentes: Diario Huarpe, Perfil y Mercado"
+  },
+  {
+   "type": "cta",
+   "bg": "mina_oro_sanjuan",
+   "pose": "guino",
+   "pose_height": 430,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "kicker": "TE LEO",
+   "title": "¿Vos qué preferís: compre local o lo más barato?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos en los comentarios",
+    "Compartilo con alguien que labure en Vicuña",
+    "Seguí a Pepa: minería de San Juan, con las dos caras"
+   ]
+  }
+ ],
+ "caption": "⛏️🏆 Una empresa de San Juan le ganó a China en Vicuña\n\nPara su primer campamento, Vicuña había traído módulos habitacionales de China: unas 2.000 camas. Para los siguientes, MH Evolution, de San Juan, y BMI Constructora, de Salta, ofertaron más barato que la empresa china. Hoy el ministro Federico Sturzenegger lo contó en X como «la historia más linda que vas a escuchar hoy». Según él, una de las dos fabrica todo en San Juan y la otra combina módulos chinos con partes locales.\n\n🏕️ Vicuña adjudicó tres campamentos nuevos en el Corredor Norte (Piedras Pintadas, La Jarilla y La Majadita), para 450 personas cada uno: 1.350 en total. Tienen que estar funcionando en el primer semestre de 2027.\n\n🔎 El otro lado: según Perfil, de los módulos adjudicados, unos 30.000 m² se fabrican en China, 10.000 en Chile y 5.000 en Argentina. Y la cámara CACMI advierte que las firmas locales hacen sobre todo la obra civil y el montaje.\n\n¿Vos qué preferís: compre local o lo más barato? Te leo 👇\n\nFuentes: Diario Huarpe (posteo de Sturzenegger), iProfesional, Reporte Minero, Perfil y Mercado.\n\n#Vicuña #mineria #SanJuan #compreLocal #empresas",
+ "alt_text": [
+  "Pepa Minera festeja con brazos arriba y destellos dorados, frente a una mina pintada. Texto: Una empresa de San Juan le ganó a China. Lo contó Sturzenegger. Sello: oferta más barata.",
+  "Qué pasó: Vicuña había traído módulos chinos para su primer campamento. Para los siguientes, MH Evolution (San Juan) y BMI Constructora (Salta) ofertaron más barato. Sturzenegger lo contó en X.",
+  "Los campamentos nuevos: tres en el Corredor Norte, para 450 personas cada uno, 1.350 en total, listos en el primer semestre de 2027.",
+  "Gráfico, según Perfil: 30.000 metros cuadrados de módulos se fabrican en China, 10.000 en Chile y 5.000 en Argentina.",
+  "Las dos caras: el Gobierno celebra que empresas argentinas ganaron por precio; otros advierten que la mayoría de los módulos se hace afuera.",
+  "Pepa guiña: ¿Vos qué preferís, compre local o lo más barato?"
+ ],
+ "fact_check": [
+  {
+   "claim": "Sturzenegger destacó a MH Evolution y BMI Constructora por ganarle a una china",
+   "status": "atribuido",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/sturzenegger-elogio-a-una-firma-de-san-juan-que-vencio-a-una-china-en-vicuna-20261220130000"
+   ],
+   "note": "Posteo público del ministro en X, citado por Huarpe. Montos no informados."
+  },
+  {
+   "claim": "Primer campamento con módulos chinos, unas 2.000 camas",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/sturzenegger-elogio-a-una-firma-de-san-juan-que-vencio-a-una-china-en-vicuna-20261220130000",
+    "https://www.tiempodesanjuan.com/mineria/vicuna-adjudico-una-nueva-etapa-su-campamento-quienes-construiran-otras-2000-camas-la-cordillera-n432011/amp"
+   ]
+  },
+  {
+   "claim": "Tres campamentos, 450 c/u, 1.350, operativos 1T-2T 2027",
+   "status": "ok",
+   "sources": [
+    "https://www.iprofesional.com/energia/469434-vicuna-adjudica-a-empresas-argentinas-tres-campamentos-mineros",
+    "https://www.reporteminero.cl/noticia/noticias/2026/11/vicuna-adjudica-campamentos-corredor-norte-san-juan"
+   ]
+  },
+  {
+   "claim": "30.000 m² China, 10.000 Chile, 5.000 Argentina",
+   "status": "atribuido",
+   "sources": [
+    "https://perfil.com/economia/tras-fallas-en-la-ciudad-china-vicuna-eligio-empresas-locales-con-fabricacion-chilena-amCvb3m3X6Cv"
+   ]
+  },
+  {
+   "claim": "CACMI: firmas locales en obra civil y montaje",
+   "status": "atribuido",
+   "sources": [
+    "https://mercado.com.ar/ladrillos-y-proyectos/cacmi-cuestiona-la-adjudicacion-del-campamento-del-proyecto-vicuna-a-una-firma-china"
+   ]
+  }
+ ],
+ "dropped": []
+}

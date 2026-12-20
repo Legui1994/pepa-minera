@@ -1,0 +1,202 @@
+{
+ "id": "2026-12-20-crecida-rio-san-juan",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "crecida_calle",
+   "bg_fx": 0.5,
+   "grade": "frio",
+   "pose": "preocupada",
+   "pose_height": 560,
+   "pose_dx": 240,
+   "kicker": "SAN JUAN · CRECIDA · HOY",
+   "title": [
+    "*El río volvió*",
+    "y se llevó",
+    "una calle"
+   ],
+   "title_size": 108,
+   "sub": "Qué rutas evitar hoy",
+   "sticker": [
+    [
+     "5 RUTAS",
+     38
+    ],
+    [
+     "CORTADAS",
+     22
+    ]
+   ],
+   "sticker_at": [
+    205,
+    1100
+   ],
+   "sticker_r": 155
+  },
+  {
+   "type": "points",
+   "bg": "crecida_rio",
+   "kicker": "QUÉ PASÓ",
+   "title": "El río San Juan corre como hace décadas",
+   "pose": "sorprendida",
+   "pose_height": 390,
+   "bullet_size": 35,
+   "bullets": [
+    {
+     "text": "La corriente arrancó parte del asfalto de calle Salta, en Chimbas"
+    },
+    {
+     "text": "El agua llegó al puente de calle Rodríguez (Chimbas–San Martín): los vecinos no lo veían hace casi 30 años"
+    },
+    {
+     "text": "Y volvió a pasar bajo el puente de Albardón, después de unos 15 años"
+    }
+   ],
+   "source": "Fuentes: Diario Huarpe y Tiempo de San Juan"
+  },
+  {
+   "type": "bars",
+   "bg": "crecida_plaza",
+   "kicker": "EN NÚMEROS",
+   "title": "Cuánta agua pasa por calle Salta",
+   "lead": "Metros cúbicos por segundo",
+   "pose": "explicando",
+   "pose_height": 270,
+   "bars": [
+    {
+     "name": "Antes",
+     "note": "",
+     "value": 25,
+     "label": "25 m³/s"
+    },
+    {
+     "name": "Ahora",
+     "note": "",
+     "value": 40,
+     "label": "40 m³/s",
+     "hl": true
+    }
+   ],
+   "base_y": 900,
+   "bar_w": 270,
+   "delta": "+60%",
+   "source": "Según Hidráulica, citado por Diario Huarpe · cuenta propia"
+  },
+  {
+   "type": "points",
+   "bg": "agua_negra_nevado",
+   "kicker": "POR QUÉ",
+   "title": "Nieve, calor y diques llenos",
+   "pose": "explicando",
+   "pose_height": 390,
+   "bullet_size": 35,
+   "bullets": [
+    {
+     "text": "Las grandes nevadas en la cordillera y el calor aceleraron el deshielo"
+    },
+    {
+     "text": "Hidráulica suelta más agua de los diques para equilibrar el de Ullum"
+    },
+    {
+     "text": "Punta Negra abrió su descargador de fondo: no pasaba desde diciembre de 2021"
+    }
+   ],
+   "source": "Fuentes: Tiempo de San Juan y Diario Huarpe"
+  },
+  {
+   "type": "points",
+   "bg": "crecida_calle",
+   "kicker": "RUTAS CORTADAS HOY",
+   "title": "Antes de salir, mirá esto",
+   "pose": "preocupada",
+   "pose_height": 360,
+   "bullet_size": 31,
+   "bullets": [
+    {
+     "text": "Chimbas · RP 17 (av. Salta): andá por la Ruta 40",
+     "warn": true
+    },
+    {
+     "text": "Ullum · RP 38 (calle Las Moras): usá el Perilago y la RP 60"
+    },
+    {
+     "text": "Pocito · RP 159 (calle 6): desvío por Chacabuco y Costa Canal"
+    },
+    {
+     "text": "Calingasta · RP 400, desde el km 5 (río Los Patos)"
+    },
+    {
+     "text": "Iglesia · RP 430, entre La Chigua y San Guillermo (río Blanco)"
+    }
+   ],
+   "source": "Fuente: Vialidad Provincial, vía Diario de Cuyo (20/12)"
+  },
+  {
+   "type": "cta",
+   "bg": "crecida_rio",
+   "pose": "guino",
+   "pose_height": 430,
+   "bubble": "¡Cuidate!",
+   "bubble_dy": 60,
+   "kicker": "CUIDATE",
+   "title": "No te metas al río ni cruces calles con agua",
+   "wrap": 860,
+   "bullets": [
+    "Está prohibido bañarse en el río, los canales y la Costanera",
+    "Respetá los cortes y al personal en el lugar",
+    "Emergencias: 911. Compartilo con tu familia"
+   ]
+  }
+ ],
+ "caption": "🌊 El río San Juan volvió con todo y se llevó parte de una calle\n\n📍 La crecida arrancó parte del asfalto de calle Salta, en Chimbas. El agua llegó al puente de calle Rodríguez, entre Chimbas y San Martín, algo que los vecinos no veían hace casi 30 años. Y volvió a pasar bajo el puente de Albardón después de unos 15 años.\n\n📈 Según Hidráulica, el agua que pasa por calle Salta subió de 25 a 40 m³ por segundo: un 60% más.\n\n❄️ ¿Por qué? Las grandes nevadas y el calor aceleraron el deshielo, y Hidráulica suelta más agua de los diques para equilibrar el de Ullum. Punta Negra abrió su descargador de fondo por primera vez desde diciembre de 2021.\n\n🚧 Rutas cortadas hoy, según Vialidad Provincial:\n• Chimbas: RP 17 (av. Salta). Andá por la Ruta 40\n• Ullum: RP 38 (calle Las Moras). Usá el Perilago y la RP 60\n• Pocito: RP 159 (calle 6). Desvío por Chacabuco y Costa Canal\n• Calingasta: RP 400 desde el km 5 (río Los Patos)\n• Iglesia: RP 430 entre La Chigua y San Guillermo (río Blanco)\n\n⚠️ No te metas al río ni cruces tramos con agua. Está prohibido bañarse en el río, los canales y la Costanera. Emergencias: 911.\n\n¿Lo viste en persona? Contanos 👇 y compartilo con tu familia.\n\nFuentes: Vialidad Provincial (vía Diario de Cuyo), Diario Huarpe y Tiempo de San Juan.\n\n#SanJuan #crecida #rioSanJuan #rutas #Chimbas",
+ "alt_text": [
+  "Pepa Minera, preocupada y con gotitas de sudor, frente a una avenida pintada de San Juan inundada, con la cordillera al fondo. Texto: El río volvió y se llevó una calle. Qué rutas evitar hoy. Sello: 5 rutas cortadas.",
+  "Qué pasó: la corriente arrancó parte del asfalto de calle Salta; el agua llegó al puente de calle Rodríguez después de casi 30 años y volvió al puente de Albardón después de unos 15.",
+  "Gráfico: el agua en calle Salta pasó de 25 a 40 metros cúbicos por segundo, un 60% más.",
+  "Por qué: grandes nevadas y calor aceleraron el deshielo; Hidráulica suelta más agua de los diques; Punta Negra abrió su descargador de fondo por primera vez desde 2021.",
+  "Rutas cortadas: RP 17 en Chimbas, RP 38 en Ullum, RP 159 en Pocito, RP 400 en Calingasta y RP 430 en Iglesia, con sus desvíos.",
+  "Pepa guiña: no te metas al río ni cruces calles con agua. Emergencias 911."
+ ],
+ "fact_check": [
+  {
+   "claim": "Calle Salta: asfalto destruido; caudal 25→40 m³/s",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/alerta-en-chimbas-el-rio-san-juan-se-llevo-el-pavimento-en-calle-salta-20261219112200",
+    "https://www.canal13sanjuan.com/san-juan/inquietante--asi-quedo-calle-salta-luego-de-que-el-rio-san-juan-arrancara-parte-del-asfalto_a6b26b8731aa56c5981043958",
+    "https://www.tiempodesanjuan.com/san-juan/impresionantes-imagenes-la-crecida-del-rio-san-juan-se-llevo-parte-del-pavimento-de-calle-salta-en-chimbas_1797698040"
+   ],
+   "note": "El caudal sale de Hidráulica citado por Huarpe: va atribuido."
+  },
+  {
+   "claim": "Agua en puente calle Rodríguez tras casi 30 años; Albardón ~15 años",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/san-juan/impactante-asi-llego-el-agua-al-puente-de-calle-rodriguez-despues-de-casi-30-anos-y-termino-soprendiendo-a-los-vecinos-de-san-martin_1797718491",
+    "https://www.diariohuarpe.com/nota/el-rio-san-juan-avanzo-y-el-agua-llego-al-puente-de-calle-rodriguez-20261219210800"
+   ],
+   "note": "Los 30 años son según vecinos; Tiempo dice 'más de una década' para Albardón y Huarpe 'unos 15 años'."
+  },
+  {
+   "claim": "Punta Negra abrió descargador de fondo, última vez dic 2021",
+   "status": "atribuido",
+   "sources": [
+    "https://www.tiempodesanjuan.com/san-juan/el-dique-punta-negra-a-todo-vapor-la-erogacion-de-agua-y-su-impactante-fuerza_1797727728"
+   ]
+  },
+  {
+   "claim": "Cinco rutas provinciales intransitables y desvíos",
+   "status": "ok",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/san-juan/cinco-rutas-provinciales-estan-intransitables-san-juan-crecidas-agua-y-danos-la-calzada-n6591638"
+   ],
+   "note": "Parte oficial de Vialidad Provincial."
+  }
+ ],
+ "dropped": []
+}
