@@ -1,0 +1,279 @@
+{
+ "id": "2026-12-20-de-la-cocina-a-la-mina",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "vicuna_amanecer",
+   "grade": "amanecer",
+   "pose": "chef_guino",
+   "pose_height": 520,
+   "pose_dx": 230,
+   "kicker": "SAN JUAN · COCINA · EMPLEO",
+   "title": [
+    "¿Te gusta",
+    "cocinar?",
+    "*En la mina*",
+    "*también se come*"
+   ],
+   "title_size": 96,
+   "sub": "Cómo prepararte y dónde mandar el CV",
+   "sticker": [
+    [
+     "PASO",
+     34
+    ],
+    [
+     "A PASO",
+     34
+    ]
+   ],
+   "sticker_at": [
+    205,
+    1100
+   ],
+   "sticker_r": 150
+  },
+  {
+   "type": "points",
+   "bg": "mono_estantes",
+   "kicker": "NOS PREGUNTARON",
+   "title": "«¿Saben de alguna empresa para cocina?»",
+   "pose": "chef_senalando",
+   "pose_height": 390,
+   "bullet_size": 34,
+   "bullets": [
+    {
+     "text": "Revisamos todo lo publicado esta semana en San Juan"
+    },
+    {
+     "text": "No apareció ninguna búsqueda nueva de cocinero con empresa y canal oficial",
+     "warn": true
+    },
+    {
+     "text": "Pero sí hay formación nueva y empresas de cocina minera a las que mandar el CV"
+    },
+    {
+     "text": "Los campamentos mineros cocinan todos los días para cientos de personas"
+    }
+   ],
+   "source": "Búsqueda de Pepa Minera del 14 al 20/12"
+  },
+  {
+   "type": "points",
+   "bg": "mono_negocio",
+   "kicker": "PASO 1 · GRATIS",
+   "title": "Sacá el carnet de manipulación de alimentos",
+   "pose": "chef_guino",
+   "pose_height": 380,
+   "bullet_size": 34,
+   "bullets": [
+    {
+     "text": "Lo da gratis el Ministerio de Familia (Dirección de Políticas para la Equidad)"
+    },
+    {
+     "text": "Tiene validez nacional"
+    },
+    {
+     "text": "Aprendés higiene, contaminación cruzada y manejo del frío"
+    },
+    {
+     "text": "El link para anotarte sale en las redes del Ministerio: seguilas",
+     "warn": true
+    }
+   ],
+   "source": "Fuente: Diario de Cuyo"
+  },
+  {
+   "type": "points",
+   "bg": "mina_oro_sanjuan",
+   "kicker": "PASO 2 · NUEVO",
+   "title": "Diplomatura en Cocina Minera y de Altura",
+   "pose": "chef_senalando",
+   "pose_height": 360,
+   "bullet_size": 31,
+   "bullets": [
+    {
+     "text": "La dicta GrandChef Academia Culinaria, en San Juan"
+    },
+    {
+     "text": "Arranca el viernes 22 de enero: 8 clases, los viernes desde las 8:30"
+    },
+    {
+     "text": "No hace falta experiencia previa"
+    },
+    {
+     "text": "Es paga: $50.000 de inscripción hasta el 10/1 y 3 cuotas de $100.000, según Diario de Cuyo",
+     "warn": true
+    },
+    {
+     "text": "Info e inscripción: WhatsApp 264 506 4193"
+    }
+   ],
+   "source": "Fuentes: Diario de Cuyo y Diario Huarpe (14/12)"
+  },
+  {
+   "type": "points",
+   "bg": "vinedo_sanjuan",
+   "kicker": "PASO 3 · GRATIS",
+   "title": "Cursos gratis de gastronomía en tu departamento",
+   "pose": "chef_guino",
+   "pose_height": 360,
+   "bullet_size": 31,
+   "bullets": [
+    {
+     "text": "En 2026 hubo Gastronomía en Rivadavia, 25 de Mayo, Zonda y Jáchal"
+    },
+    {
+     "text": "Panadería en Albardón, Chimbas y Caucete; repostería en Angaco, Iglesia y Pocito"
+    },
+    {
+     "text": "Programa Aprender, Trabajar y Producir, de 18 a 65 años"
+    },
+    {
+     "text": "La edición 2026 abrió en marzo: la de 2027, a confirmar",
+     "warn": true
+    },
+    {
+     "text": "Web: aprendertrabajaryproducir.gob.ar"
+    }
+   ],
+   "source": "Fuente: Tiempo de San Juan (7/3/2026)"
+  },
+  {
+   "type": "points",
+   "bg": "vicuna_tarde",
+   "kicker": "PASO 4 · MANDÁ TU CV",
+   "title": "Empresas de cocina para minería",
+   "pose": "chef_senalando",
+   "pose_height": 360,
+   "bullet_size": 31,
+   "bullets": [
+    {
+     "text": "L&G Logística y Gastronomía (cocinas de campamento): formulario en lygsrl.com"
+    },
+    {
+     "text": "Caterwest (catering minero): rrhh@caterwest.com"
+    },
+    {
+     "text": "En el asunto poné el puesto: cocinero/a o ayudante de cocina"
+    },
+    {
+     "text": "Hoy no tienen búsqueda de cocinero publicada: es CV espontáneo",
+     "warn": true
+    }
+   ],
+   "source": "Avisos de L&G (9/12) y Caterwest (julio, vía Tiempo de San Juan)"
+  },
+  {
+   "type": "points",
+   "bg": "mono_caja",
+   "kicker": "TIPS",
+   "title": "Así tu CV llega más lejos",
+   "pose": "chef_guino",
+   "pose_height": 380,
+   "bullet_size": 33,
+   "bullets": [
+    {
+     "text": "Contá toda experiencia: casas de comida, eventos, panaderías, comedores"
+    },
+    {
+     "text": "Poné si tenés el carnet de manipulación de alimentos"
+    },
+    {
+     "text": "Aclará si podés trabajar por turnos largos lejos de casa (por ejemplo 14x14)"
+    },
+    {
+     "text": "Cargalo también en el Portal Empleo: portalempleo.gob.ar"
+    }
+   ],
+   "source": "Pepa Minera"
+  },
+  {
+   "type": "cta",
+   "bg": "mono_tarde",
+   "pose": "chef_festejando",
+   "pose_height": 400,
+   "bubble": "¡A cocinar!",
+   "bubble_dy": 60,
+   "kicker": "COMPARTILO",
+   "title": "¿Conocés a alguien que quiere cocinar? Mandale esto",
+   "wrap": 860,
+   "bullets": [
+    "¿Viste una búsqueda de cocina? Mandanos captura y la verificamos",
+    "Nunca pagues ni pases códigos por un trabajo"
+   ]
+  }
+ ],
+ "caption": "👩‍🍳 ¿Te gusta cocinar? En la mina también se come: cómo prepararte y dónde mandar el CV en San Juan\n\nUna seguidora nos preguntó por trabajo de cocina para su hijo. Revisamos todo lo publicado del 14 al 20/12 y te somos sinceros: no apareció ninguna búsqueda nueva de cocinero con empresa y canal oficial. Pero sí hay cómo prepararse y a quién mandarle el CV 👇\n\n1️⃣ Carnet de manipulación de alimentos (gratis)\nLo da el Ministerio de Familia, por la Dirección de Políticas para la Equidad. Tiene validez nacional y el link para anotarte se publica en las redes del Ministerio.\n\n2️⃣ Diplomatura en Cocina Minera y de Altura (nueva)\nLa dicta GrandChef Academia Culinaria. Arranca el viernes 22 de enero: 8 clases, los viernes desde las 8:30. No hace falta experiencia. Es paga: según Diario de Cuyo, $50.000 de inscripción hasta el 10/1 y 3 cuotas de $100.000. Info: WhatsApp 264 506 4193.\n\n3️⃣ Cursos gratis de gastronomía (Aprender, Trabajar y Producir)\nEn 2026 hubo Gastronomía en Rivadavia, 25 de Mayo, Zonda y Jáchal; panadería en Albardón, Chimbas y Caucete; repostería en Angaco, Iglesia y Pocito. Abrió en marzo; la edición 2027 está a confirmar. Web: aprendertrabajaryproducir.gob.ar\n\n4️⃣ Mandá tu CV a empresas de cocina para minería\n• L&G Logística y Gastronomía (cocinas de campamento): por el formulario de lygsrl.com\n• Caterwest (catering minero): rrhh@caterwest.com\nHoy no tienen búsqueda de cocinero publicada: es CV espontáneo. En el asunto poné el puesto.\n\n💡 Tip: contá toda tu experiencia (casas de comida, eventos, panaderías), poné si tenés el carnet y aclará si podés trabajar por turnos largos. Cargá el CV también en portalempleo.gob.ar\n\n⚠️ Nunca pagues ni pases códigos por un trabajo.\n\n¿Conocés a alguien que quiere cocinar? Mandale esto. Y si ves una búsqueda de cocina, mandanos captura y la verificamos 👇\n\nFuentes: Diario de Cuyo, Diario Huarpe y Tiempo de San Juan.\n\n#empleo #SanJuan #cocina #gastronomia #mineria",
+ "alt_text": [
+  "Pepa Minera con gorro de chef guiña un ojo frente a una mina pintada al amanecer. Texto: ¿Te gusta cocinar? En la mina también se come. Cómo prepararte y dónde mandar el CV. Sello: paso a paso.",
+  "Nos preguntaron por trabajo de cocina. Esta semana no apareció ninguna búsqueda nueva de cocinero con empresa y canal oficial, pero hay formación y empresas a las que mandar el CV.",
+  "Paso 1: carnet de manipulación de alimentos, gratis, del Ministerio de Familia, con validez nacional. El link sale en las redes del Ministerio.",
+  "Paso 2: Diplomatura en Cocina Minera y de Altura de GrandChef Academia Culinaria. Desde el 22 de enero, 8 viernes desde las 8:30. Paga. WhatsApp 264 506 4193.",
+  "Paso 3: cursos gratis de gastronomía, panadería y repostería del programa Aprender, Trabajar y Producir. Edición 2027 a confirmar.",
+  "Paso 4: CV espontáneo a L&G Logística y Gastronomía (formulario en lygsrl.com) y a Caterwest (rrhh@caterwest.com).",
+  "Tips para el CV: contar experiencia, carnet de manipulación, disponibilidad para turnos largos y cargarlo en portalempleo.gob.ar.",
+  "Pepa chef festeja con brillos. Texto: ¿Conocés a alguien que quiere cocinar? Mandale esto."
+ ],
+ "fact_check": [
+  {
+   "claim": "Diplomatura en Cocina Minera y de Altura, GrandChef Academia Culinaria, inicio 22/1/2027, viernes 8:30, 8 clases, WhatsApp 2645064193",
+   "status": "ok",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/san-juan/de-cara-al-boom-minero-se-dictara-san-juan-una-diplomatura-cocina-minera-y-altura-n6591148",
+    "https://www.diariohuarpe.com/nota/lanzan-diplomatura-en-cocina-minera-ante-la-demanda-laboral-en-san-juan-20261214143600"
+   ]
+  },
+  {
+   "claim": "Precio $50.000 inscripción hasta 10/1 + 3 cuotas de $100.000",
+   "status": "atribuido",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/san-juan/de-cara-al-boom-minero-se-dictara-san-juan-una-diplomatura-cocina-minera-y-altura-n6591148"
+   ],
+   "note": "Solo Diario de Cuyo da el monto; Huarpe dice que es arancelada."
+  },
+  {
+   "claim": "Carnet de manipulación gratis, Dirección de Políticas para la Equidad, validez nacional",
+   "status": "ok",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/san-juan/valle-fertil-300-vecinos-se-capacitaran-manipulacion-alimentos-trabajar-el-rubro-gastronomico-n6567732",
+    "https://www.diariodecuyo.com.ar/sanjuan/curso-de-manipulacion-de-alimentos-en-san-juan-como-hacerlo-de-forma-virtual-gratuita-y-con-certificacion-1631790.html"
+   ]
+  },
+  {
+   "claim": "Cursos gratis Aprender, Trabajar y Producir 2026 con gastronomía por departamento",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/san-juan/lanzan-100-cursos-gratuitos-formarse-san-juan-soldadura-marketing-digital-como-anotarse-n424814"
+   ],
+   "note": "Edición de marzo 2026; 2027 a confirmar."
+  },
+  {
+   "claim": "Caterwest rrhh@caterwest.com (búsqueda de supervisor de catering, julio 2026)",
+   "status": "ok",
+   "sources": [
+    "http://www.tiempodesanjuan.com/mineria/catamarca-y-san-juan-suman-variadas-ofertas-laborales-para-la-industria-minera-con-foco-en-logistica-gastronomia-y-relaciones-comunitarias_1785338980"
+   ],
+   "note": "Mail con dominio de la empresa; se presenta como CV espontáneo."
+  },
+  {
+   "claim": "L&G Logística y Gastronomía, formulario en lygsrl.com",
+   "status": "ok",
+   "sources": [
+    "empleos/registro.json (aviso del 9/12)"
+   ]
+  }
+ ],
+ "dropped": [
+  "Desfachatados Wine Bar (9/12): solo Gmail",
+  "Nielsen Expediciones (cocineros): aviso de hace más de un año",
+  "Escuela Obrero del Porvenir, cocina para hotelería minera: edición de julio 2026 terminada",
+  "Licitación de comidas de colonias de verano: es para empresas y ya cerró el 3/12",
+  "Randstad San Juan: sin avisos de cocina hoy"
+ ]
+}
