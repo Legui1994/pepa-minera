@@ -1,0 +1,197 @@
+{
+ "id": "2026-12-20-vicuna-como-anotarte",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "vicuna_frio",
+   "bg_fx": 0.5,
+   "grade": "amanecer",
+   "pose": "pala",
+   "pose_height": 560,
+   "pose_dx": 250,
+   "kicker": "MINERÍA · SAN JUAN · EMPLEO",
+   "title": [
+    "Vicuña:",
+    "*cómo anotarte*",
+    "para trabajar"
+   ],
+   "title_size": 100,
+   "sub": "Solo por el canal oficial",
+   "sticker": [
+    [
+     "GRATIS",
+     42
+    ],
+    [
+     "SIEMPRE",
+     20
+    ]
+   ],
+   "sticker_at": [
+    200,
+    1110
+   ],
+   "sticker_r": 150
+  },
+  {
+   "type": "points",
+   "bg": "vicuna_amanecer",
+   "kicker": "EL ÚNICO CAMINO",
+   "title": "Todo pasa por el portal de Vicuña",
+   "pose": "explicando",
+   "pose_height": 390,
+   "bullet_size": 36,
+   "bullets": [
+    {
+     "text": "Para empleos directos y contratistas, el único canal es el portal oficial de empleo de Vicuña"
+    },
+    {
+     "text": "La UOCRA San Juan aclaró que no recibe currículums ni elige personal"
+    },
+    {
+     "text": "Si alguien te pide plata, códigos o datos por WhatsApp para «entrar», es estafa",
+     "warn": true
+    }
+   ],
+   "source": "Fuentes: Vicuña, Tiempo de San Juan, Diario de Cuyo y LM Neuquén"
+  },
+  {
+   "type": "points",
+   "bg": "vicuna_tarde",
+   "kicker": "PASO A PASO",
+   "title": "Cargá tu CV bien",
+   "pose": "senalando",
+   "pose_height": 390,
+   "bullet_size": 37,
+   "bullets": [
+    {
+     "text": "Entrá al portal de empleo desde la web oficial de Vicuña"
+    },
+    {
+     "text": "Creá tu usuario y completá el CV entero: oficio, cursos y experiencia"
+    },
+    {
+     "text": "Postulate a las búsquedas abiertas que te calcen"
+    },
+    {
+     "text": "Revisá seguido: las búsquedas se abren y se cierran"
+    }
+   ],
+   "source": "Fuente: portal oficial de Vicuña"
+  },
+  {
+   "type": "points",
+   "bg": "ruta_camiones_pacifico",
+   "kicker": "SI TENÉS UNA EMPRESA",
+   "title": "Para ser proveedor de Vicuña",
+   "pose": "explicando",
+   "pose_height": 390,
+   "bullet_size": 35,
+   "bullets": [
+    {
+     "text": "Registrate en la base de proveedores de Vicuña, por la plataforma Achilles. Es gratis"
+    },
+    {
+     "text": "Vicuña evalúa lo técnico, el precio, la seguridad y lo social: empleo sanjuanino y compras en la provincia"
+    },
+    {
+     "text": "La ley de San Juan da un crédito fiscal a quien llegue al 80% de empleo local y al 60% de compre sanjuanino"
+    }
+   ],
+   "source": "Fuentes: Tiempo de San Juan, Ámbito y Reporte Minero"
+  },
+  {
+   "type": "points",
+   "bg": "veladero_nevado",
+   "kicker": "CAPACITATE",
+   "title": "Soldadura: dónde capacitarte",
+   "pose": "festejando",
+   "pose_height": 380,
+   "bullet_size": 35,
+   "bullets": [
+    {
+     "text": "Vicuña y la UOCRA dieron un curso gratis de soldadura en Iglesia y Jáchal. Ya terminó: mirá el portal por nuevos llamados"
+    },
+    {
+     "text": "La UNSJ abre una Diplomatura en Soldadura 2027: inscripción del 1 al 19 de febrero, 60 lugares (según Acero y Roca)"
+    },
+    {
+     "text": "La provincia tiene cursos gratis de oficios, entre ellos soldadura"
+    }
+   ],
+   "source": "Fuentes: Jáchal Magazine, Acero y Roca y Tiempo de San Juan"
+  },
+  {
+   "type": "cta",
+   "bg": "agua_negra_nevado",
+   "pose": "saludo",
+   "pose_height": 430,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "kicker": "TE LEO",
+   "title": "¿Ya cargaste tu CV en Vicuña?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos de qué oficio sos",
+    "Compartilo con alguien que busque laburo en la minería",
+    "Seguí a Pepa: laburos y minería de San Juan"
+   ]
+  }
+ ],
+ "caption": "⛏️ Vicuña: cómo anotarte para trabajar (y no caer en estafas)\n\nVicuña es el gran proyecto de cobre de San Juan, y todos preguntan cómo entrar. Te lo resumo:\n\n✅ El único canal para empleos directos y contratistas es el portal oficial de empleo de Vicuña. Entrá desde su web oficial, creá tu usuario y completá el CV entero: oficio, cursos y experiencia. Revisá seguido, porque las búsquedas se abren y se cierran.\n\n🚫 La UOCRA San Juan aclaró que no recibe currículums ni elige personal. Si alguien te pide plata, códigos o datos por WhatsApp para «entrar», es estafa. Postularte es gratis.\n\n🏢 ¿Tenés una empresa? Registrate gratis en la base de proveedores de Vicuña, por la plataforma Achilles. Vicuña evalúa lo técnico, el precio, la seguridad y lo social. Y la ley de San Juan da un crédito fiscal a quien llegue al 80% de empleo local y al 60% de compre sanjuanino.\n\n🔥 Para capacitarte: la UNSJ abre una Diplomatura en Soldadura 2027, con inscripción del 1 al 19 de febrero (según Acero y Roca). La provincia también tiene cursos gratis de oficios.\n\n¿Ya cargaste tu CV? Te leo 👇 Compartilo con alguien que busque laburo en la minería.\n\nFuentes: Vicuña, Tiempo de San Juan, Diario de Cuyo, Ámbito, Reporte Minero, Jáchal Magazine y Acero y Roca.\n\n#Vicuña #mineria #SanJuan #empleo #trabajo",
+ "alt_text": [
+  "Pepa Minera, una pepita de oro con casco y pala, frente a una mina a cielo abierto pintada en la cordillera. Texto: Vicuña: cómo anotarte para trabajar. Solo por el canal oficial. Sello: gratis siempre.",
+  "El único camino: el portal oficial de empleo de Vicuña. La UOCRA no recibe currículums. Si te piden plata o códigos por WhatsApp, es estafa.",
+  "Paso a paso: entrá al portal desde la web oficial de Vicuña, creá tu usuario, completá el CV y postulate a búsquedas abiertas. Revisá seguido.",
+  "Para empresas: registro gratis como proveedor por Achilles; Vicuña evalúa lo técnico, el precio, la seguridad y lo social. La ley de San Juan premia el 80% de empleo local y el 60% de compre sanjuanino.",
+  "Capacitate: hubo un curso gratis de soldadura de Vicuña y UOCRA; la UNSJ abre una Diplomatura en Soldadura 2027 con inscripción del 1 al 19 de febrero.",
+  "Pepa saluda: ¿Ya cargaste tu CV en Vicuña?"
+ ],
+ "fact_check": [
+  {
+   "claim": "Único canal: portal oficial de empleo de Vicuña",
+   "status": "ok",
+   "sources": [
+    "https://mase.lmneuquen.com/mineria/trabajadores-proyecto-vicuna-san-juan",
+    "https://www.diariodecuyo.com.ar/cuyominero/vicuna-reporto-a-mineria-y-aseguro-que-contrata-la-mayoria-de-san-juan-1764892.html"
+   ],
+   "note": "No pongo la URL: los medios citan dos direcciones distintas (hiringroom y oportunidades.vicuna.com)."
+  },
+  {
+   "claim": "UOCRA no recibe CV",
+   "status": "atribuido",
+   "sources": [
+    "https://mase.lmneuquen.com/mineria/trabajadores-proyecto-vicuna-san-juan"
+   ]
+  },
+  {
+   "claim": "Proveedores por Achilles, gratis; criterios de evaluación",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/ronda-de-negocios-para-proveedores-locales-vicuna-abre-una-convocatoria-clave-con-foco-en-iglesia-y-jachal_1783111095",
+    "https://www.ambito.com/energia/san-juan-endurece-el-compre-local-minero-nueva-ley-y-vicuna-acelera-la-incorporacion-proveedores-n6297090"
+   ]
+  },
+  {
+   "claim": "Ley: crédito fiscal con 80% empleo local y 60% compre",
+   "status": "ok",
+   "sources": [
+    "https://www.ambito.com/energia/san-juan-endurece-el-compre-local-minero-nueva-ley-y-vicuna-acelera-la-incorporacion-proveedores-n6297090",
+    "https://www.reporteminero.cl/noticia/noticias/2026/12/vicuna-plan-contrataciones-josemaria-san-juan-2026-2027"
+   ]
+  },
+  {
+   "claim": "Diplomatura UNSJ soldadura 2027, 1-19 feb, 60 cupos",
+   "status": "atribuido",
+   "sources": [
+    "https://aceroyroca.com/2026/12/18/noticias-diplomatura-en-soldadura-2027-san-juan/"
+   ]
+  }
+ ],
+ "dropped": []
+}

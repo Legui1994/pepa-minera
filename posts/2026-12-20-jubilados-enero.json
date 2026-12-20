@@ -1,0 +1,214 @@
+{
+ "id": "2026-12-20-jubilados-enero",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "jub_plaza",
+   "bg_fx": 0.3,
+   "grade": "amanecer",
+   "pose": "senalando",
+   "pose_height": 560,
+   "pose_dx": 250,
+   "kicker": "ANSES · JUBILADOS · ENERO",
+   "title": [
+    "Jubilados:",
+    "*cuánto cobran*",
+    "en enero"
+   ],
+   "title_size": 100,
+   "sub": "Aumento, bono y fechas",
+   "sticker": [
+    [
+     "+1,5%",
+     50
+    ],
+    [
+     "EN ENERO",
+     20
+    ]
+   ],
+   "sticker_at": [
+    200,
+    1110
+   ],
+   "sticker_r": 150
+  },
+  {
+   "type": "points",
+   "bg": "jub_edificio",
+   "kicker": "QUÉ CAMBIA",
+   "title": "Sube igual que la inflación",
+   "pose": "explicando",
+   "pose_height": 400,
+   "bullet_size": 37,
+   "bullets": [
+    {
+     "text": "Las jubilaciones suben alrededor de 1,5%, lo que dio la inflación de noviembre"
+    },
+    {
+     "text": "La mínima pasa de $453.797 a unos $460.700 brutos"
+    },
+    {
+     "text": "En enero no hay aguinaldo: se paga en junio y diciembre"
+    }
+   ],
+   "source": "Fuentes: ANSES, iProfesional, El Día y Bloomberg Línea"
+  },
+  {
+   "type": "bars",
+   "bg": "jub_bancos",
+   "kicker": "EN NÚMEROS",
+   "title": "La jubilación mínima",
+   "lead": "Montos brutos, en pesos",
+   "pose": "festejando",
+   "pose_height": 320,
+   "bars": [
+    {
+     "name": "Diciembre",
+     "note": "sin bono",
+     "value": 453797,
+     "label": "$453.797"
+    },
+    {
+     "name": "Enero",
+     "note": "sin bono",
+     "value": 460694,
+     "label": "$460.694",
+     "hl": true
+    },
+    {
+     "name": "Enero",
+     "note": "con bono*",
+     "value": 530694,
+     "label": "$530.694"
+    }
+   ],
+   "bar_w": 230,
+   "source": "*Si se confirma el bono · Fuentes: iProfesional, El Día y El Observador",
+   "base_y": 760
+  },
+  {
+   "type": "points",
+   "bg": "jub_tarde",
+   "kicker": "OJO CON EL BONO",
+   "title": "Los $70.000 todavía no están firmes",
+   "pose": "sorprendida",
+   "pose_height": 400,
+   "bullet_size": 36,
+   "bullets": [
+    {
+     "text": "El bono de $70.000 necesita un decreto del Gobierno para enero, y todavía no salió",
+     "warn": true
+    },
+    {
+     "text": "Si sigue, son los mismos $70.000 de siempre: no se actualiza"
+    },
+    {
+     "text": "Por eso, quien cobra la mínima con bono recibe en total un 1,3% más"
+    }
+   ],
+   "source": "Fuentes: A24, El Observador y Bloomberg Línea · cálculo propio"
+  },
+  {
+   "type": "points",
+   "bg": "jub_plaza",
+   "kicker": "CUÁNDO COBRAN",
+   "title": "La mínima, según el último número del DNI",
+   "pose": "senalando",
+   "pose_height": 380,
+   "bullet_size": 35,
+   "bullets": [
+    {
+     "text": "DNI 0 → lunes 11 · DNI 1 → martes 12",
+     "n": "•"
+    },
+    {
+     "text": "DNI 2 → miércoles 13 · DNI 3 → jueves 14",
+     "n": "•"
+    },
+    {
+     "text": "DNI 4 → viernes 15 · DNI 5 → lunes 18",
+     "n": "•"
+    },
+    {
+     "text": "DNI 6 → martes 19 · DNI 7 → miércoles 20",
+     "n": "•"
+    },
+    {
+     "text": "DNI 8 → jueves 21 · DNI 9 → viernes 22",
+     "n": "•"
+    },
+    {
+     "text": "Más de la mínima: del 25 al 29 de enero",
+     "n": "+"
+    }
+   ],
+   "source": "Fuente: Resolución 329/2026 de ANSES · Cronista y A24"
+  },
+  {
+   "type": "cta",
+   "bg": "jub_edificio",
+   "pose": "saludo",
+   "pose_height": 430,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "kicker": "COMPARTILO",
+   "title": "¿Tenés un jubilado en casa? Mandale esto",
+   "wrap": 860,
+   "bullets": [
+    "Guardalo para tener las fechas a mano",
+    "Compartilo con tu mamá, tu papá o tus abuelos",
+    "Seguí a Pepa: el dato claro, sin vueltas"
+   ]
+  }
+ ],
+ "caption": "👵👴 Jubilados: cuánto cobran en enero de 2027\n\n📈 Las jubilaciones y pensiones de ANSES suben alrededor de 1,5% en enero, lo mismo que dio la inflación de noviembre. La mínima pasa de $453.797 a unos $460.694 brutos.\n\n🎁 Con el bono de $70.000 quedaría en $530.694. Pero ojo: el bono todavía necesita un decreto para enero, así que está a confirmar. Y como el bono no se actualiza, quien cobra la mínima con bono recibe en total un 1,3% más.\n\n📅 Fechas de cobro de la mínima, según el último número del DNI:\n0 → lunes 11 · 1 → martes 12 · 2 → miércoles 13 · 3 → jueves 14 · 4 → viernes 15\n5 → lunes 18 · 6 → martes 19 · 7 → miércoles 20 · 8 → jueves 21 · 9 → viernes 22\nHaberes más altos: del 25 al 29 de enero.\n\nℹ️ En enero no hay aguinaldo: se paga en junio y en diciembre.\n\n¿Tenés un jubilado en casa? Mandale esto 👇 Guardalo para tener las fechas a mano.\n\nFuentes: ANSES (Resolución 329/2026), iProfesional, El Día, El Observador, Bloomberg Línea, Cronista y A24. Los montos finales los fija ANSES por resolución.\n\n#jubilados #ANSES #jubilacion #aumento #SanJuan",
+ "alt_text": [
+  "Pepa Minera, una pepita de oro con casco, señala una plaza pintada con bancos y un edificio público. Texto: Jubilados: cuánto cobran en enero. Aumento, bono y fechas. Sello: más 1,5% en enero.",
+  "Qué cambia: las jubilaciones suben alrededor de 1,5%, como la inflación de noviembre. La mínima pasa de 453.797 a unos 460.700 pesos brutos. En enero no hay aguinaldo.",
+  "Gráfico de barras de la jubilación mínima: diciembre 453.797 pesos, enero 460.694 y enero con bono 530.694, si se confirma el bono.",
+  "Ojo con el bono: los 70.000 pesos todavía necesitan un decreto para enero. Como no se actualiza, quien cobra la mínima con bono recibe un 1,3% más.",
+  "Fechas de cobro de la mínima por terminación de DNI: del lunes 11 (DNI 0) al viernes 22 de enero (DNI 9). Haberes más altos: del 25 al 29 de enero.",
+  "Pepa saluda: ¿Tenés un jubilado en casa? Mandale esto."
+ ],
+ "fact_check": [
+  {
+   "claim": "Aumento ~1,5% (1,52%) por inflación de noviembre; mínima $453.796,70 → $460.694,41",
+   "status": "ok",
+   "sources": [
+    "https://www.iprofesional.com/impuestos/472275-aumento-a-jubilados-en-enero-2027-montos-de-la-minima-y-la-maxima",
+    "https://www.eldia.com/la-ciudad/aumento-anses-enero-2027-de-cuanto-seran-las-jubilaciones-auh-y-asignaciones-la-ciudad_1797422416",
+    "https://www.bloomberglinea.com/latinoamerica/argentina/jubilaciones-en-enero-de-2027-cuanto-cobra-la-minima-con-el-aumento-de-anses-y-que-se-sabe-del-bono/"
+   ],
+   "note": "Algún medio da $460.603 con 1,5% redondeado; uso 1,52%."
+  },
+  {
+   "claim": "Bono $70.000 sin decreto para enero",
+   "status": "a confirmar",
+   "sources": [
+    "https://www.a24.com/previsional/jubilados-anses-esperan-un-aumento-enero-2027-y-hay-que-pasara-bono-70000-n1624783",
+    "https://www.elobservador.com/argentina/economia/cuanto-cobra-un-jubilado-anses-enero-2027-bono-y-aumento-confirmado-n6067385"
+   ]
+  },
+  {
+   "claim": "Aumento efectivo con bono 1,3%: 530.694/523.797",
+   "status": "ok",
+   "sources": [],
+   "note": "Cálculo propio"
+  },
+  {
+   "claim": "Calendario por DNI, Resolución 329/2026",
+   "status": "ok",
+   "sources": [
+    "https://www.cronista.com/economia-politica/anses-confirmo-el-primer-pago-de-2027-cuando-cobran-los-jubilados-en-enero/",
+    "https://www.a24.com/previsional/anses-oficializo-el-calendario-pagos-2027-fechas-cobro-jubilados-y-pensionados-y-aguinaldos-n1625490"
+   ]
+  }
+ ],
+ "dropped": []
+}

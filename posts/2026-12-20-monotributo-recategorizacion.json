@@ -1,0 +1,206 @@
+{
+ "id": "2026-12-20-monotributo-recategorizacion",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "mono_negocio",
+   "bg_fx": 0.7,
+   "grade": "amanecer",
+   "pose": "pensando",
+   "pose_height": 540,
+   "pose_dx": 250,
+   "kicker": "ARCA · MONOTRIBUTO · 2027",
+   "title": [
+    "Monotributo:",
+    "*¿te toca*",
+    "*recategorizarte?*"
+   ],
+   "title_size": 96,
+   "sub": "Vence el 5 de febrero",
+   "sticker": [
+    [
+     "5/2",
+     54
+    ],
+    [
+     "ÚLTIMO DÍA",
+     20
+    ]
+   ],
+   "sticker_at": [
+    200,
+    1110
+   ],
+   "sticker_r": 150
+  },
+  {
+   "type": "points",
+   "bg": "mono_caja",
+   "kicker": "QUÉ ES",
+   "title": "Dos veces por año, te comparás con la escala",
+   "pose": "explicando",
+   "pose_height": 390,
+   "bullet_size": 36,
+   "bullets": [
+    {
+     "text": "Mirás lo que facturaste en los últimos 12 meses: esta vez, de enero a diciembre de 2026"
+    },
+    {
+     "text": "Lo comparás con la escala nueva, que ARCA publica en enero y rige desde febrero"
+    },
+    {
+     "text": "La escala se ajusta por la inflación del segundo semestre de 2026"
+    }
+   ],
+   "source": "Fuentes: ARCA, Cronista, BAE Negocios e iProfesional"
+  },
+  {
+   "type": "versus",
+   "bg": "mono_estantes",
+   "kicker": "¿TE TOCA?",
+   "title": "Fijate de qué lado estás",
+   "title_size": 60,
+   "pose": "senalando",
+   "pose_height": 300,
+   "left": {
+    "title": "Tenés que hacerla",
+    "color": [
+     196,
+     98,
+     45
+    ],
+    "items": [
+     "Si pasaste algún tope de tu categoría",
+     "Si quedaste por debajo: bajar también es recategorizarte"
+    ]
+   },
+   "right": {
+    "title": "No hacés nada",
+    "color": [
+     32,
+     118,
+     116
+    ],
+    "items": [
+     "Si seguís en la misma categoría",
+     "Si tenés menos de 6 meses de actividad"
+    ]
+   },
+   "verdict": "Aunque no cambies, tu cuota se actualiza igual",
+   "source": "Fuentes: MDZ, BAE Negocios y Cronista"
+  },
+  {
+   "type": "points",
+   "bg": "mono_caja",
+   "kicker": "QUÉ MIRA ARCA",
+   "title": "Los datos que definen tu categoría",
+   "pose": "explicando",
+   "pose_height": 390,
+   "bullet_size": 37,
+   "bullets": [
+    {
+     "text": "Lo que facturaste en los últimos 12 meses"
+    },
+    {
+     "text": "La superficie del local donde trabajás"
+    },
+    {
+     "text": "La luz que consumiste en los últimos 12 meses"
+    },
+    {
+     "text": "Según tu actividad, puede mirar algún dato más",
+     "n": "+"
+    }
+   ],
+   "source": "Fuentes: Cronista, BAE Negocios y Declar.ar"
+  },
+  {
+   "type": "points",
+   "bg": "mono_tarde",
+   "kicker": "SI NO LA HACÉS",
+   "title": "ARCA igual te está mirando",
+   "pose": "sorprendida",
+   "pose_height": 400,
+   "bullet_size": 36,
+   "bullets": [
+    {
+     "text": "Si no hacés el trámite, ARCA supone que no cambió nada y te deja en tu categoría"
+    },
+    {
+     "text": "Pero cruza datos: lo que te entra al banco, tus compras y tus gastos. Si no cierran, te recategoriza de oficio",
+     "warn": true
+    },
+    {
+     "text": "Si en 12 meses pasás el tope de la K, quedás afuera del monotributo y no podés volver por 3 años"
+    }
+   ],
+   "source": "Fuentes: Infozona, Declar.ar y BAE Negocios"
+  },
+  {
+   "type": "cta",
+   "bg": "mono_estantes",
+   "pose": "saludo",
+   "pose_height": 430,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "kicker": "AGENDALO",
+   "title": "¿Sos monotributista? Guardalo para el 5 de febrero",
+   "wrap": 860,
+   "bullets": [
+    "Contanos en qué categoría estás",
+    "Compartilo con alguien que labure por su cuenta",
+    "Cuando ARCA publique la escala nueva, te la traigo"
+   ]
+  }
+ ],
+ "caption": "🧾 Monotributo: ¿te toca recategorizarte?\n\n📅 La primera recategorización de 2027 vence el 5 de febrero. Esta vez mirás lo que facturaste de enero a diciembre de 2026 y lo comparás con la escala nueva, que ARCA publica en enero y rige desde febrero (se ajusta por la inflación del segundo semestre de 2026).\n\n✅ Tenés que hacerla si pasaste algún tope de tu categoría o si quedaste por debajo (bajar también es recategorizarte).\n⏸️ No hacés nada si seguís en la misma categoría o si tenés menos de 6 meses de actividad. Ojo: tu cuota se actualiza igual.\n\n🔎 ARCA mira lo que facturaste en los últimos 12 meses, la superficie del local y la luz que consumiste. Según la actividad, puede mirar algún dato más.\n\n⚠️ Si no hacés el trámite, ARCA te deja en tu categoría, pero cruza lo que te entra al banco, tus compras y tus gastos. Si no cierran, te recategoriza de oficio. Y si en 12 meses pasás el tope de la K, quedás afuera del monotributo por 3 años.\n\n¿Sos monotributista? Guardalo para el 5 de febrero 👇 Cuando ARCA publique la escala nueva, te la traigo.\n\nFuentes: ARCA, Cronista, BAE Negocios, MDZ, Infozona, iProfesional y Declar.ar. Confirmá la fecha y tu categoría en el sitio de ARCA.\n\n#monotributo #ARCA #recategorizacion #impuestos #emprendedores",
+ "alt_text": [
+  "Pepa Minera, una pepita de oro con casco, piensa frente a un mostrador pintado de un negocio de barrio con caja registradora. Texto: Monotributo: ¿te toca recategorizarte? Vence el 5 de febrero.",
+  "Qué es: mirás lo que facturaste de enero a diciembre de 2026 y lo comparás con la escala nueva que ARCA publica en enero y rige desde febrero.",
+  "Dos columnas. Tenés que hacerla: si pasaste algún tope o quedaste por debajo. No hacés nada: si seguís en la misma categoría o tenés menos de 6 meses. Aunque no cambies, la cuota se actualiza.",
+  "Qué mira ARCA: facturación de los últimos 12 meses, superficie del local y luz consumida; según la actividad, algún dato más.",
+  "Si no la hacés: ARCA te deja igual, pero cruza datos bancarios, compras y gastos y puede recategorizarte de oficio. Si pasás el tope de la K, quedás afuera del monotributo por 3 años.",
+  "Pepa saluda: ¿Sos monotributista? Guardalo para el 5 de febrero."
+ ],
+ "fact_check": [
+  {
+   "claim": "Vence el 5/2/2027; período enero-diciembre 2026",
+   "status": "ok",
+   "sources": [
+    "https://www.baenegocios.com/economia/monotributo-2027-cuando-hay-recategorizarse-y-como-hacer-el-tramite-en-arca/",
+    "https://declar.ar/blog/recategorizacion-monotributo-febrero-2027/",
+    "https://mdzol.com/economia/2026/12/7/monotributo-2027-que-revisar-quienes-se-recategorizan-y-hasta-cuando-2000467.html"
+   ]
+  },
+  {
+   "claim": "Escalas nuevas en enero, rigen desde febrero, ajuste por IPC del 2º semestre",
+   "status": "ok",
+   "sources": [
+    "https://www.iprofesional.com/impuestos/471032-monotributo-a-cuanto-suben-montos-y-topes-de-escala-enero-2027",
+    "https://mdzol.com/economia/2026/12/7/monotributo-2027-que-revisar-quienes-se-recategorizan-y-hasta-cuando-2000467.html"
+   ]
+  },
+  {
+   "claim": "No se recategorizan: misma categoría o menos de 6 meses",
+   "status": "ok",
+   "sources": [
+    "https://www.mdzol.com/economia/2026/12/5/monotributo-que-contribuyentes-no-deberan-recategorizarse-en-febrero-de-2027-1999922.html",
+    "https://www.baenegocios.com/economia/monotributo-2027-cuando-hay-recategorizarse-y-como-hacer-el-tramite-en-arca/"
+   ]
+  },
+  {
+   "claim": "Recategorización de oficio por cruces; exclusión 3 años si supera la K",
+   "status": "ok",
+   "sources": [
+    "https://www.infozona.com.ar/monotributo-2027-quienes-estan-obligados-a-cambiar-de-categoria-en-febrero-y-que-pasa-si-no-haces-el-tramite/",
+    "https://declar.ar/blog/recategorizacion-monotributo-febrero-2027/"
+   ]
+  }
+ ],
+ "dropped": []
+}
