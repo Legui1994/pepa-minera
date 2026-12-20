@@ -32,7 +32,10 @@
     200,
     1110
    ],
-   "sticker_r": 150
+   "sticker_r": 150,
+   "pose": "senalando",
+   "pose_height": 560,
+   "pose_dx": 250
   },
   {
    "type": "points",
@@ -54,7 +57,9 @@
     }
    ],
    "bullet_size": 36,
-   "source": "Fuente: anuncio oficial · runa-ciudadano.jus.gob.ar"
+   "source": "Fuente: anuncio oficial · runa-ciudadano.jus.gob.ar",
+   "pose": "explicando",
+   "pose_height": 400
   },
   {
    "type": "points",
@@ -79,7 +84,9 @@
     }
    ],
    "bullet_size": 35,
-   "source": "Fuente: anuncio oficial de RUNA Ciudadano"
+   "source": "Fuente: anuncio oficial de RUNA Ciudadano",
+   "pose": "senalando",
+   "pose_height": 390
   },
   {
    "type": "bars",
@@ -105,7 +112,11 @@
    "source": "Ahorrás $40.000 · Fuentes: Ministerio de Justicia, Infozona y Cronista",
    "base_y": 840,
    "bar_w": 270,
-   "delta": "-20%"
+   "delta": "-20%",
+   "pose": "festejando",
+   "pose_height": 360,
+   "bubble": "¡$40.000 menos!",
+   "bubble_dy": 40
   },
   {
    "type": "points",
@@ -125,7 +136,11 @@
     }
    ],
    "bullet_size": 36,
-   "source": "Consultá los sellos de tu provincia antes de cerrar el precio"
+   "source": "Consultá los sellos de tu provincia antes de cerrar el precio",
+   "pose": "sorprendida",
+   "pose_height": 400,
+   "bubble": "¡Ojo con los sellos!",
+   "bubble_dy": 40
   },
   {
    "type": "points",
@@ -148,7 +163,9 @@
     }
    ],
    "bullet_size": 33,
-   "source": "Fuente: anuncio oficial · lo pendiente, a confirmar"
+   "source": "Fuente: anuncio oficial · lo pendiente, a confirmar",
+   "pose": "pensando",
+   "pose_height": 400
   },
   {
    "type": "cta",
@@ -160,12 +177,16 @@
     "Guardalo para cuando lo necesites",
     "Compartilo con alguien que esté por vender o comprar un auto"
    ],
-   "wrap": 860
+   "wrap": 860,
+   "pose": "saludo",
+   "pose_height": 430,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60
   }
  ],
  "caption": "🚗 Transferí tu auto sin ir al Registro: llega RUNA Ciudadano\n\nEl Gobierno nacional presentó el 18/12 RUNA Ciudadano, una plataforma para transferir autos y motos usados entre particulares 100% online. Según el anuncio, arranca el lunes 4 de enero. Es opcional: el trámite en el Registro sigue. También sirve para patentar un 0 km. 👉 runa-ciudadano.jus.gob.ar\n\n📝 Paso a paso\n1️⃣ Vendedor y comprador validan identidad con DNI y selfie\n2️⃣ El vendedor carga el vehículo y el precio; el comprador completa lo suyo\n3️⃣ Firman digital el Formulario 08: primero el vendedor, después el comprador\n4️⃣ El comprador paga el arancel online\n5️⃣ Recibe el título digital a su nombre (la revisión de la DNRPA puede tardar hasta 24 h)\n\n💰 El arancel del Registro baja del 1% al 0,8% del valor del vehículo. Con un auto de $20.000.000: $200.000 en el Registro contra $160.000 por RUNA. Te ahorrás $40.000.\n\n⚠️ Ojo: la rebaja es solo en la tasa nacional. Los sellos provinciales y otros impuestos van aparte, y en muchas provincias pesan bastante más que lo que te ahorrás.\n\n✅ Antes de usarlo: pedí un informe de dominio (prenda, inhibición, robo), exigí la verificación policial (según lo anunciado sería opcional, a pedido del comprador) y no entregues el auto hasta ver el título a nombre del comprador. Todavía quedan dudas sobre la firma digital, las deudas de patentes y multas, y cómo se pagan los sellos en cada provincia.\n\n¿Lo harías online o preferís ir al Registro? Te leo 👇 Guardalo y compartilo con alguien que esté por vender o comprar un auto.\n\nFuentes: anuncio oficial, Ministerio de Justicia, Infozona y Cronista. La fecha de inicio va según el anuncio: hay que confirmarla en el Boletín Oficial.\n\n#autos #RUNA #RegistroAutomotor #transferencia #SanJuan",
  "alt_text": [
-  "Avenida pintada de San Juan con la cordillera nevada y autos usados estacionados, uno con un cartel que dice VENDO. Texto: Transferí tu auto sin ir al Registro. Llega RUNA Ciudadano. Un sello dice: menos 20% en el arancel.",
+  "Pepa Minera, una pepita de oro con casco, señala una avenida pintada de San Juan con la cordillera nevada y autos usados, uno con un cartel de VENDO. Texto: Transferí tu auto sin ir al Registro. Llega RUNA Ciudadano. Sello: menos 20% en el arancel.",
   "Qué es. Una plataforma del Gobierno nacional para transferir autos y motos usados entre particulares 100% online. Según el anuncio del 18/12, arranca el lunes 4 de enero. Es opcional y también sirve para patentar un 0 km.",
   "Paso a paso: validar identidad con DNI y selfie, cargar el vehículo y el precio, firmar digital el Formulario 08, pagar el arancel online y recibir el título digital; la revisión de la DNRPA puede tardar hasta 24 horas.",
   "Gráfico de barras: para un auto de 20 millones de pesos, el arancel del Registro es de 200.000 pesos en forma presencial (1%) y de 160.000 por RUNA (0,8%), un 20% menos. Te ahorrás 40.000 pesos.",
