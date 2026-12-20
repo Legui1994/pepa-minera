@@ -1110,6 +1110,14 @@ RENDER = {'job': slide_job, 'timeline': slide_timeline, 'points': slide_points, 
 def main(post_path, out_dir):
     post = json.load(open(post_path)); os.makedirs(out_dir, exist_ok=True)
     slides = post['slides']; n = len(slides); ims = []
+    # Regla de Legui: el guiño es para un súper dato, no para todo el carrusel
+    # ("parece que está tuerta"). Como mucho una lámina guiñando por carrusel.
+    GUINAN = {'chef_senalando'}   # poses que guiñan aunque el nombre no lo diga
+    guinos = [i for i, s in enumerate(slides, 1)
+              if 'guino' in str(s.get('pose', '')) or s.get('pose') in GUINAN]
+    if len(guinos) > 1 and post.get('id', '') >= '2026-12-21':   # los ya hechos quedan como están
+        sys.exit(f'Demasiados guiños ({len(guinos)}, láminas {guinos}): dejá uno solo, '
+                 'para el súper dato; en las demás usá poses con los dos ojos abiertos.')
     for i, s in enumerate(slides, 1):
         bg = None if s['type'] in ('cover', 'hook', 'feature', 'ticket', 'chat') else s.get('bg', post.get('inner_bg'))
         CTX.update(measure=False, bg=None, panel=None, grade=post.get('grade'))
