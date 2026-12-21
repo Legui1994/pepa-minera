@@ -1,0 +1,200 @@
+{
+ "id": "2026-12-21-cuesta-del-viento",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "cuesta_lago",
+   "grade": "amanecer",
+   "pose": "festejando_brillos",
+   "pose_height": 540,
+   "pose_dx": 240,
+   "kicker": "IGLESIA · TURISMO · HOY 21/12",
+   "title": [
+    "La minería",
+    "*paga obras*",
+    "en Cuesta",
+    "del Viento"
+   ],
+   "title_size": 104,
+   "sub": "Qué se hace con $3.700 millones",
+   "sticker": [
+    [
+     "$3.700",
+     40
+    ],
+    [
+     "MILLONES",
+     24
+    ]
+   ],
+   "sticker_at": [
+    205,
+    1100
+   ],
+   "sticker_r": 150
+  },
+  {
+   "type": "points",
+   "bg": "cuesta_lago",
+   "kicker": "QUÉ ANUNCIÓ",
+   "title": "Un plan para el perilago del dique",
+   "pose": "explicando",
+   "pose_height": 380,
+   "bullet_size": 33,
+   "bullets": [
+    {
+     "text": "Lo anunció hoy el gobernador Marcelo Orrego"
+    },
+    {
+     "text": "Son $3.726 millones del Fideicomiso Minero Fase VI de Veladero: plata que genera la minería"
+    },
+    {
+     "text": "La idea: que el crecimiento minero empuje otras actividades, como el turismo"
+    },
+    {
+     "text": "Ya hubo obras parecidas en Punta Negra, la Quebrada de Zonda y la Difunta Correa"
+    }
+   ],
+   "source": "Fuentes: Diario de Cuyo y Tiempo de San Juan (21/12)"
+  },
+  {
+   "type": "bars",
+   "bg": "vicuna_tarde",
+   "kicker": "EN NÚMEROS",
+   "title": "A dónde va la plata",
+   "lead": "Millones de pesos · los 3 miradores se llevan la mayor parte",
+   "pose": "pensando",
+   "pose_height": 250,
+   "bars": [
+    {
+     "name": "Miradores",
+     "note": "",
+     "value": 1450,
+     "label": "1.450",
+     "hl": true
+    },
+    {
+     "name": "Solar",
+     "note": "",
+     "value": 795,
+     "label": "795"
+    },
+    {
+     "name": "Náutica",
+     "note": "",
+     "value": 580,
+     "label": "580"
+    },
+    {
+     "name": "Baños",
+     "note": "",
+     "value": 511,
+     "label": "511"
+    },
+    {
+     "name": "Luz y carteles",
+     "note": "",
+     "value": 390,
+     "label": "390"
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 150,
+   "source": "Fuentes: Diario de Cuyo y Tiempo de San Juan · montos redondeados"
+  },
+  {
+   "type": "points",
+   "bg": "cuesta_lago",
+   "kicker": "LAS OBRAS",
+   "title": "Qué va a cambiar en el dique",
+   "pose": "senalando",
+   "pose_height": 340,
+   "bullet_size": 29,
+   "bullets": [
+    {
+     "text": "Miradores renovados: Isla (frente a Islas Griegas), Escondido y del Lago"
+    },
+    {
+     "text": "Parque solar en Cerro Negro, para tener mejor luz eléctrica"
+    },
+    {
+     "text": "Casa de seguridad náutica en Lamaral"
+    },
+    {
+     "text": "Baños públicos accesibles en Cerro Negro y Lamaral"
+    },
+    {
+     "text": "90 luminarias nuevas, mejores accesos, árboles y carteles turísticos"
+    }
+   ],
+   "source": "Fuentes: Diario de Cuyo y Tiempo de San Juan"
+  },
+  {
+   "type": "points",
+   "bg": "agua_cordillera",
+   "kicker": "LO QUE FALTA SABER",
+   "title": "Lo que el anuncio no dijo",
+   "pose": "pensando",
+   "pose_height": 360,
+   "bullet_size": 32,
+   "bullets": [
+    {
+     "text": "Cuándo empiezan y cuándo terminan las obras: no se informó",
+     "warn": true
+    },
+    {
+     "text": "Hablan de 8 obras, pero los montos detallados son 7"
+    },
+    {
+     "text": "La marca «Cuesta del Viento para el mundo» todavía no tiene plan ni costo publicados"
+    }
+   ],
+   "source": "Pepa Minera, según lo publicado el 21/12"
+  },
+  {
+   "type": "cta",
+   "bg": "cuesta_lago",
+   "pose": "saltando",
+   "pose_height": 420,
+   "bubble": "¡Al dique!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Fuiste a Cuesta del Viento? ¿Qué le falta?",
+   "wrap": 860,
+   "bullets": [
+    "Dejanos tu comentario: lo leemos todo",
+    "Compartilo con quien va siempre al dique"
+   ]
+  }
+ ],
+ "caption": "🌊 La minería paga obras en Cuesta del Viento: $3.700 millones para el dique de Iglesia\n\n📢 El gobernador Marcelo Orrego anunció hoy un plan para el perilago de Cuesta del Viento. Son $3.726 millones del Fideicomiso Minero Fase VI de Veladero: plata que genera la minería.\n\n💰 A dónde va la plata (millones de pesos):\n• Mirador Isla, frente a Islas Griegas: 981\n• Parque solar en Cerro Negro: 795\n• Casa de seguridad náutica en Lamaral: 580\n• Baños públicos accesibles (Cerro Negro y Lamaral): 511\n• Miradores Escondido y del Lago: 469\n• Iluminación (90 luminarias): 332\n• Cartelería turística: 58\nAdemás: mejores accesos, árboles y la marca «Cuesta del Viento para el mundo».\n\n🗣️ \"Son más de 3.700 millones de pesos financiados con recursos que genera la minería\", dijo Orrego. La idea es que el crecimiento minero empuje otras actividades, como el turismo. Ya hubo obras parecidas en Punta Negra, la Quebrada de Zonda y la Difunta Correa.\n\n🤔 Lo que falta saber: el anuncio no dio fechas de inicio ni de fin, y la marca todavía no tiene plan ni costo publicados.\n\n¿Fuiste a Cuesta del Viento? ¿Qué le falta? Contanos 👇\n\nFuentes: Diario de Cuyo y Tiempo de San Juan.\n\n#CuestaDelViento #Iglesia #SanJuan #turismo #mineria",
+ "alt_text": [
+  "Pepa Minera festeja con brillos frente a un lago turquesa con velas de windsurf entre cerros. Texto: La minería paga obras en Cuesta del Viento. Qué se hace con $3.700 millones.",
+  "Qué anunció: Orrego presentó un plan de $3.726 millones del Fideicomiso Minero Fase VI de Veladero para el perilago del dique.",
+  "Gráfico de barras, en millones de pesos: tres miradores 1.450, parque solar 795, casa náutica 580, baños 511, luces y carteles 390.",
+  "Las obras: miradores renovados, parque solar en Cerro Negro, casa de seguridad náutica en Lamaral, baños accesibles, 90 luminarias, accesos y carteles.",
+  "Lo que falta saber: no hay fechas de inicio ni fin; hablan de 8 obras pero detallan 7 montos; la marca no tiene plan ni costo publicados.",
+  "Pepa salta. Texto: ¿Fuiste a Cuesta del Viento? ¿Qué le falta?"
+ ],
+ "fact_check": [
+  {
+   "claim": "Inversión total $3.726.046.320, Fideicomiso Minero Fase VI Veladero, con montos por obra",
+   "status": "ok",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/san-juan/orrego-anuncio-una-inversion-mas-3700-millones-transformar-cuesta-del-viento-n6591697",
+    "http://www.tiempodesanjuan.com/politica/orrego-anuncio-una-inversion-de-mas-de-3-700-millones-para-potenciar-el-turismo-en-cuesta-del-viento_1797859763"
+   ]
+  },
+  {
+   "claim": "Sin fechas de obra; 8 obras anunciadas y 7 montos",
+   "status": "ok",
+   "note": "Revisado en ambas notas el 21/12."
+  }
+ ],
+ "dropped": []
+}
