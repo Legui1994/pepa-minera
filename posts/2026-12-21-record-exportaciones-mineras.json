@@ -1,0 +1,232 @@
+{
+ "id": "2026-12-21-record-exportaciones-mineras",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "veladero_nevado",
+   "grade": "frio",
+   "pose": "sorprendida",
+   "pose_height": 540,
+   "pose_dx": 240,
+   "kicker": "MINERÍA · EXPORTACIONES 2026",
+   "title": [
+    "*Récord minero*",
+    "en el país...",
+    "¿y San Juan?"
+   ],
+   "title_size": 108,
+   "sub": "La nieve le jugó en contra",
+   "sticker": [
+    [
+     "+48,5%",
+     42
+    ],
+    [
+     "PAÍS",
+     26
+    ]
+   ],
+   "sticker_at": [
+    205,
+    1100
+   ],
+   "sticker_r": 150
+  },
+  {
+   "type": "points",
+   "bg": "mina_oro_sanjuan",
+   "kicker": "EL RÉCORD",
+   "title": "Nunca se exportó tanto",
+   "pose": "festejando_brillos",
+   "pose_height": 380,
+   "bullet_size": 33,
+   "bullets": [
+    {
+     "text": "De enero a noviembre, la minería argentina exportó US$ 8.089 millones"
+    },
+    {
+     "text": "Es un 48,5% más que en el mismo período de 2025"
+    },
+    {
+     "text": "Lo empujan el precio del oro y el salto del litio en el norte"
+    },
+    {
+     "text": "BBVA proyecta cerrar el año cerca de US$ 9.000 millones"
+    }
+   ],
+   "source": "Fuentes: Economía Minera de Nación, vía Tiempo de San Juan; iProfesional; BBVA Research"
+  },
+  {
+   "type": "hbars",
+   "bg": "mina_sanjuan",
+   "kicker": "EL RANKING",
+   "title": "Quién exportó más",
+   "title_size": 56,
+   "rows": [
+    {
+     "name": "Santa Cruz",
+     "value": 3162,
+     "label": "3.162"
+    },
+    {
+     "name": "San Juan",
+     "value": 1593,
+     "hl": true,
+     "label": "1.593 · 2.º"
+    },
+    {
+     "name": "Jujuy",
+     "value": 1562,
+     "label": "1.562"
+    },
+    {
+     "name": "Salta",
+     "value": 1002,
+     "label": "1.002"
+    },
+    {
+     "name": "Catamarca",
+     "value": 591,
+     "label": "591"
+    }
+   ],
+   "right_pad": 200,
+   "bottom": 880,
+   "max_row": 110,
+   "pose": "senalando",
+   "pose_height": 270,
+   "pose_at": [
+    800,
+    930
+   ],
+   "source": "Millones de US$, enero a noviembre 2026. Fuente: Economía Minera de Nación, vía Tiempo de San Juan"
+  },
+  {
+   "type": "points",
+   "bg": "vicuna_frio",
+   "kicker": "PERO SAN JUAN...",
+   "title": "Segunda, pero en baja",
+   "pose": "preocupada",
+   "pose_height": 370,
+   "bullet_size": 33,
+   "bullets": [
+    {
+     "text": "San Juan exportó 1,4% menos que en 2025: US$ 1.593 contra 1.617 millones"
+    },
+    {
+     "text": "En noviembre fue peor: US$ 77 millones contra 136, un 43,5% menos",
+     "warn": true
+    },
+    {
+     "text": "Mientras tanto, Salta, Jujuy y Catamarca crecieron 92,6% gracias al litio"
+    }
+   ],
+   "source": "Fuente: Economía Minera de Nación, vía Tiempo de San Juan (17/12)"
+  },
+  {
+   "type": "points",
+   "bg": "veladero_nevado",
+   "kicker": "POR QUÉ",
+   "title": "El invierno más duro de Veladero",
+   "pose": "pensando",
+   "pose_height": 360,
+   "bullet_size": 31,
+   "bullets": [
+    {
+     "text": "10 nevadas entre julio y mediados de noviembre"
+    },
+    {
+     "text": "Hasta 7 metros de nieve compactada en partes del camino"
+    },
+    {
+     "text": "El operativo invernal se estiró hasta el 30 de octubre: nunca había pasado en 21 años"
+    },
+    {
+     "text": "Veladero produjo 25% menos oro en el tercer trimestre que en el segundo, según Barrick"
+    }
+   ],
+   "source": "Fuentes: Tiempo de San Juan y balance de Barrick"
+  },
+  {
+   "type": "points",
+   "bg": "vicuna_tarde",
+   "kicker": "LO QUE DEJA",
+   "title": "San Juan depende casi todo del oro",
+   "pose": "explicando",
+   "pose_height": 360,
+   "bullet_size": 32,
+   "bullets": [
+    {
+     "text": "El oro es el 97,5% de lo que San Juan exporta en minería"
+    },
+    {
+     "text": "Y la minería es el 85,4% de todo lo que exporta la provincia"
+    },
+    {
+     "text": "Casi todo va a Suiza (72,7%) e India (20,2%)"
+    },
+    {
+     "text": "El cobre de Vicuña y Los Azules todavía no se exporta: está en etapa de proyecto"
+    }
+   ],
+   "source": "Fuente: Economía Minera de Nación, vía Tiempo de San Juan"
+  },
+  {
+   "type": "cta",
+   "bg": "mina_oro_sanjuan",
+   "pose": "saltando",
+   "pose_height": 420,
+   "bubble": "¡Contame!",
+   "bubble_dy": 60,
+   "kicker": "TU OPINIÓN",
+   "title": "¿San Juan tiene que dejar de depender solo del oro?",
+   "wrap": 860,
+   "bullets": [
+    "Dejanos tu comentario: lo leemos todo",
+    "¿Buscás un dato puntual? Escribinos por privado"
+   ]
+  }
+ ],
+ "caption": "⛏️ Récord minero en el país… ¿y San Juan?\n\n📈 De enero a noviembre, la minería argentina exportó US$ 8.089 millones: un 48,5% más que en 2025. Nunca se había exportado tanto. Lo empujan el precio del oro y el litio del norte, y BBVA proyecta cerrar el año cerca de US$ 9.000 millones.\n\n🥈 San Juan quedó segunda en el ranking (millones de US$):\n• Santa Cruz: 3.162\n• San Juan: 1.593\n• Jujuy: 1.562\n• Salta: 1.002\n• Catamarca: 591\n\n📉 Pero San Juan exportó un 1,4% menos que en 2025. Y en noviembre la caída fue del 43,5%: US$ 77 millones contra 136.\n\n❄️ ¿Por qué? El invierno más duro de Veladero: 10 nevadas, hasta 7 metros de nieve en partes del camino y un operativo invernal que se estiró hasta el 30 de octubre, algo que nunca había pasado en 21 años. Según Barrick, Veladero produjo 25% menos oro en el tercer trimestre.\n\n🔎 Lo que deja: el oro es el 97,5% de lo que San Juan exporta en minería, y casi todo va a Suiza e India. El cobre de Vicuña y Los Azules todavía está en etapa de proyecto.\n\n¿San Juan tiene que dejar de depender solo del oro? Contanos 👇\n\nFuentes: Dirección Nacional de Promoción y Economía Minera (vía Tiempo de San Juan), iProfesional y BBVA Research.\n\n#mineria #SanJuan #exportaciones #oro #Veladero",
+ "alt_text": [
+  "Pepa Minera sorprendida frente a una mina nevada en la cordillera. Texto: Récord minero en el país... ¿y San Juan? La nieve le jugó en contra. Sello: +48,5% país.",
+  "El récord: de enero a noviembre la minería argentina exportó 8.089 millones de dólares, 48,5% más que en 2025. BBVA proyecta cerca de 9.000 millones en el año.",
+  "Ranking de exportaciones mineras enero-noviembre, en millones de dólares: Santa Cruz 3.162, San Juan 1.593 (segunda), Jujuy 1.562, Salta 1.002, Catamarca 591.",
+  "San Juan exportó 1,4% menos que en 2025; en noviembre, 43,5% menos. El NOA creció 92,6% por el litio.",
+  "Por qué: Veladero tuvo 10 nevadas, hasta 7 metros de nieve en el camino y un operativo invernal récord; produjo 25% menos oro en el tercer trimestre.",
+  "Lo que deja: el oro es el 97,5% de las exportaciones mineras sanjuaninas; casi todo va a Suiza e India; el cobre todavía está en etapa de proyecto.",
+  "Pepa salta. Texto: ¿San Juan tiene que dejar de depender solo del oro?"
+ ],
+ "fact_check": [
+  {
+   "claim": "Exportaciones mineras ene-nov 2026 US$ 8.089 M, +48,5%",
+   "status": "ok",
+   "sources": [
+    "http://www.tiempodesanjuan.com/mineria/el-nino-le-paso-factura-al-oro-sanjuanino-veladero-produjo-menos-y-san-juan-en-noviembre-cerro-en-rojo_1797522694",
+    "https://www.iprofesional.com/energia/472590-exportaciones-mineras-record-historico-de-8089-millones-de-dolares-en-2026"
+   ]
+  },
+  {
+   "claim": "Proyección BBVA ~US$ 9.000 M",
+   "status": "ok",
+   "sources": [
+    "https://noticiassin.com/mundo/america/2026/12/19/argentina-cerrara-2026-con-record-de-exportaciones-mineras-por-9-000-millones-2192290/",
+    "https://diarioneuquino.com.ar/la-mineria-argentina-proyecta-exportaciones-record-de-us9-000-millones-y-concentra-inversiones-por-us46-724-millones/"
+   ]
+  },
+  {
+   "claim": "Ranking provincial, caída de San Juan, datos de Veladero y composición",
+   "status": "atribuido",
+   "sources": [
+    "http://www.tiempodesanjuan.com/mineria/el-nino-le-paso-factura-al-oro-sanjuanino-veladero-produjo-menos-y-san-juan-en-noviembre-cerro-en-rojo_1797522694"
+   ],
+   "note": "Datos oficiales de la Dirección Nacional de Promoción y Economía Minera, citados por Tiempo; el informe original no se pudo abrir desde esta sesión."
+  }
+ ],
+ "dropped": []
+}
