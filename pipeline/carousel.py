@@ -1102,7 +1102,56 @@ def slide_hbars(s, i, n):
     footer(ImageDraw.Draw(im), s['source'], maxw=W - 2 * M)
     return im
 
-RENDER = {'job': slide_job, 'timeline': slide_timeline, 'points': slide_points, 'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta,
+def slide_consulta(s, i, n):
+    """«Nos preguntaron»: la consulta de un seguidor (sin nombre ni foto) y la respuesta de Pepa,
+    como mensajes privados. Muestra que la cuenta contesta y arma contenido a pedido."""
+    im = paper_bg(); d = ImageDraw.Draw(im); header(d, i, n)
+    pill(d, M, 150, s['kicker'], COPPER)
+    f = font('black', s.get('title_size', 60)); y = 254
+    for l in wrap(d, s['title'], f, W - 2 * M):
+        d.text((M, y), l, font=f, fill=INK); y += round(f.size * 1.2)
+    y += 30; fm = font('bold', s.get('msg_size', 36)); lh = round(fm.size * 1.28)
+    fl = font('semi', 24); av = 78
+    for m in s['chat']:
+        me = m.get('pepa')
+        ls = wrap(d, m['text'], fm, W - 2 * M - av - 140)
+        bw = max(tsize(d, l, fm)[0] for l in ls) + 52; bh = len(ls) * lh + 34
+        label = 'Pepa Minera' if me else m.get('who', 'Un seguidor')
+        if me:
+            ax = W - M - av; bx = ax - 18 - bw
+        else:
+            ax = M; bx = M + av + 18
+        lw = tsize(d, label, fl)[0]
+        d.text((bx + bw - lw - 6 if me else bx + 6, y), label, font=fl, fill=BROWN)
+        y += 34
+        # avatar: Pepa en un círculo dorado; el seguidor, una silueta genérica (nunca su foto)
+        if me:
+            d.ellipse([ax, y + bh - av, ax + av, y + bh], fill=GOLD, outline=INK, width=4)
+            face = pepa(s.get('avatar_pose', 'saludo'), int(av * 1.25))
+            mask = Image.new('L', (av, av), 0); ImageDraw.Draw(mask).ellipse([4, 4, av - 4, av - 4], fill=255)
+            crop = Image.new('RGBA', (av, av), (0, 0, 0, 0))
+            crop.alpha_composite(face, ((av - face.width) // 2, 2))
+            crop.putalpha(Image.fromarray(np.minimum(np.array(crop.getchannel('A')), np.array(mask))))
+            im.alpha_composite(crop, (ax, y + bh - av)); d = ImageDraw.Draw(im)
+        else:
+            d.ellipse([ax, y + bh - av, ax + av, y + bh], fill=(214, 204, 186), outline=INK, width=4)
+            cx, cy = ax + av // 2, y + bh - av // 2
+            d.ellipse([cx - 14, cy - 24, cx + 14, cy + 4], fill=MUTED)
+            d.pieslice([cx - 26, cy + 6, cx + 26, cy + 52], 180, 360, fill=MUTED)
+        d.rounded_rectangle([bx + 5, y + 7, bx + bw + 5, y + bh + 7], 28, fill=(0, 0, 0, 35))
+        d.rounded_rectangle([bx, y, bx + bw, y + bh], 28, fill=(255, 226, 150) if me else 'white', outline=INK, width=4)
+        for k, l in enumerate(ls):
+            d.text((bx + 26, y + 17 + k * lh), l, font=fm, fill=INK)
+        y += bh + 30
+    if s.get('pose'):
+        px, py, p = place_pepa(im, s, height=s.get('pose_height', 360))
+        if s.get('bubble'): say(im, s, px, py, p, s.get('bubble_dy', 20))
+    else:
+        px = W - 300
+    footer(ImageDraw.Draw(im), s.get('source', ''), maxw=px - M - 20)
+    return im
+
+RENDER = {'consulta': slide_consulta, 'job': slide_job, 'timeline': slide_timeline, 'points': slide_points, 'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta,
           'bars': slide_bars, 'versus': slide_versus, 'calendar': slide_calendar,
           'feature': slide_feature, 'goal': slide_goal, 'ticket': slide_ticket, 'hook': slide_hook, 'chat': slide_chat,
           'podium': slide_podium, 'hbars': slide_hbars}

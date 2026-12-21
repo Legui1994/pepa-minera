@@ -13,23 +13,23 @@
    "pose": "senalando",
    "pose_height": 540,
    "pose_dx": 240,
-   "kicker": "SAN JUAN · MINERÍA · EMPLEO",
+   "kicker": "NOS PREGUNTARON · SAN JUAN",
    "title": [
-    "¿Manejás",
-    "camión o",
-    "*máquina*",
-    "*pesada?*"
+    "¿Hay laburo",
+    "para",
+    "*camioneros*",
+    "*y operadores?*"
    ],
-   "title_size": 104,
-   "sub": "Dónde te buscan en San Juan",
+   "title_size": 100,
+   "sub": "Nos consultaron y lo buscamos por vos",
    "sticker": [
     [
-     "VICUÑA",
-     34
+     "TU",
+     40
     ],
     [
-     "BUSCA",
-     34
+     "CONSULTA",
+     26
     ]
    ],
    "sticker_at": [
@@ -37,6 +37,32 @@
     1100
    ],
    "sticker_r": 150
+  },
+  {
+   "type": "consulta",
+   "bg": "ruta_camiones_pacifico",
+   "kicker": "NOS ESCRIBIERON",
+   "title": "Así nos llegó la consulta",
+   "chat": [
+    {
+     "text": "Hola, ¿te puedo dejar un currículum?"
+    },
+    {
+     "pepa": true,
+     "text": "No recibimos CV, pero te ayudamos a buscar. ¿A qué te dedicás?"
+    },
+    {
+     "text": "Soy operador de máquina pesada y camionero"
+    },
+    {
+     "pepa": true,
+     "text": "¡Te armamos este carrusel con todo lo que encontramos!"
+    }
+   ],
+   "msg_size": 33,
+   "pose": "saludo",
+   "pose_height": 250,
+   "source": "Consulta real por mensaje privado. Sin nombre ni foto, para cuidar su privacidad"
   },
   {
    "type": "points",
@@ -172,20 +198,21 @@
    "title": "¿Conocés a alguien que maneje máquinas? Mandale esto",
    "wrap": 860,
    "bullets": [
-    "Nunca pagues ni pases códigos por un trabajo",
-    "Seguí a Pepa: cada semana, más laburos verificados"
+    "¿Buscás algo puntual? Escribinos por privado y lo buscamos",
+    "Nunca pagues ni pases códigos por un trabajo"
    ]
   }
  ],
- "caption": "🚛 ¿Manejás camión o máquina pesada? Dónde te buscan en San Juan\n\n🆕 El 15/12, Vicuña abrió una búsqueda de operadores/as de motoniveladora y de vibrocompactador, con incorporación directa. La hace la consultora Inntek junto con el proyecto. Valoran experiencia en minería, secundario completo y licencia vigente. El mail para mandar el CV no salió publicado, así que cargalo en el portal oficial: vicunacorp.com/careers\n\n📈 Por qué hay laburo: Vicuña ya tiene 300 operadores propios y suma 36 equipos nuevos, entre ellos 12 camiones Komatsu, hasta abril de 2027. En 2027 arranca la construcción de la mina. Según Diario Huarpe, un operador que arranca puede superar los $2.000.000.\n\n🪪 Qué piden (búsquedas de este año):\n• Vicuña, operador múltiple: licencia profesional C1, C2, C3, E1 o E2, 5 años de experiencia con equipos de mina o camiones grandes\n• Veladero, camiones de mina: licencia E1 o superior\n• Secundario completo y roster 14x14\n\n📌 Dónde cargar tu CV:\n• Vicuña: vicunacorp.com/careers\n• Veladero (Barrick): jobs.barrick.com\n• Gualcamayo (Minas Argentinas): minasargentinas.com/work-with-us\n• Clarkista en una bodega, por Randstad: cierra este miércoles 23\nhttps://www.randstad.com.ar/trabajos/manejo-de-autoelevador_san-juan_47812139/\n\n🎓 ¿Te falta experiencia? La Asociación de Operadores de Maquinaria Pesada (AOMPE) dio cursos de una semana de hidrogrúa, topadora y camión. Costaban unos $700.000. Fechas 2027 a confirmar: 264 509 1753.\n\n⚠️ Nunca pagues ni pases códigos por un trabajo.\n\n¿Conocés a alguien que maneje máquinas? Mandale esto 👇\n\nFuentes: Comunicaciones Mineras, Tiempo de San Juan, Canal 13, Diario Huarpe, Diario de Cuyo y Randstad.\n\n#empleo #mineria #SanJuan #camioneros #maquinaPesada",
+ "caption": "💬 Nos escribieron por privado: «Soy operador de máquina pesada y camionero». Lo buscamos y acá está todo lo que encontramos 👇\n\n🚛 ¿Hay laburo para camioneros y operadores en San Juan?\n\n🆕 El 15/12, Vicuña abrió una búsqueda de operadores/as de motoniveladora y de vibrocompactador, con incorporación directa. La hace la consultora Inntek junto con el proyecto. Valoran experiencia en minería, secundario completo y licencia vigente. El mail para mandar el CV no salió publicado, así que cargalo en el portal oficial: vicunacorp.com/careers\n\n📈 Por qué hay laburo: Vicuña ya tiene 300 operadores propios y suma 36 equipos nuevos, entre ellos 12 camiones Komatsu, hasta abril de 2027. En 2027 arranca la construcción de la mina. Según Diario Huarpe, un operador que arranca puede superar los $2.000.000.\n\n🪪 Qué piden (búsquedas de este año):\n• Vicuña, operador múltiple: licencia profesional C1, C2, C3, E1 o E2, 5 años de experiencia con equipos de mina o camiones grandes\n• Veladero, camiones de mina: licencia E1 o superior\n• Secundario completo y roster 14x14\n\n📌 Dónde cargar tu CV:\n• Vicuña: vicunacorp.com/careers\n• Veladero (Barrick): jobs.barrick.com\n• Gualcamayo (Minas Argentinas): minasargentinas.com/work-with-us\n• Clarkista en una bodega, por Randstad: cierra este miércoles 23\nhttps://www.randstad.com.ar/trabajos/manejo-de-autoelevador_san-juan_47812139/\n\n🎓 ¿Te falta experiencia? La Asociación de Operadores de Maquinaria Pesada (AOMPE) dio cursos de una semana de hidrogrúa, topadora y camión. Costaban unos $700.000. Fechas 2027 a confirmar: 264 509 1753.\n\n⚠️ Nunca pagues ni pases códigos por un trabajo.\n\n¿Conocés a alguien que maneje máquinas? Mandale esto 👇\n\n📩 ¿Buscás algo puntual? Escribinos por privado: contestamos todos los mensajes y, si hace falta, armamos un carrusel para vos.\n\nFuentes: Comunicaciones Mineras, Tiempo de San Juan, Canal 13, Diario Huarpe, Diario de Cuyo y Randstad.\n\n#empleo #mineria #SanJuan #camioneros #maquinaPesada",
  "alt_text": [
-  "Pepa Minera señala frente a una ruta de montaña con camiones. Texto: ¿Manejás camión o máquina pesada? Dónde te buscan en San Juan. Sello: Vicuña busca.",
+  "Pepa Minera señala frente a una ruta de montaña con camiones. Texto: ¿Hay laburo para camioneros y operadores? Nos consultaron y lo buscamos por vos. Sello: tu consulta.",
+  "Mensajes privados sin nombre. Un seguidor pregunta si puede dejar un currículum; Pepa responde que no recibe CV pero ayuda a buscar y pregunta a qué se dedica. Él contesta que es operador de máquina pesada y camionero, y Pepa le dice que le armó este carrusel.",
   "Lo nuevo, 15/12: Vicuña busca operadores de motoniveladora y vibrocompactador por la consultora Inntek. El mail no salió publicado: cargá el CV en vicunacorp.com/careers.",
   "Por qué hay laburo: Vicuña tiene 300 operadores y suma 36 equipos nuevos hasta abril de 2027. Un operador que arranca puede superar los 2 millones de pesos, según Diario Huarpe.",
   "Qué piden: licencia profesional C1 a E2 en Vicuña, E1 o superior en Veladero, experiencia, secundario completo y roster 14x14.",
   "Dónde cargar el CV: vicunacorp.com/careers, jobs.barrick.com, minasargentinas.com/work-with-us, y clarkista por Randstad hasta el 23/12.",
   "Cursos cortos de AOMPE: hidrogrúa, topadora y camión. Unos 700.000 pesos. Fechas 2027 a confirmar al 264 509 1753.",
-  "Pepa festeja. Texto: ¿Conocés a alguien que maneje máquinas? Mandale esto."
+  "Pepa festeja. Texto: ¿Conocés a alguien que maneje máquinas? Mandale esto. ¿Buscás algo puntual? Escribinos por privado."
  ],
  "fact_check": [
   {
