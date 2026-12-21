@@ -1,0 +1,246 @@
+{
+ "id": "2026-12-21-maquina-pesada-camioneros",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "ruta_camiones_pacifico",
+   "grade": "cobre",
+   "pose": "senalando",
+   "pose_height": 540,
+   "pose_dx": 240,
+   "kicker": "SAN JUAN · MINERÍA · EMPLEO",
+   "title": [
+    "¿Manejás",
+    "camión o",
+    "*máquina*",
+    "*pesada?*"
+   ],
+   "title_size": 104,
+   "sub": "Dónde te buscan en San Juan",
+   "sticker": [
+    [
+     "VICUÑA",
+     34
+    ],
+    [
+     "BUSCA",
+     34
+    ]
+   ],
+   "sticker_at": [
+    205,
+    1100
+   ],
+   "sticker_r": 150
+  },
+  {
+   "type": "points",
+   "bg": "mina_oro_sanjuan",
+   "kicker": "LO NUEVO · 15/12",
+   "title": "Vicuña busca operadores de máquinas viales",
+   "pose": "guino_senalando",
+   "pose_height": 360,
+   "bullet_size": 32,
+   "bullets": [
+    {
+     "text": "Operadores/as de motoniveladora y de vibrocompactador, con incorporación directa"
+    },
+    {
+     "text": "La búsqueda la hace la consultora Inntek, junto con Vicuña"
+    },
+    {
+     "text": "Valoran experiencia en minería, secundario completo y licencia vigente"
+    },
+    {
+     "text": "El mail para el CV no salió publicado: cargalo en vicunacorp.com/careers",
+     "warn": true
+    }
+   ],
+   "source": "Fuente: Comunicaciones Mineras (15/12)"
+  },
+  {
+   "type": "points",
+   "bg": "vicuna_frio",
+   "kicker": "POR QUÉ HAY LABURO",
+   "title": "Llegan más máquinas a la cordillera",
+   "pose": "sorprendida",
+   "pose_height": 360,
+   "bullet_size": 32,
+   "bullets": [
+    {
+     "text": "Vicuña ya tiene 300 operadores propios"
+    },
+    {
+     "text": "Suma 36 equipos nuevos, entre ellos 12 camiones Komatsu, hasta abril de 2027"
+    },
+    {
+     "text": "En 2027 arranca la construcción de la mina: más caminos y movimiento de suelos"
+    },
+    {
+     "text": "Un operador que arranca puede superar los $2.000.000, según Diario Huarpe"
+    }
+   ],
+   "source": "Fuentes: Tiempo de San Juan, Canal 13 y Diario Huarpe"
+  },
+  {
+   "type": "points",
+   "bg": "mina_sanjuan",
+   "kicker": "QUÉ PIDEN",
+   "title": "La licencia es la llave",
+   "pose": "pensando",
+   "pose_height": 360,
+   "bullet_size": 31,
+   "bullets": [
+    {
+     "text": "Vicuña (operador múltiple): licencia profesional C1, C2, C3, E1 o E2"
+    },
+    {
+     "text": "Veladero (camiones de mina): licencia E1 o superior"
+    },
+    {
+     "text": "Experiencia comprobable: en Vicuña pedían 5 años con equipos de mina o camiones grandes"
+    },
+    {
+     "text": "Secundario completo y disponibilidad para roster 14x14"
+    }
+   ],
+   "source": "Búsquedas de agosto y septiembre, vía Comunicaciones Mineras"
+  },
+  {
+   "type": "points",
+   "bg": "vicuna_tarde",
+   "kicker": "DÓNDE CARGAR TU CV",
+   "title": "Los portales oficiales de las mineras",
+   "pose": "explicando",
+   "pose_height": 340,
+   "bullet_size": 31,
+   "bullets": [
+    {
+     "text": "Vicuña: vicunacorp.com/careers"
+    },
+    {
+     "text": "Veladero (Barrick): jobs.barrick.com"
+    },
+    {
+     "text": "Gualcamayo (Minas Argentinas): minasargentinas.com/work-with-us"
+    },
+    {
+     "text": "Clarkista en una bodega, por Randstad: ¡cierra este miércoles 23!",
+     "warn": true
+    }
+   ],
+   "source": "Fuentes: Tiempo de San Juan y Randstad"
+  },
+  {
+   "type": "points",
+   "bg": "puna_ruta",
+   "kicker": "SI TE FALTA EXPERIENCIA",
+   "title": "Cursos cortos de máquina pesada",
+   "pose": "pala",
+   "pose_height": 360,
+   "bullet_size": 31,
+   "bullets": [
+    {
+     "text": "La Asociación de Operadores de Maquinaria Pesada (AOMPE) dio cursos de una semana"
+    },
+    {
+     "text": "Hidrogrúa, topadora y camión, con práctica y certificado"
+    },
+    {
+     "text": "Pedían ser mayor de 18 y tener registro hace al menos un año"
+    },
+    {
+     "text": "Costaban unos $700.000. Fechas 2027: a confirmar al 264 509 1753",
+     "warn": true
+    }
+   ],
+   "source": "Fuente: Diario de Cuyo (30/4/2026)"
+  },
+  {
+   "type": "cta",
+   "bg": "ruta_camiones_pacifico",
+   "pose": "festejando",
+   "pose_height": 420,
+   "bubble": "¡A rodar!",
+   "bubble_dy": 60,
+   "kicker": "COMPARTILO",
+   "title": "¿Conocés a alguien que maneje máquinas? Mandale esto",
+   "wrap": 860,
+   "bullets": [
+    "Nunca pagues ni pases códigos por un trabajo",
+    "Seguí a Pepa: cada semana, más laburos verificados"
+   ]
+  }
+ ],
+ "caption": "🚛 ¿Manejás camión o máquina pesada? Dónde te buscan en San Juan\n\n🆕 El 15/12, Vicuña abrió una búsqueda de operadores/as de motoniveladora y de vibrocompactador, con incorporación directa. La hace la consultora Inntek junto con el proyecto. Valoran experiencia en minería, secundario completo y licencia vigente. El mail para mandar el CV no salió publicado, así que cargalo en el portal oficial: vicunacorp.com/careers\n\n📈 Por qué hay laburo: Vicuña ya tiene 300 operadores propios y suma 36 equipos nuevos, entre ellos 12 camiones Komatsu, hasta abril de 2027. En 2027 arranca la construcción de la mina. Según Diario Huarpe, un operador que arranca puede superar los $2.000.000.\n\n🪪 Qué piden (búsquedas de este año):\n• Vicuña, operador múltiple: licencia profesional C1, C2, C3, E1 o E2, 5 años de experiencia con equipos de mina o camiones grandes\n• Veladero, camiones de mina: licencia E1 o superior\n• Secundario completo y roster 14x14\n\n📌 Dónde cargar tu CV:\n• Vicuña: vicunacorp.com/careers\n• Veladero (Barrick): jobs.barrick.com\n• Gualcamayo (Minas Argentinas): minasargentinas.com/work-with-us\n• Clarkista en una bodega, por Randstad: cierra este miércoles 23\nhttps://www.randstad.com.ar/trabajos/manejo-de-autoelevador_san-juan_47812139/\n\n🎓 ¿Te falta experiencia? La Asociación de Operadores de Maquinaria Pesada (AOMPE) dio cursos de una semana de hidrogrúa, topadora y camión. Costaban unos $700.000. Fechas 2027 a confirmar: 264 509 1753.\n\n⚠️ Nunca pagues ni pases códigos por un trabajo.\n\n¿Conocés a alguien que maneje máquinas? Mandale esto 👇\n\nFuentes: Comunicaciones Mineras, Tiempo de San Juan, Canal 13, Diario Huarpe, Diario de Cuyo y Randstad.\n\n#empleo #mineria #SanJuan #camioneros #maquinaPesada",
+ "alt_text": [
+  "Pepa Minera señala frente a una ruta de montaña con camiones. Texto: ¿Manejás camión o máquina pesada? Dónde te buscan en San Juan. Sello: Vicuña busca.",
+  "Lo nuevo, 15/12: Vicuña busca operadores de motoniveladora y vibrocompactador por la consultora Inntek. El mail no salió publicado: cargá el CV en vicunacorp.com/careers.",
+  "Por qué hay laburo: Vicuña tiene 300 operadores y suma 36 equipos nuevos hasta abril de 2027. Un operador que arranca puede superar los 2 millones de pesos, según Diario Huarpe.",
+  "Qué piden: licencia profesional C1 a E2 en Vicuña, E1 o superior en Veladero, experiencia, secundario completo y roster 14x14.",
+  "Dónde cargar el CV: vicunacorp.com/careers, jobs.barrick.com, minasargentinas.com/work-with-us, y clarkista por Randstad hasta el 23/12.",
+  "Cursos cortos de AOMPE: hidrogrúa, topadora y camión. Unos 700.000 pesos. Fechas 2027 a confirmar al 264 509 1753.",
+  "Pepa festeja. Texto: ¿Conocés a alguien que maneje máquinas? Mandale esto."
+ ],
+ "fact_check": [
+  {
+   "claim": "Vicuña/Inntek busca operadores de motoniveladora y vibrocompactador (15/12)",
+   "status": "atribuido",
+   "sources": [
+    "https://comunicacionesmineras.com/noticias/vicuna-busca-operadores-de-motoniveladoras-y-vibrocompactadores-para-incorporacion-directa-en-san-juan"
+   ],
+   "note": "Una sola fuente y sin mail publicado: se deriva al portal oficial de Vicuña."
+  },
+  {
+   "claim": "Vicuña tiene 300 operadores; 36 equipos nuevos con 12 Komatsu hasta abril 2027",
+   "status": "ok",
+   "sources": [
+    "http://www.tiempodesanjuan.com/mineria/vicuna-ya-tiene-300-operadores-y-los-prepara-para-el-dia-en-que-la-mina-empiece-a-producir_1790268814",
+    "https://www.canal13sanjuan.com/mineria/proyecto-vicuna-suma-300-nuevos-operadores-capacitados_a6ab5441af24c6ff379770cf3",
+    "https://www.canal13sanjuan.com/san-juan/el-proyecto-minero-vicuna-fortalece-su-operacion-en-san-juan-con-la-llegada-de-una-nueva-flota-de-gran-porte_a6ad23a3de560f3bfda2ee6e3",
+    "https://derecha.news/economia/vicuna-suma-12-camiones-komatsu-y-36-equipos-para-sus-trabajos-preparatorios-en-san-juan-202611215310"
+   ]
+  },
+  {
+   "claim": "Sueldo inicial de operador puede superar $2.000.000",
+   "status": "atribuido",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/mineria-en-san-juan-cuales-son-los-perfiles-profesionales-mas-buscados-2026101513550"
+   ]
+  },
+  {
+   "claim": "Requisitos de licencia Vicuña y Veladero",
+   "status": "ok",
+   "sources": [
+    "https://comunicacionesmineras.com/noticias/empleo-en-mineria-vicuna-y-veladero-abrieron-busquedas-para-incorporar-personal-en-san-juan",
+    "https://comunicacionesmineras.com/noticias/tres-busquedas-laborales-activas-en-san-juan"
+   ]
+  },
+  {
+   "claim": "Portales oficiales de CV",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/buscas-trabajo-en-mineria-las-empresas-que-reciben-cv-en-san-juan-y-como-postularte_1781039194"
+   ]
+  },
+  {
+   "claim": "Cursos AOMPE",
+   "status": "atribuido",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/san-juan/queres-trabajar-la-mineria-san-juan-contara-nuevos-cursos-operar-maquinaria-pesada-n6571974"
+   ],
+   "note": "Abril 2026; fechas 2027 a confirmar."
+  }
+ ],
+ "dropped": [
+  "Randstad operador/as de equipos fuera de ruta (47314678): ya no está publicado (410)",
+  "Qubix chofer profesional de camión: aviso de hace ~4 meses, no pude abrir la fuente",
+  "Grupo Gestión chofer: avisos viejos en agregadores",
+  "Dumandzic camino a Josemaría: aviso de 2025"
+ ]
+}
