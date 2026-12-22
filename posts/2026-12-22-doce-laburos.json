@@ -1,0 +1,274 @@
+{
+ "id": "2026-12-22-doce-laburos",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "vicuna_tarde",
+   "grade": "amanecer",
+   "pose": "festejando",
+   "pose_height": 540,
+   "pose_dx": 240,
+   "kicker": "SAN JUAN · EMPLEO · HOY 22/12",
+   "title": [
+    "*12 laburos*",
+    "para arrancar",
+    "el 2027"
+   ],
+   "title_size": 108,
+   "sub": "3 nuevos y 2 cierran mañana",
+   "sticker": [
+    [
+     "3",
+     80
+    ],
+    [
+     "NUEVOS",
+     32
+    ]
+   ],
+   "sticker_at": [
+    205,
+    1100
+   ],
+   "sticker_r": 150
+  },
+  {
+   "type": "job",
+   "pose": "senalando",
+   "kicker": "NUEVO · 1 DE 12",
+   "puesto": "Mecánico/a multifunción mina",
+   "empresa": "Veladero (Barrick)",
+   "lugar": "Iglesia, San Juan",
+   "jornada": "Operación en mina",
+   "requisitos": [
+    "Formación técnica en electromecánica",
+    "Experiencia con equipos de minería de gran porte",
+    "Mantenimiento y reparación de equipos"
+   ],
+   "postular": "En jobs.barrick.com, buscá «Veladero»",
+   "source": "Difundido el 14/12, sin fecha de cierre · Fuente: Comunicaciones Mineras",
+   "bg": "veladero_nevado"
+  },
+  {
+   "type": "points",
+   "bg": "mina_oro_sanjuan",
+   "kicker": "NUEVO · 2 DE 12",
+   "title": "Vicuña busca operadores de máquinas viales",
+   "pose": "explicando",
+   "pose_height": 360,
+   "bullet_size": 32,
+   "bullets": [
+    {
+     "text": "Operadores/as de motoniveladora y de vibrocompactador, con incorporación directa"
+    },
+    {
+     "text": "La búsqueda la hace la consultora Inntek, junto con Vicuña"
+    },
+    {
+     "text": "Valoran experiencia en minería, secundario completo y licencia vigente"
+    },
+    {
+     "text": "El mail para el CV no salió publicado: cargalo en vicunacorp.com/careers",
+     "warn": true
+    }
+   ],
+   "source": "Fuente: Comunicaciones Mineras (15/12)"
+  },
+  {
+   "type": "job",
+   "pose": "sorprendida",
+   "kicker": "NUEVO · 3 DE 12",
+   "puesto": "Hasta 100 jóvenes profesionales",
+   "empresa": "Banco Central (BCRA)",
+   "lugar": "Convocatoria nacional",
+   "jornada": "Sin experiencia · cierra el 4/1",
+   "requisitos": [
+    "Recibidos entre enero de 2023 y septiembre de 2026",
+    "Carrera universitaria de 4 años o más",
+    "Inglés intermedio",
+    "Economía, sistemas, ingeniería, contador y más"
+   ],
+   "postular": "Entrá desde la web oficial: bcra.gob.ar",
+   "source": "Antes de anotarte, consultá en qué ciudad se trabaja · Fuentes: BCRA y Tiempo de San Juan",
+   "bg": "runa_avenida"
+  },
+  {
+   "type": "points",
+   "kicker": "CIERRAN MAÑANA 23/12 · 4 Y 5 DE 12",
+   "title": "Últimas horas: 2 en bodega",
+   "bullets": [
+    {
+     "text": "Autoelevador (clarkista): 1 año reciente de experiencia, con referencias, y secundario completo",
+     "warn": true
+    },
+    {
+     "text": "Calidad: técnico/a enólogo/a, en alimentos o afines. Suma tener 1 año en el área",
+     "warn": true
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 350,
+   "bullet_size": 32,
+   "bg": "vinedo_sanjuan",
+   "source": "Fuente: Randstad. Publicado al 22/12"
+  },
+  {
+   "type": "points",
+   "kicker": "CIERRAN EL 30/12 · 6 A 8 DE 12",
+   "title": "3 en supermercados",
+   "bullets": [
+    {
+     "text": "Preventista: 6 meses o más en preventa. Full time"
+    },
+    {
+     "text": "Carniceros/as: experiencia en desposte, corte y mostrador. Part-time"
+    },
+    {
+     "text": "Técnico/a de mantenimiento: electricidad y frío, con movilidad propia. Part-time"
+    },
+    {
+     "text": "Los tres piden secundario completo"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 350,
+   "bullet_size": 32,
+   "bg": "mono_estantes",
+   "source": "Fuente: Randstad. Publicado al 22/12"
+  },
+  {
+   "type": "points",
+   "kicker": "CIERRAN EL 15/1 · 9 Y 10 DE 12",
+   "title": "2 en minería, de ayudante",
+   "bullets": [
+    {
+     "text": "Ayudante de terreno y muestreo: turno 14x14, aptitud para alta montaña y manejo de 4x4"
+    },
+    {
+     "text": "Ayudante y cortador/a de muestras: corte de testigos y manejo de cajas de sondaje"
+    }
+   ],
+   "pose": "pala",
+   "pose_height": 380,
+   "bullet_size": 34,
+   "bg": "mina_sanjuan",
+   "source": "Fuente: Randstad. Publicado al 22/12"
+  },
+  {
+   "type": "points",
+   "kicker": "CIERRAN EN ENERO · 11 Y 12 DE 12",
+   "title": "2 para técnicos e ingenieros",
+   "bullets": [
+    {
+     "text": "Técnico/a electrónico/a industrial: sensores, variadores y PLC. Hasta el 8/1"
+    },
+    {
+     "text": "Ingeniero/a de proyecto Jr.: 1 a 3 años en obras industriales o mineras y SAP. Hasta el 31/1"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 380,
+   "bullet_size": 34,
+   "bg": "mina_oro_sanjuan",
+   "source": "Fuente: Randstad. Publicado al 22/12"
+  },
+  {
+   "type": "points",
+   "kicker": "CÓMO ANOTARTE",
+   "title": "Paso a paso y sin estafas",
+   "bullets": [
+    {
+     "text": "Avisos 4 al 12: entrá a randstad.com.ar y buscá el puesto en San Juan"
+    },
+    {
+     "text": "Mandá el CV hoy, sin esperar al último día"
+    },
+    {
+     "text": "Tené a mano el analítico del secundario: varios avisos lo piden sí o sí"
+    },
+    {
+     "text": "Nunca pagues ni pases códigos para conseguir un trabajo",
+     "warn": true
+    }
+   ],
+   "pose": "pensando",
+   "pose_height": 350,
+   "bullet_size": 32,
+   "bg": "mono_caja",
+   "source": "Pepa difunde avisos: no recibe CV ni selecciona personal"
+  },
+  {
+   "type": "cta",
+   "bg": "vicuna_tarde",
+   "pose": "saltando",
+   "pose_height": 420,
+   "bubble": "¡Suerte!",
+   "bubble_dy": 60,
+   "kicker": "PASALO",
+   "title": "¿Qué laburo estás buscando?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos tu oficio en los comentarios",
+    "Mandáselo a quien esté buscando trabajo"
+   ]
+  }
+ ],
+ "caption": "💼 12 laburos para arrancar el 2027 en San Juan. Hay 3 nuevos y 2 cierran mañana.\n\n🆕 NUEVOS\n• Mecánico/a multifunción en Veladero → jobs.barrick.com\n• Operadores de motoniveladora y vibrocompactador en Vicuña → vicunacorp.com/careers\n• Hasta 100 jóvenes profesionales en el Banco Central, sin experiencia. Cierra el 4/1 → bcra.gob.ar (consultá en qué ciudad se trabaja)\n\n⏰ CIERRAN MAÑANA 23/12\n• Autoelevador (clarkista) y calidad, en bodega\n\n🛒 HASTA EL 30/12\n• Preventista, carniceros/as y técnico/a de mantenimiento\n\n⛏️ HASTA ENERO\n• Técnico/a electrónico/a: 8/1\n• Ayudante de terreno y cortador/a de muestras: 15/1\n• Ingeniero/a de proyecto Jr.: 31/1\n\n👉 Los de bodega, supermercados y enero se postulan en randstad.com.ar, buscando el puesto en San Juan.\n\n⚠️ Nunca pagues ni pases códigos por un trabajo. Pepa difunde avisos: no recibe CV.\n\n¿Qué laburo buscás? Contanos tu oficio 👇 y mandáselo a quien lo necesite.\n\nFuentes: Randstad, Comunicaciones Mineras, BCRA y Tiempo de San Juan. Revisado el 22/12.\n\n#empleo #SanJuan #trabajo #mineria #Veladero",
+ "alt_text": [
+  "Pepa festeja en la cordillera. Texto: 12 laburos para arrancar el 2027. 3 nuevos y 2 cierran mañana.",
+  "Mecánico/a multifunción mina. Veladero (Barrick). Formación técnica en electromecánica. Experiencia con equipos de minería de gran porte. Mantenimiento y reparación de equipos. En jobs.barrick.com, buscá «Veladero».",
+  "Vicuña busca operadores de máquinas viales. Operadores/as de motoniveladora y de vibrocompactador, con incorporación directa. La búsqueda la hace la consultora Inntek, junto con Vicuña. Valoran experiencia en minería, secundario completo y licencia vigente. El mail para el CV no salió publicado: cargalo en vicunacorp.com/careers.",
+  "Hasta 100 jóvenes profesionales. Banco Central (BCRA). Recibidos entre enero de 2023 y septiembre de 2026. Carrera universitaria de 4 años o más. Inglés intermedio. Economía, sistemas, ingeniería, contador y más. Entrá desde la web oficial: bcra.gob.ar.",
+  "Últimas horas: 2 en bodega. Autoelevador (clarkista): 1 año reciente de experiencia, con referencias, y secundario completo. Calidad: técnico/a enólogo/a, en alimentos o afines. Suma tener 1 año en el área.",
+  "3 en supermercados. Preventista: 6 meses o más en preventa. Full time. Carniceros/as: experiencia en desposte, corte y mostrador. Part-time. Técnico/a de mantenimiento: electricidad y frío, con movilidad propia. Part-time. Los tres piden secundario completo.",
+  "2 en minería, de ayudante. Ayudante de terreno y muestreo: turno 14x14, aptitud para alta montaña y manejo de 4x4. Ayudante y cortador/a de muestras: corte de testigos y manejo de cajas de sondaje.",
+  "2 para técnicos e ingenieros. Técnico/a electrónico/a industrial: sensores, variadores y PLC. Hasta el 8/1. Ingeniero/a de proyecto Jr.: 1 a 3 años en obras industriales o mineras y SAP. Hasta el 31/1.",
+  "Paso a paso y sin estafas. Avisos 4 al 12: entrá a randstad.com.ar y buscá el puesto en San Juan. Mandá el CV hoy, sin esperar al último día. Tené a mano el analítico del secundario: varios avisos lo piden sí o sí. Nunca pagues ni pases códigos para conseguir un trabajo.",
+  "¿Qué laburo estás buscando?. Contanos tu oficio en los comentarios. Mandáselo a quien esté buscando trabajo."
+ ],
+ "fact_check": [
+  {
+   "claim": "9 avisos de Randstad siguen publicados",
+   "status": "ok",
+   "note": "Las 9 páginas respondieron el 22/12; fechas de cierre según registro.json",
+   "sources": [
+    "https://www.randstad.com.ar/trabajos/san-juan/san-juan/"
+   ]
+  },
+  {
+   "claim": "Veladero: mecánico multifunción",
+   "status": "atribuido",
+   "note": "Difundido 14/12. No se pudo abrir el portal de Barrick para confirmar vigencia.",
+   "sources": [
+    "https://comunicacionesmineras.com/empleos/veladero-busca-un-mecanico-multifuncion-para-trabajar-en-su-operacion-minera-en-san-juan"
+   ]
+  },
+  {
+   "claim": "Vicuña: motoniveladora y vibrocompactador",
+   "status": "atribuido",
+   "sources": [
+    "https://comunicacionesmineras.com/noticias/vicuna-busca-operadores-de-motoniveladoras-y-vibrocompactadores-para-incorporacion-directa-en-san-juan"
+   ]
+  },
+  {
+   "claim": "BCRA hasta 100 profesionales, cierre 4/1",
+   "status": "ok",
+   "note": "El cierre 4/1 sale solo de Tiempo de San Juan",
+   "sources": [
+    "https://www.bcra.gob.ar/noticias/el-bcra-lanza-una-convocatoria-publica-para-incorporar-hasta-100-jovenes-profesionales-en-areas-estrategicas/",
+    "https://www.tiempodesanjuan.com/el-pais/uno-de-los-organismos-publicos-que-mejor-paga-en-el-pais-busca-hasta-100-recien-graduados-y-no-pide-experiencia_1797950044"
+   ]
+  }
+ ],
+ "dropped": [
+  "Operador de retropala (Servicios Industriales): aviso del 16/11, más de 15 días",
+  "Oficial eléctrico (Chiconi) y Bechtel: 25/11",
+  "Médico laboral Gualcamayo: 6/12",
+  "Pocito depósito y reparto: solo WhatsApp"
+ ]
+}
