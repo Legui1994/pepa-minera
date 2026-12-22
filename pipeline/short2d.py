@@ -192,7 +192,7 @@ class Peli:
             if not g[0]['start'] - .04 <= t < fin: continue
             sz = 92; X = [w['text'].upper() for w in g]
             while tw(' '.join(X), F(sz)) > 900: sz -= 3
-            tot = tw(' '.join(X), F(sz)); x = (W - tot) / 2; y = s.ep.get('sub_y', 1440); sp = tw(' ', F(sz)); d = ImageDraw.Draw(fr); act = max([k for k, w in enumerate(g) if w['start'] - .04 <= t] + [0])
+            tot = tw(' '.join(X), F(sz)); x = (W - tot) / 2; y = next((h['sub_y'] for h in s.S if h['start'] <= t < h['end'] and 'sub_y' in h), s.ep.get('sub_y', 1440)); sp = tw(' ', F(sz)); d = ImageDraw.Draw(fr); act = max([k for k, w in enumerate(g) if w['start'] - .04 <= t] + [0])
             for k, w in enumerate(X):
                 l = tw(w, F(sz)); up = 10 * math.sin(math.pi * clamp((t - g[k]['start'] + .04) / .22)) if k == act else 0
                 d.text((x, y - up), w, font=F(sz), anchor='lm', fill=GOLD if k == act else (255, 255, 255), stroke_width=11, stroke_fill=INK); x += l + sp

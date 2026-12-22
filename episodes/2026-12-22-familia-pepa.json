@@ -1,0 +1,395 @@
+{
+ "id": "2026-12-22-familia-pepa",
+ "title": "La familia de Pepa Minera",
+ "audio": "audio/2026-12-22-familia-pepa.wav",
+ "words": "build/2026-12-22-familia-pepa_words.json",
+ "visemes": "build/2026-12-22-familia-pepa_visemes.json",
+ "tail": 2.0,
+ "sub_y": 1500,
+ "hops": [
+  6.0,
+  24.7
+ ],
+ "turnos": [
+  {
+   "quien": "tito",
+   "start": 0.08,
+   "end": 7.232
+  },
+  {
+   "quien": "pepita",
+   "start": 7.432,
+   "end": 11.043
+  },
+  {
+   "quien": "tito",
+   "start": 11.243,
+   "end": 14.819
+  },
+  {
+   "quien": "pepita",
+   "start": 15.019,
+   "end": 16.642
+  },
+  {
+   "quien": "tito",
+   "start": 16.842,
+   "end": 20.249
+  },
+  {
+   "quien": "pepita",
+   "start": 20.449,
+   "end": 23.461
+  },
+  {
+   "quien": "tito",
+   "start": 23.661,
+   "end": 25.542
+  },
+  {
+   "quien": "pepita",
+   "start": 25.742,
+   "end": 28.542
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "bg": "mina_sanjuan",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.72,
+     "x": 540,
+     "feet": 1800,
+     "entra": false
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 0,
+     "end": 0.84,
+     "lines": [
+      "¿Y ESTA VOZ?"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 134,
+     "y": 360
+    },
+    {
+     "type": "gancho",
+     "start": 0.86,
+     "lines": [
+      "¡NO SOY",
+      "PEPA!"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 150,
+     "y": 370
+    }
+   ]
+  },
+  {
+   "start": 2.38,
+   "bg": "vicuna_tarde",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.45,
+     "x": 540,
+     "feet": 1730
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 2.6,
+     "kicker": "EL HERMANO MAYOR",
+     "value": "Tito",
+     "sub": "",
+     "y": 380
+    }
+   ]
+  },
+  {
+   "start": 4.34,
+   "bg": "vicuna_tarde",
+   "fx": 0.3,
+   "elenco": [
+    {
+     "quien": "pepa",
+     "pose": "saludo",
+     "scale": 0.98,
+     "x": 810,
+     "feet": 1420,
+     "boca": "X"
+    },
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.2,
+     "x": 310,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 4.5,
+     "end": 5.28,
+     "lines": [
+      "MÁS ALTO"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 130,
+     "y": 370
+    },
+    {
+     "type": "gancho",
+     "start": 5.3,
+     "end": 6.0,
+     "lines": [
+      "DE COBRE"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 130,
+     "y": 370
+    },
+    {
+     "type": "gancho",
+     "start": 6.02,
+     "lines": [
+      "¡Y MÁS FACHERO!"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 100,
+     "y": 370
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 7.38,
+   "bg": "runa_vereda",
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_festejando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1690
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 7.6,
+     "kicker": "LA MÁS CHIQUITA",
+     "value": "Pepita",
+     "sub": "",
+     "y": 400,
+     "color": [
+      214,
+      44,
+      88
+     ]
+    }
+   ]
+  },
+  {
+   "start": 11.14,
+   "bg": "ruta_camiones_pacifico",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.15,
+     "x": 325,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 0.86,
+     "x": 815,
+     "feet": 1420,
+     "retraso": 0.25
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 11.4,
+     "kicker": "¿Y PEPA?",
+     "value": "Buscando noticias",
+     "sub": "",
+     "y": 380,
+     "color": [
+      30,
+      128,
+      128
+     ]
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 14.92,
+   "bg": "estudio_noticias",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.1,
+     "x": 300,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 0.95,
+     "x": 790,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 15.1,
+     "lines": [
+      "¿QUÉ CONTAMOS?"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 100,
+     "y": 380
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 16.75,
+   "bg": "mina_sanjuan",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.1,
+     "x": 300,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 0.86,
+     "x": 800,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "lista",
+     "start": 16.8,
+     "y": 230,
+     "rows": [
+      [
+       17.0,
+       "Noticias de San Juan"
+      ],
+      [
+       18.25,
+       "Minería"
+      ],
+      [
+       19.15,
+       "Ofertas de laburo"
+      ]
+     ]
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 20.35,
+   "bg": "estudio_noticias",
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 1.4,
+     "x": 540,
+     "feet": 1680
+    }
+   ],
+   "items": [
+    {
+     "type": "sello",
+     "start": 21.9,
+     "lines": [
+      "FUENTES",
+      "A LA VISTA"
+     ],
+     "y": 430
+    }
+   ]
+  },
+  {
+   "start": 23.55,
+   "bg": "mina_oro_sanjuan",
+   "confeti": 25.8,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 0.93,
+     "x": 205,
+     "feet": 1420,
+     "salta": true
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_festejando",
+     "scale": 0.68,
+     "x": 893,
+     "feet": 1420,
+     "retraso": 0.4,
+     "salta": true
+    },
+    {
+     "quien": "pepa",
+     "pose": "festejando",
+     "scale": 0.95,
+     "x": 590,
+     "feet": 1420,
+     "boca": "D",
+     "retraso": 0.2,
+     "salta": true
+    }
+   ],
+   "items": [
+    {
+     "type": "seguir",
+     "start": 23.9,
+     "press": 26.6,
+     "sub": "Ahora somos tres",
+     "y": 330
+    }
+   ],
+   "sub_y": 1530
+  }
+ ]
+}
