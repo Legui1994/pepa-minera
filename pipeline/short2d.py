@@ -93,6 +93,20 @@ def sello(l1, l2):
 def boton(txt, c):
     w = int(tw(txt, F(76))) + 130; im = box(w, 140, c, 70, 9); ImageDraw.Draw(im).text((w / 2, 68), txt, font=F(76), fill=CREAM, anchor='mm'); return shadowed(im)
 
+@lru_cache(None)
+def anio(n, w=640):   # cartel de años tipo reloj de estación
+    im = box(w, 250, (52, 34, 28), 44, 9); d = ImageDraw.Draw(im); t = str(n); cw = (w - 60) / 4
+    for i, c in enumerate(t):
+        x = 30 + i * cw; d.rounded_rectangle([x + 6, 28, x + cw - 6, 222], 22, fill=CREAM, outline=INK, width=6); d.text((x + cw / 2, 124), c, font=F(172), fill=INK, anchor='mm'); d.line([(x + 9, 125), (x + cw - 9, 125)], fill=(150, 120, 90), width=4)
+    return shadowed(im)
+
+@lru_cache(None)
+def linea(anios, k):   # línea de tiempo; k = avance en décimas de tramo
+    w = 940; im = Image.new('RGBA', (w, 150)); d = ImageDraw.Draw(im); n = len(anios); X = [70 + i * (w - 140) / (n - 1) for i in range(n)]; px = X[0] + (X[-1] - X[0]) * k / (10 * (n - 1))
+    d.rounded_rectangle([X[0] - 12, 34, X[-1] + 12, 58], 12, fill=INK); d.rounded_rectangle([X[0] - 7, 39, max(px, X[0]) + 7, 53], 7, fill=GOLD)
+    for x, a in zip(X, anios): on = x <= px + 1; d.ellipse([x - 25, 21, x + 25, 71], fill=GOLD if on else CREAM, outline=INK, width=8); d.text((x, 80), str(a), font=F(46), fill=GOLD if on else (255, 255, 255), stroke_width=8, stroke_fill=INK, anchor='ma')
+    return im
+
 def put(fr, im, cx, cy, s=1., rot=0., a=1.):
     if s <= .02 or a <= .01: return
     if abs(s - 1) > .004: im = im.resize((max(1, round(im.width * s)), max(1, round(im.height * s))), Image.BILINEAR)
@@ -164,6 +178,11 @@ class Peli:
                     if v < 0: continue
                     q = back(clamp(v / .4)); tx = W / 2 + (j - (n - 1) / 2) * it.get('gap', 250); rot = (-(j - (n - 1) / 2)) * 7
                     put(fr, tapa(f, it.get('w', 400)), tx + (1 - q) * 900 * (1 if j % 2 else -1), y + 14 * abs(j - (n - 1) / 2) ** 1.5 + 8 * math.sin(t * 2 + j), .8 + .2 * q, rot + (1 - q) * 50, a)
+            elif T == 'anio':   # {de, a, dur}: el contador corre hasta el año
+                q = clamp((u - .1) / it.get('dur', .9)); n = round(it['de'] + (it['a'] - it['de']) * out3(q)); put(fr, anio(n), W / 2, y + (7 * math.sin(t * 60) if q < 1 else 0), k * (1.06 if q < 1 else 1), 0, a)
+            elif T == 'linea': put(fr, linea(tuple(it['anios']), round(10 * (it['de'] + (it['a'] - it['de']) * out3(clamp(u / 1.0))))), W / 2, y, 1, 0, a)
+            elif T == 'numero':   # {hasta, pre, post, kicker, sub}: número que sube
+                q = out3(clamp((u - .15) / it.get('dur', 1.1))); n = f"{round(it['hasta'] * q / it.get('paso', 1)) * it.get('paso', 1):,}".replace(',', '.'); put(fr, tarjeta(it['kicker'], it.get('pre', '') + n + it.get('post', ''), it.get('sub', ''), tuple(it.get('color', COPPER))), W / 2, y, k, w * .6, a)
             elif T == 'lista':
                 for j, (st, tx) in enumerate(it['rows']):
                     if t >= st: q = back(clamp((t - st) / .28)); put(fr, renglon(tx, alerta=it.get('alerta', False)), W / 2 - (1 - q) * 700, y + j * 150, 1, 0, a)
@@ -184,7 +203,7 @@ class Peli:
         for x in hops:
             q = (t - x + .06) / .34
             if 0 < q < 1: h = max(h, math.sin(math.pi * q))
-        land = max([math.exp(-(t - x - .28) * 13) * (t - x > .28) for x in hops] + [0]) * .055
+        land = max([math.exp(-max(0, t - x - .28) * 13) * (t - x > .28) for x in hops] + [0]) * .055
         sy = (1 + .035 * en + .035 * h - land + .008 * math.sin(t * 4.2 + ph)) * (.72 + .28 * back(inn)); sx = (1 - .018 * en - .02 * h + land * .8) * (.9 + .1 * back(inn))
         rot = 2.6 * math.sin(t * 2.5 + ph) * (.45 + en * .7) + 1.2 * math.sin(t * 5.7 + ph); z = 1 + .05 * out3(clamp(u / max(1., sh['end'] - sh['start'])))
         bw, bh = round(b.width * sx * z), round(b.height * sy * z); b = b.resize((bw, bh), Image.BILINEAR)
@@ -224,7 +243,7 @@ class Peli:
 M = None
 def tramo(a):
     ep, k, n = a; m = Peli(ep); o = P(f"build/_{ep['id']}_{k}.mp4"); a, b = m.N * k // n, m.N * (k + 1) // n
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-threads', '1', '-pix_fmt', 'yuv420p', o], stdin=subprocess.PIPE)
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', str(ep.get('crf', 18)), '-threads', '1', '-pix_fmt', 'yuv420p', o], stdin=subprocess.PIPE)
     for f in range(a, b): p.stdin.write(m.cuadro(f).tobytes())
     p.stdin.close(); p.wait(); return o
 
@@ -237,6 +256,8 @@ def sonido(m, out):
             if T == 'tapas': ev += [(it['start'] + j * it.get('step', .45), 'whoosh') for j in range(len(it['files']))]
             elif T == 'lista': ev += [(st, 'pop') for st, _ in it['rows']]
             elif T == 'sello': ev.append((it['start'] + .13, 'sello'))
+            elif T == 'anio': ev += [(it['start'] + .1 + it.get('dur', .9) * j / 9, 'tic') for j in range(9)] + [(it['start'] + .1 + it.get('dur', .9), 'sello')]
+            elif T == 'linea': pass
             else: ev.append((it['start'], 'pop_globo' if T == 'chat' else 'pop'))
             if T == 'seguir': ev.append((it['press'], 'pop'))
     ev += [(x, 'boing') for x in m.hops[:2]]

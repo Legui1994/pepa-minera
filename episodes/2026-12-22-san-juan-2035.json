@@ -1,0 +1,916 @@
+{
+ "id": "2026-12-22-san-juan-2035",
+ "title": "San Juan 2035 · mini documental",
+ "audio": "audio/2026-12-22-san-juan-2035.wav",
+ "words": "build/2026-12-22-san-juan-2035_words.json",
+ "visemes": "build/2026-12-22-san-juan-2035_visemes.json",
+ "tail": 2.0,
+ "crf": 23,
+ "sub_y": 1500,
+ "turnos": [
+  {
+   "quien": "tito",
+   "start": 0.08,
+   "end": 4.122
+  },
+  {
+   "quien": "pepita",
+   "start": 4.322,
+   "end": 6.969
+  },
+  {
+   "quien": "tito",
+   "start": 7.169,
+   "end": 14.525
+  },
+  {
+   "quien": "pepita",
+   "start": 14.725,
+   "end": 16.247
+  },
+  {
+   "quien": "tito",
+   "start": 16.447,
+   "end": 21.496
+  },
+  {
+   "quien": "tito",
+   "start": 21.696,
+   "end": 28.69
+  },
+  {
+   "quien": "tito",
+   "start": 28.89,
+   "end": 35.105
+  },
+  {
+   "quien": "tito",
+   "start": 35.305,
+   "end": 39.326
+  },
+  {
+   "quien": "pepita",
+   "start": 39.526,
+   "end": 41.207
+  },
+  {
+   "quien": "tito",
+   "start": 41.407,
+   "end": 45.876
+  },
+  {
+   "quien": "pepita",
+   "start": 46.076,
+   "end": 48.715
+  },
+  {
+   "quien": "tito",
+   "start": 48.915,
+   "end": 56.149
+  },
+  {
+   "quien": "pepita",
+   "start": 56.349,
+   "end": 57.841
+  },
+  {
+   "quien": "tito",
+   "start": 58.041,
+   "end": 64.871
+  },
+  {
+   "quien": "pepita",
+   "start": 65.071,
+   "end": 67.291
+  },
+  {
+   "quien": "tito",
+   "start": 67.491,
+   "end": 72.426
+  },
+  {
+   "quien": "pepita",
+   "start": 72.626,
+   "end": 76.742
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "bg": "sanjuan_2035",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.55,
+     "x": 540,
+     "feet": 1740,
+     "entra": false
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 0,
+     "end": 1.5,
+     "lines": [
+      "SAN JUAN",
+      "2035"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 150,
+     "y": 370
+    },
+    {
+     "type": "anio",
+     "start": 1.5,
+     "de": 2026,
+     "a": 2035,
+     "y": 400
+    }
+   ]
+  },
+  {
+   "start": 3.0,
+   "bg": "sanjuan_2035",
+   "fx": 0.2,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.55,
+     "x": 540,
+     "feet": 1740,
+     "entra": false
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 3.05,
+     "lines": [
+      "¿CÓMO ES",
+      "SAN JUAN?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 138,
+     "y": 370
+    }
+   ]
+  },
+  {
+   "start": 4.22,
+   "bg": "runa_vereda",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_festejando",
+     "scale": 0.88,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 5.5,
+     "lines": [
+      "¿VIAJAMOS",
+      "AL FUTURO?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 122,
+     "y": 380
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 7.08,
+   "bg": "mina_sanjuan",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.4,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "linea",
+     "start": 7.3,
+     "anios": [
+      2026,
+      2028,
+      2030,
+      2034,
+      2035
+     ],
+     "de": 0,
+     "a": 0,
+     "y": 215
+    },
+    {
+     "type": "gancho",
+     "start": 8.0,
+     "end": 9.2,
+     "lines": [
+      "PRIMERO, HOY"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 120,
+     "y": 430
+    },
+    {
+     "type": "tarjeta",
+     "start": 9.3,
+     "end": 12.1,
+     "kicker": "ARGENTINA",
+     "value": "Sin cobre",
+     "sub": "No produce desde 2018",
+     "y": 510,
+     "color": [
+      200,
+      55,
+      40
+     ]
+    },
+    {
+     "type": "tarjeta",
+     "start": 12.2,
+     "kicker": "SAN JUAN",
+     "value": "3 gigantes",
+     "sub": "Vicuña · Los Azules · El Pachón",
+     "y": 510
+    }
+   ]
+  },
+  {
+   "start": 14.6,
+   "bg": "runa_avenida",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 0.88,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 14.75,
+     "lines": [
+      "¿PARA QUÉ",
+      "SIRVE?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 128,
+     "y": 380
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 16.35,
+   "bg": "runa_avenida",
+   "fx": 0.2,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 0.88,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "lista",
+     "start": 16.4,
+     "end": 19.75,
+     "y": 230,
+     "rows": [
+      [
+       16.75,
+       "Cables"
+      ],
+      [
+       17.5,
+       "Celulares"
+      ],
+      [
+       18.5,
+       "Autos eléctricos"
+      ]
+     ]
+    },
+    {
+     "type": "gancho",
+     "start": 19.85,
+     "lines": [
+      "¡EL MUNDO",
+      "NOS MIRA!"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 128,
+     "y": 390
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 21.6,
+   "bg": "vicuna_frio",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "linea",
+     "start": 21.8,
+     "anios": [
+      2026,
+      2028,
+      2030,
+      2034,
+      2035
+     ],
+     "de": 0,
+     "a": 1,
+     "y": 215
+    },
+    {
+     "type": "anio",
+     "start": 21.8,
+     "de": 2026,
+     "a": 2028,
+     "y": 450,
+     "end": 23.3
+    },
+    {
+     "type": "tarjeta",
+     "start": 23.4,
+     "end": 24.95,
+     "kicker": "VICUÑA",
+     "value": "En plena obra",
+     "sub": "Iglesia, San Juan",
+     "y": 510
+    },
+    {
+     "type": "numero",
+     "start": 25.05,
+     "kicker": "EN EL PICO DE OBRA",
+     "pre": "+",
+     "hasta": 10000,
+     "paso": 100,
+     "sub": "trabajadores, según la empresa",
+     "y": 510,
+     "color": [
+      30,
+      128,
+      128
+     ]
+    }
+   ]
+  },
+  {
+   "start": 28.8,
+   "bg": "vicuna_amanecer",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_festejando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "linea",
+     "start": 28.9,
+     "anios": [
+      2026,
+      2028,
+      2030,
+      2034,
+      2035
+     ],
+     "de": 1,
+     "a": 2,
+     "y": 215
+    },
+    {
+     "type": "anio",
+     "start": 28.95,
+     "de": 2028,
+     "a": 2030,
+     "y": 450,
+     "end": 30.2
+    },
+    {
+     "type": "tarjeta",
+     "start": 30.3,
+     "end": 32.45,
+     "kicker": "VICUÑA",
+     "value": "¡Primer cobre!",
+     "sub": "Meta: segundo semestre de 2030",
+     "y": 510
+    },
+    {
+     "type": "tarjeta",
+     "start": 32.55,
+     "kicker": "SI TODO VA BIEN",
+     "value": "Los Azules",
+     "sub": "Falta su decisión final de inversión",
+     "y": 510,
+     "color": [
+      30,
+      128,
+      128
+     ]
+    }
+   ]
+  },
+  {
+   "start": 35.2,
+   "bg": "veladero_nevado",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "linea",
+     "start": 35.3,
+     "anios": [
+      2026,
+      2028,
+      2030,
+      2034,
+      2035
+     ],
+     "de": 2,
+     "a": 3,
+     "y": 215
+    },
+    {
+     "type": "anio",
+     "start": 35.3,
+     "de": 2030,
+     "a": 2034,
+     "y": 450,
+     "end": 37.05
+    },
+    {
+     "type": "tarjeta",
+     "start": 37.15,
+     "kicker": "CALINGASTA",
+     "value": "El Pachón",
+     "sub": "Meta: producir en 2034",
+     "y": 510
+    }
+   ]
+  },
+  {
+   "start": 39.42,
+   "bg": "sanjuan_2035",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_festejando",
+     "scale": 0.88,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "linea",
+     "start": 39.5,
+     "anios": [
+      2026,
+      2028,
+      2030,
+      2034,
+      2035
+     ],
+     "de": 3,
+     "a": 4,
+     "y": 215
+    },
+    {
+     "type": "anio",
+     "start": 39.55,
+     "de": 2034,
+     "a": 2035,
+     "y": 440
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 41.3,
+   "bg": "sanjuan_2035",
+   "fx": 0.8,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "numero",
+     "start": 41.9,
+     "kicker": "COBRE EN 2035: HASTA",
+     "pre": "US$ ",
+     "hasta": 20000,
+     "paso": 100,
+     "post": " M",
+     "dur": 1.7,
+     "sub": "Proyección del gobierno de San Juan (15.000 a 20.000)",
+     "y": 400
+    }
+   ]
+  },
+  {
+   "start": 45.98,
+   "bg": "runa_atardecer",
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 1.3,
+     "x": 540,
+     "feet": 1690
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 47.1,
+     "lines": [
+      "¿Y EN EL",
+      "BARRIO?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 138,
+     "y": 380
+    }
+   ],
+   "fx": 0.35
+  },
+  {
+   "start": 48.8,
+   "bg": "runa_atardecer",
+   "fx": 0.35,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 0.88,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "lista",
+     "start": 49.9,
+     "end": 53.5,
+     "y": 230,
+     "rows": [
+      [
+       50.2,
+       "Más obras y talleres"
+      ],
+      [
+       51.4,
+       "Comercios"
+      ],
+      [
+       52.2,
+       "Hoteles y transporte"
+      ]
+     ]
+    },
+    {
+     "type": "tarjeta",
+     "start": 53.6,
+     "kicker": "SE PUEDE NOTAR",
+     "value": "Estudiar acá",
+     "sub": "y quedarse en San Juan",
+     "y": 390,
+     "color": [
+      30,
+      128,
+      128
+     ]
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 56.25,
+   "bg": "agua_cordillera",
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 1.3,
+     "x": 540,
+     "feet": 1690
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 56.4,
+     "lines": [
+      "¿ES SEGURO?"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 134,
+     "y": 380
+    }
+   ]
+  },
+  {
+   "start": 57.6,
+   "bg": "agua_cordillera",
+   "fx": 0.8,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "sello",
+     "start": 57.64,
+     "end": 58.45,
+     "lines": [
+      "NO",
+      "TODAVÍA NO"
+     ],
+     "y": 420
+    },
+    {
+     "type": "lista",
+     "start": 58.5,
+     "y": 290,
+     "alerta": true,
+     "rows": [
+      [
+       58.6,
+       "Inversión final"
+      ],
+      [
+       60.7,
+       "El precio del cobre"
+      ],
+      [
+       62.7,
+       "Agua y glaciares"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 64.98,
+   "bg": "runa_vereda",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 0.88,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 65.4,
+     "lines": [
+      "EL FUTURO",
+      "NO VIENE SOLO"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 106,
+     "y": 380
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 67.38,
+   "bg": "runa_vereda",
+   "fx": 0.8,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_festejando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 68.4,
+     "end": 69.7,
+     "lines": [
+      "¡SE PREPARA!"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 128,
+     "y": 390
+    },
+    {
+     "type": "tarjeta",
+     "start": 69.8,
+     "kicker": "EMPEZÁ HOY",
+     "value": "Capacitate",
+     "sub": "y llegás mejor parado",
+     "y": 400,
+     "color": [
+      30,
+      128,
+      128
+     ]
+    }
+   ]
+  },
+  {
+   "start": 72.5,
+   "bg": "sanjuan_2035",
+   "confeti": 75.7,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_festejando",
+     "scale": 0.88,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 72.8,
+     "end": 75.7,
+     "lines": [
+      "¿DÓNDE TE VES",
+      "EN 2035?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 112,
+     "y": 390
+    },
+    {
+     "type": "tarjeta",
+     "start": 75.8,
+     "kicker": "COMENTÁ ACÁ ABAJO",
+     "value": "¡Contanos!",
+     "sub": "Seguí a Pepa Minera",
+     "y": 390
+    }
+   ],
+   "sub_y": 1530
+  }
+ ],
+ "fact_check": [
+  {
+   "claim": "Argentina sin producción de cobre desde 2018",
+   "sources": [
+    "https://argentina.gob.ar/sites/default/files/2021/03/dt_6_-_oportunidades_y_desafios_de_la_mineria_en_argentina_0.pdf",
+    "https://gbm.com/media/noticia/exportaciones-de-cobre-de-provincia-argentina-de-san-juan-podrian-llegar-a-20-000-million-en-2035-ministro/"
+   ]
+  },
+  {
+   "claim": "Vicuña: >10.000 trabajadores en el pico 2028-2030; primer cobre 2.º semestre 2030",
+   "sources": [
+    "posts/2026-12-13-carreras-mineria.json",
+    "https://www.ambito.com/energia/bhp-y-lundin-confirmaron-una-inversion-us8700-millones-desarrollar-el-proyecto-cobre-vicuna-san-juan-n6352006"
+   ]
+  },
+  {
+   "claim": "Los Azules: meta 2030, FID mediados 2027",
+   "sources": [
+    "https://www.bloomberglinea.com/latinoamerica/argentina/mcewen-consigue-us240-millones-para-acelerar-el-mega-proyecto-de-cobre-argentino-los-azules/",
+    "https://www.reporteminero.cl/noticia/noticias/2026/03/los-azules-construccion-2027-produccion-cobre-2030"
+   ]
+  },
+  {
+   "claim": "El Pachón: meta 2034",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/cuyominero/glencore-quiere-tener-en-produccion-el-pachon-en-2034-y-planea-construir-desde-2029-1808768.html",
+    "https://portalinnova.cl/glencore-preve-iniciar-en-2029-la-construccion-de-el-pachon/"
+   ]
+  },
+  {
+   "claim": "Exportaciones de cobre 2035: 15.000 a 20.000 M USD (ministro)",
+   "sources": [
+    "https://gbm.com/media/noticia/exportaciones-de-cobre-de-provincia-argentina-de-san-juan-podrian-llegar-a-20-000-million-en-2035-ministro/",
+    "https://www.dipromin.com/noticias/mineria/san-juan-apuesta-a-liderar-el-cobre-en-argentina-con-exportaciones-de-hasta-us20-000-millones-hacia-2035"
+   ]
+  }
+ ]
+}
