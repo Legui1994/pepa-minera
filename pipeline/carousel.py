@@ -369,9 +369,10 @@ def slide_points(s, i, n):
     for l in wrap(d, s['title'], f, W - 2 * M):
         d.text((M, y), l, font=f, fill=INK); y += 72
     y += 26; fb = font('bold', s.get('bullet_size', 37)); lh = round(fb.size * 1.24); k = 0
-    for b in s['bullets']:
+    for q, b in enumerate(s['bullets']):
+        if q and b.get('warn') and not s['bullets'][q - 1].get('warn'): y += 10   # aire antes del recuadro rojo
         lines = wrap(d, b['text'], fb, W - 2 * M - 120)
-        hh = len(lines) * lh
+        hh = max(len(lines) * lh, 50)   # la ficha del número mide más que un renglón
         if b.get('warn'):
             d.rounded_rectangle([M - 8, y - 18, W - M + 8, y + hh + 14], 22, fill=(255, 228, 205), outline=RED, width=5)
             d.ellipse([M + 8, y - 2, M + 64, y + 54], fill=RED, outline=INK, width=5)

@@ -1,0 +1,199 @@
+{
+ "id": "2026-12-22-marejadas-chile",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "mar_marejada",
+   "grade": "frio",
+   "pose": "preocupada",
+   "pose_height": 520,
+   "pose_dx": 250,
+   "kicker": "CHILE · LA SERENA Y COQUIMBO",
+   "title": [
+    "¿Navidad",
+    "en Chile?",
+    "*Ojo con el mar*"
+   ],
+   "title_size": 108,
+   "sub": "Alerta por marejadas fuertes",
+   "sticker": [
+    [
+     "23 AL 27",
+     44
+    ],
+    [
+     "DICIEMBRE",
+     26
+    ]
+   ],
+   "sticker_at": [
+    205,
+    1130
+   ],
+   "sticker_r": 145
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ PASA",
+   "title": "Olas fuertes justo en las fiestas",
+   "bullets": [
+    {
+     "text": "La Armada de Chile avisó marejadas anormales del miércoles 23 al domingo 27"
+    },
+    {
+     "text": "Puede haber olas grandes y agua que avance sobre la costa"
+    },
+    {
+     "text": "También puede haber daños en las bahías más expuestas"
+    }
+   ],
+   "pose": "sorprendida",
+   "pose_height": 370,
+   "bullet_size": 33,
+   "bg": "mar_marejada",
+   "source": "Fuentes: Armada de Chile, vía Tiempo de San Juan; Mi Radio (22/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "CUÁNDO",
+   "title": "Los peores días y horarios",
+   "bullets": [
+    {
+     "text": "Lo más fuerte: jueves 24, viernes 25 y sábado 26",
+     "warn": true
+    },
+    {
+     "text": "De día: entre las 11 y las 13"
+    },
+    {
+     "text": "De noche: entre las 23 y la 1"
+    },
+    {
+     "text": "Son los picos por la marea alta, pero el riesgo sigue todo el día"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 370,
+   "bullet_size": 33,
+   "bg": "mar_noche",
+   "source": "Fuentes: Armada de Chile, vía Tiempo de San Juan; Mi Radio (22/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "DÓNDE",
+   "title": "No es solo La Serena",
+   "bullets": [
+    {
+     "text": "La Serena y Coquimbo están dentro del aviso"
+    },
+    {
+     "text": "Abarca la costa desde Arica hasta el Golfo de Arauco, y las islas Juan Fernández"
+    },
+    {
+     "text": "Las playas de La Serena y Coquimbo no estarían aptas para bañarse, según Mi Radio",
+     "warn": true
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 33,
+   "bg": "mar_marejada",
+   "source": "Fuentes: Armada de Chile, vía Tiempo de San Juan; Mi Radio (22/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "CUIDATE",
+   "title": "Qué hacer si ya estás allá",
+   "bullets": [
+    {
+     "text": "No te metas al mar en todo el período",
+     "warn": true
+    },
+    {
+     "text": "No camines por las rocas ni te acerques por una foto"
+    },
+    {
+     "text": "Respetá la bandera roja y a los salvavidas"
+    },
+    {
+     "text": "Nada de botes ni deportes de agua sin autorización"
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 370,
+   "bullet_size": 33,
+   "bg": "mar_marejada",
+   "source": "Fuentes: Armada de Chile, vía Tiempo de San Juan; Mi Radio (22/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "ANTES DE SALIR",
+   "title": "Si viajás estos días",
+   "bullets": [
+    {
+     "text": "Mirá el aviso actualizado de la Armada de Chile antes de ir a la playa"
+    },
+    {
+     "text": "Preguntá en tu alojamiento cómo está el acceso a la costa"
+    },
+    {
+     "text": "Avisales a los chicos: al agua, no"
+    }
+   ],
+   "pose": "pensando",
+   "pose_height": 370,
+   "bullet_size": 33,
+   "bg": "ruta_camiones_pacifico",
+   "source": "Consejos de Pepa Minera"
+  },
+  {
+   "type": "cta",
+   "bg": "mar_marejada",
+   "pose": "saludo",
+   "pose_height": 420,
+   "bubble": "¡Cuidate!",
+   "bubble_dy": 60,
+   "kicker": "PASALO",
+   "title": "¿Conocés a alguien que viaja a Chile?",
+   "wrap": 860,
+   "bullets": [
+    "Mandáselo antes de que salga",
+    "¿Ya estás allá? Contanos cómo está el mar"
+   ]
+  }
+ ],
+ "caption": "🌊 ¿Pasás la Navidad en Chile? Ojo con el mar.\n\nLa Armada de Chile avisó marejadas anormales del miércoles 23 al domingo 27 de diciembre. La Serena y Coquimbo están adentro.\n\n⚠️ Lo más fuerte: jueves 24, viernes 25 y sábado 26\n🕚 De 11 a 13 y de 23 a 1, con la marea alta\n\n✅ Qué hacer\n• No te metas al mar en todo el período, no solo en esos horarios\n• No camines por las rocas ni te acerques por una foto\n• Respetá la bandera roja y a los salvavidas\n• Nada de botes ni deportes de agua sin autorización\n\n📲 Mandáselo a quien viaje estos días. ¿Ya estás allá? Contanos cómo está el mar 👇\n\nLos pronósticos cambian: mirá el aviso actualizado de la Armada de Chile antes de ir a la playa.\n\nFuentes: Armada de Chile, vía Tiempo de San Juan, y Mi Radio (22/12).\n\n#LaSerena #Coquimbo #Chile #SanJuan #marejadas",
+ "alt_text": [
+  "Pepa Minera. ¿Navidad en Chile? Ojo con el mar. Alerta por marejadas fuertes",
+  "Pepa Minera. Olas fuertes justo en las fiestas.  La Armada de Chile avisó marejadas anormales del miércoles 23 al domingo 27. Puede haber olas grandes y agua que avance sobre la costa. También puede haber daños en las bahías más expuestas.",
+  "Pepa Minera. Los peores días y horarios.  Lo más fuerte: jueves 24, viernes 25 y sábado 26. De día: entre las 11 y las 13. De noche: entre las 23 y la 1. Son los picos por la marea alta, pero el riesgo sigue todo el día.",
+  "Pepa Minera. No es solo La Serena.  La Serena y Coquimbo están dentro del aviso. Abarca la costa desde Arica hasta el Golfo de Arauco, y las islas Juan Fernández. Las playas de La Serena y Coquimbo no estarían aptas para bañarse, según Mi Radio.",
+  "Pepa Minera. Qué hacer si ya estás allá.  No te metas al mar en todo el período. No camines por las rocas ni te acerques por una foto. Respetá la bandera roja y a los salvavidas. Nada de botes ni deportes de agua sin autorización.",
+  "Pepa Minera. Si viajás estos días.  Mirá el aviso actualizado de la Armada de Chile antes de ir a la playa. Preguntá en tu alojamiento cómo está el acceso a la costa. Avisales a los chicos: al agua, no.",
+  "Pepa Minera. ¿Conocés a alguien que viaja a Chile?.  Mandáselo antes de que salga. ¿Ya estás allá? Contanos cómo está el mar."
+ ],
+ "fact_check": [
+  {
+   "claim": "Marejadas anormales 23 al 27/12, más intensas 24 a 26",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/chile/navidad-bajo-alerta-en-chile-pronostican-marejadas-anormales-en-la-serena-y-coquimbo_1797962731",
+    "https://www.miradiols.cl/2026/12/22/alerta-por-marejadas-anormales-en-navidad-playas-de-la-serena-y-coquimbo-no-estaran-aptas-para-el-bano/"
+   ],
+   "note": "Mi Radio se leyó por resumen de búsqueda"
+  },
+  {
+   "claim": "Horarios 11-13 y 23-1",
+   "status": "atribuido",
+   "sources": [
+    "https://www.tiempodesanjuan.com/chile/navidad-bajo-alerta-en-chile-pronostican-marejadas-anormales-en-la-serena-y-coquimbo_1797962731"
+   ]
+  }
+ ],
+ "dropped": []
+}

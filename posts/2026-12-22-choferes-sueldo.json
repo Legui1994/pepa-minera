@@ -1,0 +1,209 @@
+{
+ "id": "2026-12-22-choferes-sueldo",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "colectivo_calle",
+   "grade": "amanecer",
+   "pose": "sorprendida",
+   "pose_height": 520,
+   "pose_dx": 260,
+   "kicker": "SAN JUAN · SUELDOS · 2027",
+   "title": [
+    "*¿$2,6 millones*",
+    "por manejar",
+    "un colectivo?"
+   ],
+   "title_size": 100,
+   "sub": "Lo que firmaron los choferes",
+   "sticker": [
+    [
+     "1.600",
+     52
+    ],
+    [
+     "CHOFERES",
+     28
+    ]
+   ],
+   "sticker_at": [
+    945,
+    742
+   ],
+   "sticker_r": 122
+  },
+  {
+   "type": "points",
+   "kicker": "EL ACUERDO",
+   "title": "San Juan firmó antes que el resto",
+   "bullets": [
+    {
+     "text": "10% de aumento en el básico desde febrero"
+    },
+    {
+     "text": "3 pagos extra de $100.000: enero, febrero y marzo"
+    },
+    {
+     "text": "Alcanza a unos 1.600 choferes de pasajeros"
+    },
+    {
+     "text": "Según el gremio, es la primera provincia del interior en cerrarlo"
+    }
+   ],
+   "pose": "festejando",
+   "pose_height": 370,
+   "bullet_size": 33,
+   "bg": "colectivo_tarde",
+   "source": "Fuentes: Huarpe y Tiempo de San Juan (22/12), según la UTA"
+  },
+  {
+   "type": "bars",
+   "bg": "colectivo_calle",
+   "kicker": "LOS NÚMEROS",
+   "title": "Cuánto cobra un chofer con 24 días trabajados",
+   "lead": "En millones de pesos, valores aproximados",
+   "bars": [
+    {
+     "name": "Hoy",
+     "value": 2.2,
+     "label": "$2,2 M"
+    },
+    {
+     "name": "Febrero",
+     "value": 2.5,
+     "label": "$2,5 M"
+    },
+    {
+     "name": "Con el bono",
+     "value": 2.6,
+     "label": "$2,6 M",
+     "hl": true
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 190,
+   "pose": "senalando",
+   "source": "Fuentes: Huarpe y Tiempo de San Juan (22/12), según la UTA"
+  },
+  {
+   "type": "points",
+   "kicker": "MES A MES",
+   "title": "Cuándo se cobra cada cosa",
+   "bullets": [
+    {
+     "text": "Enero: sueldo actual más $100.000. Según el gremio, se deposita el 26"
+    },
+    {
+     "text": "Febrero: arranca el 10% y suma otros $100.000"
+    },
+    {
+     "text": "Marzo: el último pago de $100.000"
+    },
+    {
+     "text": "Fines de marzo o abril: se vuelven a sentar a negociar"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 350,
+   "bullet_size": 32,
+   "bg": "mono_caja",
+   "source": "Fuentes: Huarpe y Tiempo de San Juan (22/12), según la UTA"
+  },
+  {
+   "type": "points",
+   "kicker": "¿Y EN LA MINERÍA?",
+   "title": "Los choferes mineros van por lo mismo",
+   "bullets": [
+    {
+     "text": "La UTA pidió el mismo 10% y los mismos bonos para quienes llevan personal a las minas"
+    },
+    {
+     "text": "Quieren firmarlo antes de fin de año"
+    },
+    {
+     "text": "Al 22/12 todavía no estaba cerrado",
+     "warn": true
+    }
+   ],
+   "pose": "pensando",
+   "pose_height": 370,
+   "bullet_size": 33,
+   "bg": "ruta_camiones_pacifico",
+   "source": "Fuentes: Huarpe y Tiempo de San Juan (22/12), según la UTA"
+  },
+  {
+   "type": "points",
+   "kicker": "LETRA CHICA",
+   "title": "Lo que conviene saber",
+   "bullets": [
+    {
+     "text": "Los $2,6 millones son de febrero e incluyen el bono de $100.000"
+    },
+    {
+     "text": "Es con 24 días trabajados: con menos días, baja"
+    },
+    {
+     "text": "Si la paritaria nacional sale mejor, se aplica esa"
+    },
+    {
+     "text": "Las notas no aclaran si el monto es bruto o de bolsillo",
+     "warn": true
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 350,
+   "bullet_size": 32,
+   "bg": "colectivo_tarde",
+   "source": "Fuentes: Huarpe y Tiempo de San Juan (22/12), según la UTA"
+  },
+  {
+   "type": "cta",
+   "bg": "colectivo_calle",
+   "pose": "saltando",
+   "pose_height": 420,
+   "bubble": "¡Contame!",
+   "bubble_dy": 60,
+   "kicker": "TU OPINIÓN",
+   "title": "¿Te parece mucho, poco o lo justo?",
+   "wrap": 860,
+   "bullets": [
+    "Dejá tu opinión en los comentarios",
+    "Pasáselo a un chofer que conozcas"
+   ]
+  }
+ ],
+ "caption": "🚌 ¿$2,6 millones por manejar un colectivo en San Juan?\n\nEs lo que cobraría un chofer en febrero, con 24 días trabajados, según el acuerdo que anunció la UTA.\n\n📝 Qué firmaron\n• 10% de aumento en el básico desde febrero\n• 3 pagos extra de $100.000: enero, febrero y marzo\n• Alcanza a unos 1.600 choferes\n\n💰 Cómo queda (aproximado)\n• Hoy: algo más de $2,2 millones\n• Febrero: $2,5 millones\n• Con el bono: $2,6 millones\n\n⛏️ ¿Y los choferes de la minería? El gremio pidió lo mismo para ellos y quiere firmarlo antes de fin de año. Al 22/12 todavía no estaba cerrado.\n\n🔎 Las notas no aclaran si el monto es bruto o de bolsillo.\n\n¿Te parece mucho, poco o lo justo? Te leo 👇\n\nFuentes: Diario Huarpe y Tiempo de San Juan (22/12), con datos de la UTA San Juan.\n\n#SanJuan #choferes #colectivos #sueldos #mineria",
+ "alt_text": [
+  "Pepa Minera. ¿$2,6 millones por manejar un colectivo?. Lo que firmaron los choferes",
+  "Pepa Minera. San Juan firmó antes que el resto.  10% de aumento en el básico desde febrero. 3 pagos extra de $100.000: enero, febrero y marzo. Alcanza a unos 1.600 choferes de pasajeros. Según el gremio, es la primera provincia del interior en cerrarlo.",
+  "Pepa Minera. Cuánto cobra un chofer con 24 días trabajados.  Hoy: $2,2 M. Febrero: $2,5 M. Con el bono: $2,6 M.",
+  "Pepa Minera. Cuándo se cobra cada cosa.  Enero: sueldo actual más $100.000. Según el gremio, se deposita el 26. Febrero: arranca el 10% y suma otros $100.000. Marzo: el último pago de $100.000. Fines de marzo o abril: se vuelven a sentar a negociar.",
+  "Pepa Minera. Los choferes mineros van por lo mismo.  La UTA pidió el mismo 10% y los mismos bonos para quienes llevan personal a las minas. Quieren firmarlo antes de fin de año. Al 22/12 todavía no estaba cerrado.",
+  "Pepa Minera. Lo que conviene saber.  Los $2,6 millones son de febrero e incluyen el bono de $100.000. Es con 24 días trabajados: con menos días, baja. Si la paritaria nacional sale mejor, se aplica esa. Las notas no aclaran si el monto es bruto o de bolsillo.",
+  "Pepa Minera. ¿Te parece mucho, poco o lo justo?.  Dejá tu opinión en los comentarios. Pasáselo a un chofer que conozcas."
+ ],
+ "fact_check": [
+  {
+   "claim": "Monto de febrero, 10%, 3 bonos de $100.000",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/choferes-de-colectivos-de-san-juan-cobraran-unos-2-6-millones-en-febrero-20261222143800",
+    "https://www.tiempodesanjuan.com/economia/super-aumento-para-choferes-de-colectivo-cobraran-hasta-2-6-millones-desde-febrero_1797939932"
+   ],
+   "note": "Ambas notas citan a Antonio Ruiz, de la UTA"
+  },
+  {
+   "claim": "Sueldo actual, 26 de enero, pedido para minería",
+   "status": "atribuido",
+   "sources": [
+    "https://www.tiempodesanjuan.com/economia/super-aumento-para-choferes-de-colectivo-cobraran-hasta-2-6-millones-desde-febrero_1797939932"
+   ]
+  }
+ ],
+ "dropped": []
+}
