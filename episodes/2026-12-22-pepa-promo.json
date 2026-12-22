@@ -1,0 +1,194 @@
+{
+ "id": "2026-12-22-pepa-promo",
+ "title": "Publicidad de Pepa Minera",
+ "audio": "audio/2026-12-22-pepa-promo.wav",
+ "words": "build/2026-12-22-pepa-promo_words.json",
+ "visemes": "build/2026-12-22-pepa-promo_visemes.json",
+ "tail": 2.1,
+ "sub_y": 1500,
+ "hops": [
+  27.9
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "bg": "mina_oro_sanjuan",
+   "pose": "explicando",
+   "scale": 1.9,
+   "feet": 1790,
+   "entra": false,
+   "items": [
+    {
+     "type": "gancho",
+     "start": 0,
+     "lines": [
+      "¿DÓNDE",
+      "HAY LABURO?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 122,
+     "y": 370
+    }
+   ]
+  },
+  {
+   "start": 2.42,
+   "bg": "mina_oro_sanjuan",
+   "pose": "festejando",
+   "scale": 1.95,
+   "feet": 1810,
+   "fx": 0.3,
+   "items": [
+    {
+     "type": "gancho",
+     "start": 2.5,
+     "lines": [
+      "¡YO TE AVISO!"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 122,
+     "y": 370
+    }
+   ]
+  },
+  {
+   "start": 4.12,
+   "bg": "estudio_noticias",
+   "pose": "saludo",
+   "scale": 1.6,
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 4.2,
+     "kicker": "SAN JUAN · ARGENTINA",
+     "value": "Pepa Minera",
+     "sub": "Tu diario informativo",
+     "y": 400
+    }
+   ],
+   "feet": 1720
+  },
+  {
+   "start": 7.42,
+   "bg": "runa_vereda",
+   "pose": "senalando",
+   "scale": 1.4,
+   "feet": 1690,
+   "items": [
+    {
+     "type": "tapas",
+     "start": 7.6,
+     "step": 0.6,
+     "files": [
+      "publish/2026-12-21-cuesta-del-viento/01.jpg",
+      "publish/2026-12-22-choferes-sueldo/01.jpg",
+      "publish/2026-12-21-record-exportaciones-mineras/01.jpg"
+     ],
+     "w": 430,
+     "gap": 270,
+     "y": 500
+    }
+   ]
+  },
+  {
+   "start": 11.2,
+   "bg": "ruta_camiones_pacifico",
+   "pose": "explicando",
+   "scale": 1.45,
+   "feet": 1690,
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 11.3,
+     "end": 13.3,
+     "kicker": "EMPLEO",
+     "value": "¡Salió un aviso!",
+     "sub": "",
+     "y": 430
+    },
+    {
+     "type": "lista",
+     "start": 13.35,
+     "y": 330,
+     "rows": [
+      [
+       13.4,
+       "Qué piden"
+      ],
+      [
+       14.1,
+       "Hasta cuándo"
+      ],
+      [
+       15.3,
+       "Dónde postularte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 16.65,
+   "bg": "mina_sanjuan",
+   "pose": "saludo",
+   "scale": 1.42,
+   "feet": 1690,
+   "items": [
+    {
+     "type": "chat",
+     "start": 16.8,
+     "who": "Un seguidor",
+     "text": "¿Hay laburo para camioneros?",
+     "y": 300
+    },
+    {
+     "type": "chat",
+     "start": 18.6,
+     "who": "Pepa Minera",
+     "text": "¡Ya te lo busco!",
+     "mine": true,
+     "y": 560
+    }
+   ]
+  },
+  {
+   "start": 20.32,
+   "bg": "estudio_noticias",
+   "pose": "senalando",
+   "scale": 1.5,
+   "items": [
+    {
+     "type": "sello",
+     "start": 21.7,
+     "lines": [
+      "FUENTES",
+      "A LA VISTA"
+     ],
+     "y": 430
+    }
+   ],
+   "feet": 1700
+  },
+  {
+   "start": 23.2,
+   "bg": "vicuna_tarde",
+   "pose": "festejando",
+   "scale": 1.45,
+   "feet": 1700,
+   "confeti": 24.3,
+   "items": [
+    {
+     "type": "seguir",
+     "start": 23.9,
+     "press": 26.1,
+     "sub": "TikTok · Instagram · YouTube",
+     "y": 350
+    }
+   ]
+  }
+ ]
+}

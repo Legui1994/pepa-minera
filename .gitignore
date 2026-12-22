@@ -8,3 +8,4 @@ review/*.jpg
 review/carrusel/
 __pycache__/
 *.pyc
+q/

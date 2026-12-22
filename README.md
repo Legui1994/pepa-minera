@@ -25,6 +25,17 @@ python3 pipeline/render.py episodes/EPISODIO.json out/x.mp4 2,10,20   # vista pr
 
 Cada episodio es un JSON en `episodes/` con el audio, los tiempos de las palabras, las escenas (fondo + pose desde un segundo dado) y los carteles con datos. Ver `episodes/vicuna.json`.
 
+## Shorts con Pepa hablando (sin créditos)
+
+```bash
+q/bin/python pipeline/voz_pepa.py audio/ID.txt audio/ID.wav            # voz diseñada, gratis
+q/bin/python pipeline/tiempos_voz.py audio/ID.wav audio/ID.txt build/ID_words.json
+tools/Rhubarb-Lip-Sync-1.13.0-Linux/rhubarb -r phonetic -f json --extendedShapes GHX -o build/ID_visemes.json build/ID.wav
+python3 pipeline/short2d.py episodes/ID.json publish/ID/short.mp4      # ver episodes/2026-12-22-pepa-promo.json
+```
+
+Los subtítulos van a la altura de las piernas (`sub_y` 1500): nunca tienen que taparle la boca.
+
 ## Carruseles de Instagram (sin créditos)
 
 ```bash
