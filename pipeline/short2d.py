@@ -126,13 +126,16 @@ class Peli:
         s.S = ep['shots']; [sh.setdefault('end', (s.S[i + 1]['start'] if i + 1 < len(s.S) else s.dur)) for i, sh in enumerate(s.S)]
         s.cu = {}; s.bg = {}
         for sh in s.S:
-            k = (sh['pose'], sh.get('scale', 1.6))
-            if k not in s.cu: s.cu[k] = Cuerpo(k[0], meta[k[0]], k[1])
+            sh.setdefault('elenco', [sh])   # varios personajes: [{quien, pose, scale, x, feet, entra}]
+            for ac in sh['elenco']:
+                k = (ac['pose'], ac.get('scale', 1.6))
+                if k not in s.cu: s.cu[k] = Cuerpo(k[0], meta[k[0]], k[1])
             if sh['bg'] not in s.bg:
                 im = Image.open(P(f"assets/backgrounds/{sh['bg']}.png")).convert('RGB'); z = max(W / im.width, H / im.height) * 1.16; s.bg[sh['bg']] = im.resize((round(im.width * z), round(im.height * z)), Image.LANCZOS)
         r = random.Random(5); s.bk = []; t = 1.1
         while t < s.dur: s.bk.append(t); t += r.uniform(1.8, 3.9)
         # saltito en las palabras con signo de exclamación o las marcadas
+        s.turnos = ep.get('turnos', [])   # [{quien, start, end}]: solo mueve la boca el que habla
         s.hops = [w['start'] for w in s.words if '¡' in w['text']] + ep.get('hops', [])
         s.conf = [(r.uniform(0, W), r.uniform(-900, 0), r.uniform(330, 620), r.uniform(12, 26), r.uniform(0, 6), r.choice([GOLD, (255, 226, 140), COPPER, TEAL, CREAM])) for _ in range(90)]
     def fondo(s, i, t):
@@ -162,17 +165,21 @@ class Peli:
             elif T == 'seguir':
                 put(fr, tarjeta('SEGUINOS', 'Pepa Minera', it['sub']), W / 2, y, k, w * .6, a); v = t - it['press']
                 if u > .35: put(fr, boton('SEGUIR' if v < 0 else '¡SIGUIENDO!', RED if v < 0 else TEAL), W / 2, y + 285, (back(clamp((u - .35) / .28))) * (1 + .05 * math.sin(t * 8) if v < 0 else 1 - .16 * math.exp(-v * 9) * math.cos(v * 26)))
-    def pepa(s, fr, i, t):
-        sh = s.S[i]; c = s.cu[sh['pose'], sh.get('scale', 1.6)]; fi = int(t * FPS); en = clamp(s.env[min(fi, len(s.env) - 1)], 0, 1.2); u = t - sh['start']
-        v = next((q['value'] for q in s.cues if q['start'] <= t < q['end']), 'X'); v = v if v in c.m else 'X'
-        b = c.get(v, any(0 <= t - x < .11 for x in s.bk)); inn = clamp(u / .34) if sh.get('entra', True) else 1.
+    def habla(s, ac, t): return 'quien' not in ac or any(q['quien'] == ac['quien'] and q['start'] - .06 <= t < q['end'] + .1 for q in s.turnos)
+    def pepa(s, fr, i, t, ac):
+        S0 = s.S[i]; sh = {**ac, 'start': S0['start'] + ac.get('retraso', 0), 'end': S0['end']}
+        if t < sh['start']: return
+        hb = s.habla(ac, t); ph = sum(map(ord, ac.get('quien', ''))) % 7; c = s.cu[sh['pose'], sh.get('scale', 1.6)]; fi = int(t * FPS); en = clamp(s.env[min(fi, len(s.env) - 1)], 0, 1.2) * hb; u = t - sh['start']
+        v = next((q['value'] for q in s.cues if q['start'] <= t < q['end']), 'X') if hb else ac.get('boca', 'X'); v = v if v in c.m else 'X'
+        b = c.get(v, any(0 <= t - x - ph * .23 < .11 for x in s.bk)); inn = clamp(u / .34) if sh.get('entra', True) else 1.
         h = 0.
-        for x in s.hops:
+        hops = [x for x in s.hops if s.habla(ac, x + .05)] if s.turnos and not ac.get('salta') else s.hops
+        for x in hops:
             q = (t - x + .06) / .34
             if 0 < q < 1: h = max(h, math.sin(math.pi * q))
-        land = max([math.exp(-(t - x - .28) * 13) * (t - x > .28) for x in s.hops] + [0]) * .055
-        sy = (1 + .035 * en + .035 * h - land + .008 * math.sin(t * 4.2)) * (.72 + .28 * back(inn)); sx = (1 - .018 * en - .02 * h + land * .8) * (.9 + .1 * back(inn))
-        rot = 2.6 * math.sin(t * 2.5) * (.45 + en * .7) + 1.2 * math.sin(t * 5.7); z = 1 + .05 * out3(clamp(u / max(1., sh['end'] - sh['start'])))
+        land = max([math.exp(-(t - x - .28) * 13) * (t - x > .28) for x in hops] + [0]) * .055
+        sy = (1 + .035 * en + .035 * h - land + .008 * math.sin(t * 4.2 + ph)) * (.72 + .28 * back(inn)); sx = (1 - .018 * en - .02 * h + land * .8) * (.9 + .1 * back(inn))
+        rot = 2.6 * math.sin(t * 2.5 + ph) * (.45 + en * .7) + 1.2 * math.sin(t * 5.7 + ph); z = 1 + .05 * out3(clamp(u / max(1., sh['end'] - sh['start'])))
         bw, bh = round(b.width * sx * z), round(b.height * sy * z); b = b.resize((bw, bh), Image.BILINEAR)
         pad = Image.new('RGBA', (bw + 240, bh + 160)); pad.alpha_composite(b, (120, 100)); ax = 120 + c.cx * sx * z; pad = pad.rotate(rot, Image.BICUBIC, center=(ax, 100 + bh))
         X, Y = sh.get('x', 540), sh.get('feet', 1770); Y2 = Y - 85 * h
@@ -193,7 +200,7 @@ class Peli:
     def cuadro(s, fi):
         t = fi / FPS; i = max(k for k, sh in enumerate(s.S) if sh['start'] <= t + 1e-6); sh = s.S[i]; fr = s.fondo(i, t).convert('RGBA'); u = t - sh['start']
         sc = Image.new('RGBA', (W, 700)); 
-        s.items(fr, sh, t, 'atras'); s.pepa(fr, i, t); s.items(fr, sh, t, 'delante')
+        s.items(fr, sh, t, 'atras'); [s.pepa(fr, i, t, ac) for ac in sh['elenco']]; s.items(fr, sh, t, 'delante')
         if sh.get('confeti'):
             d = ImageDraw.Draw(fr); v = t - sh['confeti']
             if v > 0:
