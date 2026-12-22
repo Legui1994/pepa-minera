@@ -62,9 +62,11 @@ def tapa(path, w):
     fr = box(w + 24, h + 24, CREAM, 38, 7); fr.paste(im, (12, 12), m); return shadowed(fr, 16, 14, 140)
 
 @lru_cache(None)
-def renglon(txt, w=800):
-    im = box(w, 128, CREAM, 36); d = ImageDraw.Draw(im); d.ellipse([26, 24, 106, 104], fill=TEAL, outline=INK, width=7)
-    d.line([(46, 66), (61, 82), (88, 48)], fill=CREAM, width=13, joint='curve'); d.text((134, 64), txt, font=F(56), fill=INK, anchor='lm'); return shadowed(im)
+def renglon(txt, w=800, alerta=False):
+    im = box(w, 128, CREAM, 36); d = ImageDraw.Draw(im); d.ellipse([26, 24, 106, 104], fill=RED if alerta else TEAL, outline=INK, width=7)
+    if alerta: d.text((66, 63), '!', font=F(62), fill=CREAM, anchor='mm')
+    else: d.line([(46, 66), (61, 82), (88, 48)], fill=CREAM, width=13, joint='curve')
+    d.text((134, 64), txt, font=F(56), fill=INK, anchor='lm'); return shadowed(im)
 
 @lru_cache(None)
 def globo(who, txt, mine):
@@ -142,6 +144,11 @@ class Peli:
         sh = s.S[i]; b = s.bg[sh['bg']]; p = clamp((t - sh['start']) / (sh['end'] - sh['start'])); z = 1 + (.12 * p if i % 2 == 0 else .12 * (1 - p))
         cw, ch = W / z, H / z; fx = sh.get('fx', .5) + (.10 if i % 2 else -.10) * (p - .5); x0 = clamp((b.width - cw) * fx, 0, b.width - cw); y0 = (b.height - ch) * sh.get('fy', .6)
         fr = b.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+        if sh['bg'].startswith('mar_'):   # el mar se mueve: ondas entre el horizonte y la orilla
+            import cv2
+            yy, xx = np.mgrid[:H, :W].astype(np.float32); f = (y0 + yy * ch / H) / b.height; k = np.clip((f - .37) / .1, 0, 1) * np.clip((.80 - f) / .08, 0, 1)
+            mx = xx + k * 15 * np.sin(t * 1.9 + yy * .011); my = yy + k * 17 * np.sin(t * 2.3 + xx * .0075 + yy * .004)
+            fr = Image.fromarray(cv2.remap(np.asarray(fr), mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT))
         return fr
     def items(s, fr, sh, t, capa):
         for it in sh.get('items', []):
@@ -159,7 +166,7 @@ class Peli:
                     put(fr, tapa(f, it.get('w', 400)), tx + (1 - q) * 900 * (1 if j % 2 else -1), y + 14 * abs(j - (n - 1) / 2) ** 1.5 + 8 * math.sin(t * 2 + j), .8 + .2 * q, rot + (1 - q) * 50, a)
             elif T == 'lista':
                 for j, (st, tx) in enumerate(it['rows']):
-                    if t >= st: q = back(clamp((t - st) / .28)); put(fr, renglon(tx), W / 2 - (1 - q) * 700, y + j * 150, 1, 0, a)
+                    if t >= st: q = back(clamp((t - st) / .28)); put(fr, renglon(tx, alerta=it.get('alerta', False)), W / 2 - (1 - q) * 700, y + j * 150, 1, 0, a)
             elif T == 'chat': g = globo(it['who'], it['text'], it.get('mine', False)); put(fr, g, (W - 60 - g.width / 2) if it.get('mine') else 40 + g.width / 2, y, k, 0, a)
             elif T == 'sello': q = clamp(u / .16); put(fr, sello(*it['lines']), it.get('x', W / 2), y, 2.4 - 1.4 * out3(q), (1 - q) * 25 + w, q * a)
             elif T == 'seguir':
@@ -182,7 +189,7 @@ class Peli:
         rot = 2.6 * math.sin(t * 2.5 + ph) * (.45 + en * .7) + 1.2 * math.sin(t * 5.7 + ph); z = 1 + .05 * out3(clamp(u / max(1., sh['end'] - sh['start'])))
         bw, bh = round(b.width * sx * z), round(b.height * sy * z); b = b.resize((bw, bh), Image.BILINEAR)
         pad = Image.new('RGBA', (bw + 240, bh + 160)); pad.alpha_composite(b, (120, 100)); ax = 120 + c.cx * sx * z; pad = pad.rotate(rot, Image.BICUBIC, center=(ax, 100 + bh))
-        X, Y = sh.get('x', 540), sh.get('feet', 1770); Y2 = Y - 85 * h
+        X, Y = sh.get('x', 540), sh.get('feet', 1770); vx = ac.get('vx', 0); X += vx * max(0, u - ac.get('sale', 0)); Y2 = Y - 85 * h - (22 * abs(math.sin(u * 11)) if vx and u > ac.get('sale', 0) else 0)
         sw = int(bw * .72 * (1 - .3 * h)); sd = Image.new('RGBA', (sw + 80, 130)); ImageDraw.Draw(sd).ellipse([40, 40, sw + 40, 96], fill=(20, 10, 8, int(120 * (1 - .4 * h)))); sd = sd.filter(ImageFilter.GaussianBlur(12))
         put(fr, sd, X, Y - 14); x, y = round(X - ax), round(Y2 - bh - 100)
         put(fr, pad, x + pad.width / 2, y + pad.height / 2)

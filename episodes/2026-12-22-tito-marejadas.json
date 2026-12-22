@@ -1,0 +1,392 @@
+{
+ "id": "2026-12-22-tito-marejadas",
+ "title": "Tito: marejadas en Chile en Navidad",
+ "audio": "audio/2026-12-22-tito-marejadas.wav",
+ "words": "build/2026-12-22-tito-marejadas_words.json",
+ "visemes": "build/2026-12-22-tito-marejadas_visemes.json",
+ "tail": 1.6,
+ "sub_y": 1500,
+ "turnos": [
+  {
+   "quien": "tito",
+   "start": 0.08,
+   "end": 6.88
+  },
+  {
+   "quien": "tito",
+   "start": 7.08,
+   "end": 10.471
+  },
+  {
+   "quien": "tito",
+   "start": 10.671,
+   "end": 15.831
+  },
+  {
+   "quien": "tito",
+   "start": 16.031,
+   "end": 18.429
+  },
+  {
+   "quien": "tito",
+   "start": 18.629,
+   "end": 22.549
+  },
+  {
+   "quien": "tito",
+   "start": 22.749,
+   "end": 27.069
+  },
+  {
+   "quien": "tito",
+   "start": 27.269,
+   "end": 32.629
+  },
+  {
+   "quien": "tito",
+   "start": 32.829,
+   "end": 35.851
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "bg": "mar_marejada",
+   "fx": 0.05,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.6,
+     "x": 500,
+     "feet": 1750,
+     "entra": false
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 0,
+     "lines": [
+      "¡OJO CON",
+      "EL MAR",
+      "EN CHILE!"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 132,
+     "y": 330
+    }
+   ]
+  },
+  {
+   "start": 3.2,
+   "bg": "runa_vereda",
+   "elenco": [
+    {
+     "quien": "pepa",
+     "pose": "saludo",
+     "scale": 1.02,
+     "x": 770,
+     "feet": 1420,
+     "boca": "X",
+     "vx": 420,
+     "sale": 1.0
+    },
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.15,
+     "x": 325,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 3.5,
+     "kicker": "¿Y PEPA?",
+     "value": "Buscando información",
+     "sub": "",
+     "y": 390,
+     "color": [
+      30,
+      128,
+      128
+     ]
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 7.0,
+   "bg": "estudio_noticias",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.45,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 7.2,
+     "kicker": "22 DE DICIEMBRE",
+     "value": "La noticia de hoy",
+     "sub": "",
+     "y": 380,
+     "color": [
+      200,
+      55,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "start": 8.95,
+   "bg": "mar_marejada",
+   "fx": 0.95,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_festejando",
+     "scale": 1.35,
+     "x": 570,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 9.02,
+     "lines": [
+      "¡OJO CON",
+      "EL MAR!"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 150,
+     "y": 370
+    }
+   ]
+  },
+  {
+   "start": 10.6,
+   "bg": "mar_marejada",
+   "fx": 0.05,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.35,
+     "x": 460,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 11.6,
+     "kicker": "MAREJADAS ANORMALES",
+     "value": "23 al 27 / 12",
+     "sub": "Aviso de la Armada de Chile",
+     "y": 390,
+     "color": [
+      200,
+      55,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "start": 15.95,
+   "bg": "mar_marejada",
+   "fx": 0.95,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.35,
+     "x": 600,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "lista",
+     "start": 16.1,
+     "y": 330,
+     "rows": [
+      [
+       16.2,
+       "La Serena"
+      ],
+      [
+       16.7,
+       "Coquimbo"
+      ]
+     ],
+     "alerta": true
+    }
+   ]
+  },
+  {
+   "start": 18.55,
+   "bg": "mar_noche",
+   "fx": 0.05,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.35,
+     "x": 460,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 18.8,
+     "end": 21.55,
+     "kicker": "LO MÁS FUERTE",
+     "value": "24, 25 y 26",
+     "sub": "Jueves, viernes y sábado",
+     "y": 390,
+     "color": [
+      200,
+      55,
+      40
+     ]
+    },
+    {
+     "type": "gancho",
+     "start": 21.6,
+     "lines": [
+      "¡JUSTO EN",
+      "NAVIDAD!"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 138,
+     "y": 380
+    }
+   ]
+  },
+  {
+   "start": 22.68,
+   "bg": "mar_noche",
+   "fx": 0.95,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.35,
+     "x": 600,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 22.9,
+     "kicker": "LOS PICOS",
+     "value": "11 a 13 · 23 a 1",
+     "sub": "Con la marea alta",
+     "y": 390,
+     "color": [
+      200,
+      55,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "start": 27.2,
+   "bg": "mar_marejada",
+   "fx": 0.05,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.35,
+     "x": 460,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 27.4,
+     "end": 28.88,
+     "kicker": "EL RIESGO SIGUE",
+     "value": "Todo el día",
+     "sub": "",
+     "y": 390,
+     "color": [
+      200,
+      55,
+      40
+     ]
+    },
+    {
+     "type": "sello",
+     "start": 28.95,
+     "end": 30.4,
+     "lines": [
+      "NO AL MAR",
+      "A NINGUNA HORA"
+     ],
+     "y": 420
+    },
+    {
+     "type": "sello",
+     "start": 30.5,
+     "lines": [
+      "NI ROCAS",
+      "NI FOTOS"
+     ],
+     "y": 420
+    }
+   ]
+  },
+  {
+   "start": 32.72,
+   "bg": "mar_marejada",
+   "fx": 0.95,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_festejando",
+     "scale": 1.35,
+     "x": 570,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 32.9,
+     "kicker": "¿ALGUIEN VIAJA A CHILE?",
+     "value": "¡Mandáselo!",
+     "sub": "Fuentes: Tiempo de San Juan y Mi Radio",
+     "y": 390,
+     "color": [
+      30,
+      128,
+      128
+     ]
+    }
+   ]
+  }
+ ],
+ "fuentes": "posts/2026-12-22-marejadas-chile.json"
+}
