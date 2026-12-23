@@ -1,0 +1,224 @@
+{
+ "id": "2026-12-23-navidad-abre-cierra",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "navidad_calle",
+   "pose": "navidad_explicando",
+   "pose_height": 600,
+   "pose_dx": 225,
+   "kicker": "SAN JUAN · NAVIDAD",
+   "title": [
+    "¿Salís el 24?",
+    "*Mirá esto antes*"
+   ],
+   "title_size": 110,
+   "sub": "Qué abre y qué cierra en Navidad"
+  },
+  {
+   "type": "versus",
+   "bg": "navidad_colectivo",
+   "kicker": "COLECTIVOS",
+   "title": "RedTulum: así va a funcionar",
+   "left": {
+    "title": "Jueves 24",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Horario de sábado",
+     "Mirá tu línea en la app o la web de RedTulum"
+    ]
+   },
+   "right": {
+    "title": "Viernes 25",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "Servicio reducido",
+     "Solo de 8 a 23"
+    ]
+   },
+   "verdict": "Salí con tiempo",
+   "pose": "navidad_senalando",
+   "pose_height": 400,
+   "source": "Fuentes: Diario Huarpe, Diario de Cuyo y 0264 Noticias (16 al 22/12)"
+  },
+  {
+   "type": "timeline",
+   "bg": "navidad_calle",
+   "kicker": "COMERCIOS",
+   "title": "Hasta qué hora podés comprar",
+   "events": [
+    {
+     "year": "HOY 23",
+     "title": "Hasta las 22",
+     "sub": "Según Comerciantes Unidos",
+     "highlight": true
+    },
+    {
+     "year": "JUEVES 24",
+     "title": "De 9 a 17",
+     "sub": "Corrido. En los shoppings, algunos cierran desde las 15:30"
+    },
+    {
+     "year": "VIERNES 25",
+     "title": "Cerrado"
+    },
+    {
+     "year": "SÁBADO 26",
+     "title": "De 9 a 13 y de 17 a 21"
+    }
+   ],
+   "pose": "navidad_festejando",
+   "pose_height": 330,
+   "source": "Fuentes: Diario Huarpe, Diario de Cuyo y 0264 Noticias (16 al 22/12)"
+  },
+  {
+   "type": "points",
+   "bg": "navidad_calle",
+   "kicker": "SÚPER Y BANCOS",
+   "title": "No lo dejes para última hora",
+   "bullets": [
+    {
+     "text": "Supermercados: el 24 cada cadena pone su horario de cierre"
+    },
+    {
+     "text": "El 25, la mayoría no abriría"
+    },
+    {
+     "text": "Bancos: el 24 atienden, salvo aviso del Banco Central"
+    },
+    {
+     "text": "El 25 cierran y vuelven el lunes 28. Cajeros y apps siguen andando"
+    }
+   ],
+   "bullet_size": 35,
+   "pose": "navidad_pensando",
+   "pose_height": 380,
+   "source": "Fuentes: Diario Huarpe, Diario de Cuyo y 0264 Noticias (16 al 22/12)"
+  },
+  {
+   "type": "points",
+   "bg": "navidad_calle",
+   "kicker": "TRÁMITES Y SALUD",
+   "title": "Oficinas, farmacias y hospitales",
+   "bullets": [
+    {
+     "text": "Oficinas públicas: sin atención el 24 y el 25. Hay asueto nacional y provincial"
+    },
+    {
+     "text": "Farmacias: atienden las de turno"
+    },
+    {
+     "text": "Hospitales públicos: guardias abiertas para urgencias"
+    },
+    {
+     "text": "Agua, luz y gas: siguen tomando reclamos urgentes"
+    }
+   ],
+   "bullet_size": 35,
+   "pose": "navidad_senalando",
+   "pose_height": 380,
+   "source": "Fuentes: Diario Huarpe, Diario de Cuyo y 0264 Noticias (16 al 22/12)"
+  },
+  {
+   "type": "versus",
+   "bg": "navidad_colectivo",
+   "kicker": "GUARDÁ ESTA PLACA",
+   "title": "Todo en una sola imagen",
+   "left": {
+    "title": "Jueves 24",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 33,
+    "items": [
+     "Colectivos: como un sábado",
+     "Comercios: de 9 a 17",
+     "Bancos: atienden, salvo aviso",
+     "Oficinas públicas: no",
+     "Farmacias: de turno",
+     "Hospitales: guardia"
+    ]
+   },
+   "right": {
+    "title": "Viernes 25",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 33,
+    "items": [
+     "Colectivos: de 8 a 23",
+     "Comercios: cerrados",
+     "Bancos: cerrados",
+     "Oficinas públicas: no",
+     "Farmacias: de turno",
+     "Hospitales: guardia"
+    ]
+   },
+   "pose": "navidad_saludo",
+   "pose_height": 320,
+   "source": "Fuentes: Diario Huarpe, Diario de Cuyo y 0264 Noticias (16 al 22/12)"
+  },
+  {
+   "type": "cta",
+   "bg": "navidad_calle",
+   "pose": "navidad_saltando",
+   "pose_height": 470,
+   "bubble": "¡Feliz Navidad!",
+   "bubble_dy": 60,
+   "kicker": "PARA VOS",
+   "title": "¿Te toca trabajar en Nochebuena?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos dónde: mina, hospital, colectivo...",
+    "Mandale esto a tu grupo de familia"
+   ]
+  }
+ ],
+ "caption": "🎄 ¿Salís el 24? Mirá esto antes.\n\nAsí funciona San Juan en Navidad:\n\n🚌 RedTulum\n• Jueves 24: horario de sábado\n• Viernes 25: servicio reducido, de 8 a 23\n\n🛍️ Comercios\n• Hoy 23: hasta las 22, según Comerciantes Unidos\n• Jueves 24: de 9 a 17, corrido\n• Viernes 25: cerrados\n• Sábado 26: de 9 a 13 y de 17 a 21\n\n🛒 Supermercados: el 24 cada cadena define su horario. El 25, la mayoría no abriría.\n\n🏦 Bancos: el 24 atienden, salvo aviso del Banco Central. El 25 cierran y vuelven el lunes 28.\n\n🏛️ Oficinas públicas: sin atención el 24 y el 25.\n\n💊 Farmacias de turno y 🏥 guardias de hospitales, los dos días.\n\n👷 ¿Te toca trabajar en Nochebuena? Contanos dónde 👇\n\n📲 Guardalo y mandalo al grupo de la familia. ¡Feliz Navidad!\n\nFuentes: Diario Huarpe, Diario de Cuyo y 0264 Noticias (16 al 22/12). Los horarios pueden cambiar.\n\n#SanJuan #Navidad #RedTulum #Nochebuena #PepaMinera",
+ "fact_check": [
+  {
+   "claim": "Colectivos, comercios, bancos, salud",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/cambios-y-cierres-asi-funcionara-los-servicios-en-san-juan-para-navidad-20261222084900",
+    "https://www.0264noticias.com.ar/noticias/2026/12/22/121690-como-funcionaran-el-transporte-los-comercios-los-bancos-y-los-servicios-publicos-durante-nochebuena-y-navidad",
+    "https://www.diariodecuyo.com.ar/san-juan/redtulum-tendra-horarios-especiales-navidad-y-ano-nuevo-como-funcionaran-los-colectivos-n6591340"
+   ]
+  },
+  {
+   "claim": "Asueto provincial 24",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/orrego-confirmo-el-asueto-para-estatales-del-24-y-el-31-de-diciembre-20261221113300",
+    "https://www.diariodecuyo.com.ar/san-juan/san-juan-la-administracion-publica-tendra-asueto-el-24-y-31-diciembre-n6591708"
+   ]
+  },
+  {
+   "claim": "Hoy 23 hasta las 22",
+   "status": "atribuido a Comerciantes Unidos",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/el-comercio-extenderan-sus-horarios-de-atencion-por-la-demanda-de-compras-navidenas-20261222213300"
+   ]
+  }
+ ],
+ "dropped": []
+}
