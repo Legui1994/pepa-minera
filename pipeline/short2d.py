@@ -208,7 +208,7 @@ class Peli:
         rot = 2.6 * math.sin(t * 2.5 + ph) * (.45 + en * .7) + 1.2 * math.sin(t * 5.7 + ph); z = 1 + .05 * out3(clamp(u / max(1., sh['end'] - sh['start'])))
         bw, bh = round(b.width * sx * z), round(b.height * sy * z); b = b.resize((bw, bh), Image.BILINEAR)
         pad = Image.new('RGBA', (bw + 240, bh + 160)); pad.alpha_composite(b, (120, 100)); ax = 120 + c.cx * sx * z; pad = pad.rotate(rot, Image.BICUBIC, center=(ax, 100 + bh))
-        X, Y = sh.get('x', 540), sh.get('feet', 1770); vx = ac.get('vx', 0); X += vx * max(0, u - ac.get('sale', 0)); Y2 = Y - 85 * h - (22 * abs(math.sin(u * 11)) if vx and u > ac.get('sale', 0) else 0)
+        X, Y = sh.get('x', 540), sh.get('feet', 1770); vx = ac.get('vx', 0); X += vx * clamp(u - ac.get('sale', 0), 0, ac.get('camina', 99)); Y2 = Y - 85 * h - (22 * abs(math.sin(u * 11)) if vx and 0 < u - ac.get('sale', 0) < ac.get('camina', 99) else 0)
         sw = int(bw * .72 * (1 - .3 * h)); sd = Image.new('RGBA', (sw + 80, 130)); ImageDraw.Draw(sd).ellipse([40, 40, sw + 40, 96], fill=(20, 10, 8, int(120 * (1 - .4 * h)))); sd = sd.filter(ImageFilter.GaussianBlur(12))
         put(fr, sd, X, Y - 14); x, y = round(X - ax), round(Y2 - bh - 100)
         put(fr, pad, x + pad.width / 2, y + pad.height / 2)
@@ -233,6 +233,10 @@ class Peli:
                 for x, y, vy, z, ph, c in s.conf:
                     Y = y + vy * v; X = x + 40 * math.sin(v * 2 + ph)
                     if -40 < Y < H: w = z * abs(math.cos(v * 5 + ph)) + 3; d.polygon([(X - w, Y), (X, Y - z), (X + w, Y), (X, Y + z)], fill=c, outline=INK)
+        if sh.get('nieve'):   # copos en tres capas, con viento
+            d = ImageDraw.Draw(fr, 'RGBA'); r = random.Random(9); g = sh['nieve']
+            for k in range(int(130 * g)):
+                z = r.choice((.6, 1, 1.7)); x0, y0 = r.uniform(0, W), r.uniform(0, H); X = (x0 - t * 330 * g * z + 26 * math.sin(t * 2 + k)) % (W + 40) - 20; Y = (y0 + t * 330 * z) % (H + 40) - 20; q = 4.2 * z; d.ellipse([X - q, Y - q, X + q, Y + q], fill=(255, 255, 255, 215))
         s.subt(fr, t)
         if i and u < .2:   # barrido entre tomas
             q = u / .2; d = ImageDraw.Draw(fr); x = -500 + q * (W + 1100)

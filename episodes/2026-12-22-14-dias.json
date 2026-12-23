@@ -1,0 +1,1005 @@
+{
+ "id": "2026-12-22-14-dias",
+ "title": "14 días arriba de las nubes · mini documental",
+ "audio": "audio/2026-12-22-14-dias.wav",
+ "words": "build/2026-12-22-14-dias_words.json",
+ "visemes": "build/2026-12-22-14-dias_visemes.json",
+ "tail": 2.2,
+ "crf": 23,
+ "sub_y": 1500,
+ "hops": [
+  33.3,
+  62.7,
+  63.4
+ ],
+ "turnos": [
+  {
+   "quien": "tito",
+   "start": 0.08,
+   "end": 4.619
+  },
+  {
+   "quien": "pepita",
+   "start": 4.819,
+   "end": 7.619
+  },
+  {
+   "quien": "tito",
+   "start": 7.819,
+   "end": 13.873
+  },
+  {
+   "quien": "tito",
+   "start": 14.073,
+   "end": 20.509
+  },
+  {
+   "quien": "pepita",
+   "start": 20.709,
+   "end": 22.273
+  },
+  {
+   "quien": "tito",
+   "start": 22.473,
+   "end": 27.307
+  },
+  {
+   "quien": "tito",
+   "start": 27.507,
+   "end": 31.427
+  },
+  {
+   "quien": "pepita",
+   "start": 31.627,
+   "end": 32.997
+  },
+  {
+   "quien": "tito",
+   "start": 33.197,
+   "end": 41.197
+  },
+  {
+   "quien": "pepita",
+   "start": 41.397,
+   "end": 43.124
+  },
+  {
+   "quien": "tito",
+   "start": 43.324,
+   "end": 50.548
+  },
+  {
+   "quien": "pepita",
+   "start": 50.748,
+   "end": 52.652
+  },
+  {
+   "quien": "tito",
+   "start": 52.852,
+   "end": 59.732
+  },
+  {
+   "quien": "tito",
+   "start": 59.932,
+   "end": 64.203
+  },
+  {
+   "quien": "pepita",
+   "start": 64.403,
+   "end": 67.667
+  },
+  {
+   "quien": "tito",
+   "start": 67.867,
+   "end": 70.774
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "bg": "sobre_nubes",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.5,
+     "x": 540,
+     "feet": 1740,
+     "entra": false
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 0,
+     "lines": [
+      "14 DÍAS ARRIBA",
+      "DE LAS NUBES"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 108,
+     "y": 330,
+     "end": 3.75
+    },
+    {
+     "type": "gancho",
+     "start": 3.8,
+     "lines": [
+      "¿TE",
+      "ANIMÁS?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 150,
+     "y": 380
+    }
+   ]
+  },
+  {
+   "start": 4.72,
+   "bg": "sobre_nubes",
+   "fx": 0.8,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_festejando",
+     "scale": 0.88,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "numero",
+     "start": 4.9,
+     "kicker": "ALTURA",
+     "pre": "+",
+     "hasta": 4000,
+     "paso": 50,
+     "post": " m",
+     "dur": 1.5,
+     "sub": "sobre el nivel del mar",
+     "y": 400,
+     "color": [
+      30,
+      128,
+      128
+     ]
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 7.72,
+   "bg": "mina_sanjuan",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.4,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 7.9,
+     "kicker": "MINA DE ORO",
+     "value": "Veladero",
+     "sub": "Iglesia, San Juan",
+     "color": [
+      196,
+      98,
+      45
+     ],
+     "y": 400,
+     "end": 10.95
+    },
+    {
+     "type": "tarjeta",
+     "start": 11.05,
+     "kicker": "EL TURNO",
+     "value": "14 x 14",
+     "sub": "14 arriba · 14 en casa",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 400
+    }
+   ]
+  },
+  {
+   "start": 13.97,
+   "bg": "runa_vereda",
+   "elenco": [
+    {
+     "quien": "pepa",
+     "pose": "saludo",
+     "scale": 0.92,
+     "x": 820,
+     "feet": 1420,
+     "boca": "X"
+    },
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.1,
+     "x": 300,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "linea",
+     "start": 14.05,
+     "anios": [
+      "Día 1",
+      "Día 5",
+      "Día 10",
+      "Día 14"
+     ],
+     "de": 0,
+     "a": 0,
+     "y": 215
+    },
+    {
+     "type": "tarjeta",
+     "start": 14.5,
+     "kicker": "DÍA 1",
+     "value": "Chau, familia",
+     "sub": "",
+     "color": [
+      200,
+      55,
+      40
+     ],
+     "y": 480
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 16.3,
+   "bg": "sobre_nubes",
+   "fx": 0.3,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "linea",
+     "start": 16.3,
+     "anios": [
+      "Día 1",
+      "Día 5",
+      "Día 10",
+      "Día 14"
+     ],
+     "de": 0,
+     "a": 0,
+     "y": 215
+    },
+    {
+     "type": "gancho",
+     "start": 16.4,
+     "lines": [
+      "¡A SUBIR!"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 140,
+     "y": 450,
+     "end": 17.6
+    },
+    {
+     "type": "numero",
+     "start": 17.7,
+     "kicker": "CAMINO MINERO",
+     "hasta": 150,
+     "post": " km",
+     "dur": 1.0,
+     "sub": "aproximadamente",
+     "y": 500
+    }
+   ]
+  },
+  {
+   "start": 20.6,
+   "bg": "campamento_noche",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 0.88,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 20.75,
+     "lines": [
+      "¿DÓNDE",
+      "DUERMEN?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 132,
+     "y": 380
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 22.37,
+   "bg": "campamento_noche",
+   "fx": 0.2,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 22.7,
+     "lines": [
+      "UNA CIUDAD",
+      "EN LA MONTAÑA"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 108,
+     "y": 380,
+     "end": 24.6
+    },
+    {
+     "type": "lista",
+     "start": 24.7,
+     "y": 280,
+     "rows": [
+      [
+       24.9,
+       "Comedor"
+      ],
+      [
+       25.6,
+       "Gimnasio"
+      ],
+      [
+       26.3,
+       "Servicio médico"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 27.4,
+   "bg": "mina_sanjuan",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "linea",
+     "start": 27.5,
+     "anios": [
+      "Día 1",
+      "Día 5",
+      "Día 10",
+      "Día 14"
+     ],
+     "de": 0,
+     "a": 1,
+     "y": 215
+    },
+    {
+     "type": "tarjeta",
+     "start": 27.7,
+     "kicker": "TURNO DÍA",
+     "value": "12 horas",
+     "sub": "",
+     "color": [
+      196,
+      98,
+      45
+     ],
+     "y": 480
+    }
+   ]
+  },
+  {
+   "start": 28.75,
+   "bg": "mina_noche",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1720,
+     "entra": false
+    }
+   ],
+   "items": [
+    {
+     "type": "linea",
+     "start": 28.75,
+     "anios": [
+      "Día 1",
+      "Día 5",
+      "Día 10",
+      "Día 14"
+     ],
+     "de": 1,
+     "a": 1,
+     "y": 215
+    },
+    {
+     "type": "tarjeta",
+     "start": 28.85,
+     "kicker": "TURNO NOCHE",
+     "value": "12 horas",
+     "sub": "",
+     "color": [
+      70,
+      84,
+      170
+     ],
+     "y": 480,
+     "end": 29.8
+    },
+    {
+     "type": "gancho",
+     "start": 29.88,
+     "lines": [
+      "¡NO PARA",
+      "NUNCA!"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 140,
+     "y": 470
+    }
+   ]
+  },
+  {
+   "start": 31.52,
+   "bg": "veladero_nevado",
+   "nieve": 0.7,
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 1.3,
+     "x": 540,
+     "feet": 1690
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 31.7,
+     "lines": [
+      "¿Y EL FRÍO?"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 138,
+     "y": 380
+    }
+   ]
+  },
+  {
+   "start": 33.1,
+   "bg": "veladero_nevado",
+   "nieve": 2,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "linea",
+     "start": 33.2,
+     "anios": [
+      "Día 1",
+      "Día 5",
+      "Día 10",
+      "Día 14"
+     ],
+     "de": 1,
+     "a": 2,
+     "y": 215
+    },
+    {
+     "type": "lista",
+     "start": 34.2,
+     "end": 37.15,
+     "y": 400,
+     "alerta": true,
+     "rows": [
+      [
+       34.3,
+       "Nieve"
+      ],
+      [
+       35.0,
+       "Viento blanco"
+      ],
+      [
+       35.8,
+       "Bajo cero"
+      ]
+     ]
+    },
+    {
+     "type": "numero",
+     "start": 37.3,
+     "kicker": "TEMPORAL DE AGOSTO",
+     "pre": "+",
+     "hasta": 900,
+     "paso": 10,
+     "dur": 2.4,
+     "sub": "personas aisladas en la mina",
+     "y": 490,
+     "color": [
+      200,
+      55,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "start": 41.3,
+   "bg": "campamento_noche",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 0.88,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 41.5,
+     "lines": [
+      "¿LO MÁS",
+      "DIFÍCIL?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 138,
+     "y": 380
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 43.22,
+   "bg": "campamento_noche",
+   "fx": 0.8,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 44.1,
+     "lines": [
+      "NO ES",
+      "EL FRÍO"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 138,
+     "y": 380,
+     "end": 45.35
+    },
+    {
+     "type": "gancho",
+     "start": 45.4,
+     "lines": [
+      "ES ESTAR LEJOS"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 112,
+     "y": 400,
+     "end": 46.95
+    },
+    {
+     "type": "chat",
+     "start": 47.0,
+     "who": "Casa",
+     "text": "¡Hoy cumple la nena!",
+     "y": 290
+    },
+    {
+     "type": "chat",
+     "start": 48.1,
+     "who": "Casa",
+     "text": "Salió hermoso el acto",
+     "y": 485
+    },
+    {
+     "type": "chat",
+     "start": 49.4,
+     "who": "Yo",
+     "text": "Guardame un lugar en la mesa",
+     "mine": true,
+     "y": 690
+    }
+   ]
+  },
+  {
+   "start": 50.65,
+   "bg": "campamento_noche",
+   "fx": 0.3,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 0.88,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 51.8,
+     "lines": [
+      "¿Y LO",
+      "BUENO?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 140,
+     "y": 380
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 52.75,
+   "bg": "runa_atardecer",
+   "fx": 0.7,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_festejando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 52.95,
+     "kicker": "LO BUENO",
+     "value": "Un oficio",
+     "sub": "",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 400,
+     "end": 53.7
+    },
+    {
+     "type": "tarjeta",
+     "start": 53.8,
+     "kicker": "LO BUENO",
+     "value": "14 días libres",
+     "sub": "seguidos, en casa",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 400,
+     "end": 56.2
+    },
+    {
+     "type": "tarjeta",
+     "start": 56.3,
+     "kicker": "SEGÚN LA EMPRESA",
+     "value": "9 de cada 10",
+     "sub": "trabajadores son de San Juan",
+     "color": [
+      196,
+      98,
+      45
+     ],
+     "y": 400
+    }
+   ]
+  },
+  {
+   "start": 59.83,
+   "bg": "sobre_nubes",
+   "fx": 0.6,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1720
+    }
+   ],
+   "items": [
+    {
+     "type": "linea",
+     "start": 59.85,
+     "anios": [
+      "Día 1",
+      "Día 5",
+      "Día 10",
+      "Día 14"
+     ],
+     "de": 2,
+     "a": 3,
+     "y": 215
+    },
+    {
+     "type": "gancho",
+     "start": 60.1,
+     "lines": [
+      "¡DÍA 14!"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 160,
+     "y": 470
+    }
+   ]
+  },
+  {
+   "start": 62.1,
+   "bg": "runa_vereda",
+   "confeti": 62.6,
+   "elenco": [
+    {
+     "quien": "pepa",
+     "pose": "festejando",
+     "scale": 0.92,
+     "x": 610,
+     "feet": 1420,
+     "boca": "D",
+     "salta": true
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_festejando",
+     "scale": 0.72,
+     "x": 900,
+     "feet": 1420,
+     "salta": true
+    },
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.08,
+     "x": -160,
+     "feet": 1420,
+     "vx": 330,
+     "camina": 1.15,
+     "entra": false
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 62.4,
+     "kicker": "POR FIN",
+     "value": "¡En casa!",
+     "sub": "",
+     "color": [
+      214,
+      44,
+      88
+     ],
+     "y": 400
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 64.3,
+   "bg": "mina_sanjuan",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 0.88,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 64.5,
+     "lines": [
+      "¿TRABAJÁS",
+      "EN LA MINA?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 118,
+     "y": 380,
+     "end": 66.1
+    },
+    {
+     "type": "tarjeta",
+     "start": 66.2,
+     "kicker": "COMENTÁ ACÁ ABAJO",
+     "value": "¡Contanos!",
+     "sub": "¿Cómo es tu día?",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 400
+    }
+   ],
+   "sub_y": 1530
+  },
+  {
+   "start": 67.77,
+   "bg": "mina_noche",
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 0.88,
+     "x": 805,
+     "feet": 1420
+    },
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.12,
+     "x": 325,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 67.95,
+     "kicker": "PARA ESE MINERO",
+     "value": "¡Mandáselo!",
+     "sub": "Seguí a Pepa Minera",
+     "color": [
+      214,
+      44,
+      88
+     ],
+     "y": 400
+    }
+   ],
+   "sub_y": 1530
+  }
+ ],
+ "fact_check": [
+  {
+   "claim": "14x14, 12 horas, día y noche; campamento con comedor, gimnasio y servicio médico",
+   "sources": [
+    "https://www.cadena3.com/noticia/cadena-3-en-la-expo-minera-de-san-juan-y-veladero/una-ciudad-en-la-montana-asi-funciona-veladero-la-mina-que-nunca-se-detiene_548327",
+    "https://omp.unsj.edu.ar/index.php/vientosur/catalog/download/84/91/1253?inline=1"
+   ]
+  },
+  {
+   "claim": "Más de 900 personas aisladas, agosto 2026",
+   "sources": [
+    "http://www.tiempodesanjuan.com/mineria/veladero-sigue-afectada-por-el-temporal-el-operativo-para-relevar-personal-y-el-desafio-de-poner-la-mina-otra-vez-en-marcha_1785863373",
+    "https://elfederalmendoza.com.ar/index.php/2026/08/05/mas-de-900-personas-permanecieron-aisladas-en-la-mina-veladero-por-la-nieve-impactante-operativo-en-la-montana/"
+   ]
+  },
+  {
+   "claim": "Unos 150 km de camino minero (156)",
+   "status": "una sola fuente en la búsqueda",
+   "sources": [
+    "https://econojournal.com.ar/actualidad-mineria-energia/veladero-ingreso-en-su-operativo-invierno-numero-15/"
+   ]
+  },
+  {
+   "claim": "90% residentes de San Juan",
+   "status": "atribuido a la empresa",
+   "sources": [
+    "https://www.redimin.cl/veladero-cumple-21-anos-con-us-13-600-millones-de-aporte-economico-y-prepara-inversion-de-us-400-millones-en-argentina"
+   ]
+  }
+ ]
+}
