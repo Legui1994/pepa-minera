@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-23-nafta-febrero",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "nafta_surtidor",
+   "pose": "sorprendida",
+   "pose_height": 560,
+   "pose_dx": 240,
+   "kicker": "NAFTA Y GASOIL · ENERO",
+   "title": [
+    "Patearon una suba",
+    "*de la nafta*"
+   ],
+   "title_size": 98,
+   "sub": "¿Qué pasa en enero?"
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ DECIDIERON",
+   "title": "El impuesto no sube en enero",
+   "bullets": [
+    {
+     "text": "El Gobierno pasó al 1 de febrero la suba de los impuestos a los combustibles"
+    },
+    {
+     "text": "Alcanza a la nafta y al gasoil"
+    },
+    {
+     "text": "Es el Decreto 1525/2026, publicado hoy, 23 de diciembre"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 34,
+   "bg": "nafta_surtidor",
+   "source": "Fuentes: Ámbito, El Litoral, Canal 26 y Comunicaciones Mineras (23/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "OJO",
+   "title": "Eso no congela el precio",
+   "bullets": [
+    {
+     "text": "El decreto no fija el precio del surtidor: la nafta igual puede cambiar en enero",
+     "warn": true
+    },
+    {
+     "text": "Lo que se frena es solo la parte del impuesto"
+    },
+    {
+     "text": "El valor final depende de cada petrolera"
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 370,
+   "bullet_size": 34,
+   "bg": "nafta_surtidor",
+   "source": "Fuentes: Ámbito, El Litoral, Canal 26 y Comunicaciones Mineras (23/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "LO QUE SE ACUMULA",
+   "title": "La suba no desapareció",
+   "bullets": [
+    {
+     "text": "Son ajustes atrasados de 2024, de 2025 y de enero a septiembre de 2026"
+    },
+    {
+     "text": "Aplicar todo junto en diciembre habría subido el precio un 11%, según la consultora Economía y Energía"
+    },
+    {
+     "text": "Ese 11% es un cálculo privado: no hay un aumento confirmado para febrero",
+     "warn": true
+    }
+   ],
+   "pose": "pensando",
+   "pose_height": 370,
+   "bullet_size": 33,
+   "bg": "nafta_surtidor",
+   "source": "Fuentes: A24, El Estratégico y El Cordillerano (23/12)"
+  },
+  {
+   "type": "cta",
+   "bg": "nafta_surtidor",
+   "pose": "saludo",
+   "pose_height": 430,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "kicker": "TU BOLSILLO",
+   "title": "¿Cuánto gastás por mes en nafta?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos si andás en auto, moto o camión",
+    "Mandáselo a quien viaja todos los días"
+   ]
+  }
+ ],
+ "caption": "⛽ Patearon para febrero una suba de la nafta. ¿Qué pasa en enero?\n\n📝 Qué decidió el Gobierno\n• Los impuestos a la nafta y al gasoil no suben en enero: pasan al 1 de febrero de 2027\n• Es el Decreto 1525/2026, publicado hoy\n\n⚠️ Ojo: eso no congela el precio. Las petroleras igual pueden cambiarlo en enero.\n\n📊 ¿Y en febrero? Quedan ajustes atrasados desde 2024. Según la consultora Economía y Energía, aplicar todo junto en diciembre habría subido el precio un 11%. Es un cálculo privado: no hay un aumento confirmado.\n\n🚗 ¿Cuánto gastás por mes en nafta? Contanos 👇\n\nFuentes: Ámbito, El Litoral, Canal 26, El Cordillerano y Comunicaciones Mineras (23/12).\n\n#nafta #combustibles #SanJuan #Argentina #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Patearon una suba de la nafta. ¿Qué pasa en enero?.",
+  "Pepa Minera. El impuesto no sube en enero. El Gobierno pasó al 1 de febrero la suba de los impuestos a los combustibles. Alcanza a la nafta y al gasoil. Es el Decreto 1525/2026, publicado hoy, 23 de diciembre.",
+  "Pepa Minera. Eso no congela el precio. El decreto no fija el precio del surtidor: la nafta igual puede cambiar en enero. Lo que se frena es solo la parte del impuesto. El valor final depende de cada petrolera.",
+  "Pepa Minera. La suba no desapareció. Son ajustes atrasados de 2024, de 2025 y de enero a septiembre de 2026. Aplicar todo junto en diciembre habría subido el precio un 11%, según la consultora Economía y Energía. Ese 11% es un cálculo privado: no hay un aumento confirmado para febrero.",
+  "Pepa Minera. ¿Cuánto gastás por mes en nafta?. Contanos si andás en auto, moto o camión. Mandáselo a quien viaja todos los días."
+ ],
+ "fact_check": [
+  {
+   "claim": "Prórroga al 1/2, Decreto 1525/2026",
+   "status": "ok",
+   "sources": [
+    "https://www.ambito.com/energia/el-gobierno-postergo-febrero-el-aumento-los-impuestos-los-combustibles-n6358922",
+    "https://www.ellitoral.com/economia/combustibles-impuestos-a-los-nafta-gasoil-boletin-oficial-decreto-1525-2026-arca_0_MVWftpOrHH.html"
+   ]
+  },
+  {
+   "claim": "11% si se aplicaba todo",
+   "status": "atribuido",
+   "sources": [
+    "https://www.elcordillerano.com.ar/noticias/2026/12/23/280030-la-nafta-y-el-gasoil-tendran-un-nuevo-aumento-en-febrero-que-decidio-el-gobierno"
+   ]
+  }
+ ],
+ "dropped": []
+}

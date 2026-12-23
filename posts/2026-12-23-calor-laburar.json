@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-23-calor-laburar",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "calor_finca",
+   "pose": "preocupada",
+   "pose_height": 560,
+   "pose_dx": 240,
+   "kicker": "ALERTA POR CALOR · 23/12",
+   "title": [
+    "38 grados",
+    "y te toca",
+    "*laburar*"
+   ],
+   "title_size": 116,
+   "sub": "Cuidate así si trabajás al sol"
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ PASA HOY",
+   "title": "Alerta amarilla en todo San Juan",
+   "bullets": [
+    {
+     "text": "La máxima llega a 38 grados a la tarde, según el Servicio Meteorológico"
+    },
+    {
+     "text": "No hay lluvias previstas para hoy"
+    },
+    {
+     "text": "Puede ser peligroso para chicos, mayores de 65 y personas con enfermedades crónicas"
+    }
+   ],
+   "pose": "sorprendida",
+   "pose_height": 370,
+   "bullet_size": 34,
+   "bg": "calor_finca",
+   "source": "Fuentes: 0264 Noticias (SMN, 23/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "SI TRABAJÁS AFUERA",
+   "title": "Tres cosas que te cuidan",
+   "bullets": [
+    {
+     "text": "Tomá un vaso de agua cada 15 minutos, aunque no tengas sed"
+    },
+    {
+     "text": "Pará seguido y descansá a la sombra"
+    },
+    {
+     "text": "Dejá lo más pesado para la mañana temprano, si podés"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "bg": "calor_finca",
+   "source": "Fuentes: OSHA y NIOSH (EE. UU.), en español · consejos de Pepa"
+  },
+  {
+   "type": "points",
+   "kicker": "SEÑALES",
+   "title": "Cuándo es una emergencia",
+   "bullets": [
+    {
+     "text": "Confusión o le cuesta hablar"
+    },
+    {
+     "text": "Piel muy caliente"
+    },
+    {
+     "text": "Desmayo o convulsiones"
+    },
+    {
+     "text": "Puede ser un golpe de calor: llamá ya al 107 o al 911",
+     "warn": true
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "bg": "calor_finca",
+   "source": "Fuentes: OSHA y NIOSH (EE. UU.), en español, Ministerio de Salud"
+  },
+  {
+   "type": "points",
+   "kicker": "MIENTRAS LLEGA LA AYUDA",
+   "title": "Qué hacer con un compañero",
+   "bullets": [
+    {
+     "text": "Llevalo a la sombra o a un lugar fresco"
+    },
+    {
+     "text": "Aflojale la ropa y mojalo con agua fría"
+    },
+    {
+     "text": "Si está confundido o desmayado, no le des de beber",
+     "warn": true
+    },
+    {
+     "text": "No lo dejes solo"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "bg": "calor_finca",
+   "source": "Fuentes: guías de OSHA y NIOSH, y salud pública argentina"
+  },
+  {
+   "type": "cta",
+   "bg": "calor_finca",
+   "pose": "saludo",
+   "pose_height": 430,
+   "bubble": "¡Tomá agua!",
+   "bubble_dy": 60,
+   "kicker": "PASALO",
+   "title": "¿Quién labura hoy al rayo del sol?",
+   "wrap": 860,
+   "bullets": [
+    "Mandale esto al grupo del trabajo",
+    "Contanos: ¿en qué trabajás y cómo aguantás el calor?"
+   ]
+  }
+ ],
+ "caption": "🥵 38 grados y te toca laburar. Cuidate así.\n\nHoy, 23/12, hay alerta amarilla por calor en todo San Juan.\n\n💧 Si trabajás al sol\n• Un vaso de agua cada 15 minutos, aunque no tengas sed\n• Descansos seguidos a la sombra\n• Lo más pesado, a la mañana temprano si podés\n\n🚨 Pedí ayuda si ves\n• Confusión o le cuesta hablar\n• Piel muy caliente\n• Desmayo o convulsiones\nPuede ser un golpe de calor: llamá al 107 o al 911.\n\n🤝 Mientras llega la ayuda: a la sombra, ropa floja y agua fría en el cuerpo. Si está confundido o desmayado, no le des de beber.\n\n👷 ¿En qué trabajás y cómo aguantás el calor? Contanos 👇 y mandalo al grupo del laburo.\n\nFuentes: 0264 Noticias (SMN), OSHA, NIOSH y Ministerio de Salud. Información general: no reemplaza la consulta médica.\n\n#SanJuan #calor #trabajo #golpedecalor #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. 38 grados y te toca laburar. Cuidate así si trabajás al sol.",
+  "Pepa Minera. Alerta amarilla en todo San Juan. La máxima llega a 38 grados a la tarde, según el Servicio Meteorológico. No hay lluvias previstas para hoy. Puede ser peligroso para chicos, mayores de 65 y personas con enfermedades crónicas.",
+  "Pepa Minera. Tres cosas que te cuidan. Tomá un vaso de agua cada 15 minutos, aunque no tengas sed. Pará seguido y descansá a la sombra. Dejá lo más pesado para la mañana temprano, si podés.",
+  "Pepa Minera. Cuándo es una emergencia. Confusión o le cuesta hablar. Piel muy caliente. Desmayo o convulsiones. Puede ser un golpe de calor: llamá ya al 107 o al 911.",
+  "Pepa Minera. Qué hacer con un compañero. Llevalo a la sombra o a un lugar fresco. Aflojale la ropa y mojalo con agua fría. Si está confundido o desmayado, no le des de beber. No lo dejes solo.",
+  "Pepa Minera. ¿Quién labura hoy al rayo del sol?. Mandale esto al grupo del trabajo. Contanos: ¿en qué trabajás y cómo aguantás el calor?."
+ ],
+ "fact_check": [
+  {
+   "claim": "Alerta amarilla, 38 grados",
+   "status": "ok",
+   "sources": [
+    "https://www.0264noticias.com.ar/noticias/2026/12/23/121867-el-smn-emitio-una-alerta-por-altas-temperaturas-para-san-juan",
+    "https://www.tiempodesanjuan.com/san-juan/miercoles-caluroso-en-san-juan-el-termometro-llegara-a-los-38_1797991766"
+   ]
+  },
+  {
+   "claim": "Agua cada 15 minutos, señales, primeros auxilios",
+   "status": "ok",
+   "sources": [
+    "https://stacks.cdc.gov/view/cdc/140506",
+    "https://www.dol.gov/newsroom/releases/osha/osha20210715-0s",
+    "https://www.argentina.gob.ar/salud/glosario/golpedecalor"
+   ]
+  }
+ ],
+ "dropped": []
+}

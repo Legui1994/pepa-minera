@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-23-acueducto-vicuna",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "acueducto_vicuna",
+   "pose": "pensando",
+   "pose_height": 560,
+   "pose_dx": 240,
+   "kicker": "SAN JUAN · VICUÑA · PROVEEDORES",
+   "title": [
+    "¿Sacaron a una",
+    "empresa sanjuanina",
+    "*de Vicuña?*"
+   ],
+   "title_size": 94,
+   "sub": "La empresa lo niega"
+  },
+  {
+   "type": "points",
+   "kicker": "DE QUÉ OBRA HABLAMOS",
+   "title": "El acueducto del campamento",
+   "bullets": [
+    {
+     "text": "Lleva agua al campamento y a la planta del proyecto Vicuña"
+    },
+    {
+     "text": "La empresa del tema es Disei, de San Juan"
+    },
+    {
+     "text": "También trabaja Vinox. La contratista principal es Fluor"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "bg": "acueducto_vicuna",
+   "source": "Fuente: Tiempo de San Juan (21 y 23/12)"
+  },
+  {
+   "type": "versus",
+   "bg": "acueducto_vicuna",
+   "kicker": "LAS DOS VERSIONES",
+   "title": "Qué se dijo y qué responde",
+   "left": {
+    "title": "Lo que se dijo",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 32,
+    "items": [
+     "Que le habrían avisado por mail que quedaba afuera",
+     "El motivo sería un incumplimiento",
+     "Lo contó un programa periodístico"
+    ]
+   },
+   "right": {
+    "title": "Lo que dice Disei",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 32,
+    "items": [
+     "Que sigue a cargo de la obra",
+     "Que fue un cambio de tareas acordado",
+     "Que termina el montaje en enero"
+    ]
+   },
+   "center": "VS",
+   "pose": "pensando",
+   "pose_height": 330,
+   "source": "Fuente: Tiempo de San Juan (21 y 23/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "EL CAMBIO",
+   "title": "Qué pasó con las soldaduras, según Disei",
+   "bullets": [
+    {
+     "text": "Ya estaba hecho cerca del 80%"
+    },
+    {
+     "text": "Vinox se quedó con el 20% restante y las pruebas"
+    },
+    {
+     "text": "Disei sigue con los generadores y el control automático"
+    },
+    {
+     "text": "Además opera la planta eléctrica del campamento por un año, desde octubre"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 350,
+   "bullet_size": 34,
+   "bg": "acueducto_vicuna",
+   "source": "Fuente: Tiempo de San Juan (21 y 23/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "LO QUE FALTA",
+   "title": "Todavía no está todo dicho",
+   "bullets": [
+    {
+     "text": "Vicuña y Fluor no dieron su versión en las notas publicadas",
+     "warn": true
+    },
+    {
+     "text": "Tampoco se conocen los montos"
+    },
+    {
+     "text": "Si aparece una respuesta oficial, la contamos"
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "bg": "acueducto_vicuna",
+   "source": "Fuente: Tiempo de San Juan (21 y 23/12)"
+  },
+  {
+   "type": "cta",
+   "bg": "acueducto_vicuna",
+   "pose": "saludo",
+   "pose_height": 430,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "kicker": "OPINÁ",
+   "title": "¿Se les da lugar a las empresas de acá?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos qué pensás, con respeto",
+    "Mandáselo a un proveedor minero"
+   ]
+  }
+ ],
+ "caption": "⛏️ ¿Sacaron a una empresa sanjuanina de una obra de Vicuña? Hay dos versiones.\n\n🗣️ Lo que se dijo\nUn programa periodístico contó que Disei habría recibido un mail que la dejaba afuera del acueducto, por un supuesto incumplimiento.\n\n🏗️ Lo que responde Disei\n• Que no fue desvinculada y sigue a cargo de la obra\n• Que hubo un cambio de tareas acordado: Vinox hace el 20% que faltaba de las soldaduras y las pruebas\n• Que termina el montaje en enero de 2027\n\n❓ Lo que falta: Vicuña y Fluor no dieron su versión en las notas publicadas.\n\n💬 ¿Se les da lugar a las empresas de acá? Contanos 👇\n\nFuente: Tiempo de San Juan (21 y 23/12).\n\n#Vicuña #SanJuan #mineria #proveedores #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Sacaron a una empresa sanjuanina de Vicuña?. La empresa lo niega.",
+  "Pepa Minera. El acueducto del campamento. Lleva agua al campamento y a la planta del proyecto Vicuña. La empresa del tema es Disei, de San Juan. También trabaja Vinox. La contratista principal es Fluor.",
+  "Pepa Minera. Qué se dijo y qué responde. Lo que se dijo: Que le habrían avisado por mail que quedaba afuera, El motivo sería un incumplimiento, Lo contó un programa periodístico. Lo que dice Disei: Que sigue a cargo de la obra, Que fue un cambio de tareas acordado, Que termina el montaje en enero.",
+  "Pepa Minera. Qué pasó con las soldaduras, según Disei. Ya estaba hecho cerca del 80%. Vinox se quedó con el 20% restante y las pruebas. Disei sigue con los generadores y el control automático. Además opera la planta eléctrica del campamento por un año, desde octubre.",
+  "Pepa Minera. Todavía no está todo dicho. Vicuña y Fluor no dieron su versión en las notas publicadas. Tampoco se conocen los montos. Si aparece una respuesta oficial, la contamos.",
+  "Pepa Minera. ¿Se les da lugar a las empresas de acá?. Contanos qué pensás, con respeto. Mandáselo a un proveedor minero."
+ ],
+ "fact_check": [
+  {
+   "claim": "Versiones enfrentadas",
+   "status": "atribuido",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/una-nueva-contratista-sanjuanina-habria-quedado-afuera-de-una-obra-clave-de-vicuna_1797899147",
+    "https://www.tiempodesanjuan.com/mineria/desvincularon-o-no-a-una-contratista-sanjuanina-del-acueducto-de-vicuna-lo-que-dice-la-empresa_1798040577"
+   ]
+  }
+ ],
+ "dropped": []
+}

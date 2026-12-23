@@ -1,0 +1,214 @@
+{
+ "id": "2026-12-23-derrame-mapocho",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "crecida_rio",
+   "pose": "preocupada",
+   "pose_height": 560,
+   "pose_dx": 240,
+   "kicker": "CHILE · MINA LOS BRONCES",
+   "title": [
+    "Derrame minero",
+    "en Chile: *¿qué*",
+    "*pasa con el agua?*"
+   ],
+   "title_size": 98,
+   "sub": "Lo que se sabe hasta hoy, 23/12"
+  },
+  {
+   "type": "timeline",
+   "bg": "crecida_rio",
+   "kicker": "QUÉ PASÓ",
+   "title": "Un mes de derrames",
+   "events": [
+    {
+     "year": "25 NOV",
+     "title": "Primer derrame",
+     "sub": "Agua ácida con metales llega a un afluente del Mapocho"
+    },
+    {
+     "year": "19 DIC",
+     "title": "Tercer derrame grande",
+     "sub": "Autorizan frenar la mina por 10 días"
+    },
+    {
+     "year": "22 DIC",
+     "title": "La minera pide perdón",
+     "sub": "Su jefe mundial viaja a Chile"
+    },
+    {
+     "year": "23 DIC",
+     "title": "La toma de agua sigue cerrada",
+     "highlight": true
+    }
+   ],
+   "pose": "sorprendida",
+   "pose_height": 300,
+   "source": "Fuentes: Comunicaciones Mineras (22 y 23/12), BioBioChile"
+  },
+  {
+   "type": "bars",
+   "bg": "crecida_rio",
+   "kicker": "EL MANGANESO",
+   "title": "Bajó 95%, pero no alcanza",
+   "lead": "Miligramos por litro, en la toma de agua",
+   "bars": [
+    {
+     "name": "Pico",
+     "value": 19.65,
+     "label": "19,65"
+    },
+    {
+     "name": "23/12",
+     "value": 0.95,
+     "label": "0,95",
+     "hl": true
+    }
+   ],
+   "base_y": 810,
+   "bar_w": 230,
+   "pose": "explicando",
+   "pose_height": 330,
+   "source": "Para reabrir la toma tiene que quedar bajo 0,6 · Fuentes: Salud de Chile y mapochoverde.cl"
+  },
+  {
+   "type": "points",
+   "kicker": "EL AGUA",
+   "title": "Qué es seguro y qué no se sabe",
+   "bullets": [
+    {
+     "text": "El agua de la canilla en Santiago es segura, según el gobierno y el Colegio Médico"
+    },
+    {
+     "text": "Pozos y verduras de la zona: el Colegio Médico dice que falta certeza",
+     "warn": true
+    },
+    {
+     "text": "El ministro no descarta cortes en alguna comuna si hace mucho calor"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 370,
+   "bullet_size": 34,
+   "bg": "crecida_rio",
+   "source": "Fuentes: Diario Huarpe y Comunicaciones Mineras (22 y 23/12)"
+  },
+  {
+   "type": "versus",
+   "bg": "crecida_rio",
+   "kicker": "QUIÉN DICE QUÉ",
+   "title": "El gobierno y la empresa",
+   "left": {
+    "title": "Gobierno de Chile",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 32,
+    "items": [
+     "«Toda la culpa recae en Anglo American», dijo el ministro",
+     "La situación sigue inestable"
+    ]
+   },
+   "right": {
+    "title": "Anglo American",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 32,
+    "items": [
+     "Su jefe pidió disculpas",
+     "Reconoció que le faltó capacidad para manejar el agua",
+     "Dice que los niveles bajan"
+    ]
+   },
+   "pose": "pensando",
+   "pose_height": 340,
+   "source": "Fuentes: Comunicaciones Mineras (22 y 23/12), BioBioChile"
+  },
+  {
+   "type": "points",
+   "kicker": "¿Y EN SAN JUAN?",
+   "title": "Este derrame no llega acá",
+   "bullets": [
+    {
+     "text": "El Mapocho nace en la cordillera y corre hacia el Pacífico, del lado chileno"
+    },
+    {
+     "text": "Pero deja una pregunta para las minas que vienen: quién controla y qué pasa si algo falla"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "bg": "crecida_rio",
+   "source": "Análisis de Pepa Minera"
+  },
+  {
+   "type": "cta",
+   "bg": "crecida_rio",
+   "pose": "saludo",
+   "pose_height": 430,
+   "bubble": "¡Contame!",
+   "bubble_dy": 60,
+   "kicker": "TE LEO",
+   "title": "¿Vivís en Santiago? Contanos cómo está el agua",
+   "wrap": 860,
+   "bullets": [
+    "Dejanos tu comuna en los comentarios",
+    "Mandáselo a quien tenga familia allá"
+   ]
+  }
+ ],
+ "caption": "🇨🇱 Derrame minero en Chile: ¿qué pasa con el agua?\n\n📍 Desde el 25 de noviembre, la mina Los Bronces, de Anglo American, tuvo al menos tres derrames grandes que llegaron al río Mapocho.\n\n📉 El manganeso bajó 95%: de 19,65 a 0,95 miligramos por litro. Sigue sobre el límite, y la toma de agua del río está cerrada.\n\n🚰 El agua de la canilla en Santiago es segura, según el gobierno y el Colegio Médico.\n⚠️ Sobre pozos y verduras de la zona, el Colegio Médico dice que falta certeza.\n\n🗣️ El ministro de Minería culpa a la empresa. El jefe mundial de Anglo American pidió disculpas.\n\n🏔️ ¿Llega a San Juan? No: el Mapocho corre hacia el Pacífico.\n\n💬 ¿Vivís en Santiago? Contanos cómo está el agua en tu comuna 👇\n\nFuentes: Comunicaciones Mineras, Diario Huarpe, BioBioChile y mapochoverde.cl (hasta el 23/12).\n\n#Chile #Mapocho #LosBronces #mineria #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Derrame minero en Chile: ¿qué pasa con el agua?. Lo que se sabe hasta hoy, 23/12.",
+  "Pepa Minera. Un mes de derrames. 25 NOV: Primer derrame, Agua ácida con metales llega a un afluente del Mapocho. 19 DIC: Tercer derrame grande, Autorizan frenar la mina por 10 días. 22 DIC: La minera pide perdón, Su jefe mundial viaja a Chile. 23 DIC: La toma de agua sigue cerrada.",
+  "Pepa Minera. Bajó 95%, pero no alcanza. Pico: 19,65. 23/12: 0,95.",
+  "Pepa Minera. Qué es seguro y qué no se sabe. El agua de la canilla en Santiago es segura, según el gobierno y el Colegio Médico. Pozos y verduras de la zona: el Colegio Médico dice que falta certeza. El ministro no descarta cortes en alguna comuna si hace mucho calor.",
+  "Pepa Minera. El gobierno y la empresa. Gobierno de Chile: «Toda la culpa recae en Anglo American», dijo el ministro, La situación sigue inestable. Anglo American: Su jefe pidió disculpas, Reconoció que le faltó capacidad para manejar el agua, Dice que los niveles bajan.",
+  "Pepa Minera. Este derrame no llega acá. El Mapocho nace en la cordillera y corre hacia el Pacífico, del lado chileno. Pero deja una pregunta para las minas que vienen: quién controla y qué pasa si algo falla.",
+  "Pepa Minera. ¿Vivís en Santiago? Contanos cómo está el agua. Dejanos tu comuna en los comentarios. Mandáselo a quien tenga familia allá."
+ ],
+ "fact_check": [
+  {
+   "claim": "Derrames desde 25/11, tercero 19/12, paralización 10 días",
+   "status": "ok",
+   "sources": [
+    "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/la-cronologia-del-desastre-ambiental-de-anglo-american-en-el-mapocho-y-que-kast-abordo-26-dias-despues.shtml",
+    "https://comunicacionesmineras.com/noticias/vence-el-plazo-para-anglo-american-y-la-crisis-del-mapocho-sigue-sin-control"
+   ]
+  },
+  {
+   "claim": "19,65 a 0,95 mg/L",
+   "status": "atribuido a la subsecretaria de Salud",
+   "sources": [
+    "https://comunicacionesmineras.com/noticias/anglo-american-reconoce-falla-en-prevision-de-descargas-al-mapocho-mientras-niveles-de-manganeso-caen-95"
+   ]
+  },
+  {
+   "claim": "Umbral 0,6",
+   "status": "una fuente",
+   "sources": [
+    "https://mapochoverde.cl/"
+   ]
+  },
+  {
+   "claim": "Colegio Médico",
+   "status": "atribuido",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/derrame-minero-en-chile-colegio-medico-alerta-por-el-agua-de-pozos-y-las-hortalizas-20261223105100"
+   ]
+  }
+ ],
+ "dropped": []
+}

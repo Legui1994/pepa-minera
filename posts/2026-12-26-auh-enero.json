@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-26-auh-enero",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "barriletes_plaza",
+   "pose": "senalando",
+   "pose_height": 560,
+   "pose_dx": 240,
+   "kicker": "ANSES · AUH · ENERO 2027",
+   "title": [
+    "AUH: *cuánto*",
+    "*cobrás* en enero"
+   ],
+   "title_size": 108,
+   "sub": "Montos y fechas según tu DNI",
+   "sticker": [
+    [
+     "+1,5%",
+     50
+    ],
+    [
+     "ENERO",
+     26
+    ]
+   ],
+   "sticker_at": [
+    195,
+    1150
+   ],
+   "sticker_r": 130
+  },
+  {
+   "type": "bars",
+   "bg": "barriletes_plaza",
+   "kicker": "POR CADA HIJO",
+   "title": "Así queda la AUH en enero",
+   "lead": "En pesos, valores aproximados",
+   "bars": [
+    {
+     "name": "Total",
+     "value": 165500,
+     "label": "$165.500"
+    },
+    {
+     "name": "En mano",
+     "note": "80%",
+     "value": 132400,
+     "label": "$132.400",
+     "hl": true
+    },
+    {
+     "name": "Retenido",
+     "note": "20%",
+     "value": 33100,
+     "label": "$33.100"
+    }
+   ],
+   "base_y": 820,
+   "bar_w": 210,
+   "pose": "explicando",
+   "pose_height": 320,
+   "source": "Fuentes: A24, El Destape y Ámbito. Montos redondeados"
+  },
+  {
+   "type": "points",
+   "kicker": "EL 20% QUE FALTA",
+   "title": "No se pierde: se reclama",
+   "bullets": [
+    {
+     "text": "ANSES guarda el 20% de cada mes"
+    },
+    {
+     "text": "Lo cobrás todo junto al presentar la Libreta AUH, con salud y escuela al día"
+    },
+    {
+     "text": "Si no presentás la Libreta, no te lo pagan",
+     "warn": true
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "bg": "barriletes_plaza",
+   "source": "Fuentes: A24, El Destape y Ámbito. Montos redondeados"
+  },
+  {
+   "type": "points",
+   "kicker": "SI TENÉS MÁS DERECHOS",
+   "title": "Otros montos de enero",
+   "bullets": [
+    {
+     "text": "Hijo con discapacidad: unos $538.900. En mano, cerca de $431.100"
+    },
+    {
+     "text": "Tarjeta Alimentar con un hijo: $72.250, sin aumento"
+    },
+    {
+     "text": "Un hijo con AUH y Tarjeta: unos $204.600 en mano"
+    }
+   ],
+   "pose": "festejando",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "bg": "barriletes_plaza",
+   "source": "Fuentes: A24 y Econoblog. Montos redondeados"
+  },
+  {
+   "type": "points",
+   "kicker": "CUÁNDO COBRÁS",
+   "title": "Según el último número del DNI",
+   "bullets": [
+    {
+     "text": "DNI 0: lunes 11 · DNI 1: martes 12"
+    },
+    {
+     "text": "DNI 2: miércoles 13 · DNI 3: jueves 14"
+    },
+    {
+     "text": "DNI 4: viernes 15 · DNI 5: lunes 18"
+    },
+    {
+     "text": "DNI 6: martes 19 · DNI 7: miércoles 20"
+    },
+    {
+     "text": "DNI 8: jueves 21 · DNI 9: viernes 22"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "bg": "barriletes_plaza",
+   "source": "Fuente: Resolución 329/2026 de ANSES, vía A24"
+  },
+  {
+   "type": "cta",
+   "bg": "barriletes_plaza",
+   "pose": "saludo",
+   "pose_height": 430,
+   "bubble": "¡Compartilo!",
+   "bubble_dy": 60,
+   "kicker": "GUARDALO",
+   "title": "¿Conocés a una mamá que cobra AUH?",
+   "wrap": 860,
+   "bullets": [
+    "Mandale las fechas",
+    "Confirmá tu día en Mi ANSES o llamando al 130"
+   ]
+  }
+ ],
+ "caption": "👶 AUH: cuánto cobrás en enero de 2027.\n\n💰 Por cada hijo (aproximado)\n• Total: $165.500\n• En mano: $132.400\n• El 20% restante se cobra al presentar la Libreta\n\n♿ Hijo con discapacidad: unos $538.900 en total, $431.100 en mano\n🛒 Tarjeta Alimentar con un hijo: $72.250\n\n📅 Fechas según el último número del DNI\n0: lunes 11 · 1: martes 12\n2: miércoles 13 · 3: jueves 14\n4: viernes 15 · 5: lunes 18\n6: martes 19 · 7: miércoles 20\n8: jueves 21 · 9: viernes 22\n\n⚠️ El trámite es gratis. ANSES no te pide claves ni plata por teléfono.\n\n📲 Guardalo y mandáselo a quien lo necesite.\n\nFuentes: A24, El Destape, Ámbito y Econoblog. Los medios difieren por unos pesos: confirmá tu monto en Mi ANSES.\n\n#ANSES #AUH #asignaciones #SanJuan #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. AUH: cuánto cobrás en enero. Montos y fechas según tu DNI.",
+  "Pepa Minera. Así queda la AUH en enero. Total: $165.500. En mano: $132.400. Retenido: $33.100.",
+  "Pepa Minera. No se pierde: se reclama. ANSES guarda el 20% de cada mes. Lo cobrás todo junto al presentar la Libreta AUH, con salud y escuela al día. Si no presentás la Libreta, no te lo pagan.",
+  "Pepa Minera. Otros montos de enero. Hijo con discapacidad: unos $538.900. En mano, cerca de $431.100. Tarjeta Alimentar con un hijo: $72.250, sin aumento. Un hijo con AUH y Tarjeta: unos $204.600 en mano.",
+  "Pepa Minera. Según el último número del DNI. DNI 0: lunes 11 · DNI 1: martes 12. DNI 2: miércoles 13 · DNI 3: jueves 14. DNI 4: viernes 15 · DNI 5: lunes 18. DNI 6: martes 19 · DNI 7: miércoles 20. DNI 8: jueves 21 · DNI 9: viernes 22.",
+  "Pepa Minera. ¿Conocés a una mamá que cobra AUH?. Mandale las fechas. Confirmá tu día en Mi ANSES o llamando al 130."
+ ],
+ "fact_check": [
+  {
+   "claim": "AUH unos $165.500, 80% unos $132.400",
+   "status": "ok",
+   "note": "Fuentes: $165.522 o $165.554 según redondeo de 1,5% o 1,52%",
+   "sources": [
+    "https://www.a24.com/previsional/auh-y-suaf-anses-enero-2027-confirman-los-nuevos-montos-n1627148",
+    "https://www.ambito.com/informacion-general/aumento-anses-enero-2027-cuanto-cobraran-los-jubilados-pensionados-y-titulares-auh-n6357035"
+   ]
+  },
+  {
+   "claim": "Calendario",
+   "status": "ok",
+   "sources": [
+    "https://www.a24.com/previsional/anses-confirmo-el-aumento-auh-y-suaf-enero-2027-cuanto-cobraran-y-cuando-se-paga-n1626759"
+   ]
+  }
+ ],
+ "dropped": []
+}
