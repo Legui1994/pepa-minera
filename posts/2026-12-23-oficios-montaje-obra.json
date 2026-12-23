@@ -1,0 +1,242 @@
+{
+ "id": "2026-12-23-oficios-montaje-obra",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "montaje_estructura",
+   "pose": "sorprendida",
+   "pose_height": 560,
+   "pose_dx": 245,
+   "kicker": "SAN JUAN · EMPLEO · 23/12",
+   "title": [
+    "¿Soldás, montás",
+    "*o hacés obra?*"
+   ],
+   "title_size": 112,
+   "sub": "Nos preguntaron: hay 4 avisos"
+  },
+  {
+   "type": "job",
+   "pose": "festejando",
+   "kicker": "NUEVO · AVISO 1 DE 4",
+   "puesto": "Riggers y operadores de hidrogrúa",
+   "empresa": "Randstad, para una empresa minera",
+   "lugar": "Provincia de San Juan",
+   "jornada": "14x14 · contrato de 3 meses",
+   "requisitos": [
+    "8 vacantes en total, con ingreso inmediato",
+    "Certificación vigente para operar la hidrogrúa (excluyente)",
+    "Licencia C3 para al menos 4 de los puestos"
+   ],
+   "postular": "En randstad.com.ar, buscá «hidrogrúa» en San Juan",
+   "source": "Cierra el 21/1 · Fuente: Randstad, visto el 23/12",
+   "bg": "vicuna_tarde"
+  },
+  {
+   "type": "job",
+   "pose": "senalando",
+   "kicker": "AVISO 2 DE 4",
+   "puesto": "Soldadores",
+   "empresa": "SOLIND Soluciones Industriales",
+   "lugar": "San Juan",
+   "jornada": "Jornada: consultala",
+   "requisitos": [
+    "2 años o más de experiencia (excluyente)",
+    "Soldadura MIG y SMAW, la de electrodo (excluyente)"
+   ],
+   "postular": "CV a recursoshumanos@ing-solind.com.ar",
+   "source": "Difundido el 9/12, sin fecha de cierre: preguntá si sigue abierto",
+   "bg": "montaje_estructura"
+  },
+  {
+   "type": "job",
+   "pose": "explicando",
+   "kicker": "AVISO 3 DE 4",
+   "puesto": "Personal de obra, mecánicos y taller",
+   "empresa": "UT Zlato Minería – Chediack",
+   "lugar": "San Juan",
+   "jornada": "Por roster",
+   "requisitos": [
+    "Experiencia comprobable en minería, alta montaña u obra vial",
+    "Licencia de conducir vigente",
+    "Preferentemente vivir en San Juan"
+   ],
+   "postular": "CV a rrhh@utzlatochediack.com.ar",
+   "source": "Difundido el 11/12, sin fecha de cierre: preguntá si sigue abierto",
+   "bg": "mina_sanjuan"
+  },
+  {
+   "type": "job",
+   "pose": "senalando",
+   "kicker": "AVISO 4 DE 4 · MENDOZA",
+   "puesto": "Técnico/a mecánico/a, con tareas de metalúrgica",
+   "empresa": "Randstad, para una empresa",
+   "lugar": "Maipú, Mendoza",
+   "jornada": "Tiempo completo",
+   "requisitos": [
+    "Secundario técnico o título en mecánica o electromecánica",
+    "Experiencia en mecánica y mantenimiento"
+   ],
+   "postular": "En randstad.com.ar, buscá «técnico mecánico» en Maipú",
+   "source": "Cierra el 7/1 · Fuente: Randstad, visto el 23/12",
+   "bg": "acueducto_vicuna"
+  },
+  {
+   "type": "points",
+   "kicker": "ADEMÁS DE LOS AVISOS",
+   "title": "Dónde dejar tu CV",
+   "bullets": [
+    {
+     "text": "Vicuña: vicunacorp.com/careers. Podés postularte o quedar en su base"
+    },
+    {
+     "text": "Milicic, que hace obras en Veladero: milicic.com.ar, en «Trabajá con nosotros»"
+    },
+    {
+     "text": "La UOCRA aclaró que no recibe CV ni elige al personal",
+     "warn": true
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 34,
+   "bg": "mina_sanjuan",
+   "source": "Fuentes: 0264 Noticias (3/12), Milicic y Tiempo de San Juan (junio)"
+  },
+  {
+   "type": "points",
+   "kicker": "PARA CRECER EN EL OFICIO",
+   "title": "Diplomatura en Soldadura 2027",
+   "bullets": [
+    {
+     "text": "La dicta la Facultad de Ingeniería de la UNSJ"
+    },
+    {
+     "text": "Pide secundario completo y formación o experiencia en soldadura"
+    },
+    {
+     "text": "Te anotás del 1 al 19 de febrero. Empieza el 26"
+    },
+    {
+     "text": "Clases virtuales y talleres presenciales, con certificado"
+    },
+    {
+     "text": "Se paga: consultá el valor de 2027 antes de anotarte",
+     "warn": true
+    }
+   ],
+   "pose": "festejando",
+   "pose_height": 330,
+   "bullet_size": 32,
+   "bg": "montaje_estructura",
+   "source": "Fuentes: Diario de Cuyo (14/12) y UNSJ"
+  },
+  {
+   "type": "points",
+   "kicker": "ANTES DE MANDARLO",
+   "title": "Que tu CV hable de tu oficio",
+   "bullets": [
+    {
+     "text": "Poné qué soldás o montás: MIG, electrodo, cañería, estructura"
+    },
+    {
+     "text": "Nombrá las obras, los años y tu categoría"
+    },
+    {
+     "text": "Sumá certificados, licencia y si podés hacer turno 14x14"
+    },
+    {
+     "text": "Nunca pagues ni pases códigos por un trabajo",
+     "warn": true
+    }
+   ],
+   "pose": "pensando",
+   "pose_height": 350,
+   "bullet_size": 34,
+   "bg": "vicuna_tarde",
+   "source": "Consejos de Pepa · Pepa difunde avisos: no recibe CV"
+  },
+  {
+   "type": "cta",
+   "bg": "montaje_estructura",
+   "pose": "saludo",
+   "pose_height": 430,
+   "bubble": "¡Suerte!",
+   "bubble_dy": 60,
+   "kicker": "PASALO",
+   "title": "¿Cuál es tu oficio?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos en los comentarios y buscamos avisos",
+    "Mandáselo a un soldador, montador o albañil"
+   ]
+  }
+ ],
+ "caption": "👷 ¿Soldás, montás o hacés obra? Nos preguntaron por estos oficios y buscamos avisos.\n\n1️⃣ Riggers y operadores de hidrogrúa · San Juan\n8 vacantes, turno 14x14, contrato de 3 meses. Cierra el 21/1 → randstad.com.ar\n\n2️⃣ Soldadores · SOLIND, San Juan\n2 años de experiencia, MIG y SMAW → recursoshumanos@ing-solind.com.ar\n\n3️⃣ Personal de obra, mecánicos y taller · UT Zlato Minería – Chediack\n→ rrhh@utzlatochediack.com.ar\n\n4️⃣ Técnico/a mecánico/a con tareas de metalúrgica · Maipú, Mendoza\nCierra el 7/1 → randstad.com.ar\n\n📌 El 2 y el 3 son de este mes y no dicen cuándo cierran: preguntá si siguen abiertos.\n\n📂 Dejá tu CV en vicunacorp.com/careers y en milicic.com.ar\n\n🎓 Diplomatura en Soldadura de la UNSJ: inscripción del 1 al 19 de febrero. Se paga: consultá el valor.\n\n⚠️ Nunca pagues ni pases códigos por un trabajo. Pepa difunde avisos: no recibe CV.\n\n¿Cuál es tu oficio? Contanos 👇\n\nFuentes: Randstad, avisos de las empresas, 0264 Noticias, Milicic, Tiempo de San Juan y Diario de Cuyo. Revisado el 23/12.\n\n#empleo #SanJuan #soldadores #construccion #mineria",
+ "alt_text": [
+  "Pepa Minera. ¿Soldás, montás o hacés obra?. Nos preguntaron: hay 4 avisos.",
+  "Pepa Minera. Riggers y operadores de hidrogrúa. Randstad, para una empresa minera. Provincia de San Juan. 14x14 · contrato de 3 meses. 8 vacantes en total, con ingreso inmediato. Certificación vigente para operar la hidrogrúa (excluyente). Licencia C3 para al menos 4 de los puestos. En randstad.com.ar, buscá «hidrogrúa» en San Juan.",
+  "Pepa Minera. Soldadores. SOLIND Soluciones Industriales. San Juan. Jornada: consultala. 2 años o más de experiencia (excluyente). Soldadura MIG y SMAW, la de electrodo (excluyente). CV a recursoshumanos@ing-solind.com.ar.",
+  "Pepa Minera. Personal de obra, mecánicos y taller. UT Zlato Minería – Chediack. San Juan. Por roster. Experiencia comprobable en minería, alta montaña u obra vial. Licencia de conducir vigente. Preferentemente vivir en San Juan. CV a rrhh@utzlatochediack.com.ar.",
+  "Pepa Minera. Técnico/a mecánico/a, con tareas de metalúrgica. Randstad, para una empresa. Maipú, Mendoza. Tiempo completo. Secundario técnico o título en mecánica o electromecánica. Experiencia en mecánica y mantenimiento. En randstad.com.ar, buscá «técnico mecánico» en Maipú.",
+  "Pepa Minera. Dónde dejar tu CV. Vicuña: vicunacorp.com/careers. Podés postularte o quedar en su base. Milicic, que hace obras en Veladero: milicic.com.ar, en «Trabajá con nosotros». La UOCRA aclaró que no recibe CV ni elige al personal.",
+  "Pepa Minera. Diplomatura en Soldadura 2027. La dicta la Facultad de Ingeniería de la UNSJ. Pide secundario completo y formación o experiencia en soldadura. Te anotás del 1 al 19 de febrero. Empieza el 26. Clases virtuales y talleres presenciales, con certificado. Se paga: consultá el valor de 2027 antes de anotarte.",
+  "Pepa Minera. Que tu CV hable de tu oficio. Poné qué soldás o montás: MIG, electrodo, cañería, estructura. Nombrá las obras, los años y tu categoría. Sumá certificados, licencia y si podés hacer turno 14x14. Nunca pagues ni pases códigos por un trabajo.",
+  "Pepa Minera. ¿Cuál es tu oficio?. Contanos en los comentarios y buscamos avisos. Mandáselo a un soldador, montador o albañil."
+ ],
+ "fact_check": [
+  {
+   "claim": "Riggers e hidrogrúa, 8 vacantes, cierra 21/1",
+   "status": "ok",
+   "sources": [
+    "https://www.randstad.com.ar/trabajos/operadora_san-juan_47948130/"
+   ]
+  },
+  {
+   "claim": "SOLIND soldadores",
+   "status": "sin fecha de cierre",
+   "sources": [
+    "Instagram @sanjuanenmarcha 9/12"
+   ]
+  },
+  {
+   "claim": "UT Zlato Chediack",
+   "status": "sin fecha de cierre",
+   "sources": [
+    "Flyer de la empresa 11/12"
+   ]
+  },
+  {
+   "claim": "Técnico mecánico Maipú, cierra 7/1",
+   "status": "ok",
+   "sources": [
+    "https://www.randstad.com.ar/trabajos/tecnicoa-mecanico_maipu_47885230/"
+   ]
+  },
+  {
+   "claim": "Diplomatura en Soldadura",
+   "status": "ok",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/san-juan/la-unsj-abre-las-inscripciones-la-diplomatura-soldadura-2027-fechas-requisitos-y-modalidad-n6591181"
+   ]
+  },
+  {
+   "claim": "Dónde dejar CV",
+   "status": "ok",
+   "sources": [
+    "https://www.0264noticias.com.ar/noticias/2026/12/03/119477-tras-el-anuncio-vicuna-proyecta-10000-empleos-en-el-pico-de-construccion-de-josemaria-donde-mandar-el-curriculum-y-los-tiempos-que-manejan-para-la-contratacion-de-mano-de-obra",
+    "https://www.milicic.com.ar/trabaja-con-nosotros/"
+   ]
+  }
+ ],
+ "dropped": [
+  "Tornero Sur Técnica (solo Gmail)",
+  "Boart Longyear soldador (vencido)",
+  "Veladero mecánico (ya difundido el 22/12)"
+ ]
+}
