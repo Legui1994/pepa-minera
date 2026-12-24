@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-24-navidad-zonda",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "navidad_zonda",
+   "pose": "navidad_sorprendida",
+   "pose_height": 590,
+   "pose_dx": 235,
+   "kicker": "SAN JUAN · ALERTA AMARILLA",
+   "title": [
+    "¿Navidad",
+    "con *Zonda*?"
+   ],
+   "title_size": 128,
+   "sub": "Mirá si le toca a tu zona"
+  },
+  {
+   "type": "versus",
+   "bg": "navidad_zonda",
+   "kicker": "DÓNDE PEGA",
+   "title": "Las zonas en alerta",
+   "left": {
+    "title": "Hoy 24",
+    "color": [
+     196,
+     98,
+     45
+    ],
+    "item_size": 33,
+    "items": [
+     "Tarde y noche",
+     "Ullum y Zonda",
+     "Precordillera de Calingasta, Pocito, Rivadavia y Sarmiento"
+    ]
+   },
+   "right": {
+    "title": "Mañana 25",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 33,
+    "items": [
+     "A la tarde",
+     "Las mismas zonas",
+     "Se suma la precordillera de Iglesia y Jáchal"
+    ]
+   },
+   "pose": "navidad_senalando",
+   "pose_height": 360,
+   "source": "Fuentes: SMN, vía Diario de Cuyo, Diario Huarpe y Canal 13 (24/12)",
+   "verdict": "Ráfagas: hasta 70 km/h"
+  },
+  {
+   "type": "points",
+   "kicker": "EL TIEMPO",
+   "title": "¿Se puede cenar afuera?",
+   "bullets": [
+    {
+     "text": "Esta noche: cerca de 30 grados en la ciudad"
+    },
+    {
+     "text": "En la capital, el viento perdería fuerza a la noche"
+    },
+    {
+     "text": "Mañana: máxima de 36 grados. Una climatóloga habla de casi 40 en el Valle de Tulum"
+    },
+    {
+     "text": "El pronóstico cambia: mirá smn.gob.ar antes de armar la mesa"
+    }
+   ],
+   "pose": "navidad_pensando",
+   "pose_height": 370,
+   "bullet_size": 35,
+   "bg": "navidad_zonda",
+   "source": "Fuentes: Diario Huarpe y El Zonda (23 y 24/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "ANTES DE BRINDAR",
+   "title": "Si estás en zona de alerta",
+   "bullets": [
+    {
+     "text": "Guardá o atá lo que se pueda volar: sillas, sombrillas, adornos"
+    },
+    {
+     "text": "Evitá estar afuera cuando el viento pegue más fuerte"
+    },
+    {
+     "text": "No prendas fuego al aire libre con viento"
+    },
+    {
+     "text": "Si manejás, bajá la velocidad: la tierra tapa la visión",
+     "warn": true
+    }
+   ],
+   "pose": "navidad_explicando",
+   "pose_height": 370,
+   "bullet_size": 35,
+   "bg": "navidad_zonda",
+   "source": "Fuentes: Diario de Cuyo y Diario Huarpe · consejos de Pepa"
+  },
+  {
+   "type": "cta",
+   "bg": "navidad_zonda",
+   "pose": "navidad_saludo",
+   "pose_height": 450,
+   "bubble": "¡Feliz Navidad!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Hay viento en tu departamento?",
+   "wrap": 860,
+   "bullets": [
+    "Escribí de dónde sos y cómo está",
+    "Mandale esto a quien cena afuera"
+   ]
+  }
+ ],
+ "caption": "🌬️ ¿Navidad con Zonda en San Juan?\n\nHay alerta amarilla para hoy 24 y mañana 25, con ráfagas de hasta 70 km/h.\n\n📍 Hoy, tarde y noche\n• Ullum y Zonda\n• Precordillera de Calingasta, Pocito, Rivadavia y Sarmiento\n\n📍 Mañana, a la tarde\n• Las mismas zonas, más la precordillera de Iglesia y Jáchal\n\n🍽️ ¿Cenás afuera? En la capital esperan cerca de 30 grados esta noche y menos viento. Mañana, máxima de 36.\n\n✅ Guardá lo que se pueda volar, no prendas fuego con viento y, si manejás, andá despacio.\n\n🔎 El pronóstico puede cambiar: mirá smn.gob.ar.\n\n¿Cómo está en tu departamento? Contanos 👇\n\nFuentes: SMN, vía Diario de Cuyo, Diario Huarpe y Canal 13. El Zonda (climatóloga).\n\n#SanJuan #Zonda #Navidad #clima #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Navidad con Zonda? Mirá si le toca a tu zona.",
+  "Pepa Minera. Las zonas en alerta. Hoy 24: Tarde y noche, Ullum y Zonda, Precordillera de Calingasta, Pocito, Rivadavia y Sarmiento. Mañana 25: A la tarde, Las mismas zonas, Se suma la precordillera de Iglesia y Jáchal.",
+  "Pepa Minera. ¿Se puede cenar afuera? Esta noche: cerca de 30 grados en la ciudad. En la capital, el viento perdería fuerza a la noche. Mañana: máxima de 36 grados. Una climatóloga habla de casi 40 en el Valle de Tulum. El pronóstico cambia: mirá smn.gob.ar antes de armar la mesa.",
+  "Pepa Minera. Si estás en zona de alerta. Guardá o atá lo que se pueda volar: sillas, sombrillas, adornos. Evitá estar afuera cuando el viento pegue más fuerte. No prendas fuego al aire libre con viento. Si manejás, bajá la velocidad: la tierra tapa la visión.",
+  "Pepa Minera. ¿Hay viento en tu departamento? Escribí de dónde sos y cómo está. Mandale esto a quien cena afuera."
+ ],
+ "fact_check": [
+  {
+   "claim": "Zonas, horarios y ráfagas",
+   "status": "ok",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/san-juan/navidad-alerta-zonda-san-juan-que-departamentos-seran-afectados-y-cuando-llegara-el-viento-n6592014",
+    "https://www.canal13sanjuan.com/san-juan/advierten-por-fuertes-rafagas-de-viento-zonda-para-nochebuena-y-navidad--que-zonas-seran-afectadas_a6b2d0765e3dc44542e2a2670"
+   ]
+  },
+  {
+   "claim": "30 esta noche, 36 mañana; casi 40 según climatóloga",
+   "status": "atribuido",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/mucho-calor-y-posible-viento-asi-estara-san-juan-para-nochebuena-20261224071800",
+    "https://www.diarioelzondasj.com.ar/locales/nochebuena-templada-y-navidad-con-calor-extremo-en-san-juan"
+   ]
+  }
+ ],
+ "dropped": []
+}

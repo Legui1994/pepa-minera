@@ -1,0 +1,185 @@
+{
+ "id": "2026-12-24-canales-sin-agua",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "canal_seco",
+   "pose": "sorprendida",
+   "pose_height": 580,
+   "pose_dx": 235,
+   "kicker": "SAN JUAN · FIESTAS",
+   "title": [
+    "Cortan el",
+    "agua de los",
+    "*canales*"
+   ],
+   "title_size": 116,
+   "sub": "Qué días y dónde sí podés bañarte"
+  },
+  {
+   "type": "timeline",
+   "bg": "canal_seco",
+   "kicker": "AGENDÁ",
+   "title": "Los días sin agua en los canales",
+   "events": [
+    {
+     "year": "HOY 24",
+     "title": "Nochebuena",
+     "sub": "Canales de riego sin agua",
+     "highlight": true
+    },
+    {
+     "year": "VIERNES 25",
+     "title": "Navidad"
+    },
+    {
+     "year": "JUEVES 31",
+     "title": "Fin de año"
+    },
+    {
+     "year": "VIERNES 1",
+     "title": "Año Nuevo",
+     "sub": "La vuelta depende de la zona"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 330,
+   "source": "Fuentes: Diario Huarpe, Diario de Cuyo y 0264 Noticias (23 y 24/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "POR QUÉ",
+   "title": "Para que nadie se ahogue",
+   "bullets": [
+    {
+     "text": "Lo decidió Hidráulica para prevenir accidentes"
+    },
+    {
+     "text": "Buscan evitar que la gente se meta a bañarse en los canales"
+    },
+    {
+     "text": "También baja el caudal del río San Juan"
+    },
+    {
+     "text": "¿Regás? Preguntá en tu zona qué día vuelve el agua"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "bg": "canal_seco",
+   "source": "Fuentes: Diario Huarpe, Diario de Cuyo y 0264 Noticias (23 y 24/12)"
+  },
+  {
+   "type": "versus",
+   "bg": "cuesta_lago",
+   "kicker": "PARA REFRESCARTE",
+   "title": "¿Dónde sí y dónde no?",
+   "left": {
+    "title": "Sí",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Dique Punta Negra",
+     "Dique Ullum",
+     "Cuesta del Viento",
+     "San Agustín, en Valle Fértil"
+    ]
+   },
+   "right": {
+    "title": "No",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "Canales de riego",
+     "Ríos: está prohibido",
+     "Fuera de los sectores habilitados"
+    ]
+   },
+   "pose": "senalando",
+   "pose_height": 350,
+   "source": "Fuentes: Diario Huarpe, Diario de Cuyo y 0264 Noticias (23 y 24/12)",
+   "verdict": "Solo en sectores señalizados"
+  },
+  {
+   "type": "points",
+   "kicker": "SI VAS AL DIQUE",
+   "title": "Volvamos todos a casa",
+   "bullets": [
+    {
+     "text": "No pierdas de vista a los chicos, ni un minuto"
+    },
+    {
+     "text": "Si tomaste alcohol, no te metas al agua"
+    },
+    {
+     "text": "Entrá despacio y no te alejes de la orilla"
+    },
+    {
+     "text": "Emergencia: llamá al 911",
+     "warn": true
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 370,
+   "bullet_size": 37,
+   "bg": "cuesta_lago",
+   "source": "Fuente: 0264 Noticias (911) · consejos de Pepa"
+  },
+  {
+   "type": "cta",
+   "bg": "cuesta_lago",
+   "pose": "saludo",
+   "pose_height": 450,
+   "bubble": "¡Cuidate!",
+   "bubble_dy": 60,
+   "kicker": "PASALO",
+   "title": "¿Dónde te refrescás en las fiestas?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos tu lugar favorito",
+    "Mandale esto a quien tiene chicos en casa"
+   ]
+  }
+ ],
+ "caption": "💧 Cortan el agua de los canales de riego en San Juan por las fiestas.\n\n📅 Días sin agua\n• 24 y 25 de diciembre\n• 31 de diciembre y 1 de enero\n\n❓ ¿Por qué? Hidráulica lo decidió para prevenir accidentes y evitar que la gente se bañe ahí. También baja el caudal del río San Juan.\n\n🏊 Dónde sí podés bañarte, solo en los sectores habilitados y señalizados\n• Punta Negra\n• Ullum\n• Cuesta del Viento\n• San Agustín, en Valle Fértil\n\n🚫 En los ríos está prohibido.\n\n🌱 ¿Regás? La vuelta del agua depende de la zona: preguntá en la tuya.\n\n🚨 Emergencias: 911\n\n¿Dónde te refrescás en las fiestas? Contanos 👇\n\nFuentes: Diario Huarpe, Diario de Cuyo y 0264 Noticias.\n\n#SanJuan #verano #Ullum #Navidad #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Cortan el agua de los canales. Qué días y dónde sí podés bañarte.",
+  "Pepa Minera. Los días sin agua en los canales. HOY 24: Nochebuena. Canales de riego sin agua. VIERNES 25: Navidad. . JUEVES 31: Fin de año. . VIERNES 1: Año Nuevo. La vuelta depende de la zona.",
+  "Pepa Minera. Para que nadie se ahogue. Lo decidió Hidráulica para prevenir accidentes. Buscan evitar que la gente se meta a bañarse en los canales. También baja el caudal del río San Juan. ¿Regás? Preguntá en tu zona qué día vuelve el agua.",
+  "Pepa Minera. ¿Dónde sí y dónde no? Sí: Dique Punta Negra, Dique Ullum, Cuesta del Viento, San Agustín, en Valle Fértil. No: Canales de riego, Ríos: está prohibido, Fuera de los sectores habilitados.",
+  "Pepa Minera. Volvamos todos a casa. No pierdas de vista a los chicos, ni un minuto. Si tomaste alcohol, no te metas al agua. Entrá despacio y no te alejes de la orilla. Emergencia: llamá al 911.",
+  "Pepa Minera. ¿Dónde te refrescás en las fiestas? Contanos tu lugar favorito. Mandale esto a quien tiene chicos en casa."
+ ],
+ "fact_check": [
+  {
+   "claim": "Días, motivo, sectores habilitados, río prohibido",
+   "status": "ok",
+   "sources": [
+    "https://www.0264noticias.com.ar/noticias/2026/12/24/122000-durante-las-fiestas-de-navidad-y-ano-nuevo-en-san-juan-cortaran-el-agua-de-los-canales-de-riego-para-evitar-banistas",
+    "https://www.diariohuarpe.com/nota/hidraulica-cortara-el-agua-en-los-canales-de-riego-por-navidad-y-ano-nuevo-20261223181600"
+   ]
+  },
+  {
+   "claim": "Baja el caudal del río",
+   "status": "ok",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/san-juan/en-navidad-y-ano-nuevo-hidraulica-interrumpira-el-agua-los-canales-y-reducira-el-caudal-del-rio-san-juan-n6591977"
+   ]
+  }
+ ],
+ "dropped": []
+}
