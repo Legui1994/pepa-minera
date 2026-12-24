@@ -151,6 +151,8 @@ def pista(eventos, dur, seed=7, con_musica=True):
         elif tipo == 'tic': _add(fx, tic(1700 + rng.integers(0, 400)), t, 0.3, pan=-0.15)
         elif tipo == 'boing': _add(fx, boing(True), t, 0.42, pan=0.25)
         elif tipo == 'boing_baja': _add(fx, boing(False), t, 0.35, pan=0.25)
+        elif tipo == 'cohete':   # estallido lejano y suave, para no asustar a nadie
+            m = int(.9 * SR); u = np.arange(m) / SR; _add(fx, .8 * np.sin(2 * np.pi * np.cumsum(48 + 60 * np.exp(-u / .04)) / SR) * _env(m, .003, .16) + .35 * _bandnoise(m, 300, 1800, rng) * _env(m, .004, .22), t, 0.55, pan=0.15)
         elif tipo == 'sello': _add(fx, sello(rng), t, 0.7, pan=-0.3)
     # la música va abajo de los efectos; fundido al final
     mix = 0.34 * mus + fx

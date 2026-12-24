@@ -1,0 +1,717 @@
+{
+ "id": "2026-12-24-pepita-perro",
+ "title": "Pepita y Pirquín: cómo cuidar a tu perro de los cohetes",
+ "audio": "audio/2026-12-24-pepita-perro.wav",
+ "words": "build/2026-12-24-pepita-perro_words.json",
+ "visemes": "build/2026-12-24-pepita-perro_visemes.json",
+ "tail": 2.0,
+ "crf": 21,
+ "sub_y": 1540,
+ "turnos": [
+  {
+   "quien": "pepita",
+   "start": 0.08,
+   "end": 2.788
+  },
+  {
+   "quien": "pepita",
+   "start": 2.988,
+   "end": 9.545
+  },
+  {
+   "quien": "pepita",
+   "start": 9.745,
+   "end": 14.145
+  },
+  {
+   "quien": "pepita",
+   "start": 14.345,
+   "end": 21.79
+  },
+  {
+   "quien": "pepita",
+   "start": 21.99,
+   "end": 27.455
+  },
+  {
+   "quien": "pepita",
+   "start": 27.655,
+   "end": 32.775
+  },
+  {
+   "quien": "pepita",
+   "start": 32.975,
+   "end": 37.934
+  },
+  {
+   "quien": "pepita",
+   "start": 38.134,
+   "end": 44.431
+  },
+  {
+   "quien": "pepita",
+   "start": 44.631,
+   "end": 48.88
+  },
+  {
+   "quien": "pepita",
+   "start": 49.08,
+   "end": 50.929
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "bg": "noche_cohetes",
+   "fy": 0.3,
+   "cohetes": [
+    [
+     0.02,
+     250,
+     760,
+     190,
+     [
+      255,
+      200,
+      80
+     ]
+    ],
+    [
+     1.0,
+     860,
+     640,
+     210,
+     [
+      255,
+      110,
+      120
+     ]
+    ],
+    [
+     2.0,
+     480,
+     800,
+     180,
+     [
+      130,
+      230,
+      210
+     ]
+    ]
+   ],
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 1.2,
+     "x": 315,
+     "feet": 1420,
+     "entra": false
+    }
+   ],
+   "items": [
+    {
+     "type": "perro",
+     "pose": "asustado",
+     "start": 0,
+     "x": 800,
+     "feet": 1425,
+     "scale": 0.95,
+     "tiembla": 5,
+     "capa": "delante",
+     "entra": false
+    },
+    {
+     "type": "gancho",
+     "start": 0,
+     "lines": [
+      "¿TU PERRO TAMBIÉN",
+      "SE ESCONDE?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 88,
+     "y": 360
+    }
+   ],
+   "sub_y": 1540
+  },
+  {
+   "start": 2.89,
+   "bg": "navidad_calle",
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 1.45,
+     "x": 600,
+     "feet": 1400
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 3.53,
+     "kicker": "¡HOLA! SOY",
+     "value": "Pepita",
+     "sub": "la hermanita de Pepa Minera",
+     "color": [
+      214,
+      44,
+      88
+     ],
+     "y": 330,
+     "capa": "atras",
+     "end": 6.34
+    },
+    {
+     "type": "gancho",
+     "start": 6.44,
+     "lines": [
+      "PEPA SALIÓ",
+      "A BUSCAR INFO"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 104,
+     "y": 340,
+     "end": 8.17
+    },
+    {
+     "type": "gancho",
+     "start": 8.22,
+     "lines": [
+      "¡HOY TE",
+      "CUENTO YO!"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 130,
+     "y": 340
+    }
+   ],
+   "sub_y": 1540
+  },
+  {
+   "start": 9.64,
+   "bg": "cuarto_abierto",
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 1.15,
+     "x": 290,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "perro",
+     "pose": "feliz",
+     "start": 9.74,
+     "x": 780,
+     "feet": 1425,
+     "scale": 0.92,
+     "capa": "delante",
+     "salta": 0.5,
+     "end": 13.04
+    },
+    {
+     "type": "perro",
+     "pose": "asustado",
+     "start": 13.04,
+     "x": 780,
+     "feet": 1425,
+     "scale": 0.92,
+     "tiembla": 6,
+     "capa": "delante",
+     "entra": false
+    },
+    {
+     "type": "tarjeta",
+     "start": 10.06,
+     "kicker": "ÉL ES",
+     "value": "Pirquín",
+     "sub": "",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 360,
+     "capa": "atras",
+     "end": 12.43
+    },
+    {
+     "type": "gancho",
+     "start": 12.78,
+     "lines": [
+      "¡BUM!"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 190,
+     "y": 370
+    }
+   ],
+   "cohetes": [
+    [
+     13.04,
+     540,
+     690,
+     170,
+     [
+      255,
+      200,
+      80
+     ]
+    ]
+   ],
+   "sub_y": 1540
+  },
+  {
+   "start": 14.25,
+   "bg": "cuarto_abierto",
+   "fx": 0.4,
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_senalando",
+     "scale": 1.2,
+     "x": 310,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "perro",
+     "pose": "asustado",
+     "start": 14.3,
+     "x": 790,
+     "feet": 1425,
+     "scale": 0.88,
+     "tiembla": 3,
+     "capa": "delante"
+    },
+    {
+     "type": "gancho",
+     "start": 14.45,
+     "lines": [
+      "¡LO PODEMOS",
+      "AYUDAR!"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 116,
+     "y": 350,
+     "end": 16.68
+    },
+    {
+     "type": "tarjeta",
+     "start": 16.76,
+     "kicker": "PASO 1",
+     "value": "Cuarto tranquilo",
+     "sub": "lejos de la calle",
+     "color": [
+      196,
+      98,
+      45
+     ],
+     "y": 340,
+     "capa": "atras",
+     "end": 20.03
+    },
+    {
+     "type": "lista",
+     "start": 20.08,
+     "y": 280,
+     "rows": [
+      [
+       20.08,
+       "Su mantita"
+      ],
+      [
+       20.88,
+       "Agua fresca"
+      ]
+     ]
+    }
+   ],
+   "sub_y": 1540
+  },
+  {
+   "start": 21.89,
+   "bg": "cuarto_cerrado",
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 1.15,
+     "x": 290,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "perro",
+     "pose": "feliz",
+     "start": 21.99,
+     "x": 760,
+     "feet": 1425,
+     "scale": 0.88,
+     "capa": "delante"
+    },
+    {
+     "type": "tarjeta",
+     "start": 22.04,
+     "kicker": "PASO 2",
+     "value": "Bajá la persiana",
+     "sub": "",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 340,
+     "capa": "atras",
+     "end": 24.22
+    },
+    {
+     "type": "tarjeta",
+     "start": 24.24,
+     "kicker": "PASO 2",
+     "value": "Música suave",
+     "sub": "para tapar los ruidos",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 340,
+     "capa": "atras"
+    },
+    {
+     "type": "notas",
+     "start": 24.34,
+     "x": 950,
+     "y": 960,
+     "capa": "delante"
+    }
+   ],
+   "sub_y": 1540
+  },
+  {
+   "start": 27.55,
+   "bg": "cuarto_cerrado",
+   "fx": 0.3,
+   "sub_y": 1530,
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_senalando",
+     "scale": 1.05,
+     "x": 270,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 27.65,
+     "kicker": "PASO 3",
+     "value": "La chapita",
+     "sub": "con tu teléfono",
+     "color": [
+      214,
+      44,
+      88
+     ],
+     "y": 310,
+     "capa": "atras"
+    },
+    {
+     "type": "chapita",
+     "start": 28.98,
+     "lines": [
+      "PIRQUÍN",
+      "Tel. 264..."
+     ],
+     "x": 770,
+     "y": 1010,
+     "s": 0.85,
+     "capa": "delante"
+    }
+   ]
+  },
+  {
+   "start": 32.88,
+   "bg": "cuarto_cama",
+   "fx": 0.5,
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 0.8,
+     "x": 240,
+     "feet": 1470
+    }
+   ],
+   "items": [
+    {
+     "type": "perro",
+     "pose": "escondido",
+     "start": 32.88,
+     "x": 640,
+     "feet": 1465,
+     "scale": 0.78,
+     "tiembla": 3,
+     "capa": "delante",
+     "entra": false,
+     "sombra": false
+    },
+    {
+     "type": "gancho",
+     "start": 33.03,
+     "lines": [
+      "¿SE METIÓ ABAJO",
+      "DE LA CAMA?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 100,
+     "y": 350,
+     "end": 34.78
+    },
+    {
+     "type": "tarjeta",
+     "start": 34.86,
+     "kicker": "TRANQUILO",
+     "value": "Dejalo ahí",
+     "sub": "no lo saques a la fuerza",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 350,
+     "capa": "atras"
+    }
+   ],
+   "sub_y": 1560
+  },
+  {
+   "start": 38.03,
+   "bg": "noche_cohetes",
+   "fy": 0.3,
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_senalando",
+     "scale": 1.2,
+     "x": 320,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "perro",
+     "pose": "asustado",
+     "start": 38.13,
+     "x": 790,
+     "feet": 1425,
+     "scale": 0.88,
+     "tiembla": 4,
+     "capa": "delante"
+    },
+    {
+     "type": "gancho",
+     "start": 38.18,
+     "lines": [
+      "¡MUY",
+      "IMPORTANTE!"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 124,
+     "y": 350,
+     "end": 39.92
+    },
+    {
+     "type": "lista",
+     "start": 40.02,
+     "y": 300,
+     "alerta": true,
+     "rows": [
+      [
+       40.02,
+       "No lo ates en el patio"
+      ],
+      [
+       41.73,
+       "No le des pastillas"
+      ],
+      [
+       42.62,
+       "Preguntá al veterinario"
+      ]
+     ]
+    }
+   ],
+   "cohetes": [
+    [
+     39.53,
+     200,
+     820,
+     150,
+     [
+      255,
+      110,
+      120
+     ]
+    ],
+    [
+     42.230000000000004,
+     880,
+     850,
+     150,
+     [
+      255,
+      200,
+      80
+     ]
+    ]
+   ],
+   "sub_y": 1540
+  },
+  {
+   "start": 44.53,
+   "bg": "cuarto_cerrado",
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_festejando",
+     "scale": 1.1,
+     "x": 300,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "perro",
+     "pose": "dormido",
+     "start": 44.58,
+     "x": 740,
+     "feet": 1440,
+     "scale": 0.86,
+     "capa": "delante",
+     "end": 46.8
+    },
+    {
+     "type": "perro",
+     "pose": "feliz",
+     "start": 46.8,
+     "x": 790,
+     "feet": 1425,
+     "scale": 0.9,
+     "capa": "delante",
+     "salta": 0.4
+    },
+    {
+     "type": "gancho",
+     "start": 44.68,
+     "lines": [
+      "¡MIRÁ QUÉ",
+      "TRANQUILO!"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 124,
+     "y": 350,
+     "end": 46.82
+    },
+    {
+     "type": "tarjeta",
+     "start": 46.9,
+     "kicker": "CONTAME ACÁ ABAJO",
+     "value": "¿Cómo se llama",
+     "sub": "tu mascota?",
+     "color": [
+      214,
+      44,
+      88
+     ],
+     "y": 360,
+     "capa": "atras"
+    }
+   ],
+   "sub_y": 1540
+  },
+  {
+   "start": 48.98,
+   "bg": "navidad_calle",
+   "confeti": 49.18,
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 1.2,
+     "x": 330,
+     "feet": 1420,
+     "salta": true
+    }
+   ],
+   "items": [
+    {
+     "type": "perro",
+     "pose": "feliz",
+     "start": 49.03,
+     "x": 790,
+     "feet": 1425,
+     "scale": 0.9,
+     "capa": "delante",
+     "salta": 1
+    },
+    {
+     "type": "tarjeta",
+     "start": 49.08,
+     "kicker": "¡FELICES FIESTAS!",
+     "value": "Pepa Minera",
+     "sub": "Seguinos · Compartilo",
+     "color": [
+      214,
+      44,
+      88
+     ],
+     "y": 340,
+     "capa": "atras"
+    }
+   ],
+   "sub_y": 1540
+  }
+ ],
+ "fact_check": [
+  {
+   "claim": "Cuarto tranquilo con cama y agua, persianas bajas y música suave; chapita; no atarlo; no medicar sin veterinario",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/en-las-redes/el-metodo-del-cuarto-seguro-calmar-perros-y-gatos-los-ruidos-pirotecnia-nochebuena-n6591944",
+    "https://www.infobrisas.com/noticias/2025/12/24/88688-pirotecnia-y-mascotas-recomendaciones-veterinarias-esenciales",
+    "https://www.imveterinaria.es/noticia/10476/el-colegio-oficial-de-veterinarios-de-barcelona-advierte-sobre-los-pel.html"
+   ]
+  },
+  {
+   "claim": "Si se esconde, dejarlo",
+   "status": "una fuente",
+   "sources": [
+    "Diario de Cuyo, misma nota"
+   ]
+  }
+ ]
+}

@@ -107,6 +107,24 @@ def linea(anios, k):   # línea de tiempo; k = avance en décimas de tramo
     for x, a in zip(X, anios): on = x <= px + 1; d.ellipse([x - 25, 21, x + 25, 71], fill=GOLD if on else CREAM, outline=INK, width=8); d.text((x, 80), str(a), font=F(46), fill=GOLD if on else (255, 255, 255), stroke_width=8, stroke_fill=INK, anchor='ma')
     return im
 
+@lru_cache(None)
+def perro(pose, sc):
+    im = Image.open(P(f'assets/anim/pirquin_{pose}.png')).convert('RGBA'); return im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
+
+@lru_cache(None)
+def nota(j):
+    im = Image.new('RGBA', (130, 150)); d = ImageDraw.Draw(im); c = (GOLD, (240, 120, 130), (150, 220, 210), CREAM)[j % 4]
+    for o, w, f in ((0, 9, INK), (0, 0, c)):
+        d.ellipse([18 - w, 96 - w, 62 + w, 132 + w], fill=f); d.ellipse([78 - w * (j % 2), 84 - w, 118 + w, 118 + w], fill=f) if j % 2 else 0; d.rectangle([52 - w, 24 - w, 62 + w, 114], fill=f)
+        d.polygon([(52 - w, 16 - w), (118 + w, 8 - w), (118 + w, 34 + w), (52 - w, 44 + w)], fill=f) if j % 2 else d.polygon([(62, 24 - w), (104 + w, 62), (92 + w, 84 + w), (62, 52 + w)], fill=f); d.rectangle([108 - w, 16, 118 + w, 100], fill=f) if j % 2 else 0
+    return im
+
+@lru_cache(None)
+def chapita(l1, l2):   # medalla del collar en grande
+    im = Image.new('RGBA', (620, 700)); d = ImageDraw.Draw(im); d.arc([240, 6, 380, 146], 0, 360, fill=INK, width=34); d.arc([249, 15, 371, 137], 0, 360, fill=(206, 200, 192), width=16)
+    d.ellipse([30, 100, 590, 660], fill=GOLD, outline=INK, width=12); d.ellipse([70, 140, 550, 620], outline=(206, 140, 24), width=8); d.arc([92, 162, 528, 598], 190, 250, fill=(255, 240, 180), width=16)
+    d.text((310, 335), l1, font=F(92), fill=INK, anchor='mm'); d.text((310, 440), l2, font=F(56), fill=(120, 60, 20), anchor='mm'); return shadowed(im)
+
 def put(fr, im, cx, cy, s=1., rot=0., a=1.):
     if s <= .02 or a <= .01: return
     if abs(s - 1) > .004: im = im.resize((max(1, round(im.width * s)), max(1, round(im.height * s))), Image.BILINEAR)
@@ -178,6 +196,16 @@ class Peli:
                     if v < 0: continue
                     q = back(clamp(v / .4)); tx = W / 2 + (j - (n - 1) / 2) * it.get('gap', 250); rot = (-(j - (n - 1) / 2)) * 7
                     put(fr, tapa(f, it.get('w', 400)), tx + (1 - q) * 900 * (1 if j % 2 else -1), y + 14 * abs(j - (n - 1) / 2) ** 1.5 + 8 * math.sin(t * 2 + j), .8 + .2 * q, rot + (1 - q) * 50, a)
+            elif T == 'perro':   # {pose, x, feet, scale, tiembla, salta, bate}
+                pose = it['pose'] + (('_a' if int(t * 7) % 2 else '_b') if it['pose'] == 'feliz' else ''); g = perro(pose, it.get('scale', 1)); h = abs(math.sin(u * 5.2)) * it.get('salta', 0); tb = it.get('tiembla', 0); q = 1 if not it.get('entra', True) else .7 + .3 * back(clamp(u / .3)); sy = q * (1 + .012 * math.sin(t * (2 if it['pose'] == 'dormido' else 4)))
+                g = g.resize((g.width, max(1, round(g.height * sy))), Image.BILINEAR); X = it['x'] + tb * math.sin(t * 58); Y = it['feet'] - 60 * h
+                if it.get('sombra', True): sw = round(g.width * .8); z = Image.new('RGBA', (sw + 80, 120)); ImageDraw.Draw(z).ellipse([40, 40, sw + 40, 84], fill=(20, 10, 8, int(110 * (1 - .4 * h)))); put(fr, z.filter(ImageFilter.GaussianBlur(11)), X, it['feet'] - 12)
+                put(fr, g, X, Y - g.height / 2, 1, 0, a)
+                if it['pose'] == 'dormido':
+                    for j in range(3): v = (t * .5 + j / 3) % 1; put(fr, outlined(('Z',), 70 + 14 * j, (0,)), X - 40 + 150 * v + 14 * math.sin(t * 2 + j), Y - g.height - 20 - 210 * v, .5 + .6 * v, 0, math.sin(math.pi * v))
+            elif T == 'chapita': put(fr, chapita(*it['lines']), it.get('x', W / 2), y, k * it.get('s', 1), 7 * math.sin(t * 3), a)
+            elif T == 'notas':
+                for j in range(4): v = (t * .45 + j / 4) % 1; put(fr, nota(j), it['x'] - 230 * v + 34 * math.sin(t * 2.4 + j * 2), y - 330 * v, .6 + .5 * v, 14 * math.sin(t * 3 + j), math.sin(math.pi * v))
             elif T == 'anio':   # {de, a, dur}: el contador corre hasta el año
                 q = clamp((u - .1) / it.get('dur', .9)); n = round(it['de'] + (it['a'] - it['de']) * out3(q)); put(fr, anio(n), W / 2, y + (7 * math.sin(t * 60) if q < 1 else 0), k * (1.06 if q < 1 else 1), 0, a)
             elif T == 'linea': put(fr, linea(tuple(it['anios']), round(10 * (it['de'] + (it['a'] - it['de']) * out3(clamp(u / 1.0))))), W / 2, y, 1, 0, a)
@@ -225,6 +253,16 @@ class Peli:
             return
     def cuadro(s, fi):
         t = fi / FPS; i = max(k for k, sh in enumerate(s.S) if sh['start'] <= t + 1e-6); sh = s.S[i]; fr = s.fondo(i, t).convert('RGBA'); u = t - sh['start']
+        if sh.get('cohetes'):   # estallidos en el cielo: [[segundo, x, y, radio, color]]
+            L = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(L)
+            for t0, cx, cy, R0, c in sh['cohetes']:
+                v = t - t0
+                if -.45 < v < 0: y = cy + 700 * (-v / .45) ** 1.5; d.line([(cx, y), (cx, y + 70)], fill=(255, 236, 170, 230), width=9)
+                elif 0 <= v < 1.3:
+                    q = out3(clamp(v / .7)); a = int(255 * clamp((1.3 - v) / .7))
+                    for ring, n in ((1, 20), (.6, 12)):
+                        for j in range(n): an = 2 * math.pi * j / n + ring; x = cx + R0 * q * ring * math.cos(an); y = cy + R0 * q * ring * math.sin(an) + 90 * v * v; r0 = max(0, q - .35); d.line([(cx + R0 * r0 * ring * math.cos(an), cy + R0 * r0 * ring * math.sin(an) + 80 * v * v), (x, y)], fill=(*c, a), width=7); d.ellipse([x - 9, y - 9, x + 9, y + 9], fill=(255, 250, 226, a))
+            fr.alpha_composite(L.filter(ImageFilter.GaussianBlur(14))); fr.alpha_composite(L)
         sc = Image.new('RGBA', (W, 700)); 
         s.items(fr, sh, t, 'atras'); [s.pepa(fr, i, t, ac) for ac in sh['elenco']]; s.items(fr, sh, t, 'delante')
         if sh.get('confeti'):
@@ -255,8 +293,10 @@ def sonido(m, out):
     ev = []
     for i, sh in enumerate(m.S):
         if i: ev.append((sh['start'], 'whoosh'))
+        ev += [(c[0], 'cohete') for c in sh.get('cohetes', [])]
         for it in sh.get('items', []):
             T = it['type']
+            if T in ('notas', 'perro'): continue
             if T == 'tapas': ev += [(it['start'] + j * it.get('step', .45), 'whoosh') for j in range(len(it['files']))]
             elif T == 'lista': ev += [(st, 'pop') for st, _ in it['rows']]
             elif T == 'sello': ev.append((it['start'] + .13, 'sello'))
