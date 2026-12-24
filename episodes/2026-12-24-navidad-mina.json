@@ -1,0 +1,564 @@
+{
+ "id": "2026-12-24-navidad-mina",
+ "title": "Nochebuena en la mina",
+ "audio": "audio/2026-12-24-navidad-mina.wav",
+ "words": "build/2026-12-24-navidad-mina_words.json",
+ "visemes": "build/2026-12-24-navidad-mina_visemes.json",
+ "tail": 2.0,
+ "crf": 21,
+ "sub_y": 1545,
+ "turnos": [
+  {
+   "quien": "tito",
+   "start": 0.08,
+   "end": 5.01
+  },
+  {
+   "quien": "pepita",
+   "start": 5.21,
+   "end": 7.05
+  },
+  {
+   "quien": "tito",
+   "start": 7.25,
+   "end": 14.607
+  },
+  {
+   "quien": "pepita",
+   "start": 14.807,
+   "end": 16.047
+  },
+  {
+   "quien": "tito",
+   "start": 16.247,
+   "end": 20.123
+  },
+  {
+   "quien": "pepita",
+   "start": 20.323,
+   "end": 22.233
+  },
+  {
+   "quien": "tito",
+   "start": 22.433,
+   "end": 28.357
+  },
+  {
+   "quien": "pepita",
+   "start": 28.557,
+   "end": 30.378
+  },
+  {
+   "quien": "tito",
+   "start": 30.578,
+   "end": 32.267
+  },
+  {
+   "quien": "tito",
+   "start": 32.467,
+   "end": 37.645
+  },
+  {
+   "quien": "pepita",
+   "start": 37.845,
+   "end": 42.885
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "bg": "mina_noche",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.45,
+     "x": 540,
+     "feet": 1430,
+     "entra": false
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 0,
+     "lines": [
+      "NOCHEBUENA",
+      "EN LA MINA"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 124,
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 5.11,
+   "bg": "mina_noche",
+   "fx": 0.8,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 0.92,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 5.26,
+     "lines": [
+      "¿ESTA NOCHE",
+      "TAMBIÉN?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 120,
+     "y": 370
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 7.15,
+   "bg": "mina_noche",
+   "fx": 0.3,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.35,
+     "x": 540,
+     "feet": 1430
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 7.35,
+     "lines": [
+      "¡LA MINA",
+      "NO PARA!"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 130,
+     "y": 370,
+     "end": 9.82
+    },
+    {
+     "type": "numero",
+     "start": 10.9,
+     "kicker": "GUALCAMAYO, JÁCHAL",
+     "pre": "Hasta ",
+     "hasta": 200,
+     "paso": 5,
+     "dur": 1.2,
+     "sub": "personas, en las fiestas de 2025",
+     "y": 370,
+     "color": [
+      200,
+      55,
+      40
+     ]
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 14.71,
+   "bg": "campamento_navidad",
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.12,
+     "x": 250,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_festejando",
+     "scale": 0.92,
+     "x": 830,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 14.81,
+     "lines": [
+      "¿Y HACEN",
+      "FIESTA?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 130,
+     "y": 370
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 16.15,
+   "bg": "comedor_navidad",
+   "sub_y": 1560,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_festejando",
+     "scale": 1.05,
+     "x": 330,
+     "feet": 1415
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 0.85,
+     "x": 790,
+     "feet": 1415
+    }
+   ],
+   "items": [
+    {
+     "type": "lista",
+     "start": 16.65,
+     "y": 230,
+     "rows": [
+      [
+       16.9,
+       "Cena especial"
+      ],
+      [
+       17.94,
+       "Brindis"
+      ],
+      [
+       18.58,
+       "Abrazos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 20.22,
+   "bg": "comedor_navidad",
+   "fx": 0.8,
+   "sub_y": 1560,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.05,
+     "x": 300,
+     "feet": 1415
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 0.88,
+     "x": 780,
+     "feet": 1415
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 20.37,
+     "lines": [
+      "¿Y LA",
+      "FAMILIA?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 134,
+     "y": 370
+    }
+   ]
+  },
+  {
+   "start": 22.33,
+   "bg": "campamento_navidad",
+   "fx": 0.3,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.3,
+     "x": 540,
+     "feet": 1430
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 22.43,
+     "lines": [
+      "SE EXTRAÑA",
+      "MUCHÍSIMO"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 116,
+     "y": 370,
+     "end": 23.65
+    },
+    {
+     "type": "tarjeta",
+     "start": 23.7,
+     "kicker": "SE TURNAN",
+     "value": "Navidad",
+     "sub": "en la mina",
+     "color": [
+      200,
+      55,
+      40
+     ],
+     "y": 370,
+     "end": 26.8
+    },
+    {
+     "type": "tarjeta",
+     "start": 26.85,
+     "kicker": "SE TURNAN",
+     "value": "Año Nuevo",
+     "sub": "¡en su casa!",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 370
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 28.46,
+   "bg": "mina_noche",
+   "fx": 0.6,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 0.92,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 28.56,
+     "lines": [
+      "¿Y PEPA?"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 150,
+     "y": 370
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 30.48,
+   "bg": "campamento_navidad",
+   "elenco": [
+    {
+     "quien": "pepa",
+     "pose": "festejando",
+     "scale": 1.3,
+     "x": 540,
+     "feet": 1430,
+     "boca": "D",
+     "salta": true
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 30.63,
+     "kicker": "¡ALLÁ ARRIBA!",
+     "value": "Pepa",
+     "sub": "les lleva un saludo",
+     "color": [
+      214,
+      44,
+      88
+     ],
+     "y": 340
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 32.37,
+   "bg": "mina_noche",
+   "fx": 0.4,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.45,
+     "x": 540,
+     "feet": 1430
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 32.57,
+     "lines": [
+      "A VOS, CON EL",
+      "CASCO PUESTO"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 104,
+     "y": 370,
+     "end": 34.74
+    },
+    {
+     "type": "gancho",
+     "start": 34.82,
+     "lines": [
+      "¡GRACIAS!"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 160,
+     "y": 370
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 35.33,
+   "bg": "mesa_casa",
+   "sub_y": 1605,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 0.85,
+     "x": 215,
+     "feet": 1445
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 35.48,
+     "kicker": "EN TU CASA",
+     "value": "Tu lugar",
+     "sub": "te está esperando",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 300
+    }
+   ]
+  },
+  {
+   "start": 37.74,
+   "bg": "campamento_navidad",
+   "confeti": 38.04,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_festejando",
+     "scale": 1.12,
+     "x": 290,
+     "feet": 1420,
+     "salta": true
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 0.95,
+     "x": 800,
+     "feet": 1420,
+     "salta": true
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 37.84,
+     "lines": [
+      "¡FELIZ",
+      "NAVIDAD!"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 140,
+     "y": 370,
+     "end": 40.24
+    },
+    {
+     "type": "tarjeta",
+     "start": 40.32,
+     "kicker": "MANDALE ESTE ABRAZO",
+     "value": "¡Etiquetalo!",
+     "sub": "Seguí a Pepa Minera",
+     "color": [
+      214,
+      44,
+      88
+     ],
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  }
+ ],
+ "fact_check": [
+  {
+   "claim": "Unas 200 personas en Gualcamayo, fiestas 2025, y rotación Navidad/Año Nuevo",
+   "status": "una fuente (resultado de búsqueda)",
+   "sources": [
+    "https://aceroyroca.com/2025/12/24/navidad-mina-gualcamayo-jachal-san-juan/"
+   ]
+  },
+  {
+   "claim": "Cena especial, brindis y buenos deseos",
+   "sources": [
+    "https://www.mineriaydesarrollo.com/noticias/2024/12/26/17608-navidad-en-la-cordillera-sanjuanina-brindis-y-buenos-deseos-para-los-trabajadores-mineros",
+    "https://aceroyroca.com/2025/12/24/navidad-mineria-logistica-celebracion-alta-montana/"
+   ]
+  }
+ ]
+}

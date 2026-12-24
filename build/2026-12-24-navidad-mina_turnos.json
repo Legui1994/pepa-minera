@@ -1,0 +1,68 @@
+[
+ {
+  "quien": "tito",
+  "start": 0.08,
+  "end": 5.01,
+  "texto": "Esta noche, mientras vos brindás en tu casa, hay gente trabajando arriba de la montaña."
+ },
+ {
+  "quien": "pepita",
+  "start": 5.21,
+  "end": 7.05,
+  "texto": "¿En Nochebuena también, Tito?"
+ },
+ {
+  "quien": "tito",
+  "start": 7.25,
+  "end": 14.607,
+  "texto": "También, Pepita. La mina no para nunca. El año pasado, en Gualcamayo, unas doscientas personas se quedaron arriba para las fiestas."
+ },
+ {
+  "quien": "pepita",
+  "start": 14.807,
+  "end": 16.047,
+  "texto": "¿Y hacen fiesta?"
+ },
+ {
+  "quien": "tito",
+  "start": 16.247,
+  "end": 20.123,
+  "texto": "¡Claro! Hay cena especial, brindis y abrazos entre compañeros."
+ },
+ {
+  "quien": "pepita",
+  "start": 20.323,
+  "end": 22.233,
+  "texto": "¿Pero no extrañan a su familia?"
+ },
+ {
+  "quien": "tito",
+  "start": 22.433,
+  "end": 28.357,
+  "texto": "Muchísimo. Por eso allá se turnan: el que pasa Navidad en la mina, pasa Año Nuevo en su casa."
+ },
+ {
+  "quien": "pepita",
+  "start": 28.557,
+  "end": 30.378,
+  "texto": "¿Y Pepa? ¿Dónde está?"
+ },
+ {
+  "quien": "tito",
+  "start": 30.578,
+  "end": 32.267,
+  "texto": "¡Subió a llevarles un saludo!"
+ },
+ {
+  "quien": "tito",
+  "start": 32.467,
+  "end": 37.645,
+  "texto": "Y a vos, que hoy tenés el casco puesto: gracias. En tu casa hay un lugar guardado en la mesa."
+ },
+ {
+  "quien": "pepita",
+  "start": 37.845,
+  "end": 42.885,
+  "texto": "¡Feliz Navidad, mineros y mineras! Etiquetá al tuyo, así le llega el abrazo."
+ }
+]
