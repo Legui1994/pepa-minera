@@ -13,14 +13,14 @@ def pol(d, P, f, w=6): d.polygon(q(P), fill=f); w and d.line(q(list(P) + list(P[
 b = N.noche('nafta_surtidor'); N.estrellas(b, 430)
 o = Image.open(B + 'nafta_surtidor.png').convert('RGBA'); m = Image.new('L', (W, H)); e = ImageDraw.Draw(m); e.ellipse([140, 510, 360, 730], fill=235); e.rectangle([140, 690, 360, 1180], fill=165); b.paste(o, (0, 0), m.filter(ImageFilter.GaussianBlur(9)))
 N.luces(b, N.guirnalda(b, -20, 420, 560, 440, 70, 11, 12) + N.guirnalda(b, 560, 440, 1100, 400, 70, 11, 12)); N.grano(b, 'nafta_noche')
-L, d = capa(); d.line(q([(150, 905), (250, 800), (350, 905)]), fill=INK, width=9 * S); d.rounded_rectangle([60 * S, 895 * S, 440 * S, 1040 * S], 18 * S, fill=(206, 48, 42), outline=INK, width=9 * S); d.rounded_rectangle([76 * S, 911 * S, 424 * S, 1024 * S], 10 * S, outline=CR, width=5 * S)
+L, d = capa(); d.line(q([(160, 775), (250, 700), (340, 775)]), fill=INK, width=9 * S); d.rounded_rectangle([78 * S, 765 * S, 422 * S, 895 * S], 18 * S, fill=(206, 48, 42), outline=INK, width=9 * S); d.rounded_rectangle([92 * S, 779 * S, 408 * S, 881 * S], 10 * S, outline=CR, width=5 * S)
 import glob
-f = ImageFont.truetype([p for p in glob.glob(os.path.dirname(B[:-1]) + '/../assets/**/*.ttf', recursive=True) + glob.glob(os.path.dirname(os.path.dirname(B[:-1])) + '/**/Inter*.ttf', recursive=True) + glob.glob('/usr/share/fonts/**/*Bold*.ttf', recursive=True)][0], 62 * S)
+f = ImageFont.truetype([p for p in glob.glob(os.path.dirname(B[:-1]) + '/../assets/**/*.ttf', recursive=True) + glob.glob(os.path.dirname(os.path.dirname(B[:-1])) + '/**/Inter*.ttf', recursive=True) + glob.glob('/usr/share/fonts/**/*Bold*.ttf', recursive=True)][0], 56 * S)
 try: f.set_variation_by_axes([32, 900])
 except Exception:
     try: f.set_variation_by_axes([900])
     except Exception: pass
-d.text((250 * S, 968 * S), 'CERRADO', font=f, fill=CR, anchor='mm'); pegar(b, L); N.grano(b, 'nafta_cerrado')
+d.text((250 * S, 831 * S), 'CERRADO', font=f, fill=CR, anchor='mm'); pegar(b, L); N.grano(b, 'nafta_cerrado')
 # 2) calle con Zonda: todo tenido de tierra, guirnalda volando, hojas y remolinos
 im = Image.open(B + 'runa_vereda.png').convert('RGB').resize((W, H), Image.LANCZOS); a = np.asarray(im).astype(float); g = a.mean(2, keepdims=True); a = (a * .45 + g * .55) * [1.02, .8, .56] * .78 + [34, 20, 8]; b = Image.fromarray(a.clip(0, 255).astype('uint8')).convert('RGBA'); r = random.Random(9)
 Z = Image.new('RGBA', b.size); e = ImageDraw.Draw(Z)

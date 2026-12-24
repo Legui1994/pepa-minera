@@ -1,0 +1,56 @@
+[
+ {
+  "quien": "pepita",
+  "start": 0.08,
+  "end": 2.031,
+  "texto": "¡Tito! ¿Cargaste nafta?"
+ },
+ {
+  "quien": "tito",
+  "start": 2.231,
+  "end": 3.628,
+  "texto": "No, después cargo."
+ },
+ {
+  "quien": "pepita",
+  "start": 3.828,
+  "end": 7.759,
+  "texto": "¡Después no! Hoy las estaciones cierran a las diez de la noche."
+ },
+ {
+  "quien": "tito",
+  "start": 7.959,
+  "end": 9.157,
+  "texto": "¿Y cuándo abren?"
+ },
+ {
+  "quien": "pepita",
+  "start": 9.357,
+  "end": 11.402,
+  "texto": "Mañana, a las seis de la mañana."
+ },
+ {
+  "quien": "tito",
+  "start": 11.602,
+  "end": 14.216,
+  "texto": "¡Ocho horas sin nafta! ¿Y si voy en colectivo?"
+ },
+ {
+  "quien": "pepita",
+  "start": 14.416,
+  "end": 18.547,
+  "texto": "Mañana hay menos: andan de ocho de la mañana a once de la noche."
+ },
+ {
+  "quien": "tito",
+  "start": 18.747,
+  "end": 22.561,
+  "texto": "Entonces, cargá temprano, y si vas a brindar, no manejes."
+ },
+ {
+  "quien": "pepita",
+  "start": 22.761,
+  "end": 26.438,
+  "texto": "¡Avisale al que siempre anda en reserva! ¡Feliz Nochebuena!"
+ }
+]

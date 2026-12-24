@@ -1,0 +1,428 @@
+{
+ "id": "2026-12-24-nafta-22",
+ "title": "Nafta hasta las 22",
+ "audio": "audio/2026-12-24-nafta-22.wav",
+ "words": "build/2026-12-24-nafta-22_words.json",
+ "visemes": "build/2026-12-24-nafta-22_visemes.json",
+ "tail": 1.6,
+ "crf": 21,
+ "sub_y": 1545,
+ "turnos": [
+  {
+   "quien": "pepita",
+   "start": 0.08,
+   "end": 2.031
+  },
+  {
+   "quien": "tito",
+   "start": 2.231,
+   "end": 3.628
+  },
+  {
+   "quien": "pepita",
+   "start": 3.828,
+   "end": 7.759
+  },
+  {
+   "quien": "tito",
+   "start": 7.959,
+   "end": 9.157
+  },
+  {
+   "quien": "pepita",
+   "start": 9.357,
+   "end": 11.402
+  },
+  {
+   "quien": "tito",
+   "start": 11.602,
+   "end": 14.216
+  },
+  {
+   "quien": "pepita",
+   "start": 14.416,
+   "end": 18.547
+  },
+  {
+   "quien": "tito",
+   "start": 18.747,
+   "end": 22.561
+  },
+  {
+   "quien": "pepita",
+   "start": 22.761,
+   "end": 26.438
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "bg": "nafta_noche",
+   "fx": 0.05,
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 1.2,
+     "x": 750,
+     "feet": 1430,
+     "entra": false
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 0,
+     "lines": [
+      "¿CARGASTE",
+      "NAFTA?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 140,
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 2.13,
+   "bg": "nafta_noche",
+   "fx": 0.9,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 0.92,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 2.23,
+     "lines": [
+      "“DESPUÉS",
+      "CARGO...”"
+     ],
+     "hl": [
+      0,
+      1
+     ],
+     "size": 128,
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 3.73,
+   "bg": "nafta_cerrado",
+   "fx": 0.05,
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 0.98,
+     "x": 850,
+     "feet": 1430
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 3.78,
+     "lines": [
+      "¡DESPUÉS",
+      "NO!"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 140,
+     "y": 350,
+     "end": 5.15
+    },
+    {
+     "type": "tarjeta",
+     "start": 5.2,
+     "kicker": "HOY 24 CIERRAN",
+     "value": "A las 22",
+     "sub": "en todo el país",
+     "color": [
+      200,
+      55,
+      40
+     ],
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 7.86,
+   "bg": "nafta_cerrado",
+   "fx": 0.9,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 0.92,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 7.91,
+     "lines": [
+      "¿Y CUÁNDO",
+      "ABREN?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 124,
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 9.26,
+   "bg": "nafta_noche",
+   "fx": 0.05,
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_festejando",
+     "scale": 1.12,
+     "x": 760,
+     "feet": 1430
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 9.36,
+     "kicker": "MAÑANA 25 ABREN",
+     "value": "A las 6",
+     "sub": "de la mañana",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 11.5,
+   "bg": "nafta_cerrado",
+   "fx": 0.05,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_festejando",
+     "scale": 0.98,
+     "x": 800,
+     "feet": 1430
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 11.55,
+     "lines": [
+      "¡8 HORAS",
+      "SIN NAFTA!"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 124,
+     "y": 350,
+     "end": 13.01
+    },
+    {
+     "type": "gancho",
+     "start": 13.06,
+     "lines": [
+      "¿Y EN",
+      "COLECTIVO?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 124,
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 14.32,
+   "bg": "navidad_colectivo",
+   "fx": 0.6,
+   "elenco": [
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 1.1,
+     "x": 780,
+     "feet": 1430
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 14.42,
+     "kicker": "REDTULUM · 25/12",
+     "value": "De 8 a 23",
+     "sub": "servicio reducido",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 18.65,
+   "bg": "nafta_noche",
+   "fx": 0.9,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 0.92,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 18.75,
+     "lines": [
+      "CARGÁ",
+      "TEMPRANO"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 134,
+     "y": 350,
+     "end": 20.37
+    },
+    {
+     "type": "gancho",
+     "start": 20.42,
+     "lines": [
+      "SI BRINDÁS,",
+      "NO MANEJES"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 112,
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 22.66,
+   "bg": "navidad_calle",
+   "fx": 1,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_festejando",
+     "scale": 1.12,
+     "x": 290,
+     "feet": 1420,
+     "salta": true
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_festejando",
+     "scale": 0.95,
+     "x": 800,
+     "feet": 1420,
+     "salta": true
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 22.71,
+     "lines": [
+      "AVISALE AL DE",
+      "LA RESERVA"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 104,
+     "y": 350,
+     "end": 25.45
+    },
+    {
+     "type": "tarjeta",
+     "start": 25.5,
+     "kicker": "¡FELIZ NOCHEBUENA!",
+     "value": "¡Compartilo!",
+     "sub": "Seguí a Pepa Minera",
+     "color": [
+      214,
+      44,
+      88
+     ],
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  }
+ ],
+ "fact_check": [
+  {
+   "claim": "Estaciones cerradas de 22 a 6; RedTulum 25/12 de 8 a 23",
+   "status": "ok",
+   "sources": [
+    "https://www.0264noticias.com.ar/noticias/2026/12/24/121994-nochebuena-y-navidad-en-san-juan-que-servicios-funcionan-cuales-cambian-sus-horarios-y-hasta-cuando-se-podra-cargar-combustible",
+    "http://www.eldestapeweb.com/economia/estaciones-servicio-cierran-22-6-navidad-ano-nuevo-solo-habra-guardias-emergencias-20261224180628",
+    "http://www.tiempodesanjuan.com/economia/en-detalle-asi-funcionaran-las-estaciones-de-servicio-en-san-juan-para-navidad-y-ano-nuevo_1796928333"
+   ]
+  }
+ ]
+}
