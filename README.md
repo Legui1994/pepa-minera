@@ -93,3 +93,7 @@ python3 pipeline/redes.py estado                                   # qué salió
 ```
 
 Guía completa (cómo conectar cada red, seguridad, límites): [docs/automatizacion.md](docs/automatizacion.md). Ideas para el canal: [docs/ideas-canal.md](docs/ideas-canal.md).
+
+## Vocabulario
+
+- En placas, descripciones y textos de Pepa se escribe **trabajo**, no "laburo": queda más profesional.
