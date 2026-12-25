@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-25-planes-gratis",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "trencito_parque",
+   "pose": "navidad_festejando",
+   "pose_height": 520,
+   "pose_dx": 265,
+   "kicker": "SAN JUAN · HOY 25/12",
+   "title": [
+    "2 planes *gratis*",
+    "para esta noche"
+   ],
+   "title_size": 104,
+   "sub": "Para ir con los chicos"
+  },
+  {
+   "type": "points",
+   "kicker": "PLAN 1 · CAPITAL",
+   "title": "El trencito del Parque de Mayo",
+   "bullets": [
+    {
+     "text": "Hoy, mañana y el domingo, de 19 a 23"
+    },
+    {
+     "text": "Sale de la estación, adentro del parque"
+    },
+    {
+     "text": "La vuelta dura unos 20 minutos: pasa por el lago, el túnel y los juegos"
+    },
+    {
+     "text": "Es gratis. Los chicos, siempre con un adulto"
+    }
+   ],
+   "pose": "navidad_senalando",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "bg": "trencito_parque",
+   "source": "Fuentes: 0264 Noticias, Diario Huarpe, Canal 13 y Tiempo de San Juan (24 y 25/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "PLAN 2 · SAN MARTÍN",
+   "title": "El Belén Viviente en la montaña",
+   "bullets": [
+    {
+     "text": "Hoy viernes, desde las 20"
+    },
+    {
+     "text": "En la Quebrada Nacif Weiss, en Pie de Palo, junto al complejo Ceferino Namuncurá"
+    },
+    {
+     "text": "Más de 300 personas en escena"
+    },
+    {
+     "text": "Entrada libre y gratuita"
+    }
+   ],
+   "pose": "navidad_sorprendida",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "bg": "belen_quebrada",
+   "source": "Fuentes: 0264 Noticias, Diario Huarpe, Canal 13 y Tiempo de San Juan (24 y 25/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "ANTES DE SALIR",
+   "title": "Para que la pasen bien",
+   "bullets": [
+    {
+     "text": "Llevá agua: hoy hace mucho calor"
+    },
+    {
+     "text": "Al Belén llevá reposera y un abrigo para más tarde"
+    },
+    {
+     "text": "Colectivos reducidos: mirá hasta qué hora anda tu línea para volver"
+    },
+    {
+     "text": "Hay alerta por Zonda en varias zonas: confirmá antes de ir",
+     "warn": true
+    }
+   ],
+   "pose": "navidad_explicando",
+   "pose_height": 370,
+   "bullet_size": 35,
+   "bg": "trencito_parque",
+   "source": "Fuentes: Canal 13, Diario de Cuyo y Diario Huarpe (25/12) · consejos de Pepa"
+  },
+  {
+   "type": "cta",
+   "bg": "trencito_parque",
+   "pose": "navidad_saludo",
+   "pose_height": 450,
+   "bubble": "¡Todos a bordo!",
+   "bubble_dy": 60,
+   "kicker": "ELEGÍ",
+   "title": "¿Trencito o Belén Viviente?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos a cuál vas",
+    "Etiquetá a quien te tiene que llevar"
+   ]
+  }
+ ],
+ "caption": "🚂 2 planes gratis para esta noche en San Juan.\n\n1️⃣ Trencito del Parque de Mayo\n• Hoy 25, mañana 26 y domingo 27, de 19 a 23\n• Sale de la estación, adentro del parque\n• La vuelta dura unos 20 minutos\n\n2️⃣ Belén Viviente de San Martín\n• Hoy 25, desde las 20\n• Quebrada Nacif Weiss, en Pie de Palo, junto al complejo Ceferino Namuncurá\n• Más de 300 personas en escena. Entrada libre y gratuita\n• Llevá reposera y abrigo para más tarde\n\n🚌 Los colectivos andan con servicio reducido: mirá hasta qué hora pasa el tuyo.\n\n🌬️ Hay alerta por Zonda en varias zonas. Confirmá antes de salir.\n\n¿A cuál vas? Contanos 👇\n\nFuentes: 0264 Noticias, Diario Huarpe, Canal 13, Tiempo de San Juan y Diario de Cuyo.\n\n#SanJuan #ParqueDeMayo #BelenViviente #Navidad #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. 2 planes gratis para esta noche. Para ir con los chicos.",
+  "Pepa Minera. El trencito del Parque de Mayo. Hoy, mañana y el domingo, de 19 a 23. Sale de la estación, adentro del parque. La vuelta dura unos 20 minutos: pasa por el lago, el túnel y los juegos. Es gratis. Los chicos, siempre con un adulto.",
+  "Pepa Minera. El Belén Viviente en la montaña. Hoy viernes, desde las 20. En la Quebrada Nacif Weiss, en Pie de Palo, junto al complejo Ceferino Namuncurá. Más de 300 personas en escena. Entrada libre y gratuita.",
+  "Pepa Minera. Para que la pasen bien. Llevá agua: hoy hace mucho calor. Al Belén llevá reposera y un abrigo para más tarde. Colectivos reducidos: mirá hasta qué hora anda tu línea para volver. Hay alerta por Zonda en varias zonas: confirmá antes de ir.",
+  "Pepa Minera. ¿Trencito o Belén Viviente? Contanos a cuál vas. Etiquetá a quien te tiene que llevar."
+ ],
+ "fact_check": [
+  {
+   "claim": "Trencito 25 al 27, 19 a 23, gratis",
+   "status": "ok",
+   "sources": [
+    "https://www.0264noticias.com.ar/noticias/2026/12/25/122145-el-trencito-del-parque-de-mayo-tendra-tres-dias-de-paseos-gratuitos-por-navidad",
+    "https://www.diariohuarpe.com/nota/el-parque-de-mayo-tendra-paseos-gratuitos-en-su-trencito-durante-navidad-20261225083800"
+   ]
+  },
+  {
+   "claim": "Belén 25/12 desde las 20, gratis, +300",
+   "status": "ok",
+   "sources": [
+    "https://www.canal13sanjuan.com/san-juan/san-martin-vuelve-a-vivir-el-belen-viviente-en-la-quebrada-nacif-weiss_a6b2d9be381a762021725f314",
+    "https://www.diariohuarpe.com/nota/belen-viviente-en-san-martin-a-que-hora-y-donde-sera-la-representacion-20261224110900"
+   ]
+  }
+ ],
+ "dropped": []
+}

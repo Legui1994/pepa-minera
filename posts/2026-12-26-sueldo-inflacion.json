@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-26-sueldo-inflacion",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "sueldo_bolsillo",
+   "pose": "pensando",
+   "pose_height": 560,
+   "pose_dx": 250,
+   "kicker": "SAN JUAN · SUELDOS",
+   "title": [
+    "¿Tu sueldo",
+    "le *ganó* a la",
+    "inflación?"
+   ],
+   "title_size": 112,
+   "sub": "Lo que dicen los números"
+  },
+  {
+   "type": "versus",
+   "bg": "sueldo_bolsillo",
+   "kicker": "LO QUE PASÓ",
+   "title": "Sueldos privados en blanco",
+   "left": {
+    "title": "San Juan",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 38,
+    "items": [
+     "Subieron 2% por encima de los precios",
+     "Segunda provincia que más mejoró"
+    ]
+   },
+   "right": {
+    "title": "El país",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 38,
+    "items": [
+     "Perdieron 1,4% contra los precios",
+     "Casi todas las provincias perdieron"
+    ]
+   },
+   "verdict": "Enero a septiembre, contra 2025",
+   "pose": "senalando",
+   "pose_height": 330,
+   "source": "Fuentes: Politikon Chaco con datos de la Secretaría de Trabajo, vía Tiempo de San Juan y Diario de Cuyo (25/12)"
+  },
+  {
+   "type": "bars",
+   "bg": "sueldo_bolsillo",
+   "kicker": "SEPTIEMBRE 2026",
+   "title": "Cuánto se cobra en promedio",
+   "lead": "Sueldo bruto, en millones de pesos",
+   "bars": [
+    {
+     "name": "San Juan",
+     "value": 2.03,
+     "label": "$2 M"
+    },
+    {
+     "name": "Todo el país",
+     "value": 2.37,
+     "label": "$2,4 M"
+    },
+    {
+     "name": "Minería SJ",
+     "value": 7.08,
+     "label": "$7,1 M",
+     "hl": true
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 190,
+   "pose": "sorprendida",
+   "source": "Fuentes: Politikon Chaco con datos de la Secretaría de Trabajo, vía Tiempo de San Juan y Diario de Cuyo (25/12). Minería incluye petróleo"
+  },
+  {
+   "type": "points",
+   "kicker": "OJO CON ESTO",
+   "title": "Un promedio no es tu bolsillo",
+   "bullets": [
+    {
+     "text": "Los sueldos altos, como los de minería, suben el promedio"
+    },
+    {
+     "text": "Son sueldos brutos: en mano se cobra menos"
+    },
+    {
+     "text": "Solo cuenta a los que trabajan en blanco en empresas privadas"
+    },
+    {
+     "text": "Es hasta septiembre: no mide los últimos meses"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "bg": "sueldo_bolsillo",
+   "source": "Fuentes: Politikon Chaco con datos de la Secretaría de Trabajo, vía Tiempo de San Juan y Diario de Cuyo (25/12)"
+  },
+  {
+   "type": "cta",
+   "bg": "sueldo_bolsillo",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Vos lo sentiste en el bolsillo?",
+   "wrap": 860,
+   "bullets": [
+    "Escribí SÍ o NO y de qué trabajás",
+    "Mandale esto a un compañero"
+   ]
+  }
+ ],
+ "caption": "💵 ¿Tu sueldo le ganó a la inflación?\n\n📈 En San Juan, los sueldos privados en blanco subieron 2% por encima de los precios entre enero y septiembre, contra el mismo período de 2025. En el país cayeron 1,4%.\n\n💰 Promedio bruto de septiembre\n• San Juan: $2.027.234\n• Todo el país: $2.368.158\n• Minería y petróleo en San Juan: $7.081.431\n\n⚠️ Ojo: es un promedio. Los sueldos altos lo empujan para arriba, son valores brutos y no cuenta a los que trabajan en negro.\n\n¿Vos lo sentiste en el bolsillo? Escribí SÍ o NO y de qué trabajás 👇\n\nFuentes: informe de Politikon Chaco con datos de la Secretaría de Trabajo, vía Tiempo de San Juan, Diario de Cuyo y Canal 13.\n\n#SanJuan #sueldos #inflacion #mineria #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Tu sueldo le ganó a la inflación? Lo que dicen los números.",
+  "Pepa Minera. Sueldos privados en blanco. San Juan: Subieron 2% por encima de los precios, Segunda provincia que más mejoró. El país: Perdieron 1,4% contra los precios, Casi todas las provincias perdieron.",
+  "Pepa Minera. Cuánto se cobra en promedio.",
+  "Pepa Minera. Un promedio no es tu bolsillo. Los sueldos altos, como los de minería, suben el promedio. Son sueldos brutos: en mano se cobra menos. Solo cuenta a los que trabajan en blanco en empresas privadas. Es hasta septiembre: no mide los últimos meses.",
+  "Pepa Minera. ¿Vos lo sentiste en el bolsillo? Escribí SÍ o NO y de qué trabajás. Mandale esto a un compañero."
+ ],
+ "fact_check": [
+  {
+   "claim": "+2% SJ, -1,4% país, promedios",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/economia/san-juan-entre-las-tres-provincias-donde-los-salarios-privados-le-ganaron-a-la-inflacion-en-2026_1798210432",
+    "https://www.diariodecuyo.com.ar/economia/san-juan-las-pocas-provincias-donde-crecio-el-salario-privado-medio-la-caida-nacional-n6592051"
+   ]
+  },
+  {
+   "claim": "Minería $7.081.431",
+   "status": "ok",
+   "sources": [
+    "https://www.diarioelzondasj.com.ar/economia/san-juan-mineria-y-petroleo-pagan-7081431-y-amplian-la-brecha-salarial"
+   ]
+  }
+ ],
+ "dropped": []
+}

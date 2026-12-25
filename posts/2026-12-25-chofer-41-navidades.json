@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-25-chofer-41-navidades",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "navidad_colectivo",
+   "pose": "navidad_saludo",
+   "pose_height": 570,
+   "pose_dx": 245,
+   "kicker": "LOS QUE TRABAJAN HOY",
+   "title": [
+    "41 años",
+    "*al volante*"
+   ],
+   "title_size": 128,
+   "sub": "Así vive las fiestas un colectivero"
+  },
+  {
+   "type": "points",
+   "kicker": "SU HISTORIA",
+   "title": "Maneja desde 1985",
+   "bullets": [
+    {
+     "text": "Es chofer de colectivos en San Juan"
+    },
+    {
+     "text": "Lleva 41 años en el transporte público"
+    },
+    {
+     "text": "Y esta puede ser una de sus últimas fiestas en la calle: “Estoy pronto a retirarme”, contó"
+    }
+   ],
+   "pose": "navidad_sorprendida",
+   "pose_height": 370,
+   "bullet_size": 38,
+   "bg": "navidad_colectivo",
+   "source": "Fuente: Diario Huarpe (25/12)"
+  },
+  {
+   "type": "versus",
+   "bg": "navidad_colectivo",
+   "kicker": "LAS FIESTAS",
+   "title": "Cómo se viven arriba del bondi",
+   "left": {
+    "title": "Hasta el 23",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "“Venimos todos explotados”",
+     "Mucho tránsito y mucha gente",
+     "Atrasos en todas las líneas"
+    ]
+   },
+   "right": {
+    "title": "El 24",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "“Es muy, muy tranquilo”",
+     "Los colectivos andan hasta las 20 o 21"
+    ]
+   },
+   "pose": "navidad_senalando",
+   "pose_height": 390,
+   "source": "Fuente: Diario Huarpe (25/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "LO QUE PIDE",
+   "title": "Dos cosas para todos",
+   "bullets": [
+    {
+     "text": "Precaución en la calle"
+    },
+    {
+     "text": "Paciencia arriba del colectivo"
+    },
+    {
+     "text": "Y una de Pepa: un “gracias” al bajar le cambia el día"
+    }
+   ],
+   "pose": "navidad_explicando",
+   "pose_height": 370,
+   "bullet_size": 42,
+   "bg": "navidad_colectivo",
+   "source": "Fuente: Diario Huarpe (25/12) · consejo de Pepa"
+  },
+  {
+   "type": "cta",
+   "bg": "navidad_colectivo",
+   "pose": "navidad_festejando",
+   "pose_height": 450,
+   "bubble": "¡Gracias!",
+   "bubble_dy": 60,
+   "kicker": "PARA VOS",
+   "title": "¿Te tocó trabajar en Navidad?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos de qué trabajás",
+    "Etiquetá a quien hoy está de turno"
+   ]
+  }
+ ],
+ "caption": "🚌 41 años al volante, y otra Navidad arriba del colectivo.\n\nUn chofer sanjuanino contó a Diario Huarpe cómo son las fiestas cuando te toca trabajar.\n\n😮‍💨 Hasta el 23: “venimos todos explotados”, con mucho tránsito, mucha gente y atrasos.\n🌙 El 24: “es muy, muy tranquilo”.\n\nManeja desde 1985 y está cerca de retirarse. ¿Qué pide? Precaución en la calle y paciencia arriba del colectivo.\n\n💛 Hoy, un “gracias” al bajar vale doble.\n\n¿A vos también te tocó trabajar en Navidad? Contanos de qué 👇\n\nFuente: Diario Huarpe (25/12).\n\n#SanJuan #colectivos #Navidad #trabajadores #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. 41 años al volante. Así vive las fiestas un colectivero.",
+  "Pepa Minera. Maneja desde 1985. Es chofer de colectivos en San Juan. Lleva 41 años en el transporte público. Y esta puede ser una de sus últimas fiestas en la calle: “Estoy pronto a retirarme”, contó.",
+  "Pepa Minera. Cómo se viven arriba del bondi. Hasta el 23: “Venimos todos explotados”, Mucho tránsito y mucha gente, Atrasos en todas las líneas. El 24: “Es muy, muy tranquilo”, Los colectivos andan hasta las 20 o 21.",
+  "Pepa Minera. Dos cosas para todos. Precaución en la calle. Paciencia arriba del colectivo. Y una de Pepa: un “gracias” al bajar le cambia el día.",
+  "Pepa Minera. ¿Te tocó trabajar en Navidad? Contanos de qué trabajás. Etiquetá a quien hoy está de turno."
+ ],
+ "fact_check": [
+  {
+   "claim": "Testimonio del chofer",
+   "status": "atribuido",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/como-es-trabajar-de-chofer-durante-navidad-y-ano-nuevo-en-san-juan-20261225112800"
+   ],
+   "note": "No se nombra a la persona"
+  }
+ ],
+ "dropped": []
+}
