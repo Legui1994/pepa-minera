@@ -1,0 +1,453 @@
+{
+ "id": "2026-12-26-trabajos-miercoles",
+ "title": "3 trabajos que cierran el miércoles",
+ "audio": "audio/2026-12-26-trabajos-miercoles.wav",
+ "words": "build/2026-12-26-trabajos-miercoles_words.json",
+ "visemes": "build/2026-12-26-trabajos-miercoles_visemes.json",
+ "tail": 1.6,
+ "crf": 21,
+ "sub_y": 1545,
+ "turnos": [
+  {
+   "quien": "tito",
+   "start": 0.08,
+   "end": 3.884
+  },
+  {
+   "quien": "tito",
+   "start": 4.084,
+   "end": 10.301
+  },
+  {
+   "quien": "tito",
+   "start": 10.501,
+   "end": 12.863
+  },
+  {
+   "quien": "tito",
+   "start": 13.063,
+   "end": 17.247
+  },
+  {
+   "quien": "tito",
+   "start": 17.447,
+   "end": 20.374
+  },
+  {
+   "quien": "pepita",
+   "start": 20.574,
+   "end": 22.422
+  },
+  {
+   "quien": "tito",
+   "start": 22.622,
+   "end": 25.231
+  },
+  {
+   "quien": "pepita",
+   "start": 25.431,
+   "end": 26.711
+  },
+  {
+   "quien": "tito",
+   "start": 26.911,
+   "end": 30.628
+  },
+  {
+   "quien": "pepita",
+   "start": 30.828,
+   "end": 33.021
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "bg": "runa_vereda",
+   "fx": 0.15,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_festejando",
+     "scale": 1.3,
+     "x": 540,
+     "feet": 1455,
+     "entra": false
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 0,
+     "lines": [
+      "¡APURATE!"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 150,
+     "y": 350,
+     "end": 1.24
+    },
+    {
+     "type": "tarjeta",
+     "start": 1.26,
+     "kicker": "SAN JUAN · TRABAJO",
+     "value": "3 trabajos",
+     "sub": "cierran el miércoles 30/12",
+     "color": [
+      200,
+      55,
+      40
+     ],
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 3.98,
+   "bg": "sobre_nubes",
+   "fx": 0.5,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.22,
+     "x": 540,
+     "feet": 1430
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 4.03,
+     "lines": [
+      "SOY TITO,",
+      "EL HERMANO"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 120,
+     "y": 350,
+     "end": 6.67
+    },
+    {
+     "type": "gancho",
+     "start": 6.72,
+     "lines": [
+      "PEPA ESTÁ",
+      "INVESTIGANDO"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 108,
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 10.4,
+   "bg": "carniceria",
+   "fx": 0.42,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.05,
+     "x": 830,
+     "feet": 1440
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 10.5,
+     "kicker": "1 · SUPERMERCADO",
+     "value": "Carnicero/a",
+     "sub": "part-time, con experiencia",
+     "color": [
+      200,
+      55,
+      40
+     ],
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 12.96,
+   "bg": "tablero_taller",
+   "fx": 0.95,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.0,
+     "x": 850,
+     "feet": 1440
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 13.06,
+     "kicker": "2 · SUPERMERCADO",
+     "value": "Mantenimiento",
+     "sub": "Técnico/a con movilidad propia, part-time",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 17.35,
+   "bg": "gondola_super",
+   "fx": 0.5,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_festejando",
+     "scale": 1.05,
+     "x": 540,
+     "feet": 1430
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 17.45,
+     "kicker": "3 · MAYORISTA",
+     "value": "Preventista",
+     "sub": "6 meses de experiencia",
+     "color": [
+      124,
+      72,
+      40
+     ],
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 20.47,
+   "bg": "gondola_super",
+   "fx": 0.5,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_explicando",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 0.92,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 20.52,
+     "lines": [
+      "¿QUÉ PAPELES",
+      "PIDEN?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 112,
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 22.52,
+   "bg": "gondola_super",
+   "fx": 0.5,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_senalando",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1420
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 0.92,
+     "x": 805,
+     "feet": 1420
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 22.62,
+     "kicker": "PARA LOS TRES",
+     "value": "Secundario",
+     "sub": "completo, con el analítico",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 25.33,
+   "bg": "runa_vereda",
+   "fx": 0.05,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_saludo",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1455
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_explicando",
+     "scale": 0.92,
+     "x": 805,
+     "feet": 1455
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 25.38,
+     "lines": [
+      "¿HAY QUE",
+      "PAGAR?"
+     ],
+     "hl": [
+      1
+     ],
+     "size": 130,
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 26.81,
+   "bg": "runa_vereda",
+   "fx": 0.05,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_festejando",
+     "scale": 1.12,
+     "x": 310,
+     "feet": 1455
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_saludo",
+     "scale": 0.92,
+     "x": 805,
+     "feet": 1455
+    }
+   ],
+   "items": [
+    {
+     "type": "gancho",
+     "start": 26.86,
+     "lines": [
+      "¡NUNCA!"
+     ],
+     "hl": [
+      0
+     ],
+     "size": 160,
+     "y": 350,
+     "end": 27.99
+    },
+    {
+     "type": "tarjeta",
+     "start": 28.04,
+     "kicker": "ANOTATE EN",
+     "value": "randstad.com.ar",
+     "sub": "Links en la descripción",
+     "color": [
+      30,
+      128,
+      128
+     ],
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  },
+  {
+   "start": 30.73,
+   "bg": "sobre_nubes",
+   "fx": 0.5,
+   "elenco": [
+    {
+     "quien": "tito",
+     "pose": "tito_festejando",
+     "scale": 1.12,
+     "x": 290,
+     "feet": 1420,
+     "salta": true
+    },
+    {
+     "quien": "pepita",
+     "pose": "pepita_festejando",
+     "scale": 0.95,
+     "x": 800,
+     "feet": 1420,
+     "salta": true
+    }
+   ],
+   "items": [
+    {
+     "type": "tarjeta",
+     "start": 30.78,
+     "kicker": "¡QUE NO SE LE PASE!",
+     "value": "¡Compartilo!",
+     "sub": "Seguí a Pepa Minera",
+     "color": [
+      214,
+      44,
+      88
+     ],
+     "y": 350
+    }
+   ],
+   "sub_y": 1545
+  }
+ ],
+ "fact_check": [
+  {
+   "claim": "3 avisos de Randstad San Juan cierran el 30/12/2026; revisados el 25/12",
+   "status": "ok",
+   "sources": [
+    "https://www.randstad.com.ar/trabajos/carnicerosas-importante-cadena-de-hipermercados_san-juan_47200115/",
+    "https://www.randstad.com.ar/trabajos/tecnicoa-de-mantenimiento-parttime_san-juan_47127032/",
+    "https://www.randstad.com.ar/trabajos/preventista-activador-canal-mayorista_san-juan_47757255/"
+   ]
+  }
+ ]
+}

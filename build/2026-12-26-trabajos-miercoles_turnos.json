@@ -1,0 +1,62 @@
+[
+ {
+  "quien": "tito",
+  "start": 0.08,
+  "end": 3.884,
+  "texto": "¡Apurate! Tres trabajos en San Juan cierran este miércoles."
+ },
+ {
+  "quien": "tito",
+  "start": 4.084,
+  "end": 10.301,
+  "texto": "Soy Tito, el hermano de Pepa Minera. Pepa salió a buscar información, así que hoy te cuento yo."
+ },
+ {
+  "quien": "tito",
+  "start": 10.501,
+  "end": 12.863,
+  "texto": "Uno: carniceros, con experiencia."
+ },
+ {
+  "quien": "tito",
+  "start": 13.063,
+  "end": 17.247,
+  "texto": "Dos: técnico de mantenimiento, con título y movilidad propia."
+ },
+ {
+  "quien": "tito",
+  "start": 17.447,
+  "end": 20.374,
+  "texto": "Tres: preventista, con seis meses de experiencia."
+ },
+ {
+  "quien": "pepita",
+  "start": 20.574,
+  "end": 22.422,
+  "texto": "¿Y qué papeles piden?"
+ },
+ {
+  "quien": "tito",
+  "start": 22.622,
+  "end": 25.231,
+  "texto": "El secundario completo. Tené a mano el analítico."
+ },
+ {
+  "quien": "pepita",
+  "start": 25.431,
+  "end": 26.711,
+  "texto": "¿Y hay que pagar?"
+ },
+ {
+  "quien": "tito",
+  "start": 26.911,
+  "end": 30.628,
+  "texto": "¡No, nunca! Te anotás por internet, en la página de Randstad."
+ },
+ {
+  "quien": "pepita",
+  "start": 30.828,
+  "end": 33.021,
+  "texto": "¡Pasáselo al que está buscando trabajo!"
+ }
+]
