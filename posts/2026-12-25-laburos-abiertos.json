@@ -1,0 +1,234 @@
+{
+ "id": "2026-12-25-laburos-abiertos",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "background": "sobre_nubes",
+   "pose": "festejando",
+   "pose_height": 540,
+   "pose_dx": 240,
+   "kicker": "SAN JUAN · EMPLEO · 25/12",
+   "title": [
+    "¿Arrancás",
+    "el 2027",
+    "*con laburo?*"
+   ],
+   "title_size": 112,
+   "sub": "12 avisos: 3 cierran el miércoles",
+   "sticker": [
+    [
+     "2",
+     80
+    ],
+    [
+     "NUEVOS",
+     32
+    ]
+   ],
+   "sticker_at": [
+    205,
+    1120
+   ],
+   "sticker_r": 145
+  },
+  {
+   "type": "job",
+   "pose": "sorprendida",
+   "kicker": "NUEVO · 1 DE 12",
+   "puesto": "Supervisor/a de operaciones mina",
+   "empresa": "Vicuña",
+   "lugar": "San Juan",
+   "jornada": "Presencial",
+   "requisitos": [
+    "10 años en minería a cielo abierto",
+    "3 años supervisando equipos",
+    "Perforación, voladura, carguío y acarreo"
+   ],
+   "postular": "En LinkedIn, buscá el aviso de Vicuña",
+   "source": "Fuente: Comunicaciones Mineras (24/12), sin fecha de cierre",
+   "bg": "vicuna_amanecer"
+  },
+  {
+   "type": "job",
+   "pose": "senalando",
+   "kicker": "NUEVO · 2 DE 12",
+   "puesto": "Analista de sistemas",
+   "empresa": "Minas Argentinas (Gualcamayo)",
+   "lugar": "San Juan",
+   "jornada": "Jornada completa",
+   "requisitos": [
+    "Título en Sistemas o afines, nivel semi senior",
+    "Programación full stack y SQL",
+    "Viajar a la mina 1 o 2 veces por mes"
+   ],
+   "postular": "CV a convocatorias@minasargentinas.com",
+   "source": "Fuente: Comunicaciones Mineras (24/12), sin fecha de cierre",
+   "bg": "mina_oro_sanjuan"
+  },
+  {
+   "type": "points",
+   "kicker": "CIERRAN EL 30/12 · 3 A 5 DE 12",
+   "title": "Apurate: quedan pocos días",
+   "bullets": [
+    {
+     "text": "Carnicero/a, part-time: experiencia comprobable"
+    },
+    {
+     "text": "Técnico/a de mantenimiento, part-time: título técnico y movilidad propia"
+    },
+    {
+     "text": "Preventista: 6 meses de experiencia en preventa"
+    },
+    {
+     "text": "Los 3 piden secundario completo. Tené a mano el analítico",
+     "warn": true
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 370,
+   "bullet_size": 35,
+   "bg": "runa_avenida",
+   "source": "Fuente: Randstad. Revisado el 25/12"
+  },
+  {
+   "type": "points",
+   "kicker": "EN LA MINA · 6 A 8 DE 12",
+   "title": "3 con turno 14x14",
+   "bullets": [
+    {
+     "text": "Ayudante de terreno y muestreo: apto para alta montaña. Cierra el 15/1"
+    },
+    {
+     "text": "Cortador/a de muestras: 2 años de experiencia. Cierra el 15/1"
+    },
+    {
+     "text": "Riggers y operadores de hidrogrúa: 8 vacantes, con certificación vigente. Cierra el 21/1"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 35,
+   "bg": "mina_oro_sanjuan",
+   "source": "Fuente: Randstad. Revisado el 25/12"
+  },
+  {
+   "type": "points",
+   "kicker": "CON TÍTULO · 9 Y 10 DE 12",
+   "title": "2 para técnicos e ingenieros",
+   "bullets": [
+    {
+     "text": "Técnico/a electrónico/a: experiencia en industria, PLC y variadores. Cierra el 8/1"
+    },
+    {
+     "text": "Ingeniero/a de proyecto jr.: 1 a 3 años en obras industriales o mineras. Cierra el 31/1"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 370,
+   "bullet_size": 37,
+   "bg": "montaje_estructura",
+   "source": "Fuente: Randstad. Revisado el 25/12"
+  },
+  {
+   "type": "points",
+   "kicker": "PREGUNTÁ SI SIGUEN · 11 Y 12 DE 12",
+   "title": "2 sin fecha de cierre",
+   "bullets": [
+    {
+     "text": "Médico/a laboral en Gualcamayo, Jáchal: especialidad en medicina del trabajo y 3 años. CV a convocatorias@minasargentinas.com"
+    },
+    {
+     "text": "Mecánico/a multifunción en Veladero: experiencia con equipos de gran porte. Buscalo en jobs.barrick.com"
+    }
+   ],
+   "pose": "pensando",
+   "pose_height": 370,
+   "bullet_size": 35,
+   "bg": "veladero_nevado",
+   "source": "Fuente: Comunicaciones Mineras (6 y 14/12)"
+  },
+  {
+   "type": "points",
+   "kicker": "CÓMO ANOTARTE",
+   "title": "Fácil y sin estafas",
+   "bullets": [
+    {
+     "text": "Los de Randstad: entrá a randstad.com.ar y buscá el puesto en San Juan"
+    },
+    {
+     "text": "Los links completos están en la descripción"
+    },
+    {
+     "text": "Poné bien arriba tu oficio, tu licencia y tu experiencia"
+    },
+    {
+     "text": "Nunca pagues ni pases códigos por un trabajo",
+     "warn": true
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "bg": "runa_avenida",
+   "source": "Consejos de Pepa. Pepa difunde avisos: no recibe CV"
+  },
+  {
+   "type": "cta",
+   "bg": "sobre_nubes",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Suerte!",
+   "bubble_dy": 60,
+   "kicker": "PASALO",
+   "title": "¿Qué laburo buscás para el 2027?",
+   "wrap": 860,
+   "bullets": [
+    "Escribí tu oficio en los comentarios",
+    "Etiquetá a quien está buscando"
+   ]
+  }
+ ],
+ "caption": "👷 ¿Arrancás el 2027 con laburo? 12 avisos abiertos en San Juan.\n\n🆕 NUEVOS\n1. Supervisor/a de operaciones mina, Vicuña → LinkedIn: linkedin.com/jobs/view/4504930034\n2. Analista de sistemas, Gualcamayo → convocatorias@minasargentinas.com\n\n⏰ CIERRAN EL 30/12 (randstad.com.ar/trabajos/...)\n3. Carniceros/as → carnicerosas-importante-cadena-de-hipermercados_san-juan_47200115\n4. Técnico/a de mantenimiento → tecnicoa-de-mantenimiento-parttime_san-juan_47127032\n5. Preventista → preventista-activador-canal-mayorista_san-juan_47757255\n\n⛏️ EN LA MINA, 14x14\n6. Ayudante de terreno (15/1) → ayudante_san-juan_47920967\n7. Cortador/a de muestras (15/1) → cortadora-de-muestras_san-juan_47920969\n8. Riggers e hidrogrúa (21/1) → operadora_san-juan_47948130\n\n🎓 CON TÍTULO\n9. Técnico/a electrónico/a (8/1) → tecnicoa-electronico-industria_san-juan_47890128\n10. Ingeniero/a de proyecto jr. (31/1) → ingenieroa-de-proyecto-jr_san-juan_47863105\n\n📌 PREGUNTÁ SI SIGUEN\n11. Médico/a laboral, Gualcamayo → convocatorias@minasargentinas.com\n12. Mecánico/a multifunción, Veladero → jobs.barrick.com\n\n⚠️ Nunca pagues ni pases códigos por un trabajo. Pepa difunde avisos: no recibe CV.\n\n¿Qué laburo buscás? Contanos 👇\n\nFuentes: Randstad y Comunicaciones Mineras. Revisado el 25/12.\n\n#empleo #SanJuan #mineria #trabajo #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Arrancás el 2027 con laburo? 12 avisos: 3 cierran el miércoles.",
+  "Pepa Minera. Supervisor/a de operaciones mina, Vicuña, San Juan. 10 años en minería a cielo abierto. 3 años supervisando equipos. Perforación, voladura, carguío y acarreo. En LinkedIn, buscá el aviso de Vicuña.",
+  "Pepa Minera. Analista de sistemas, Minas Argentinas (Gualcamayo), San Juan. Título en Sistemas o afines, nivel semi senior. Programación full stack y SQL. Viajar a la mina 1 o 2 veces por mes. CV a convocatorias@minasargentinas.com.",
+  "Pepa Minera. Apurate: quedan pocos días. Carnicero/a, part-time: experiencia comprobable. Técnico/a de mantenimiento, part-time: título técnico y movilidad propia. Preventista: 6 meses de experiencia en preventa. Los 3 piden secundario completo. Tené a mano el analítico.",
+  "Pepa Minera. 3 con turno 14x14. Ayudante de terreno y muestreo: apto para alta montaña. Cierra el 15/1. Cortador/a de muestras: 2 años de experiencia. Cierra el 15/1. Riggers y operadores de hidrogrúa: 8 vacantes, con certificación vigente. Cierra el 21/1.",
+  "Pepa Minera. 2 para técnicos e ingenieros. Técnico/a electrónico/a: experiencia en industria, PLC y variadores. Cierra el 8/1. Ingeniero/a de proyecto jr.: 1 a 3 años en obras industriales o mineras. Cierra el 31/1.",
+  "Pepa Minera. 2 sin fecha de cierre. Médico/a laboral en Gualcamayo, Jáchal: especialidad en medicina del trabajo y 3 años. CV a convocatorias@minasargentinas.com. Mecánico/a multifunción en Veladero: experiencia con equipos de gran porte. Buscalo en jobs.barrick.com.",
+  "Pepa Minera. Fácil y sin estafas. Los de Randstad: entrá a randstad.com.ar y buscá el puesto en San Juan. Los links completos están en la descripción. Poné bien arriba tu oficio, tu licencia y tu experiencia. Nunca pagues ni pases códigos por un trabajo.",
+  "Pepa Minera. ¿Qué laburo buscás para el 2027? Escribí tu oficio en los comentarios. Etiquetá a quien está buscando."
+ ],
+ "fact_check": [
+  {
+   "claim": "8 avisos Randstad con cierre",
+   "status": "ok",
+   "sources": [
+    "https://www.randstad.com.ar/trabajos/san-juan/"
+   ]
+  },
+  {
+   "claim": "Vicuña y Gualcamayo, listados el 24/12",
+   "status": "ok",
+   "sources": [
+    "https://comunicacionesmineras.com/empleos/vicuna-inicio-una-busqueda-de-supervisor-a-de-operaciones-mina",
+    "https://comunicacionesmineras.com/empleos/buscan-un-analista-en-sistemas-para-la-nueva-etapa-de-gualcamayo"
+   ]
+  },
+  {
+   "claim": "Médico/a y mecánico/a: vigencia sin confirmar",
+   "status": "a confirmar",
+   "sources": [
+    "https://comunicacionesmineras.com/empleos/minas-argentinas-busca-un-a-medico-a-laboral-para-la-mina-gualcamayo",
+    "https://comunicacionesmineras.com/empleos/veladero-busca-un-mecanico-multifuncion-para-trabajar-en-su-operacion-minera-en-san-juan"
+   ]
+  }
+ ],
+ "dropped": []
+}

@@ -1194,5 +1194,47 @@
   "postular": "En randstad.com.ar",
   "estado": "listo",
   "carrusel": "2026-12-23-oficios-montaje-obra"
+ },
+ {
+  "puesto": "Supervisor/a de operaciones mina",
+  "empresa": "Vicuña",
+  "lugar": "San Juan",
+  "publicado": "2026-12-24",
+  "vence": "",
+  "requisitos": [
+   "10 años a cielo abierto",
+   "3 años en supervisión"
+  ],
+  "postular": "LinkedIn: linkedin.com/jobs/view/4504930034",
+  "estado": "listo",
+  "url": "https://comunicacionesmineras.com/empleos/vicuna-inicio-una-busqueda-de-supervisor-a-de-operaciones-mina"
+ },
+ {
+  "puesto": "Analista de sistemas",
+  "empresa": "Minas Argentinas (Gualcamayo)",
+  "lugar": "San Juan",
+  "publicado": "2026-12-24",
+  "vence": "",
+  "requisitos": [
+   "Semi senior",
+   "Full stack y SQL"
+  ],
+  "postular": "CV a convocatorias@minasargentinas.com",
+  "estado": "listo",
+  "url": "https://comunicacionesmineras.com/empleos/buscan-un-analista-en-sistemas-para-la-nueva-etapa-de-gualcamayo"
+ },
+ {
+  "puesto": "Médico/a laboral",
+  "empresa": "Minas Argentinas (Gualcamayo)",
+  "lugar": "Jáchal",
+  "publicado": "2026-12-06",
+  "vence": "",
+  "requisitos": [
+   "Especialidad en Medicina del Trabajo",
+   "3 años de experiencia"
+  ],
+  "postular": "CV a convocatorias@minasargentinas.com",
+  "estado": "listo",
+  "url": "https://comunicacionesmineras.com/empleos/minas-argentinas-busca-un-a-medico-a-laboral-para-la-mina-gualcamayo"
  }
 ]
