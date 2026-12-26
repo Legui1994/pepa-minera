@@ -114,6 +114,31 @@ def facetas(col, izq, bor, filas):
                 if c in ('luz', 'som'): lin.append((t[0], t[1]))
     for a, b in lin: cv2.line(L, tuple(int(v) for v in a), tuple(int(v) for v in b), (255, 222, 116), int(1.4 * K), cv2.LINE_AA)
     return cv2.GaussianBlur(L, (0, 0), .7)
+FONDO = .42   # cuánto cuerpo tiene hacia atrás (1 = muy gordita)
+# el mismo casco en dos vistas, punto por punto: de frente (calcado del original) y de perfil (visera hacia adelante)
+CF = dict(domo=[(119, 90), (122, 70), (133, 48), (148, 33), (163, 24), (167, 14), (181, 9), (197, 7), (211, 10), (219, 20), (240, 30), (254, 45), (263, 58)],
+          ala=[(119, 92), (138, 82), (160, 72), (182, 64), (205, 58), (230, 56), (263, 58), (275, 62), (282, 70), (281, 82), (268, 76), (240, 73), (210, 75), (180, 82), (150, 94), (126, 110), (113, 120), (108, 114), (110, 103)],
+          n1=[(165, 18), (173, 30), (178, 48), (182, 64)], n2=[(221, 18), (226, 35), (230, 56)], h1=[(140, 48), (133, 60), (131, 77)], h2=[(150, 44), (144, 56), (143, 71)], h3=[(243, 33), (249, 42), (252, 51)])
+CP = dict(domo=[(-76, 8), (-76, 30), (-67, 52), (-52, 69), (-37, 78), (-31, 86), (-12, 91), (8, 91), (28, 86), (46, 75), (60, 57), (69, 36), (73, 14)],
+          ala=[(-77, 9), (-60, 6), (-38, 5), (-14, 4), (12, 5), (42, 8), (73, 14), (94, 12), (112, 3), (113, -7), (92, -6), (66, -7), (36, -11), (4, -13), (-30, -13), (-60, -12), (-80, -11), (-87, -5), (-85, 4)],
+          n1=[(-37, 78), (4, 74), (42, 55), (60, 12)], n2=[(-31, 86), (24, 80), (68, 24)], h1=[(-57, 48), (-62, 36), (-62, 20)], h2=[(-44, 52), (-49, 40), (-50, 23)], h3=[(14, 52), (24, 42), (29, 29)])
+def suave(P, n=60, cer=False):
+    P = np.array(P, float); Q_ = np.vstack([P[-1:], P, P[:2]]) if cer else np.vstack([2 * P[0] - P[1], P, 2 * P[-1] - P[-2]]); o = []
+    for i in range(1, len(Q_) - 2):
+        a, b, c, d = Q_[i - 1:i + 3]; u = np.linspace(0, 1, 9)[:-1, None]; o.append(.5 * (2 * b + (c - a) * u + (2 * a - 5 * b + 4 * c - d) * u ** 2 + (3 * b - a - 3 * c + d) * u ** 3))
+    return np.vstack(o + ([] if cer else [P[-1:]]))
+def casco_lado(k, h, w, esp):
+    """Casco entre frente (k=0) y perfil (k=1), con el color y el trazo del original. Devuelve color, máscara."""
+    an_ = math.radians(10); R2 = np.array([[math.cos(an_), -math.sin(an_)], [math.sin(an_), math.cos(an_)]]); G = {}
+    for n in CF: q = (np.array(CP[n], float) * .93) @ R2.T; q = np.c_[192 + q[:, 0], 97 - q[:, 1]]; q[:, 0] = 384 - q[:, 0] if esp else q[:, 0]; f = np.array(CF[n], float); q = q if not esp else q; G[n] = f * (1 - k) + q * k
+    fx = lambda q: np.round(q * K * 16).astype(np.int32); ab = suave(G['ala'], cer=True); do = suave(G['domo']); m = np.zeros((h, w), np.uint8)
+    for q in (np.vstack([do, G['ala'][3:4]]), ab): cv2.fillPoly(m, [fx(q)], 255, cv2.LINE_AA, 4); cv2.polylines(m, [fx(q)], True, 255, int(6.5 * K), cv2.LINE_AA, 4)
+    cr = piezas()['sin'][int(40 * K), int(200 * K), :3].astype(np.float32); col = np.full((h, w, 3), cr, np.float32); col += cv2.GaussianBlur(np.random.default_rng(3).normal(0, 9, (h, w)).astype(np.float32), (0, 0), 2 * K)[..., None]; t = np.zeros((h, w), np.uint8)
+    def linea(q, g): q = suave(q); L = len(q) - 1; [cv2.line(t, tuple(int(v) for v in fx(q[i])), tuple(int(v) for v in fx(q[i + 1])), 255, max(2, int(round(g(i / L) * K))), cv2.LINE_AA, 4) for i in range(L)]
+    for n in ('n1', 'n2'): linea(G[n], lambda u: 3.6 + 1.2 * u)
+    for n in ('h1', 'h2', 'h3'): linea(G[n], lambda u: 1.6 + 2.6 * math.sin(math.pi * min(1, u * .8 + .1)))
+    cv2.polylines(t, [fx(do)], False, 255, int(7.5 * K), cv2.LINE_AA, 4); d = np.zeros((h, w), np.uint8); cv2.fillPoly(d, [fx(ab)], 255, cv2.LINE_AA, 4); t = np.minimum(t, 255 - d); cv2.polylines(t, [fx(ab)], True, 255, int(7.5 * K), cv2.LINE_AA, 4)
+    i_ = t[..., None] / 255.; return (col * (1 - i_) + V(*INK) * i_).astype(np.float32), m
 def giro(a, yaw, cuerpo=False):
     """Gira de verdad: el frente se corre y aparece el costado, hecho con las facetas del mismo dibujo. A 0 grados queda el original."""
     h, w = a.shape[:2]; P = piezas(); th = math.radians(abs(yaw)); esp = yaw < 0; c, s = math.cos(th), math.sin(th); out = np.zeros((h, w, 4), np.float32); mez = A.sm(1, 2.4, abs(yaw)) if cuerpo else 0
@@ -128,7 +153,7 @@ def giro(a, yaw, cuerpo=False):
             if x1 - x0 < 12: continue
             xs = np.arange(x0, x1 + 1, 2); zz = z[y, xs]; X = xs - cx
             if esp: xs, X, zz = xs[::-1], -X[::-1], zz[::-1]
-            uf = X * c + zz * s; ub = X * c - zz * s * PR[y]; kb = int(ub.argmin()); kf = int(uf.argmax()); U = np.r_[ub[:kb + 1][::-1], uf[:kf + 1]]; U = np.maximum.accumulate(U); q = np.r_[-np.arange(kb, -1, -1.) - 1, np.arange(kf + 1.)]
+            uf = X * c + zz * s; ub = X * c - zz * s * PR[y] * FONDO; kb = int(ub.argmin()); kf = int(uf.argmax()); U = np.r_[ub[:kb + 1][::-1], uf[:kf + 1]]; U = np.maximum.accumulate(U); q = np.r_[-np.arange(kb, -1, -1.) - 1, np.arange(kf + 1.)]
             v = (uo >= U[0]) & (uo <= U[-1])
             if not v.any(): continue
             g = np.interp(uo[v], U + np.arange(len(U)) * 1e-4, q); at = g < -.5; idx = np.where(at, -g - 1, np.maximum(g, 0)); L = len(xs) - 1; pos = np.where(at, (L - idx * .9 - .06 * L), idx); mx[y, v] = np.interp(pos, np.arange(L + 1), xs); bk[y, v] = at; m[y, v] = 255; mz[y, v] = np.interp(idx, np.arange(L + 1), zz) * np.where(at, -1, 1); GX[y] = (v, at, np.interp(idx, np.arange(L + 1), X)); st = np.gradient(uf) / np.maximum(np.gradient(X), 1e-3); ma = np.nonzero((st[:int(L * .45)] > 1.75))[0]; BO[y] = X[ma[-1]] if len(ma) else X[0]
@@ -140,8 +165,9 @@ def giro(a, yaw, cuerpo=False):
         bor = np.interp(np.arange(h), fl, ub_[fl] + zg * (-1 if esp else 1)); La = facetas(F, iz, bor, fl); k = np.clip((bor[:, None] - np.arange(w)) * (-1 if esp else 1) / 2. + .5, 0, 1)[..., None]; col = F * (1 - k) + La * k; fz = np.clip(1.6 - np.abs(bor[:, None] - np.arange(w)) / (1.0 * K), 0, 1)[..., None]; col = col * (1 - .85 * fz) + V(255, 226, 124) * .85 * fz; so = np.clip((bor[:, None] - np.arange(w)) * (-1 if esp else 1) / (150. * K), 0, 1)[..., None]; col *= 1 - .20 * so
         m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
         m = (cv2.GaussianBlur(m, (0, 0), 2.2) > 127).astype(np.uint8) * 255; e = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (17 * K // 2 * 2 + 1 - 2, 17 * K // 2 * 2 + 1 - 2)); con = cv2.GaussianBlur(cv2.dilate(m, e), (0, 0), 1.)[..., None].astype(np.float32); mi = cv2.GaussianBlur(m, (0, 0), 1.)[..., None].astype(np.float32) / 255; rgb = V(*INK) * (1 - mi) + col * mi; sobre(out, np.dstack([rgb * con / 255, con]).astype(np.float32))
-    # el casco es el del dibujo, tal cual: solo se corre y se angosta apenas
-    ca = cv2.bitwise_and(poli((h, w), np.array(CASCO) * K), ((P['alfa'] > 128) * 255).astype(np.uint8)); fx = 1 - .06 * s; M = np.float32([[fx, 0, 392 * (1 - fx) + (-1 if esp else 1) * 6 * K * s], [0, 1, 0]]); W_ = lambda z: cv2.warpAffine(z, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); sb = cv2.GaussianBlur(np.roll(W_(ca), int(9 * K), 0), (0, 0), 1.2)[..., None] / 255. * (out[..., 3:] > 200) * .82; out[..., :3] = out[..., :3] * (1 - sb) + V(70, 40, 14) * sb; z = cv2.GaussianBlur(W_(cv2.erode(ca, np.ones((3, 3), np.uint8))), (0, 0), 1.)[..., None].astype(np.float32); sobre(out, np.dstack([W_(a[..., :3].astype(np.float32)) * z / 255, z]).astype(np.float32))
+    # el casco gira con ella: de perfil al caminar y, de frente, igual al original
+    kp = min(1, s / math.sin(math.radians(40))); cc, ca = casco_lado(kp, h, w, esp); M = np.float32([[1, 0, (-1 if esp else 1) * 8 * K * s], [0, 1, 0]]); W_ = lambda z: cv2.warpAffine(z, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    sb = cv2.GaussianBlur(np.roll(W_(ca), int(8 * K), 0), (0, 0), 1.2)[..., None] / 255. * (out[..., 3:] > 200) * .8; out[..., :3] = out[..., :3] * (1 - sb) + V(70, 40, 14) * sb; z = W_(ca)[..., None].astype(np.float32); sobre(out, np.dstack([W_(cc) * z / 255, z]).astype(np.float32))
     return out if mez >= 1 else giro_suave(a, yaw) * (1 - mez) + out * mez
 def pega(fr, a, M): sobre(fr, cv2.warpAffine(a, np.float32(M[:2]), (CW, CH), flags=cv2.INTER_LINEAR))
 def t2(x, y): return np.array([[1, 0, x], [0, 1, y], [0, 0, 1.]])
@@ -164,6 +190,7 @@ def cuadro(t):
     if e['bo'] > .43 and t > 12.9: vis = 'D'
     # piernas: cadera, rodilla y tobillo; el pie apoya de talón, queda quieto en el piso y empuja con la punta
     L = {}
+    P['bota_i'][0][:416, :262] *= 0; P['bota_d'][0][:416, 134:] *= 0   # sin el resto de pierna del recorte: la pierna se dibuja entera
     for l, sg, cad in (('i', 1, (238, 368)), ('d', -1, (160, 362))):
         av, up, pit = pisada(q_ + (.5 if l == 'i' else 0)); x, y, z = e['pie_' + l]; y = up * an + y * (1 - an) + .16 * math.sin(math.pi * an) * (l == 'd'); X = (A.A * av + (.10 if l == 'i' else -.04)) * an + sg * .53 * (1 - an); spr = 'bota_i' if an > .5 else 'bota_' + l; dr = 1 if spr == 'bota_i' else -1
         anc = (252, 424) if dr > 0 else (146, 424); bola = ((236, 534) if pit > 0 else (322, 534)) if an > .5 else ((292, 534) if dr > 0 else (106, 534)); pit = -pit * an + e['t' + l] * dr * (1 - an) * (1 if A.alto_salto(t) else 0)
