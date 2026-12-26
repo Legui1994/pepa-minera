@@ -1,0 +1,23 @@
+{"id": "2026-12-26-feriado-doble", "dur": 28.6, "salto": 0.4,
+ "voz": [
+  {"archivo": "audio/vicuna.wav", "de": 28.28, "a": 28.86, "en": 0.15},
+  {"archivo": "audio/vicuna.wav", "de": 7.86, "a": 10.14, "en": 3.55},
+  {"archivo": "audio/vicuna.wav", "de": 28.28, "a": 28.86, "en": 16.35},
+  {"archivo": "audio/vicuna.wav", "de": 37.64, "a": 41.96, "en": 23.95}],
+ "fondos": [[0, "navidad_calle", 150], [3.4, "runa_avenida", -350], [9.3, "gondola_super", 0], [16.2, "navidad_calle", 170], [20.3, "colectivo_calle", 265], [23.8, "mina_sanjuan", 0]],
+ "gestos": [[0, "alto", "cintura"], [1.35, "abre", "abre"], [3.5, "suelta", "pecho"], [4.75, "abre", "abre"], [5.95, "presenta", "cintura"], [9.4, "cintura", "presenta"], [12.9, "lado", "lado"], [16.3, "alto", "cintura"], [18.2, "cintura", "lado"], [20.4, "presenta", "presenta"], [22.2, "cintura", "pecho"], [24.0, "suelta", "pecho"], [25.0, "lado", "suelta"], [25.75, "cintura", "lado"], [26.3, "abre", "abre"], [27.1, "saluda", "cintura"]],
+ "cara": [[0, 0, 3, 0, 0, 0.9], [1.35, 0, -4, 0, 0.6, 1], [3.5, 10, 4, 0, 0, 0.5], [4.75, -6, -3, 0, 0, 0.8], [5.95, -12, 5, 0.6, 0.8, 0.8], [7.4, -4, 3, 0, 0, 0.5], [9.4, 12, -5, -0.6, 0.8, 0.6], [11, 5, -3, 0, 0, 0.3], [12.9, 0, 4, 0, 0.8, 1], [14.6, -6, -4, 0, 0, 0.7], [16.3, 0, 3, 0, 0, 0.2], [18.2, 10, -5, -0.6, 0.7, 0.4], [20.4, -8, 4, 0.5, 0.8, 0.7], [22.2, 6, -3, 0, 0, 0.6], [24, 8, 4, 0, 0, 0.6], [25, -14, 5, 0.9, 0, 0.6], [25.75, 14, -5, -0.9, 0, 0.6], [26.3, 0, 0, 0, 0, 0.9], [27.1, -6, 5, 0, 0, 0.9]],
+ "golpes": [0.2, 1.4, 3.7, 5.2, 6.0, 9.4, 12.9, 16.4, 18.2, 20.4, 24.0, 27.2], "saltos": [2.05, 14.35, 27.55], "sellos": [13.2],
+ "saluda": [[27.3, 28.6]], "feliz": [[2.05, 2.75], [14.35, 15.2], [27.75, 28.6]], "sonrie": [[1.4, 3.3], [5.85, 7.2], [12.9, 15.9], [22.2, 23.7]],
+ "carteles": [
+  {"de": 0.02, "a": 1.3, "tipo": "texto", "lineas": ["¿TRABAJASTE", "EN NAVIDAD?"], "cuerpo": 128},
+  {"de": 1.35, "a": 3.4, "tipo": "texto", "lineas": ["ESE DÍA SE", "PAGA DOBLE"], "cuerpo": 138},
+  {"de": 3.55, "a": 5.85, "tipo": "texto", "lineas": ["SOY PEPA MINERA", "Y TE CUENTO TODO"], "cuerpo": 100},
+  {"de": 5.95, "a": 9.3, "tipo": "tarjeta", "arriba": "25/12 Y 1/1", "valor": "Se pagan doble", "abajo": "Si los trabajás, cobrás el día más otro igual"},
+  {"de": 9.4, "a": 12.8, "tipo": "tarjeta", "arriba": "SI COBRÁS POR MES", "valor": "Tu sueldo ÷ 25", "abajo": "El bruto. Eso te suman por cada feriado trabajado", "color": "cobre"},
+  {"de": 12.9, "a": 16.2, "tipo": "tarjeta", "arriba": "EJEMPLO", "valor": "+ $40.000", "abajo": "por feriado, con un sueldo bruto de $1.000.000", "color": "teal"},
+  {"de": 16.35, "a": 20.3, "tipo": "tarjeta", "arriba": "¡OJO!", "valor": "24 y 31: no", "abajo": "Se pagan normal, salvo que tu convenio diga otra cosa", "color": "rojo"},
+  {"de": 20.4, "a": 23.8, "tipo": "tarjeta", "arriba": "QUÉ HACER", "valor": "Mirá tu recibo", "abajo": "¿No está? Preguntá en tu trabajo o en tu gremio"},
+  {"de": 23.95, "a": 25.0, "tipo": "texto", "lineas": ["SEGUÍ A", "PEPA MINERA"], "cuerpo": 132},
+  {"de": 25.0, "a": 26.75, "tipo": "texto", "lineas": ["TIKTOK, INSTAGRAM", "Y YOUTUBE"], "cuerpo": 88},
+  {"de": 26.8, "a": 28.7, "tipo": "texto", "lineas": ["PASALO A QUIEN", "TRABAJA EL 1/1"], "cuerpo": 108}]}

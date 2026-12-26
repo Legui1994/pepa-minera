@@ -137,4 +137,5 @@ python3 pipeline/video_pepa3d.py armar CARPETA publish/ID/short.mp4
 ```
 
 Próximas etapas, según las correcciones de Legui: 2) más gestos y utilería (pico, linterna, papeles); 3) Tito y Pepita con el mismo sistema; 4) escenas con dos personajes.
+**Noticias con Pepa sola (formato rápido, sin caminata, pedido de Legui 26/12):** `pipeline/pepa_presenta.py voz|ver|video episodes/ID.json`. Pepa arranca de frente; habla solo con frases guardadas de su voz real y el resto lo explica con gestos y carteles. Ejemplo: `episodes/2026-12-26-feriado-doble.json`.
 Voz original de Pepa: `assets/voces/pepa_hola_san_juan.mp3` y las frases reutilizables de `audio/vicuna.wav`.
