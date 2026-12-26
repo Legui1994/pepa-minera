@@ -107,10 +107,10 @@ def cuadro(a):
     el = np.zeros((H, W), np.float32); k = 1 - alt / 260; cv2.ellipse(el, (int(gx), int(gy + 6)), (max(1, int(275 * k * e)), max(1, int(42 * k * e))), 0, 0, 360, .55 * k, -1, cv2.LINE_AA); so = np.maximum(so, cv2.GaussianBlur(el, (0, 0), 9))[..., None]; fr *= 1 - so; fr += so * np.array((60, 28, 24), np.float32)
     for j in range(PASOS + 1): tp = j * LLEGA / PASOS; xw = XF - AVANCE + j * 2 * A * PX + A * PX - (cam - 175); xx, yy = pw(xw - 40, GY + 20); V.polvo(fr, xx, yy, (t - tp) / .5, .8, 20 + j)
     ta = SALTO + VUELO; V.polvo(fr, gx - 110, gy - 6, (t - ta) / .6, 1.5, 40); V.polvo(fr, gx + 110, gy - 6, (t - ta) / .6, 1.5, 41)
-    so_(fr, pj); so_(fr, V.ver(C['frente'], cam + 90, z, 1.45, borde=cv2.BORDER_REFLECT)); so_(fr, cv2.warpAffine(C['cactus'], np.float32([[1, 0, 640 - (cam - 25) * 9.5], [0, 1, 830]]), (W, H)))
     for i in range(9):   # chispitas doradas al festejar
         u = (t - SALTO - .05) / .95
         if 0 < u < 1: an = math.radians(200 + i * 17.5); r = 250 + 330 * (1 - (1 - u) ** 2); x, y = gx + r * math.cos(an) * 1.0, gy - 470 + r * math.sin(an) + 160 * u * u; q = 26 * math.sin(math.pi * u) ** .5 * (.7 + .3 * (i % 3)); P = [(x + (q if j % 2 == 0 else q * .32) * math.sin(j * math.pi / 4), y - (q if j % 2 == 0 else q * .32) * math.cos(j * math.pi / 4)) for j in range(8)]; P = np.int32(np.array(P) * 16); cv2.fillPoly(fr, [P], (255, 214, 60), cv2.LINE_AA, 4); cv2.polylines(fr, [P], True, (54, 38, 22), 4, cv2.LINE_AA, 4)
+    so_(fr, pj); so_(fr, V.ver(C['frente'], cam + 90, z, 1.45, borde=cv2.BORDER_REFLECT)); so_(fr, cv2.warpAffine(C['cactus'], np.float32([[1, 0, 640 - (cam - 25) * 9.5], [0, 1, 830]]), (W, H)))
     fr *= suelo(); return Image.fromarray(fr.clip(0, 255).astype(np.uint8))
 def tramo(a):
     k, n, D = a; o = R + f'build/_p3_{k}.mp4'; p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-threads', '1', '-pix_fmt', 'yuv420p', o], stdin=subprocess.PIPE)
