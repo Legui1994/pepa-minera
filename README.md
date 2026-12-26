@@ -102,7 +102,22 @@ Guía completa (cómo conectar cada red, seguridad, límites): [docs/automatizac
 
 `python3 pipeline/pepa_viva.py salida.mp4`: Pepa camina, saluda, presenta una tarjeta y salta sobre la mina en capas con profundidad. Con `salida.jpg 1,2,3` saca cuadros sueltos. 0 créditos.
 
-## Pepa en 3D (etapa 1)
+## Pepa en movimiento (sistema vigente)
+
+**Regla de Legui: el diseño de Pepa NO se cambia.** Se le da movimiento a la Pepa que ya existe. Antes de cualquier cambio de aspecto, mostrarle una foto y esperar su OK.
+
+- `pipeline/pepa_original.py`: títere armado con recortes del dibujo original (roca, casco, ojos, boca, guantes, botas). Codos, paso, salto, parpadeo, mirada y giro de cabeza. No gasta créditos: 15 segundos se hacen en unos 3 minutos.
+- Nada de un dedo solo hacia arriba: con el guante se puede leer como un gesto grosero. Usar la palma.
+
+```bash
+python3 pipeline/pepa_original.py lamina fotos.jpg 1,3,5            # fotos para aprobar
+python3 pipeline/pepa_original.py dibujar CARPETA
+python3 pipeline/pepa_original.py armar CARPETA publish/ID/short.mp4
+```
+
+La actuación (gestos y tiempos) está en `pose()` de `pipeline/video_pepa3d.py`.
+
+## Pepa en 3D (descartada: cambiaba el diseño)
 
 Pepa se dibuja en 3D y el fondo sigue siendo **2D retro**. No gasta créditos.
 

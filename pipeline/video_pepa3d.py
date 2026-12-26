@@ -82,6 +82,7 @@ def dibujar(D, fs, ancho=CW, alto=CH, px=PX, piso=PISO, muestras=6):
 def marco():
     global Vv, Z, cv2, Image
     import cv2; from PIL import Image; import pepa_viva as Vv; import short2d as Z
+SOMBRA, TONO = 34, (.975, .955, .925)
 W, H, GY, ESC = 1080, 1920, 1500, 1.0; AVANCE = PASOS * 2 * A * PX
 def cam_(t): return 25 + 150 * sm(0, LLEGA + .1, t), 1.055 + .06 * sm(2.5, 4.2, t) - .05 * sm(5.1, 5.6, t) + .07 * sm(6.4, 7.6, t) - .06 * sm(8.8, 9.8, t) + .05 * sm(12.9, 13.5, t)
 @lru_cache(2)
@@ -102,7 +103,7 @@ def cuadro(a):
     so_(fr, V.pre(np.array(im)))
     # Pepa: cámara, posición y sombra
     e = z / 1.055; XF = 540; xp = XF - (AVANCE - recorrido(t) * 2 * A * PX) - (cam - 175); alt = alto_salto(t) * PX; pw = lambda x, y: ((x - FX) * e + FX, (y - FY) * e + FY)
-    p = V.pre(np.array(Image.open(f'{D}/{f:04d}.png').convert('RGBA'))); M = np.float32([[e, 0, (xp - CW / 2 - FX) * e + FX], [0, e, (GY + PISO - CH - FY) * e + FY]]); pj = cv2.warpAffine(p, M, (W, H), flags=cv2.INTER_LINEAR); gx, gy = pw(xp, GY + 34); pj[..., :3] *= np.array((.975, .955, .925), np.float32)
+    p = V.pre(np.array(Image.open(f'{D}/{f:04d}.png').convert('RGBA'))); M = np.float32([[e, 0, (xp - CW / 2 - FX) * e + FX], [0, e, (GY + PISO - CH - FY) * e + FY]]); pj = cv2.warpAffine(p, M, (W, H), flags=cv2.INTER_LINEAR); gx, gy = pw(xp, GY + SOMBRA); pj[..., :3] *= np.array(TONO, np.float32)
     so = cv2.warpAffine(pj[..., 3], np.float32([[1, .75, -.75 * gy], [0, .17, gy * .83 + 8]]), (W, H)); so = cv2.GaussianBlur(so, (0, 0), 6 + alt * .05) / 255 * (.36 - .001 * alt)
     el = np.zeros((H, W), np.float32); k = 1 - alt / 260; cv2.ellipse(el, (int(gx), int(gy + 6)), (max(1, int(275 * k * e)), max(1, int(42 * k * e))), 0, 0, 360, .55 * k, -1, cv2.LINE_AA); so = np.maximum(so, cv2.GaussianBlur(el, (0, 0), 9))[..., None]; fr *= 1 - so; fr += so * np.array((60, 28, 24), np.float32)
     for j in range(PASOS + 1): tp = j * LLEGA / PASOS; xw = XF - AVANCE + j * 2 * A * PX + A * PX - (cam - 175); xx, yy = pw(xw - 40, GY + 20); V.polvo(fr, xx, yy, (t - tp) / .5, .8, 20 + j)
@@ -120,6 +121,11 @@ def sonido(o):
     import audio_reel as AR
     ev = [(j * LLEGA / PASOS, 'tic') for j in range(1, PASOS + 1)] + [(2.45, 'pop'), (4.3, 'whoosh'), (5.3, 'pop'), (6.5, 'whoosh'), (6.62, 'pop'), (10.0, 'pop'), (10.8, 'pop'), (11.4, 'pop'), (SALTO, 'boing'), (SALTO + VUELO, 'sello')]
     m = AR.pista(ev, DUR); v = np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', R + f'audio/{ID}.wav', '-ac', '1', '-ar', str(AR.SR), '-f', 'f32le', '-']), np.float32); v = np.pad(v, (0, max(0, len(m) - len(v))))[:len(m)]; n = AR.SR // 8; env = np.convolve(np.abs(v) > .02, np.ones(n) / n, 'same'); AR.guardar_wav(o, m * (.42 - .28 * np.clip(env * 2, 0, 1))[:, None] + v[:, None] * .95)
+def armar(D, sal):
+    marco()
+    with Pool(4) as po: L = po.map(tramo, [(k, 4, D) for k in range(4)])
+    open(R + 'build/_p3.txt', 'w').write(''.join(f"file '{p}'\n" for p in L)); sonido(R + 'build/_p3.wav')
+    subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', R + 'build/_p3.txt', '-i', R + 'build/_p3.wav', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=9', '-ar', '44100', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', sal]); [os.remove(p) for p in L]; print('listo')
 if __name__ == '__main__':
     m, D = sys.argv[1:3]
     if m == 'dibujar': k, n = map(int, sys.argv[3:5]); dibujar(D, [f for q in (0, 4, 2, 6, 1, 3, 5, 7) for f in range(q, N, 8)][k::n])   # parte k de n; primero salteados, para ver pronto el conjunto
@@ -132,8 +138,4 @@ if __name__ == '__main__':
         marco(); fs = [int(float(x) * FPS) for x in sys.argv[4].split(',')]; hay = sorted(int(x[:4]) for x in os.listdir(D) if x[0] != '_'); fs = [min(hay, key=lambda h: abs(h - f)) for f in fs]; n = 6
         with Pool(2) as po: F = po.map(cuadro, [(f, D) for f in fs])
         o = Image.new('RGB', (min(n, len(F)) * 326, math.ceil(len(F) / n) * 576)); [o.paste(q.resize((320, 569)), (i % n * 326, i // n * 576)) for i, q in enumerate(F)]; o.save(sys.argv[3])
-    if m == 'armar':
-        marco(); 
-        with Pool(4) as po: L = po.map(tramo, [(k, 4, D) for k in range(4)])
-        open(R + 'build/_p3.txt', 'w').write(''.join(f"file '{p}'\n" for p in L)); sonido(R + 'build/_p3.wav')
-        subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', R + 'build/_p3.txt', '-i', R + 'build/_p3.wav', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=9', '-ar', '44100', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', sys.argv[3]]); [os.remove(p) for p in L]; print('listo')
+    if m == 'armar': armar(D, sys.argv[3])
