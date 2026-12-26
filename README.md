@@ -97,3 +97,7 @@ Guía completa (cómo conectar cada red, seguridad, límites): [docs/automatizac
 ## Vocabulario
 
 - En placas, descripciones y textos de Pepa se escribe **trabajo**, no "laburo": queda más profesional.
+
+## Pepa articulada (prueba)
+
+`python3 pipeline/pepa_viva.py salida.mp4`: Pepa camina, saluda, presenta una tarjeta y salta sobre la mina en capas con profundidad. Con `salida.jpg 1,2,3` saca cuadros sueltos. 0 créditos.
