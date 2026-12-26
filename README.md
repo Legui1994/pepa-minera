@@ -109,7 +109,8 @@ Guía completa (cómo conectar cada red, seguridad, límites): [docs/automatizac
 - `pipeline/pepa_original.py`: títere armado con recortes del dibujo original (roca, casco, ojos, boca, guantes, botas). Codos, paso, salto, parpadeo, mirada y giro de cabeza. No gasta créditos: 15 segundos se hacen en unos 3 minutos.
 - De costado: el cuerpo tiene espesor y la cara lateral se arma con facetas copiadas del mismo dibujo (`giro(..., cuerpo=True)`, `facetas`). Nunca achatar el dibujo de frente.
 - `FONDO` regula cuánto cuerpo tiene hacia atrás (0.42; con 1 Legui la vio muy gordita). El casco también gira: `casco_lado` va del perfil (visera hacia adelante) al original de frente.
-- `pipeline/perfiles.py CARPETA [1,5]`: 10 ideas de perfil para que Legui elija (láminas en `publish/perfiles-pepa/`). Todavía no hay ninguna aprobada.
+- `pipeline/perfiles.py CARPETA [1,5]`: 10 ideas de perfil para que Legui elija (láminas en `publish/perfiles-pepa/`). Legui eligió la 3 (perfil puro) y la 5 (tres cuartos con sus puntas), con el ancho de la 5.
+- `pipeline/pepa_giro.py`: gira de perfil (u=0, idea 3) a tres cuartos (u=.5, idea 5) y a frente (u=1). `lado_()` en `pepa_original.py` dice cuándo gira. Reemplaza a `giro(..., cuerpo=True)`, que solo usa la idea 1.
 - Caminata: `CICLO` (talón, apoyo, empuje, rodilla arriba); el brazo va doblado y alterna con la pierna de su lado.
 - Nada de un dedo solo hacia arriba: con el guante se puede leer como un gesto grosero. Usar la palma.
 

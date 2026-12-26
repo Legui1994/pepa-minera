@@ -66,7 +66,7 @@ def pose(t):
     e['mirx'] = float(canal(t, [(-1, 1, .5), (LLEGA - .25, .12, 0), (5.2, .1, 0), (6.45, .1, .5), (7.0, .15, 0), (9.75, .1, 1.), (10.52, .1, -1.), (11.2, .1, 0)], True)) ; e['miry'] = float(canal(t, [(-1, 1, 0), (6.45, .1, .7), (7.0, .15, 0), (7.95, .1, -.6), (8.6, .15, 0)], True))
     e['cej'] = float(canal(t, [(-1, 1, 0), (2.4, .15, .9), (4.1, .2, 0), (5.25, .15, .7), (6.5, .15, 1), (7.95, .15, 0), (8.95, .15, .7), (9.8, .2, .2), (11.8, .15, 0), (13, .1, 1)], True)) + .25 * ac; e['enojo'] = float(canal(t, [(-1, 1, 0), (11.8, .15, -.7), (12.8, .15, 0)], True))
     p = 1.
-    for b in (1.2, LLEGA + .02, 4.12, 5.9, 6.46, 7.9, 9.4, 10.55, 11.7): u = (t - b) / .15; p = min(p, abs(2 * u - 1) * 1.1 - .1 if 0 <= u <= 1 else 1)
+    for b in (.62, LLEGA + PARP, 4.12, 5.9, 6.46, 7.9, 9.4, 10.55, 11.7): u = (t - b) / .15; p = min(p, abs(2 * u - 1) * 1.1 - .1 if 0 <= u <= 1 else 1)
     e['feliz'] = float(13.62 < t < 14.35)
     e['par_i'] = e['par_d'] = max(0., min(1., p)); return e
 
@@ -82,7 +82,7 @@ def dibujar(D, fs, ancho=CW, alto=CH, px=PX, piso=PISO, muestras=6):
 def marco():
     global Vv, Z, cv2, Image
     import cv2; from PIL import Image; import pepa_viva as Vv; import short2d as Z
-CACTUS = True; SOMBRA, TONO = 34, (.975, .955, .925)
+PARP = .02; CACTUS = True; SOMBRA, TONO = 34, (.975, .955, .925)
 W, H, GY, ESC = 1080, 1920, 1500, 1.0; AVANCE = PASOS * 2 * A * PX
 def cam_(t): return 25 + 150 * sm(0, LLEGA + .1, t), 1.055 + .06 * sm(2.5, 4.2, t) - .05 * sm(5.1, 5.6, t) + .07 * sm(6.4, 7.6, t) - .06 * sm(8.8, 9.8, t) + .05 * sm(12.9, 13.5, t)
 @lru_cache(2)

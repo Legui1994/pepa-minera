@@ -18,7 +18,7 @@ for G_, m_ in ((A.GI, lambda g: g), (A.GD, A.esp)):
         for viejo, nuevo in ((A.IDEA, PRESENTA), (A.LADO, LADO), (A.NO, ALTO)):
             if g_ == m_(viejo): G_[i_] = (a_, d_, m_(nuevo))
 SAL = ((2.42, 3.62, .55),) + A.SALUDO[1:]; A.GI[:] = [(a, d, SAL if g == A.SALUDO else g) for a, d, g in A.GI]; A.GI[-1] = (13.62, .28, SAL); A.GD[-1] = (13.62, .28, A.esp(A.CINTURA))
-A.PASOS, A.A = 4, .72; A.AVANCE = A.PASOS * 2 * A.A * PX; A.CACTUS = False
+A.PASOS, A.A = 4, .72; A.AVANCE = A.PASOS * 2 * A.A * PX; A.CACTUS = False; A.PARP = .175
 def Tr(v): M = np.eye(4); M[:3, 3] = v; return M
 def Es(x, y=None, z=None): return np.diag([x, x if y is None else y, x if z is None else z, 1.])
 def Rot(eje, g):
@@ -183,6 +183,11 @@ def rodilla(c, t, L, adel=1):
     d = t - c; n = min(np.linalg.norm(d), 2 * L * .998); u = d / (np.linalg.norm(d) + 1e-9); return (c + t) / 2 + V(-u[1], u[0], 0) * adel * math.sqrt(max(0, L * L - n * n / 4))
 def hueso2(a, k, b, r=.55): q0, q1 = a + (k - a) * r, k + (b - k) * (1 - r); return np.r_[[a], bez(q0, k, q1, 14), [b]]
 def fase(t): return A.recorrido(t) / 2
+FRENTE = A.LLEGA + .25   # justo con los ojos cerrados pasa del giro al dibujo de frente
+def lado_(t, e):
+    """Entra de perfil (idea 3), en los últimos pasos se gira al público (idea 5) y termina de frente."""
+    import pepa_giro as Gi
+    u = .5 * A.sm(1.28, 1.68, t) + .5 * A.sm(A.LLEGA - .16, A.LLEGA + .22, t); ab = A.sm(1.46, 1.72, t) * (1 - A.sm(A.LLEGA - .14, A.LLEGA + .1, t)); return Gi.cuerpo(cara({**e, 'cej': 0}, 'X'), u, ab, e['cej'])
 def cuadro(t):
     P = piezas(); e = {'feliz': 0., 'cab': 0., **A.pose(t)}; an = 1 - A.sm(A.LLEGA - .12, A.LLEGA + .16, t); yaw = e['giro'] * (.60 if e['giro'] > 25 else 1) if an else e['giro']; q_ = fase(t); yaw = e['giro'] * (1 - .27 * A.cl((e['giro'] - 20) / 40)); e['alto'] = e['alto'] * (1 - an) + an * (.36 - .065 * math.cos(4 * math.pi * (q_ - .06))); e['rol'] = e['rol'] * (1 - an) + an * 1.6 * math.sin(4 * math.pi * q_); e['ap'] *= 1 - an; fr = np.zeros((CH, CW, 4), np.float32); a_ = e['ap']
     B0 = Tr(V(0, e['y'], 0)); B = B0 @ Tr(V(0, 1.55 + e['alto'], 0)) @ Rot('z', e['rol'] - 5 * an) @ Es(1 + a_ * .7, 1 - a_, 1) @ Es(1, 1 - .006 * abs(e['incl']) * (1 - an), 1) @ Tr(V(0, -1.55, 0)); G = B @ Rot('y', yaw); lado = 1
@@ -203,7 +208,7 @@ def cuadro(t):
         sg = 1 if l == 'i' else -1; HU = .76; s = {'suelta': 'punio'}.get(e['s' + l], e['s' + l]); h = ap(G, u_(*((330, 250) if sg > 0 else (100, 262)), .1)); m = ap(B @ Rot('y', yaw), e['m' + l]); m = h + (m - h) * (.74 if s == 'punio' else .80 if s == 'indice' else .86); d = m - h; n = np.linalg.norm(d); n2 = min(n, 2 * HU * .995); u = d / (n + 1e-9); m = h + u * n2; co = di(G, e['c' + l]); co = nz(co - u * (co @ u)); k = h + u * n2 / 2 + co * math.sqrt(max(0, HU ** 2 - n2 * n2 / 4)); f = di(G, e['f' + l]);
         q0, q1 = h + (k - h) * .22, k + (m - k) * .72; k = k + (k - (h + m) / 2) * .16; rr = .3
         if an > 0:   # al caminar: brazo doblado en el codo, alterna con la pierna de su lado
-            fz = 2 * math.pi * (q_ + (.5 if sg > 0 else 0)); sw = -math.cos(fz - .25); al = math.radians(-4 + 30 * sw); be = al + math.radians(38 + 14 * -math.cos(fz - .7)); h1 = ap(B, V(.52 if sg > 0 else -.42, 2.62, 0)); h1[2] = 0; k1 = h1 + .60 * V(math.sin(al), -math.cos(al), 0); m1 = k1 + .50 * V(math.sin(be), -math.cos(be), 0); f1 = V(math.sin(be + .12), -math.cos(be + .12), 0); h, k, m, f = (a0 * (1 - an) + a1 * an for a0, a1 in ((h, h1), (k, k1), (m, m1), (f, f1))); q0, q1 = h + (k - h) * (.22 + .38 * an), k + (m - k) * (.72 - .32 * an)
+            fz = 2 * math.pi * (q_ + (.5 if sg > 0 else 0)); sw = -math.cos(fz - .25); al = math.radians(-9 + 27 * sw); be = al + math.radians(27 + 13 * -math.cos(fz - .7)); h1 = ap(B, V(.52 if sg > 0 else -.42, 2.62, 0)); h1[2] = 0; k1 = h1 + .60 * V(math.sin(al), -math.cos(al), 0); m1 = k1 + .50 * V(math.sin(be), -math.cos(be), 0); f1 = V(math.sin(be + .12), -math.cos(be + .12), 0); h, k, m, f = (a0 * (1 - an) + a1 * an for a0, a1 in ((h, h1), (k, k1), (m, m1), (f, f1))); q0, q1 = h + (k - h) * (.22 + .38 * an), k + (m - k) * (.72 - .32 * an)
         q = np.r_[[h], bez(q0, k, q1), [m]]
         im, esc, anc, pun, base = P[s]; arriba = f[1] > 0; esp = (sg != base) if s != 'indice' else ((sg > 0) != arriba)
         if s == 'palma' and f[0] * sg < 0: esp = not esp   # mano al pecho: los dedos cruzan
@@ -211,7 +216,7 @@ def cuadro(t):
     bi, bd = brazo('i'), brazo('d'); del_i = bi[3][0] < 1.5 and an < .5; atras = [] if del_i else [bi]
     for q, im, M, _ in atras: hueso(fr, q, 26)
     if an > .5: pega(fr, bi[1], bi[2]); pierna('i'); pierna('d')   # de costado: brazo de atrás, piernas, cuerpo, brazo de adelante
-    c = giro(cara(e, vis), yaw, t < A.LLEGA + .36); s = B[:2, :2]; o = pant(ap(B, u_(0, 540))); M = np.eye(3); M[:2, 0] = V(s[0, 0], -s[1, 0]) * Q / K; M[:2, 1] = V(-s[0, 1], s[1, 1]) * Q / K; M[:2, 2] = pant(ap(B, u_(0, 0))); pega(fr, c, M)
+    c = lado_(t, e) if t < FRENTE else giro(cara(e, vis), yaw); s = B[:2, :2]; o = pant(ap(B, u_(0, 540))); M = np.eye(3); M[:2, 0] = V(s[0, 0], -s[1, 0]) * Q / K; M[:2, 1] = V(-s[0, 1], s[1, 1]) * Q / K; M[:2, 2] = pant(ap(B, u_(0, 0))); pega(fr, c, M)
     if del_i: hueso(fr, bi[0], 26)
     if an <= .5: pega(fr, bi[1], bi[2])
     hueso(fr, bd[0], 26); pega(fr, bd[1], bd[2]); fr = fr.clip(0, 255); al = np.maximum(fr[..., 3:], 1e-3); return np.dstack([fr[..., :3] * 255 / al, fr[..., 3]]).clip(0, 255).astype(np.uint8)
