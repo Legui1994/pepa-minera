@@ -107,6 +107,8 @@ Guía completa (cómo conectar cada red, seguridad, límites): [docs/automatizac
 **Regla de Legui: el diseño de Pepa NO se cambia.** Se le da movimiento a la Pepa que ya existe. Antes de cualquier cambio de aspecto, mostrarle una foto y esperar su OK.
 
 - `pipeline/pepa_original.py`: títere armado con recortes del dibujo original (roca, casco, ojos, boca, guantes, botas). Codos, paso, salto, parpadeo, mirada y giro de cabeza. No gasta créditos: 15 segundos se hacen en unos 3 minutos.
+- De costado: el cuerpo tiene espesor y la cara lateral se arma con facetas copiadas del mismo dibujo (`giro(..., cuerpo=True)`, `facetas`). Nunca achatar el dibujo de frente.
+- Caminata: `CICLO` (talón, apoyo, empuje, rodilla arriba); el brazo va doblado y alterna con la pierna de su lado.
 - Nada de un dedo solo hacia arriba: con el guante se puede leer como un gesto grosero. Usar la palma.
 
 ```bash

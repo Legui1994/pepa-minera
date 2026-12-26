@@ -82,7 +82,7 @@ def dibujar(D, fs, ancho=CW, alto=CH, px=PX, piso=PISO, muestras=6):
 def marco():
     global Vv, Z, cv2, Image
     import cv2; from PIL import Image; import pepa_viva as Vv; import short2d as Z
-SOMBRA, TONO = 34, (.975, .955, .925)
+CACTUS = True; SOMBRA, TONO = 34, (.975, .955, .925)
 W, H, GY, ESC = 1080, 1920, 1500, 1.0; AVANCE = PASOS * 2 * A * PX
 def cam_(t): return 25 + 150 * sm(0, LLEGA + .1, t), 1.055 + .06 * sm(2.5, 4.2, t) - .05 * sm(5.1, 5.6, t) + .07 * sm(6.4, 7.6, t) - .06 * sm(8.8, 9.8, t) + .05 * sm(12.9, 13.5, t)
 @lru_cache(2)
@@ -111,7 +111,8 @@ def cuadro(a):
     for i in range(9):   # chispitas doradas al festejar
         u = (t - SALTO - .05) / .95
         if 0 < u < 1: an = math.radians(200 + i * 17.5); r = 250 + 330 * (1 - (1 - u) ** 2); x, y = gx + r * math.cos(an) * 1.0, gy - 470 + r * math.sin(an) + 160 * u * u; q = 26 * math.sin(math.pi * u) ** .5 * (.7 + .3 * (i % 3)); P = [(x + (q if j % 2 == 0 else q * .32) * math.sin(j * math.pi / 4), y - (q if j % 2 == 0 else q * .32) * math.cos(j * math.pi / 4)) for j in range(8)]; P = np.int32(np.array(P) * 16); cv2.fillPoly(fr, [P], (255, 214, 60), cv2.LINE_AA, 4); cv2.polylines(fr, [P], True, (54, 38, 22), 4, cv2.LINE_AA, 4)
-    so_(fr, pj); so_(fr, V.ver(C['frente'], cam + 90, z, 1.45, borde=cv2.BORDER_REFLECT)); so_(fr, cv2.warpAffine(C['cactus'], np.float32([[1, 0, 640 - (cam - 25) * 9.5], [0, 1, 830]]), (W, H)))
+    so_(fr, pj); so_(fr, V.ver(C['frente'], cam + 90, z, 1.45, borde=cv2.BORDER_REFLECT))
+    if CACTUS: so_(fr, cv2.warpAffine(C['cactus'], np.float32([[1, 0, 640 - (cam - 25) * 9.5], [0, 1, 830]]), (W, H)))
     fr *= suelo(); return Image.fromarray(fr.clip(0, 255).astype(np.uint8))
 def tramo(a):
     k, n, D = a; o = R + f'build/_p3_{k}.mp4'; p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-threads', '1', '-pix_fmt', 'yuv420p', o], stdin=subprocess.PIPE)

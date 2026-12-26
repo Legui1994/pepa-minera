@@ -18,6 +18,7 @@ for G_, m_ in ((A.GI, lambda g: g), (A.GD, A.esp)):
         for viejo, nuevo in ((A.IDEA, PRESENTA), (A.LADO, LADO), (A.NO, ALTO)):
             if g_ == m_(viejo): G_[i_] = (a_, d_, m_(nuevo))
 SAL = ((2.42, 3.62, .55),) + A.SALUDO[1:]; A.GI[:] = [(a, d, SAL if g == A.SALUDO else g) for a, d, g in A.GI]; A.GI[-1] = (13.62, .28, SAL); A.GD[-1] = (13.62, .28, A.esp(A.CINTURA))
+A.PASOS, A.A = 4, .72; A.AVANCE = A.PASOS * 2 * A.A * PX; A.CACTUS = False
 def Tr(v): M = np.eye(4); M[:3, 3] = v; return M
 def Es(x, y=None, z=None): return np.diag([x, x if y is None else y, x if z is None else z, 1.])
 def Rot(eje, g):
@@ -42,7 +43,7 @@ def piezas():
     zona = poli(a.shape, [(150, 241), (277, 241), (272, 262), (246, 282), (236, 326), (194, 326), (168, 296), (152, 262)]); dif = (np.abs(o[..., :3].astype(int) - (255, 186, 16)).max(-1) > 22).astype(np.uint8) * 255; oj = np.zeros((h, w), np.uint8); [cv2.ellipse(oj, c, (36, 55), 0, 0, 360, 255, -1) for c in OJ]
     m = cv2.dilate(cv2.bitwise_and(cv2.bitwise_and(zona, dif), 255 - oj), np.ones((5, 5), np.uint8)); m = cv2.bitwise_and(m, 255 - oj); piel(a, m)
     ce = np.zeros((h, w), np.uint8); ce[108:134, 150:192] = 255; ce[108:134, 230:272] = 255; os_ = (lum < 330).astype(np.uint8) * 255; tin = cv2.GaussianBlur(np.clip((390 - lum) / 200., 0, 1).astype(np.float32), (0, 0), .5)
-    for i, x0 in enumerate((150, 230)): s = np.zeros((h, w), np.float32); s[108:134, x0:x0 + 42] = tin[108:134, x0:x0 + 42] * 255; P['ceja%d' % i] = s
+    for i, x0 in enumerate((150, 230)): s = np.zeros((h, w), np.float32); s[108:134, x0:x0 + 42] = tin[108:134, x0:x0 + 42] * 255; _, lb, st, _ = cv2.connectedComponentsWithStats((s > 40).astype(np.uint8)); s *= cv2.dilate((lb == 1 + st[1:, 4].argmax()).astype(np.uint8), np.ones((3, 3), np.uint8)); P['ceja%d' % i] = s   # solo la ceja, sin restos del recorte
     ojg = np.zeros((h, w), np.uint8); [cv2.ellipse(ojg, c, (37, 57), 0, 0, 360, 255, -1) for c in OJ]; piel(a, cv2.bitwise_and(255 - ojg, cv2.dilate(cv2.bitwise_and(ce, (lum < 400).astype(np.uint8) * 255), np.ones((7, 7), np.uint8))))
     P['int'] = []
     for i, c in enumerate(OJ):   # pupila aparte: así puede mirar
@@ -79,38 +80,111 @@ def cara(e, vis):
     elif vis == 'D': o, z = P['boca']; z = z * (np.mgrid[:h, :w][0][..., None] > 243 * K); a[..., :3] = a[..., :3] * (1 - z) + o * z
     else: sobre(a[y:y + s.shape[0], x:x + s.shape[1]], s)
     al = P['alfa'][..., None]; a[..., :3] *= al / 255; a[..., 3:] = al; return a
-def giro(a, yaw):   # la roca tiene panza: al girar, la cara se corre y los bordes se achican
+CASCO = [(101, 120), (101, 97), (112, 80), (120, 48), (150, 14), (178, 0), (219, 1), (232, 14), (262, 33), (274, 57), (290, 68), (290, 90), (276, 91), (238, 79), (179, 90), (135, 107), (118, 123)]
+@lru_cache(None)
+def volumen():
+    """Roca y casco como cuerpos con espesor: máscara sin contorno, relleno del borde y panza (z) de cada uno."""
+    P = piezas(); al = P['alfa']; h, w = al.shape; y, x = np.mgrid[:h, :w].astype(np.float32); O = {}; ca = cv2.bitwise_and(poli((h, w), np.array(CASCO) * K), ((al > 128) * 255).astype(np.uint8)); el = lambda n: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (n, n))
+    ro = cv2.bitwise_and(((al > 128) * 255).astype(np.uint8), 255 - ca); ro = cv2.bitwise_or(ro, poli((h, w), np.array([(112, 122), (128, 100), (150, 74), (250, 66), (284, 84), (280, 112)]) * K)); ro = cv2.morphologyEx(ro, cv2.MORPH_CLOSE, el(9)); ro = cv2.erode(ro, el(8 * K + 1)); n, lab, st, _ = cv2.connectedComponentsWithStats(ro); ro = ((lab == 1 + st[1:, 4].argmax()) * 255).astype(np.uint8); ca = cv2.erode(ca, el(7 * K + 1))
+    malo = {'roca': poli((h, w), np.array([(40, 244), (108, 244), (110, 284), (70, 290)]) * K) | poli((h, w), np.array([(324, 236), (360, 230), (360, 272), (326, 270)]) * K) | poli((h, w), np.array(CASCO) * K) | cv2.dilate(((P['sin'][..., :3].sum(2) < 420) & (y < 126 * K) & (x > 100 * K) & (x < 290 * K)).astype(np.uint8) * 255, np.ones((13, 13), np.uint8)), 'casco': np.zeros((h, w), np.uint8)}
+    for n, m, D, cx, cy, rx, ry in (('roca', ro, 1.42, 205, 232, 178, 190), ('casco', ca, .98, 196, 96, 96, 100)):
+        bueno = ((m > 0) & (malo[n] == 0)); _, lb = cv2.distanceTransformWithLabels((~bueno).astype(np.uint8), cv2.DIST_L2, 5, labelType=cv2.DIST_LABEL_PIXEL); yy, xx = np.nonzero(bueno); L = np.zeros(lb.max() + 1, int); L[lb[bueno]] = np.arange(len(yy)); q = L[lb]
+        dt = np.minimum(cv2.distanceTransform((m > 0).astype(np.uint8), cv2.DIST_L2, 5) / (62. * K if n == 'roca' else 40. * K), 1); bo = np.sqrt(np.clip(1 - (1 - dt) ** 2, 0, 1)); do = np.sqrt(np.clip(1 - ((x - cx * K) / (rx * K)) ** 2 - ((y - cy * K) / (ry * K)) ** 2, 0, 1)); z = D * 100 * K * (.45 * bo + .55 * np.minimum(do, bo * 1.6)); z = cv2.GaussianBlur(z, (0, 0), 5 * K) * np.clip(dt * 7, 0, 1)
+        f = [(np.nonzero(c)[0][[0, -1]] if c.any() else None) for c in m > 0]; O[n] = (yy[q], xx[q], z.astype(np.float32), f, cx * K)
+    return O
+CARAS = {'luz': [((60, 165), (84, 180), (112, 151)), ((101, 313), (137, 309), (138, 284)), ((282, 304), (307, 260), (313, 279)), ((246, 324), (270, 314), (260, 372))],
+         'oro': [((29, 166), (70, 122), (60, 162)), ((302, 116), (326, 132), (342, 102)), ((190, 210), (262, 214), (226, 130)), ((160, 300), (232, 300), (200, 240)), ((334, 176), (354, 189), (340, 194))],
+         'som': [((62, 170), (90, 200), (72, 236)), ((100, 320), (136, 313), (132, 360)), ((92, 200), (124, 206), (104, 234)), ((142, 316), (168, 340), (138, 364)), ((280, 312), (328, 288), (284, 334)), ((102, 290), (110, 250), (136, 280))],
+         'osc': [((172, 341), (206, 332), (194, 356)), ((318, 214), (346, 206), (326, 238)), ((226, 332), (222, 360), (252, 378)), ((29, 174), (50, 172), (62, 236))]}
+def giro_suave(a, yaw):   # la roca tiene panza: al girar, la cara se corre y los bordes se achican
     h, w = a.shape[:2]; y, x = np.mgrid[:h, :w].astype(np.float32); cx = 205 * K; X, Y = (x - cx) / (100 * K), (232 * K - y) / (100 * K); s, c = math.sin(math.radians(yaw)), math.cos(math.radians(yaw)); q = X / c
     for _ in range(14): q = (X - .62 * np.clip(1 - (q / 1.62) ** 2 - (Y / 1.95) ** 2, 0, 1) * s * 1.25) / c
     return cv2.remap(a, q * 100 * K + cx, y, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT)
+def facetas(col, izq, bor, filas):
+    """Cara lateral que el dibujo no tiene: facetas rectas copiadas de la misma roca, entre la silueta (izq) y el filo del frente (bor)."""
+    T = piezas()['sin'][..., :3].clip(0, 255).astype(np.float32); h, w = col.shape[:2]; F = [-.12, .30, .66, 1.0]; N = {}; cu = dict.fromkeys(CARAS, 0); lin = []; L = col.copy(); ME = [(0, 0), (.05, 8), (-.07, -7), (.06, 6), (-.05, -8), (.05, 5), (0, 0)]
+    for j, y in enumerate(filas):
+        for i, f in enumerate(F): dx, dy = ME[(j + 2 * i) % 7] if 0 < i < 3 and 0 < j < len(filas) - 1 else (0, 0); y_ = int(np.clip(y + dy * K, 0, h - 1)) if i < 3 else y; N[i, j] = V(izq[y_] + (bor[y_] - izq[y_]) * (f + dx), y_)
+    TON = [('luz', 'oro', 'oro'), ('oro', 'luz', 'luz'), ('som', 'oro', 'som'), ('som', 'som', 'osc'), ('oro', 'luz', 'som'), ('osc', 'som', 'osc')]
+    for j in range(len(filas) - 1):
+        for i in range(3):
+            A0, B0, C0, D0 = N[i, j], N[i + 1, j], N[i + 1, j + 1], N[i, j + 1]; par = (i + j) % 2; tr = ((A0, B0, D0), (B0, C0, D0)) if par else ((A0, B0, C0), (A0, C0, D0)); c0 = TON[min(j, 5)][i]; c1 = {'luz': 'oro', 'oro': 'oro', 'som': 'osc', 'osc': 'som'}[c0]
+            for c, t in zip((c0, c1), tr):
+                src = np.float32(CARAS[c][cu[c] % len(CARAS[c])]) * K; cu[c] += 1; t = np.float32(t); M = cv2.getAffineTransform(src, t); m = np.zeros((h, w), np.uint8); cv2.fillConvexPoly(m, np.round(t).astype(np.int32), 255); m = cv2.dilate(m, np.ones((3, 3), np.uint8)); z = cv2.warpAffine(T, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); L[m > 0] = z[m > 0]
+                if c in ('luz', 'som'): lin.append((t[0], t[1]))
+    for a, b in lin: cv2.line(L, tuple(int(v) for v in a), tuple(int(v) for v in b), (255, 222, 116), int(1.4 * K), cv2.LINE_AA)
+    return cv2.GaussianBlur(L, (0, 0), .7)
+def giro(a, yaw, cuerpo=False):
+    """Gira de verdad: el frente se corre y aparece el costado, hecho con las facetas del mismo dibujo. A 0 grados queda el original."""
+    h, w = a.shape[:2]; P = piezas(); th = math.radians(abs(yaw)); esp = yaw < 0; c, s = math.cos(th), math.sin(th); out = np.zeros((h, w, 4), np.float32); mez = A.sm(1, 2.4, abs(yaw)) if cuerpo else 0
+    if mez <= 0: return giro_suave(a, yaw)
+    for n in ('roca',):
+        iy, ix, z, filas, cx = volumen()[n]; T0 = a[..., :3][iy, ix]
+        if n == 'roca': o = cv2.GaussianBlur(T0, (0, 0), 1.2); fuera = (np.abs(iy - np.arange(h)[:, None]) + np.abs(ix - np.arange(w)) > 0)[..., None]; T0 = np.where(fuera, o, T0); yy = np.arange(h)[:, None]; q = P['sin'][..., :3].astype(np.float32).sum(2); f_ = cv2.dilate((((q < 445) | (yy < 100 * K)) & (yy < np.where(np.arange(w) < 148 * K, 136 * K, 126 * K)) & (np.arange(w) > 104 * K) & (np.arange(w) < 292 * K)).astype(np.float32), np.ones((7, 7), np.uint8)); f_[int(104 * K):, int(148 * K):int(274 * K)] = 0; f_ = cv2.GaussianBlur(f_, (0, 0), 2.)[..., None]; T0 = T0 * (1 - f_) + V(253, 186, 20) * f_   # frente limpia: la sombra del casco se dibuja aparte
+        mx = np.full((h, w), -1, np.float32); bk = np.zeros((h, w), np.float32); mz = np.zeros((h, w), np.float32); BO = np.full(h, np.nan); GX = {}; PR = np.interp(np.arange(h) / K, [60, 112, 165, 222, 280, 334, 390], [.72, 1.04, .80, 1.10, .84, 1.04, .6]) if n == 'roca' else np.ones(h); m = np.zeros((h, w), np.uint8); uo = np.arange(w, dtype=np.float32) - cx; uo = -uo if esp else uo
+        for y in range(h):
+            if filas[y] is None: continue
+            x0, x1 = filas[y]
+            if x1 - x0 < 12: continue
+            xs = np.arange(x0, x1 + 1, 2); zz = z[y, xs]; X = xs - cx
+            if esp: xs, X, zz = xs[::-1], -X[::-1], zz[::-1]
+            uf = X * c + zz * s; ub = X * c - zz * s * PR[y]; kb = int(ub.argmin()); kf = int(uf.argmax()); U = np.r_[ub[:kb + 1][::-1], uf[:kf + 1]]; U = np.maximum.accumulate(U); q = np.r_[-np.arange(kb, -1, -1.) - 1, np.arange(kf + 1.)]
+            v = (uo >= U[0]) & (uo <= U[-1])
+            if not v.any(): continue
+            g = np.interp(uo[v], U + np.arange(len(U)) * 1e-4, q); at = g < -.5; idx = np.where(at, -g - 1, np.maximum(g, 0)); L = len(xs) - 1; pos = np.where(at, (L - idx * .9 - .06 * L), idx); mx[y, v] = np.interp(pos, np.arange(L + 1), xs); bk[y, v] = at; m[y, v] = 255; mz[y, v] = np.interp(idx, np.arange(L + 1), zz) * np.where(at, -1, 1); GX[y] = (v, at, np.interp(idx, np.arange(L + 1), X)); st = np.gradient(uf) / np.maximum(np.gradient(X), 1e-3); ma = np.nonzero((st[:int(L * .45)] > 1.75))[0]; BO[y] = X[ma[-1]] if len(ma) else X[0]
+        my = np.mgrid[:h, :w][0].astype(np.float32); F = cv2.remap(T0, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+        fi = np.nonzero(~np.isnan(BO))[0]; m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8)); c_ = max(cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)[0], key=cv2.contourArea); m = np.zeros_like(m); cv2.fillPoly(m, [cv2.approxPolyDP(c_, 4.5 * K, True)], 255, cv2.LINE_AA)   # silueta de roca: tramos rectos y puntas
+        su = np.convolve(np.pad(BO[fi], 40, 'edge'), np.ones(81) / 81, 'valid'); fl = np.linspace(fi[0], fi[-1], 7).astype(int); zg = np.array([0, 10, -8, 12, -10, 8, 0]) * K; ub_ = np.full(h, cx); iz = np.full(h, cx)
+        for y, (v, at, X) in GX.items():
+            u = np.nonzero(v)[0]; q = ~at; X_ = X[q]; U_ = u[q]; o = np.argsort(X_); lim = np.interp(y, fi, su); ub_[y] = np.interp(lim, X_[o], U_[o]) if len(X_) else u[0]; iz[y] = u[-1] if esp else u[0]
+        bor = np.interp(np.arange(h), fl, ub_[fl] + zg * (-1 if esp else 1)); La = facetas(F, iz, bor, fl); k = np.clip((bor[:, None] - np.arange(w)) * (-1 if esp else 1) / 2. + .5, 0, 1)[..., None]; col = F * (1 - k) + La * k; fz = np.clip(1.6 - np.abs(bor[:, None] - np.arange(w)) / (1.0 * K), 0, 1)[..., None]; col = col * (1 - .85 * fz) + V(255, 226, 124) * .85 * fz; so = np.clip((bor[:, None] - np.arange(w)) * (-1 if esp else 1) / (150. * K), 0, 1)[..., None]; col *= 1 - .20 * so
+        m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
+        m = (cv2.GaussianBlur(m, (0, 0), 2.2) > 127).astype(np.uint8) * 255; e = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (17 * K // 2 * 2 + 1 - 2, 17 * K // 2 * 2 + 1 - 2)); con = cv2.GaussianBlur(cv2.dilate(m, e), (0, 0), 1.)[..., None].astype(np.float32); mi = cv2.GaussianBlur(m, (0, 0), 1.)[..., None].astype(np.float32) / 255; rgb = V(*INK) * (1 - mi) + col * mi; sobre(out, np.dstack([rgb * con / 255, con]).astype(np.float32))
+    # el casco es el del dibujo, tal cual: solo se corre y se angosta apenas
+    ca = cv2.bitwise_and(poli((h, w), np.array(CASCO) * K), ((P['alfa'] > 128) * 255).astype(np.uint8)); fx = 1 - .06 * s; M = np.float32([[fx, 0, 392 * (1 - fx) + (-1 if esp else 1) * 6 * K * s], [0, 1, 0]]); W_ = lambda z: cv2.warpAffine(z, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); sb = cv2.GaussianBlur(np.roll(W_(ca), int(9 * K), 0), (0, 0), 1.2)[..., None] / 255. * (out[..., 3:] > 200) * .82; out[..., :3] = out[..., :3] * (1 - sb) + V(70, 40, 14) * sb; z = cv2.GaussianBlur(W_(cv2.erode(ca, np.ones((3, 3), np.uint8))), (0, 0), 1.)[..., None].astype(np.float32); sobre(out, np.dstack([W_(a[..., :3].astype(np.float32)) * z / 255, z]).astype(np.float32))
+    return out if mez >= 1 else giro_suave(a, yaw) * (1 - mez) + out * mez
 def pega(fr, a, M): sobre(fr, cv2.warpAffine(a, np.float32(M[:2]), (CW, CH), flags=cv2.INTER_LINEAR))
 def t2(x, y): return np.array([[1, 0, x], [0, 1, y], [0, 0, 1.]])
 def r2(g): c, s = math.cos(math.radians(g)), math.sin(math.radians(g)); return np.array([[c, -s, 0], [s, c, 0], [0, 0, 1.]])
 def hueso(fr, P, g):
     m = np.zeros((CH, CW), np.uint8); q = np.int32(np.array([pant(p) for p in P]) * 16); cv2.polylines(m, [q], False, 255, round(g * Q), cv2.LINE_AA, 4); m = m.astype(np.float32)[..., None]; n = np.zeros((CH, CW), np.uint8); cv2.polylines(n, [q], False, 255, round(g * Q * .45), cv2.LINE_AA, 4); n = cv2.GaussianBlur(n, (0, 0), 2)[..., None] / 255.; sobre(fr, np.dstack([(V(50, 34, 20) * (1 - n) + V(70, 49, 31) * n) * m / 255, m]).astype(np.float32))
 def bez(a, k, b, n=18): t = np.linspace(0, 1, n)[:, None]; return (1 - t) ** 2 * a + 2 * t * (1 - t) * k + t * t * b
+CICLO = [(0, 1, 0, 24), (.10, .72, 0, 0), (.25, .05, 0, 0), (.40, -.62, 0, -14), (.50, -1, .04, -38), (.62, -.86, .30, -56), (.75, -.08, .44, -26), (.88, .78, .26, 12), (1, 1, 0, 24)]   # fase, avance, altura, punta (+ arriba)
+def pisada(q):
+    from numpy import interp as I
+    q %= 1; k = np.array(CICLO, float); xs = np.r_[k[:-1, 0] - 1, k[:, 0], k[1:, 0] + 1]; g = np.linspace(-.05, .05, 9); g_ = np.exp(-(g / .028) ** 2); g_ /= g_.sum(); return [float((I(q + g, xs, np.r_[k[:-1, j], k[:, j], k[1:, j]]) * g_).sum()) for j in (1, 2, 3)]
+def rodilla(c, t, L, adel=1):
+    d = t - c; n = min(np.linalg.norm(d), 2 * L * .998); u = d / (np.linalg.norm(d) + 1e-9); return (c + t) / 2 + V(-u[1], u[0], 0) * adel * math.sqrt(max(0, L * L - n * n / 4))
+def hueso2(a, k, b, r=.55): q0, q1 = a + (k - a) * r, k + (b - k) * (1 - r); return np.r_[[a], bez(q0, k, q1, 14), [b]]
+def fase(t): return A.recorrido(t) / 2
 def cuadro(t):
-    P = piezas(); e = {'feliz': 0., 'cab': 0., **A.pose(t)}; an = 1 - A.sm(A.LLEGA - .12, A.LLEGA + .16, t); yaw = e['giro'] * (.60 if e['giro'] > 25 else 1) if an else e['giro']; yaw = e['giro'] * (1 - .42 * A.cl((e['giro'] - 20) / 40)); fr = np.zeros((CH, CW, 4), np.float32); a_ = e['ap']
-    B0 = Tr(V(0, e['y'], 0)); B = B0 @ Tr(V(0, 1.55 + e['alto'], 0)) @ Rot('z', e['rol'] - e['incl'] * an) @ Es(1 + a_ * .7, 1 - a_, 1) @ Es(1, 1 - .006 * abs(e['incl']) * (1 - an), 1) @ Tr(V(0, -1.55, 0)); G = B @ Rot('y', yaw); lado = 1
+    P = piezas(); e = {'feliz': 0., 'cab': 0., **A.pose(t)}; an = 1 - A.sm(A.LLEGA - .12, A.LLEGA + .16, t); yaw = e['giro'] * (.60 if e['giro'] > 25 else 1) if an else e['giro']; q_ = fase(t); yaw = e['giro'] * (1 - .27 * A.cl((e['giro'] - 20) / 40)); e['alto'] = e['alto'] * (1 - an) + an * (.36 - .065 * math.cos(4 * math.pi * (q_ - .06))); e['rol'] = e['rol'] * (1 - an) + an * 1.6 * math.sin(4 * math.pi * q_); e['ap'] *= 1 - an; fr = np.zeros((CH, CW, 4), np.float32); a_ = e['ap']
+    B0 = Tr(V(0, e['y'], 0)); B = B0 @ Tr(V(0, 1.55 + e['alto'], 0)) @ Rot('z', e['rol'] - 5 * an) @ Es(1 + a_ * .7, 1 - a_, 1) @ Es(1, 1 - .006 * abs(e['incl']) * (1 - an), 1) @ Tr(V(0, -1.55, 0)); G = B @ Rot('y', yaw); lado = 1
     vis = next((c['value'] for c in A.VIS if c['start'] <= t < c['end']), 'X')
     if e['bo'] > .43 and t > 12.9: vis = 'D'
-    # piernas
-    L = []
+    # piernas: cadera, rodilla y tobillo; el pie apoya de talón, queda quieto en el piso y empuja con la punta
+    L = {}
     for l, sg, cad in (('i', 1, (238, 368)), ('d', -1, (160, 362))):
-        x, y, z = e['pie_' + l]; X = z * an + sg * .53 * (1 - an) + sg * .06 * an + (.02 if sg > 0 else -.02); spr = 'bota_i' if an > .5 else 'bota_' + l; anc, bola = ((252, 424), (292, 534)) if spr == 'bota_i' else ((146, 424), (106, 534)); pit = e['t' + l] * (1 if spr == 'bota_i' else -1); M = t2(*pant(V(X, 1.16 + y + e['y'], 0))) @ np.diag([Q, Q, 1]) @ t2(-anc[0], -anc[1]) @ t2(*bola) @ r2(pit) @ t2(-bola[0], -bola[1]); tob = (M @ V(anc[0], anc[1] + 5, 1))[:2]; tob = V((tob[0] - CW / 2) / PX, (CH - PISO - tob[1]) / PX, 0)
-        c = ap(G, u_(*cad)); c[2] = 0; d = tob - c; n = np.linalg.norm(d[:2]); rod = V(-d[1], d[0], 0) / (n + 1e-6) * (1 if an > .5 else sg * .5); k = (c + tob) / 2 + rod * math.sqrt(max(0, .33 ** 2 - n * n / 4)) * 1.6; L.append((bez(c, k, tob), M, spr))
-    for q, M, spr in L: hueso(fr, q, 27); pega(fr, P[spr][0], M)
+        av, up, pit = pisada(q_ + (.5 if l == 'i' else 0)); x, y, z = e['pie_' + l]; y = up * an + y * (1 - an) + .16 * math.sin(math.pi * an) * (l == 'd'); X = (A.A * av + (.10 if l == 'i' else -.04)) * an + sg * .53 * (1 - an); spr = 'bota_i' if an > .5 else 'bota_' + l; dr = 1 if spr == 'bota_i' else -1
+        anc = (252, 424) if dr > 0 else (146, 424); bola = ((236, 534) if pit > 0 else (322, 534)) if an > .5 else ((292, 534) if dr > 0 else (106, 534)); pit = -pit * an + e['t' + l] * dr * (1 - an) * (1 if A.alto_salto(t) else 0)
+        M = t2(*pant(V(X, 1.16 + y + e['y'], 0))) @ np.diag([Q, Q, 1]) @ t2(-anc[0], -anc[1]) @ t2(*bola) @ r2(pit) @ t2(-bola[0], -bola[1]); tb = (M @ V(anc[0], anc[1] + 5, 1))[:2]; tb = V((tb[0] - CW / 2) / PX, (CH - PISO - tb[1]) / PX, 0)
+        c = ap(G, u_(*cad)); c[2] = 0; w_ = ap(B, V(.12 if l == 'i' else -.02, 1.64, 0)); w_[2] = 0; c = c * (1 - an) + w_ * an; k0 = (c + tb) / 2 + V(sg * .04, 0, 0); k1 = rodilla(c, tb, .46); k = k0 * (1 - an) + k1 * an; L[l] = (hueso2(c, k, tb, .5), M, spr)
+    pierna = lambda l: (hueso(fr, L[l][0], 27), pega(fr, P[L[l][2]][0], L[l][1]))
+    if an <= .5: pierna('i'); pierna('d')
     # brazos: hombro, codo y muñeca; el guante es el del dibujo, espejado del lado que toca
     def brazo(l):
         sg = 1 if l == 'i' else -1; HU = .76; s = {'suelta': 'punio'}.get(e['s' + l], e['s' + l]); h = ap(G, u_(*((330, 250) if sg > 0 else (100, 262)), .1)); m = ap(B @ Rot('y', yaw), e['m' + l]); m = h + (m - h) * (.74 if s == 'punio' else .80 if s == 'indice' else .86); d = m - h; n = np.linalg.norm(d); n2 = min(n, 2 * HU * .995); u = d / (n + 1e-9); m = h + u * n2; co = di(G, e['c' + l]); co = nz(co - u * (co @ u)); k = h + u * n2 / 2 + co * math.sqrt(max(0, HU ** 2 - n2 * n2 / 4)); f = di(G, e['f' + l]);
-        q0, q1 = h + (k - h) * .22, k + (m - k) * .72; k = k + (k - (h + m) / 2) * .16; q = np.r_[[h], bez(q0, k, q1), [m]]
+        q0, q1 = h + (k - h) * .22, k + (m - k) * .72; k = k + (k - (h + m) / 2) * .16; rr = .3
+        if an > 0:   # al caminar: brazo doblado en el codo, alterna con la pierna de su lado
+            fz = 2 * math.pi * (q_ + (.5 if sg > 0 else 0)); sw = -math.cos(fz - .25); al = math.radians(-4 + 30 * sw); be = al + math.radians(38 + 14 * -math.cos(fz - .7)); h1 = ap(B, V(.52 if sg > 0 else -.42, 2.62, 0)); h1[2] = 0; k1 = h1 + .60 * V(math.sin(al), -math.cos(al), 0); m1 = k1 + .50 * V(math.sin(be), -math.cos(be), 0); f1 = V(math.sin(be + .12), -math.cos(be + .12), 0); h, k, m, f = (a0 * (1 - an) + a1 * an for a0, a1 in ((h, h1), (k, k1), (m, m1), (f, f1))); q0, q1 = h + (k - h) * (.22 + .38 * an), k + (m - k) * (.72 - .32 * an)
+        q = np.r_[[h], bez(q0, k, q1), [m]]
         im, esc, anc, pun, base = P[s]; arriba = f[1] > 0; esp = (sg != base) if s != 'indice' else ((sg > 0) != arriba)
         if s == 'palma' and f[0] * sg < 0: esp = not esp   # mano al pecho: los dedos cruzan
         ang = math.degrees(math.atan2(-f[1], f[0])); b = math.degrees(math.atan2(pun[1] - anc[1], pun[0] - anc[0])); F = np.diag([-1., 1, 1]) if esp else np.eye(3); b = 180 - b if esp else b; return q, im, t2(*pant(m)) @ np.diag([Q * esc, Q * esc, 1]) @ r2(ang - b) @ F @ t2(-anc[0], -anc[1]), e['m' + l]
     bi, bd = brazo('i'), brazo('d'); del_i = bi[3][0] < 1.5 and an < .5; atras = [] if del_i else [bi]
     for q, im, M, _ in atras: hueso(fr, q, 26)
-    if an > .5: pega(fr, bi[1], bi[2])
-    c = giro(cara(e, vis), yaw); s = B[:2, :2]; o = pant(ap(B, u_(0, 540))); M = np.eye(3); M[:2, 0] = V(s[0, 0], -s[1, 0]) * Q / K; M[:2, 1] = V(-s[0, 1], s[1, 1]) * Q / K; M[:2, 2] = pant(ap(B, u_(0, 0))); pega(fr, c, M)
+    if an > .5: pega(fr, bi[1], bi[2]); pierna('i'); pierna('d')   # de costado: brazo de atrás, piernas, cuerpo, brazo de adelante
+    c = giro(cara(e, vis), yaw, t < A.LLEGA + .36); s = B[:2, :2]; o = pant(ap(B, u_(0, 540))); M = np.eye(3); M[:2, 0] = V(s[0, 0], -s[1, 0]) * Q / K; M[:2, 1] = V(-s[0, 1], s[1, 1]) * Q / K; M[:2, 2] = pant(ap(B, u_(0, 0))); pega(fr, c, M)
     if del_i: hueso(fr, bi[0], 26)
     if an <= .5: pega(fr, bi[1], bi[2])
     hueso(fr, bd[0], 26); pega(fr, bd[1], bd[2]); fr = fr.clip(0, 255); al = np.maximum(fr[..., 3:], 1e-3); return np.dstack([fr[..., :3] * 255 / al, fr[..., 3]]).clip(0, 255).astype(np.uint8)
