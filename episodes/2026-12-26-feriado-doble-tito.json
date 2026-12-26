@@ -1,6 +1,6 @@
 {
  "id": "2026-12-26-feriado-doble-tito",
- "entra": 3,
+ "entra": 2,
  "cola": 2.0,
  "frases": [
   {
@@ -19,7 +19,7 @@
      }
     ],
     [
-     0.5,
+     0.68,
      {
       "tipo": "texto",
       "lineas": [
@@ -33,11 +33,16 @@
    "tito": [
     [
      0,
-     "alto",
+     "saluda",
      "cintura"
     ],
     [
-     0.5,
+     0.32,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.68,
      "abre",
      "abre"
     ]
@@ -45,61 +50,13 @@
    "saltos": [
     [
      "tito",
-     0.8
+     0.86
     ]
    ]
   },
   {
    "fondo": "runa_avenida",
    "corre": -350,
-   "carteles": [
-    [
-     0,
-     {
-      "tipo": "texto",
-      "lineas": [
-       "SOY TITO,",
-       "EL HERMANO DE PEPA"
-      ],
-      "cuerpo": 88
-     }
-    ],
-    [
-     0.62,
-     {
-      "tipo": "texto",
-      "lineas": [
-       "HOY TE",
-       "CUENTO YO"
-      ],
-      "cuerpo": 138
-     }
-    ]
-   ],
-   "tito": [
-    [
-     0,
-     "suelta",
-     "pecho"
-    ],
-    [
-     0.36,
-     "presenta",
-     "cintura"
-    ],
-    [
-     0.64,
-     "cintura",
-     "pecho"
-    ],
-    [
-     0.86,
-     "abre",
-     "abre"
-    ]
-   ]
-  },
-  {
    "carteles": [
     [
      0,

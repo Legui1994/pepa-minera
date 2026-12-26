@@ -138,6 +138,8 @@ python3 pipeline/video_pepa3d.py armar CARPETA publish/ID/short.mp4
 
 Próximas etapas, según las correcciones de Legui: 2) más gestos y utilería (pico, linterna, papeles); 3) Tito y Pepita con el mismo sistema; 4) escenas con dos personajes.
 **Noticias con Pepa sola (formato rápido, sin caminata, pedido de Legui 26/12):** `pipeline/pepa_presenta.py voz|ver|video episodes/ID.json`. Pepa arranca de frente; habla solo con frases guardadas de su voz real y el resto lo explica con gestos y carteles. Ejemplo: `episodes/2026-12-26-feriado-doble.json`.
+**Cómo arranca cada video (regla de Legui, 26/12):** nada de presentaciones. Tito, Pepita y Pepa ya son conocidos: no decir quiénes son ni que Pepa salió a buscar información. Un saludo cortito según el momento (hasta Reyes, "¡Hola, felices fiestas!"; después "¡Hola, buenas noches!", "La noticia de hoy", "Lo último") y directo a la noticia. El cartel del primer segundo ya es la noticia.
+
 **Tito y Pepita con el mismo esqueleto (vigente desde el 26/12):** `pipeline/familia.py ficha hoja.jpg` muestra a los tres en todos los ángulos; `familia.usar('tito'|'pepita')` elige quién se dibuja. Noticia contada por los dos, con voz gratis completa:
 
 ```bash
