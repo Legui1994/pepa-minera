@@ -1,4 +1,4 @@
-"""Fondos: cancha_barrio, playa_dique, rio_puente_viejo, canal_agua y playa_rio."""
+"""Fondos: cancha_barrio, playa_dique, rio_puente_viejo, canal_agua, playa_rio y mochila_libreta."""
 import math, random, sys, os
 import numpy as np
 from multiprocessing import Pool
@@ -101,6 +101,22 @@ def playa():
         P = [(x + k * u * math.cos(t), y + k * u * math.sin(t) + 110 * u * u) for u in np.linspace(0, 1, 14)]; up = [(a, c - 26 * math.sin(math.pi * u ** .8)) for (a, c), u in zip(P, np.linspace(0, 1, 14))]; dn = [(a, c + 20 * math.sin(math.pi * u ** .8)) for (a, c), u in zip(P, np.linspace(0, 1, 14))]; pol(d, up + dn[::-1], (66, 132, 70), 6); ln(d, P, (36, 88, 50), 4)
     [el(d, x + o, y + 16, 16, 17, (140, 86, 50), 5) for o in (-15, 15)]
     pegar(b, L); N.grano(b, 'playa_rio')
+def mochila():
+    b = Image.open(B + 'runa_vereda.png').convert('RGB').resize((W, H), Image.LANCZOS).convert('RGBA'); brillo(b, [(290, 1226, 270, 34)], (30, 18, 14, 180), 14); L, d = capa()
+    AZ, OS, RO, AM, TE = (56, 112, 168), (38, 80, 128), (206, 60, 48), (244, 190, 70), (44, 140, 132)
+    for x, c in ((178, AM), (222, RO)):   # lapices que asoman
+        rr(d, x, 700, x + 30, 860, 3, c); pol(d, [(x, 702), (x + 30, 702), (x + 15, 654)], (240, 214, 170), 5); pol(d, [(x + 10, 672), (x + 20, 672), (x + 15, 654)], INK, 1)
+    pol(d, [(262, 726), (346, 690), (376, 800), (290, 840)], TE); ln(d, [(284, 742), (340, 718)], CR, 8)
+    d.arc([200 * S, 716 * S, 300 * S, 850 * S], 180, 360, fill=INK, width=24 * S); d.arc([205 * S, 721 * S, 295 * S, 845 * S], 180, 360, fill=OS, width=13 * S)
+    rr(d, 84, 790, 420, 1226, 92, AZ, 8); rr(d, 62, 1010, 112, 1190, 24, OS, 7); rr(d, 392, 1010, 442, 1190, 24, OS, 7)
+    d.arc([112 * S, 820 * S, 392 * S, 1120 * S], 186, 354, fill=INK, width=9 * S); rr(d, 124, 1010, 380, 1196, 34, RO, 7); ln(d, [(140, 1056), (364, 1056)], INK, 8); rr(d, 238, 1048, 266, 1094, 8, AM, 5)
+    P = [(252 + (46 if i % 2 == 0 else 19) * math.sin(i * math.pi / 5), 926 - (46 if i % 2 == 0 else 19) * math.cos(i * math.pi / 5)) for i in range(10)]; pol(d, P, AM, 6)
+    t = math.radians(-9); c, s = math.cos(t), math.sin(t); f = lambda x, y: (452 + x * c - y * s, 1130 + x * s + y * c)   # libreta sanitaria
+    pol(d, [f(-92, -118), f(100, -118), f(100, 126), f(-92, 126)], CR, 7); pol(d, [f(-104, -126), f(88, -126), f(88, 118), f(-104, 118)], TE, 7); pol(d, [f(-104, -126), f(-78, -126), f(-78, 118), f(-104, 118)], (30, 104, 98), 5)
+    x, y = f(6, -42); el(d, x, y, 50, 50, CR, 6)
+    for a, e in ((30, 10), (10, 30)): d.polygon(q([f(6 - a, -42 - e), f(6 + a, -42 - e), f(6 + a, -42 + e), f(6 - a, -42 + e)]), fill=RO)
+    for v, w in ((40, 62), (66, 62), (92, 36)): ln(d, [f(6 - w, v), f(6 + w, v)], CR, 9)
+    pegar(b, L); N.grano(b, 'mochila_libreta')
 def uno(n): globals()[n]()
 if __name__ == '__main__':
     with Pool(4) as p: p.map(uno, sys.argv[1:] or ['cancha', 'dique', 'rio', 'canal', 'playa'])
