@@ -101,3 +101,20 @@ Guía completa (cómo conectar cada red, seguridad, límites): [docs/automatizac
 ## Pepa articulada (prueba)
 
 `python3 pipeline/pepa_viva.py salida.mp4`: Pepa camina, saluda, presenta una tarjeta y salta sobre la mina en capas con profundidad. Con `salida.jpg 1,2,3` saca cuadros sueltos. 0 créditos.
+
+## Pepa en 3D (etapa 1)
+
+Pepa se dibuja en 3D y el fondo sigue siendo **2D retro**. No gasta créditos.
+
+- `pipeline/pepa3d.py`: modelo de Pepa en Blender (`bpy`): cuerpo con la silueta original, casco, guantes, botas, párpados, cejas y boca. Las manos se orientan con dos flechas (dedos y palma) y la derecha es el espejo de la izquierda: el pulgar siempre queda del lado correcto. Los brazos tienen codo y largo fijo.
+- `pipeline/video_pepa3d.py`: actuación, bocas (Rhubarb), fondo en capas, sombra, textos y sonido.
+
+```bash
+uv venv --python 3.13 b3 && uv pip install --python b3/bin/python bpy scikit-image opencv-python-headless pillow scipy
+b3/bin/python pipeline/video_pepa3d.py prueba CARPETA lamina.jpg 1,3,5      # poses en baja, para revisar
+b3/bin/python pipeline/video_pepa3d.py dibujar CARPETA 0 2                  # y otra vez con 1 2, en paralelo (retoma si se corta)
+python3 pipeline/video_pepa3d.py armar CARPETA publish/ID/short.mp4
+```
+
+Próximas etapas, según las correcciones de Legui: 2) más gestos y utilería (pico, linterna, papeles); 3) Tito y Pepita con el mismo sistema; 4) escenas con dos personajes.
+Voz original de Pepa: `assets/voces/pepa_hola_san_juan.mp3` y las frases reutilizables de `audio/vicuna.wav`.
