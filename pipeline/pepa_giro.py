@@ -16,6 +16,7 @@ OJO1, OJO2 = A3((268, 192, .72, .98), (264, 196, .74, .98), (174, 187, 1, 1)), A
 LAB1 = A3([(306, 260), (288, 268), (266, 265), (249, 250)], [(316, 258), (297, 264), (274, 262), (252, 249)], [(256, 260), (232, 270), (192, 271), (167, 258)])
 LAB2 = A3([(249, 250), (258, 279), (278, 291), (296, 289), (305, 277)], [(252, 249), (262, 278), (283, 294), (304, 292), (316, 280)], [(167, 258), (185, 290), (212, 302), (238, 292), (256, 260)])
 CAS = A3((202, 114, 1.), (201, 116, .92), (196, 97, 0.))
+CEJ_G = (2.6, 5.6)   # grosor de cejas (Tito las tiene gruesas)
 def en(T, u): return T[0] + (T[1] - T[0]) * u * 2 if u < .5 else T[1] + (T[2] - T[1]) * (u * 2 - 1)
 @lru_cache(None)
 def tonos():   # color y retazo de cada faceta, fijos durante todo el giro
@@ -48,8 +49,8 @@ def cuerpo(cara, u, abre=0., ceja=0.):
     a = roca(round(u, 3)).copy(); al = a[..., 3:].copy() / 255; o1, o2 = en(OJO1, u), en(OJO2, u)
     if o2[2] > .14:
         s = ojo(cara, True, u > .8); den = np.zeros((H, W), np.uint8); cv2.fillPoly(den, [np.int32(np.round(en(SIL, u) * K * 16))], 255, cv2.LINE_AA, 4); den = cv2.erode(den, np.ones((3 * K, 3 * K), np.uint8))[..., None] / 255.; tp = np.zeros_like(a); F.pone(tp, s, (250, 187), o2[:2], o2[2], o2[3]); F.O.sobre(a, (tp * den).astype(np.float32))
-        if u > .62: q = en(CEJA, u) * V(-1, 1) * V(o2[2], o2[3]) + o2[:2] - V(0, ceja * 6); F.trazo(a, q, 2.6, 5.6)
-    F.pone(a, ojo(cara, False, True), (174, 187), o1[:2], o1[2], o1[3]); q = en(CEJA, u) * V(o1[2] if u > .5 else 1, 1) + o1[:2] - V(0, ceja * 6); F.trazo(a, q, 2.6, 5.6)
+        if u > .62: q = en(CEJA, u) * V(-1, 1) * V(o2[2], o2[3]) + o2[:2] - V(0, ceja * 6); F.trazo(a, q, *CEJ_G)
+    F.pone(a, ojo(cara, False, True), (174, 187), o1[:2], o1[2], o1[3]); q = en(CEJA, u) * V(o1[2] if u > .5 else 1, 1) + o1[:2] - V(0, ceja * 6); F.trazo(a, q, *CEJ_G)
     p = en(LAB1, u); b = en(LAB2, u)
     if abre > .04:
         ar = F.O.suave(p[::-1]); t = np.linspace(0, 1, len(b)); c0 = np.array([np.interp(t, np.linspace(0, 1, len(ar)), ar[:, k]) for k in (0, 1)]).T; ba = F.O.suave(c0 + (b - c0) * abre); m = np.zeros((H, W), np.uint8); l = m.copy(); cv2.fillPoly(m, [np.int32(np.round(np.vstack([ar, ba[::-1]]) * K * 16))], 255, cv2.LINE_AA, 4); c = c0[2] + (b[2] - c0[2]) * abre + V(4, 1); cv2.ellipse(l, (int(c[0] * K), int(c[1] * K)), (int(20 * K), int(13 * K * abre)), -8, 0, 360, 255, -1, cv2.LINE_AA); d = al * (m[..., None] / 255.); a[..., :3] = a[..., :3] * (1 - d) + V(*INK) * d; d = d * (l[..., None] / 255.); a[..., :3] = a[..., :3] * (1 - d) + V(226, 84, 66) * d

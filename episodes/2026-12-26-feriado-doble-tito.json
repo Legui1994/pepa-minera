@@ -1,0 +1,451 @@
+{
+ "id": "2026-12-26-feriado-doble-tito",
+ "entra": 3,
+ "cola": 2.0,
+ "frases": [
+  {
+   "fondo": "navidad_calle",
+   "corre": 150,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿TRABAJASTE",
+       "EN NAVIDAD?"
+      ],
+      "cuerpo": 128
+     }
+    ],
+    [
+     0.5,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "ESE DÍA SE",
+       "PAGA DOBLE"
+      ],
+      "cuerpo": 138
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ],
+   "saltos": [
+    [
+     "tito",
+     0.8
+    ]
+   ]
+  },
+  {
+   "fondo": "runa_avenida",
+   "corre": -350,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "SOY TITO,",
+       "EL HERMANO DE PEPA"
+      ],
+      "cuerpo": 88
+     }
+    ],
+    [
+     0.62,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "HOY TE",
+       "CUENTO YO"
+      ],
+      "cuerpo": 138
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "suelta",
+     "pecho"
+    ],
+    [
+     0.36,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.64,
+     "cintura",
+     "pecho"
+    ],
+    [
+     0.86,
+     "abre",
+     "abre"
+    ]
+   ]
+  },
+  {
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "25/12 Y 1/1",
+      "valor": "Se pagan doble",
+      "abajo": "Si los trabajás, cobrás el día más otro igual",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "cintura",
+     "presenta"
+    ],
+    [
+     0.78,
+     "abre",
+     "abre"
+    ]
+   ]
+  },
+  {
+   "fondo": "gondola_super",
+   "corre": 0,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿CÓMO SACO",
+       "LA CUENTA?"
+      ],
+      "cuerpo": 126
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "suelta",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ],
+    [
+     0.3,
+     "abre",
+     "abre"
+    ]
+   ]
+  },
+  {
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "SI COBRÁS POR MES",
+      "valor": "Tu sueldo ÷ 25",
+      "abajo": "El bruto. Eso te suman por cada feriado trabajado",
+      "color": "cobre"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.3,
+     "presenta",
+     "suelta"
+    ],
+    [
+     0.65,
+     "lado",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "EJEMPLO",
+      "valor": "+ $40.000",
+      "abajo": "por feriado, con un sueldo bruto de $1.000.000",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "arriba",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0.6,
+     "arriba",
+     "arriba"
+    ]
+   ],
+   "saltos": [
+    [
+     "tito",
+     0.55
+    ],
+    [
+     "pepita",
+     0.7
+    ]
+   ]
+  },
+  {
+   "fondo": "navidad_calle",
+   "corre": 170,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿Y EL 24",
+       "Y EL 31?"
+      ],
+      "cuerpo": 138
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "suelta"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "¡OJO!",
+      "valor": "24 y 31: no",
+      "abajo": "Se pagan normal, salvo que tu convenio diga otra cosa",
+      "color": "rojo"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.4,
+     "lado",
+     "suelta"
+    ],
+    [
+     0.7,
+     "presenta",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ]
+  },
+  {
+   "fondo": "colectivo_calle",
+   "corre": 265,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿Y SI NO ME",
+       "LO PAGARON?"
+      ],
+      "cuerpo": 126
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "abre",
+     "abre"
+    ]
+   ]
+  },
+  {
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "QUÉ HACER",
+      "valor": "Mirá tu recibo",
+      "abajo": "¿No está? Preguntá en tu trabajo o en tu gremio",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.4,
+     "cintura",
+     "pecho"
+    ],
+    [
+     0.72,
+     "lado",
+     "suelta"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "fondo": "mina_sanjuan",
+   "corre": 0,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "PASALO A QUIEN",
+       "TRABAJA EL 1/1"
+      ],
+      "cuerpo": 108
+     }
+    ],
+    [
+     1.02,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "SEGUÍ A",
+       "PEPA MINERA"
+      ],
+      "cuerpo": 132
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.8,
+     "saluda",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "abre",
+     "abre"
+    ],
+    [
+     0.8,
+     "saluda",
+     "cintura"
+    ]
+   ],
+   "saltos": [
+    [
+     "pepita",
+     0.1
+    ],
+    [
+     "tito",
+     1.05
+    ]
+   ]
+  }
+ ]
+}

@@ -39,7 +39,7 @@ def muneca(t):   # sonrisa abierta al festejar y en los momentos marcados
 @lru_cache(8)
 def fondo(n):   # llena el alto con un poco de aire para el paneo
     a = cv2.imread(R + f'assets/backgrounds/{n}.png')[..., ::-1]; k = max(H * 1.06 / a.shape[0], W * 1.08 / a.shape[1]); return cv2.resize(a, None, fx=k, fy=k, interpolation=cv2.INTER_CUBIC)
-def cuadro(f):
+def escena(f):
     t = f / FPS; so_ = Vv.sobre; i = max(k for k, b in enumerate(E['fondos']) if b[0] <= t + 1e-6); a0, n, dx = E['fondos'][i]; b0 = E['fondos'][i + 1][0] if i + 1 < len(E['fondos']) else E['dur']; u = (t - a0) / (b0 - a0); z = 1.0 + .045 * u + .05 * (1 - sm(0, .3, t - a0)); a = fondo(n); h, w = a.shape[:2]
     x = np.clip((w - W) / 2 + dx + (14 * u - 7), 0, w - W); fr = cv2.warpAffine(a, np.float32([[z, 0, W / 2 - z * (x + W / 2)], [0, z, GY - z * (h - H * .04 - H + GY)]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
     im = Image.new('RGBA', (W, H)); wv = math.sin(t * 2.2)
@@ -47,7 +47,9 @@ def cuadro(f):
         if c['de'] <= t < c['a']:
             s = Z.back(cl((t - c['de']) / .26)); al = cl((c['a'] - t) / .08)
             Z.put(im, Z.outlined(tuple(c['lineas']), c.get('cuerpo', 126), tuple(c.get('oro', [1]))), W / 2, 365, s, wv, al) if c['tipo'] == 'texto' else Z.put(im, Z.tarjeta(c['arriba'], c['valor'], c['abajo'], dict(teal=Z.TEAL, rojo=Z.RED, cobre=Z.COPPER)[c.get('color', 'teal')]), W / 2, 390, s, wv * .5, al)
-    so_(fr, Vv.pre(np.array(im))); e = 1.0 + .03 * u; p = Vv.pre(muneca(t).astype(np.uint8)); y = salto(t) * PX
+    so_(fr, Vv.pre(np.array(im))); return fr, u
+def cuadro(f):
+    t = f / FPS; so_ = Vv.sobre; fr, u = escena(f); e = 1.0 + .03 * u; p = Vv.pre(muneca(t).astype(np.uint8)); y = salto(t) * PX
     pj = cv2.warpAffine(p, np.float32([[e, 0, W / 2 - e * CW / 2], [0, e, GY - e * (CH - PISO)]]), (W, H)); el = np.zeros((H, W), np.float32); k = 1 - y / 260; cv2.ellipse(el, (W // 2, GY - 2), (int(265 * k), int(38 * k)), 0, 0, 360, .5 * k, -1, cv2.LINE_AA); el = cv2.GaussianBlur(el, (0, 0), 9)[..., None]; fr = fr * (1 - el) + el * np.array((44, 26, 24), np.float32)
     for s in E['saltos']: Vv.polvo(fr, W / 2 - 120, GY - 6, (t - s - VU) / .6, 1.4, 40); Vv.polvo(fr, W / 2 + 120, GY - 6, (t - s - VU) / .6, 1.4, 41)
     so_(fr, pj); return Image.fromarray(fr.clip(0, 255).astype(np.uint8))
@@ -63,14 +65,16 @@ def voz():
 def sonido(o):
     ev = [(b[0], 'whoosh') for b in E['fondos'][1:]] + [(c['de'], 'pop') for c in E['carteles']] + [(s, 'boing') for s in E['saltos']] + [(s + VU, 'sello') for s in E['saltos']] + [(s, 'sello') for s in E.get('sellos', [])]
     m = AR.pista(ev, E['dur']); v = lee(f'audio/{E["id"]}.wav', AR.SR); v = np.pad(v, (0, max(0, len(m) - len(v))))[:len(m)]; n = AR.SR // 5; env = np.convolve(np.abs(v) > .02, np.ones(n) / n, 'same'); AR.guardar_wav(o, m * (.50 - .34 * np.clip(env * 2.5, 0, 1))[:, None] + v[:, None] * .95)
+def mira(o, T):
+    with Pool(4) as p: F = p.map(cuadro, [int(float(x) * FPS) for x in T.split(',')], 1)
+    n = 6; h = Image.new('RGB', (n * 320, math.ceil(len(F) / n) * 569)); [h.paste(q.resize((316, 562)), (i % n * 320, i // n * 569)) for i, q in enumerate(F)]; h.save(o, quality=92)
+def exporta():
+    D = R + f'publish/{E["id"]}'; os.makedirs(D, exist_ok=True)
+    with Pool(4) as p: L = p.map(tramo, [(k, 4) for k in range(4)])
+    open(R + 'build/_pp.txt', 'w').write(''.join(f"file '{x}'\n" for x in L)); sonido(R + 'build/_pp.wav')
+    subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', R + 'build/_pp.txt', '-i', R + 'build/_pp.wav', '-c:v', 'copy', '-af', 'acompressor=threshold=-20dB:ratio=3:attack=8:release=160:makeup=3,loudnorm=I=-14:TP=-1.5:LRA=7', '-ar', '44100', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', D + '/short.mp4']); [os.remove(x) for x in L]; print('listo')
 if __name__ == '__main__':
     cv2.setNumThreads(1); m = sys.argv[1]; carga(sys.argv[2])
     if m == 'voz': voz()
-    if m == 'ver':
-        with Pool(4) as p: F = p.map(cuadro, [int(float(x) * FPS) for x in sys.argv[4].split(',')])
-        n = 6; o = Image.new('RGB', (n * 320, math.ceil(len(F) / n) * 569)); [o.paste(q.resize((316, 562)), (i % n * 320, i // n * 569)) for i, q in enumerate(F)]; o.save(sys.argv[3], quality=92)
-    if m == 'video':
-        D = R + f'publish/{E["id"]}'; os.makedirs(D, exist_ok=True)
-        with Pool(4) as p: L = p.map(tramo, [(k, 4) for k in range(4)])
-        open(R + 'build/_pp.txt', 'w').write(''.join(f"file '{x}'\n" for x in L)); sonido(R + 'build/_pp.wav')
-        subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', R + 'build/_pp.txt', '-i', R + 'build/_pp.wav', '-c:v', 'copy', '-af', 'acompressor=threshold=-20dB:ratio=3:attack=8:release=160:makeup=3,loudnorm=I=-14:TP=-1.5:LRA=7', '-ar', '44100', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', D + '/short.mp4']); [os.remove(x) for x in L]; print('listo')
+    if m == 'ver': mira(sys.argv[3], sys.argv[4])
+    if m == 'video': exporta()
