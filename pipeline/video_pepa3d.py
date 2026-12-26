@@ -51,8 +51,8 @@ def pose(t):
         q = (r + k) % 2
         if q < 1: z, y, p = A * (1 - 2 * q), 0, -24 * max(0, 1 - q * 6) + 30 * max(0, (q - .72) / .28)
         else: u = q - 1; z, y, p = A * (-1 + 2 * sm(0, 1, u)), .36 * math.sin(u * math.pi) ** .9, 30 * (1 - u * 2.2) if u < .5 else -24 * (u - .5) * 2 - 3
-        sg = 1 if l == 'i' else -1; v = alto_salto(t) / .72; qx = sg * (.50 + .10 * v); e['pie_' + l] = (sg * .34 * an + qx * (1 - an), y * an + .0, z * an); e['g' + l] = sg * (6 * an + 28 * (1 - an) + 12 * v); e['t' + l] = p * an + 34 * v
-    ac = fuerza(t); e['alto'] = (.10 * abs(math.sin(r * math.pi)) - .07) * an + .012 * math.sin(t * 3.1) * (1 - an) + .045 * ac
+        sg = 1 if l == 'i' else -1; v = alto_salto(t) / .72; qx = sg * (.50 + .10 * v); e['pie_' + l] = (sg * .34 * an + qx * (1 - an), y * an + .0, z * an); e['g' + l] = sg * (6 * an + 28 * (1 - an) + 12 * v); e['t' + l] = p * an + 14 * v
+    e['y'] = alto_salto(t); ac = fuerza(t); e['alto'] = (.10 * abs(math.sin(r * math.pi)) - .07) * an + .012 * math.sin(t * 3.1) * (1 - an) + .045 * ac
     e['incl'] = 7 * an + float(canal(t, [(-1, 1, 0), (LLEGA, .2, -6), (LLEGA + .22, .3, 0), (6.5, .3, -4), (7.95, .25, 9), (8.85, .3, 0), (11.8, .3, 5), (12.85, .12, 10), (13.05, .1, -5), (13.6, .25, 0)]))
     e['rol'] = 4.5 * math.sin(r * math.pi) * an + (1 - an) * (1.6 * math.sin(t * 2.3)) + float(canal(t, [(-1, 1, 0), (2.45, .3, 5), (4.15, .3, -4), (5.2, .3, 0), (6.5, .3, 6), (7.95, .25, 0), (9.85, .25, -6), (10.62, .25, 6), (11.28, .25, 0), (11.8, .3, -5), (12.9, .15, 0), (13.6, .3, 5)]))
     ap = .14 * sm(SALTO - .22, SALTO - .06, t) * (1 - sm(SALTO - .05, SALTO + .04, t)) - .08 * sm(SALTO - .02, SALTO + .05, t) * (1 - sm(SALTO + .12, SALTO + .4, t)); u = t - SALTO - VUELO; ap += .15 * math.exp(-8 * u) * math.cos(19 * u) if u > 0 else 0; u = t - LLEGA; ap += .06 * math.exp(-7 * u) * math.sin(18 * u) if u > 0 else 0; ap += an * .03 * math.cos(2 * r * math.pi); e['ap'] = ap - .025 * ac
@@ -86,11 +86,11 @@ W, H, GY, ESC = 1080, 1920, 1500, 1.0; AVANCE = PASOS * 2 * A * PX
 def cam_(t): return 25 + 150 * sm(0, LLEGA + .1, t), 1.055 + .06 * sm(2.5, 4.2, t) - .05 * sm(5.1, 5.6, t) + .07 * sm(6.4, 7.6, t) - .06 * sm(8.8, 9.8, t) + .05 * sm(12.9, 13.5, t)
 @lru_cache(2)
 def suelo(): y, x = np.mgrid[:H:8, :W:8].astype(np.float32); return cv2.resize(np.clip(1.07 - .27 * (((x - 620) / 900) ** 2 + ((y - 850) / 1400) ** 2), .72, 1.1), (W, H))[..., None]
-TX = [(0.15, 2.4, ('¿QUIÉN LLEGÓ', 'A LA MINA?'), (1,), 122, 0), (2.5, 4.25, ('¡HOLA,', 'SAN JUAN!'), (1,), 146, 0), (4.35, 5.32, ('SOY', 'PEPA MINERA'), (1,), 132, 0), (5.36, 6.5, ('Y TE CUENTO', 'TODO'), (1,), 132, 0), (9.0, 9.95, ('SEGUÍ A', 'PEPA MINERA'), (1,), 132, 0), (10.02, 10.76, ('TIKTOK',), (0,), 150, 110), (10.82, 11.38, ('INSTAGRAM',), (0,), 140, -60), (11.42, 11.88, ('YOUTUBE',), (0,), 150, 0), (11.92, 14.9, ('¡NO TE PIERDAS', 'LA PRÓXIMA!'), (1,), 116, 0)]
+TX = [(0.15, 2.4, ('¿QUIÉN LLEGÓ', 'A LA MINA?'), (1,), 122, 0), (2.5, 4.25, ('¡HOLA,', 'SAN JUAN!'), (1,), 146, 0), (4.35, 5.32, ('SOY', 'PEPA MINERA'), (1,), 132, 0), (5.36, 6.5, ('Y TE CUENTO', 'TODO'), (1,), 132, 0), (9.0, 9.95, ('SEGUÍ A', 'PEPA MINERA'), (1,), 132, 0), (10.02, 10.76, ('TIKTOK',), (0,), 150, 110), (10.82, 11.38, ('INSTAGRAM',), (0,), 140, -15), (11.42, 11.88, ('YOUTUBE',), (0,), 150, 0), (11.92, 14.9, ('¡NO TE PIERDAS', 'LA PRÓXIMA!'), (1,), 116, 0)]
 def cuadro(a):
     f, D = a; t = f / FPS; V = Vv; K = V.K; C = V.capas(); cam, z = cam_(t); so_ = V.sobre; FX, FY = V.FX, V.FY
     fr = cv2.resize(C['sky'][:, :W], (W, H)).copy()
-    for k, n in enumerate(C['nubes']): so_(fr, V.ver(n, cam, z, .12, dx=(26 if k == 0 else 34) * (t - 3), dy=(-14 if k else -22)))
+    for k, n in enumerate(C['nubes']): so_(fr, V.ver(n, cam, z, .12, dx=(14 if k == 0 else 19) * (t - 3), dy=(-14 if k else -22)))
     so_(fr, V.ver(C['cerros'], cam, z, .4, borde=cv2.BORDER_REPLICATE)); so_(fr, V.ver_piso(C['mina'], cam, z))
     dxi = -34 + 20 * t; av = dxi * K; ea = 1 - .0011 * max(0, dxi); zz = 1.055 + (z - 1.055) * .88; s = 180 + (cam - 180) * .88; tx, ty = 110 * K + av, 745 * K - av * (.10 if av < 0 else .27) + 107 * K * (1 - ea) + 2 * math.sin(t * 23); qx, qy = (tx - s - FX) * zz + FX, (ty - FY) * zz + FY
     for j in range(7): u = (t * .9 + j / 7) % 1; V.polvo(fr, qx + 30 * zz - 130 * u, qy + 158 * zz * ea, u, 1.0, j)
