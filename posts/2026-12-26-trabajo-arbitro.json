@@ -1,0 +1,191 @@
+{
+ "id": "2026-12-26-trabajo-arbitro",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "sorprendida",
+   "pose_height": 560,
+   "pose_dx": 235,
+   "kicker": "SAN JUAN · TRABAJO",
+   "title": [
+    "Hasta",
+    "*$120.000*",
+    "por partido"
+   ],
+   "title_size": 124,
+   "sub": "El oficio que crece: ser árbitro",
+   "background": "cancha_barrio"
+  },
+  {
+   "type": "points",
+   "kicker": "CUÁNTO SE COBRA",
+   "title": "Los números que dio la escuela",
+   "bullets": [
+    {
+     "text": "Primera, en liga oficial: de $110.000 a $120.000 por partido"
+    },
+    {
+     "text": "Inferiores: de $80.000 a $100.000 por una jornada de 4 o 5 partidos"
+    },
+    {
+     "text": "Con partidos todos los fines de semana: cerca de $700.000 u $800.000 por mes"
+    },
+    {
+     "text": "Cambia según la liga, la categoría y cuántos partidos te toquen"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 37,
+   "source": "Fuente: Tiempo de San Juan (17 y 26/12), con datos de la Escuela Provincial de Arbitraje",
+   "bg": "cancha_barrio"
+  },
+  {
+   "type": "points",
+   "kicker": "LA ESCUELA",
+   "title": "Se estudia gratis",
+   "bullets": [
+    {
+     "text": "Es para mayores de 18, de los 19 departamentos"
+    },
+    {
+     "text": "Empieza en marzo y dura casi todo el año"
+    },
+    {
+     "text": "Hay clases presenciales, virtuales y práctica en la cancha"
+    },
+    {
+     "text": "Fútbol, futsal, básquet, vóley, hockey, handball y rugby"
+    },
+    {
+     "text": "Este año egresaron 380 personas"
+    }
+   ],
+   "pose": "festejando",
+   "pose_height": 340,
+   "bullet_size": 37,
+   "source": "Fuente: Tiempo de San Juan (17 y 26/12), con datos de la Escuela Provincial de Arbitraje",
+   "bg": "cancha_barrio"
+  },
+  {
+   "type": "versus",
+   "kicker": "SIN VUELTAS",
+   "title": "¿Me conviene?",
+   "left": {
+    "title": "A favor",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Unos 25 alumnos ya cobraron antes de terminar",
+     "Se combina con otro trabajo",
+     "Hay partidos en varios departamentos"
+    ]
+   },
+   "right": {
+    "title": "Tené en cuenta",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "El curso no te asegura un puesto",
+     "Después hay pruebas físicas y técnicas",
+     "Se trabaja los fines de semana"
+    ]
+   },
+   "pose": "pensando",
+   "pose_height": 340,
+   "source": "Fuente: Tiempo de San Juan (17 y 26/12), con datos de la Escuela Provincial de Arbitraje",
+   "bg": "cancha_barrio"
+  },
+  {
+   "type": "points",
+   "kicker": "CÓMO ANOTARTE",
+   "title": "Preparate para 2027",
+   "bullets": [
+    {
+     "text": "La fecha de 2027 todavía no la encontramos publicada"
+    },
+    {
+     "text": "En 2025 y 2026 la inscripción abrió en febrero"
+    },
+    {
+     "text": "Mirá la web de la escuela: escuelaarbitroscasu.com.ar"
+    },
+    {
+     "text": "Seguí a la Secretaría de Deporte de San Juan"
+    },
+    {
+     "text": "La inscripción fue gratis: si te piden plata, desconfiá",
+     "warn": true
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 330,
+   "bullet_size": 37,
+   "source": "Fuentes: Diario Huarpe (21/2/2025), Gobierno de San Juan (23/2/2026) y Tiempo de San Juan",
+   "bg": "cancha_barrio"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Te animás a dirigir?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos qué deporte te gusta",
+    "Mandale esto a quien vive en la cancha"
+   ],
+   "bg": "cancha_barrio"
+  }
+ ],
+ "caption": "⚽ Hasta $120.000 por partido: el oficio que crece en San Juan es ser árbitro.\n\n💰 Cuánto se cobra, según la escuela\n• Primera, en liga oficial: $110.000 a $120.000 por partido\n• Inferiores: $80.000 a $100.000 por jornada de 4 o 5 partidos\n• Con partidos todos los fines de semana: cerca de $700.000 u $800.000 por mes\n\n🎓 La Escuela Provincial de Arbitraje\n• Es gratis y para mayores de 18\n• Empieza en marzo\n• Tiene clases presenciales y virtuales\n• Este año egresaron 380 personas\n\n⚠️ Ojo: el curso no asegura un puesto. Después hay evaluaciones y lo que cobrás depende de cuántos partidos te toquen.\n\n📝 La fecha de inscripción 2027 todavía no la encontramos publicada. En los últimos dos años abrió en febrero. Mirá escuelaarbitroscasu.com.ar y la Secretaría de Deporte.\n\n¿Qué deporte te gustaría dirigir? Contanos 👇\n\nFuentes: Tiempo de San Juan, Diario Huarpe y Gobierno de San Juan.\n\n#SanJuan #trabajo #arbitro #futbol #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Hasta $120.000 por partido. El oficio que crece: ser árbitro.",
+  "Pepa Minera. Los números que dio la escuela. Primera, en liga oficial: de $110.000 a $120.000 por partido. Inferiores: de $80.000 a $100.000 por una jornada de 4 o 5 partidos. Con partidos todos los fines de semana: cerca de $700.000 u $800.000 por mes. Cambia según la liga, la categoría y cuántos partidos te toquen.",
+  "Pepa Minera. Se estudia gratis. Es para mayores de 18, de los 19 departamentos. Empieza en marzo y dura casi todo el año. Hay clases presenciales, virtuales y práctica en la cancha. Fútbol, futsal, básquet, vóley, hockey, handball y rugby. Este año egresaron 380 personas.",
+  "Pepa Minera. ¿Me conviene? A favor: Unos 25 alumnos ya cobraron antes de terminar, Se combina con otro trabajo, Hay partidos en varios departamentos. Tené en cuenta: El curso no te asegura un puesto, Después hay pruebas físicas y técnicas, Se trabaja los fines de semana.",
+  "Pepa Minera. Preparate para 2027. La fecha de 2027 todavía no la encontramos publicada. En 2025 y 2026 la inscripción abrió en febrero. Mirá la web de la escuela: escuelaarbitroscasu.com.ar. Seguí a la Secretaría de Deporte de San Juan. La inscripción fue gratis: si te piden plata, desconfiá.",
+  "Pepa Minera. ¿Te animás a dirigir? Contanos qué deporte te gusta. Mandale esto a quien vive en la cancha."
+ ],
+ "fact_check": [
+  {
+   "claim": "Montos, 25 alumnos, no garantiza puesto",
+   "status": "atribuido a la escuela (una fuente)",
+   "sources": [
+    "https://www.tiempodesanjuan.com/deportes/el-boom-del-arbitraje-en-san-juan-el-oficio-que-seduce-a-cientos-de-sanjuaninos-ofrece-rapida-salida-laboral-y-puede-dejar-mas-de-100-000-por-dia_1798304476"
+   ]
+  },
+  {
+   "claim": "380 egresados, gratis, mayores de 18, marzo",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/deportes/el-boom-del-arbitraje-en-san-juan-el-oficio-que-seduce-a-cientos-de-sanjuaninos-ofrece-rapida-salida-laboral-y-puede-dejar-mas-de-100-000-por-dia_1798304476",
+    "https://www.tiempodesanjuan.com/deportes/la-escuela-provincial-de-arbitros-sumo-380-nuevos-egresados-en-nueve-disciplinas-deportivas_1797516604"
+   ]
+  },
+  {
+   "claim": "Inscripción en febrero, gratis, web",
+   "status": "ok (2025 leída; 2026 por buscador)",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/arranca-la-escuela-de-arbitros-en-san-juan-abrieron-las-inscripciones-202522118210",
+    "https://sisanjuan.gob.ar/23-deportes/2026-02-23/66330-se-realizo-el-lanzamiento-del-ciclo-2026-de-la-escuela-provincial-de-arbitraje"
+   ]
+  }
+ ],
+ "dropped": []
+}

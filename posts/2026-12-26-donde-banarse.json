@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-26-donde-banarse",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "festejando",
+   "pose_height": 560,
+   "pose_dx": 235,
+   "kicker": "SAN JUAN · VERANO",
+   "title": [
+    "¿Dónde te",
+    "podés",
+    "*bañar*?"
+   ],
+   "title_size": 128,
+   "sub": "Los 4 lugares con guardavidas",
+   "background": "playa_dique"
+  },
+  {
+   "type": "points",
+   "kicker": "DÓNDE SÍ",
+   "title": "Los 4 lugares habilitados",
+   "bullets": [
+    {
+     "text": "Dique Punta Negra: solo dentro de las boyas del embarcadero"
+    },
+    {
+     "text": "Dique Ullum: solo dentro de las boyas del embarcadero"
+    },
+    {
+     "text": "Cuesta del Viento, en Iglesia: en el sector delimitado"
+    },
+    {
+     "text": "Dique San Agustín, en Valle Fértil: en el sector autorizado"
+    },
+    {
+     "text": "También los clubes privados con boyas y guardavidas"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 350,
+   "bullet_size": 37,
+   "source": "Fuentes: Diario Huarpe, Tiempo de San Juan, Diario El Zonda y Canal 13 (25/12)",
+   "bg": "playa_dique"
+  },
+  {
+   "type": "points",
+   "kicker": "DÓNDE NO",
+   "title": "Acá está prohibido",
+   "bullets": [
+    {
+     "text": "Río San Juan: en todo su recorrido"
+    },
+    {
+     "text": "Playa Las Moras: cerrada por la crecida"
+    },
+    {
+     "text": "Canales de riego y cauces"
+    },
+    {
+     "text": "Cualquier otro lugar que no esté en la lista"
+    },
+    {
+     "text": "La multa puede llegar a $300.000, según el caso",
+     "warn": true
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 370,
+   "bullet_size": 39,
+   "source": "Fuentes: Diario Huarpe (12 y 25/12) y Diario El Zonda (25/12)",
+   "bg": "playa_dique"
+  },
+  {
+   "type": "points",
+   "kicker": "ANTES DE SALIR",
+   "title": "Llegá sabiendo esto",
+   "bullets": [
+    {
+     "text": "En Punta Negra hay menos playa: el dique creció"
+    },
+    {
+     "text": "En Ullum trabajaron para agrandar la playa pública"
+    },
+    {
+     "text": "Hacele caso al guardavidas y no pases las boyas"
+    },
+    {
+     "text": "No pierdas de vista a los chicos, ni un minuto"
+    },
+    {
+     "text": "Emergencias: 911"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 39,
+   "source": "Fuentes: Diario Huarpe (23 y 25/12) · consejos de Pepa",
+   "bg": "playa_dique"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Al agua!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿A cuál vas este verano?",
+   "wrap": 860,
+   "bullets": [
+    "Guardalo para el fin de semana",
+    "Mandalo al grupo de la familia"
+   ],
+   "bg": "playa_dique"
+  }
+ ],
+ "caption": "🏊 ¿Dónde te podés bañar en San Juan este verano? Hay 4 lugares públicos habilitados, con guardavidas.\n\n✅ Dónde sí\n• Dique Punta Negra: solo dentro de las boyas del embarcadero\n• Dique Ullum: solo dentro de las boyas del embarcadero\n• Cuesta del Viento, en Iglesia\n• Dique San Agustín, en Valle Fértil\nTambién los clubes privados que tengan boyas y guardavidas.\n\n🚫 Dónde no\n• Río San Juan, en todo su recorrido\n• Playa Las Moras: cerrada por la crecida\n• Canales de riego y cualquier lugar fuera de la lista\nLa multa puede llegar a $300.000, según el caso.\n\n👀 En Punta Negra hay menos playa porque creció el dique.\n\n🚨 Emergencias: 911\n\n📌 Guardalo para el fin de semana. ¿A cuál vas? 👇\n\nFuentes: Diario Huarpe, Tiempo de San Juan, Diario El Zonda y Canal 13.\n\n#SanJuan #verano #Ullum #PuntaNegra #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Dónde te podés bañar? Los 4 lugares con guardavidas.",
+  "Pepa Minera. Los 4 lugares habilitados. Dique Punta Negra: solo dentro de las boyas del embarcadero. Dique Ullum: solo dentro de las boyas del embarcadero. Cuesta del Viento, en Iglesia: en el sector delimitado. Dique San Agustín, en Valle Fértil: en el sector autorizado. También los clubes privados con boyas y guardavidas.",
+  "Pepa Minera. Acá está prohibido. Río San Juan: en todo su recorrido. Playa Las Moras: cerrada por la crecida. Canales de riego y cauces. Cualquier otro lugar que no esté en la lista. La multa puede llegar a $300.000, según el caso.",
+  "Pepa Minera. Llegá sabiendo esto. En Punta Negra hay menos playa: el dique creció. En Ullum trabajaron para agrandar la playa pública. Hacele caso al guardavidas y no pases las boyas. No pierdas de vista a los chicos, ni un minuto. Emergencias: 911.",
+  "Pepa Minera. ¿A cuál vas este verano? Guardalo para el fin de semana. Mandalo al grupo de la familia."
+ ],
+ "fact_check": [
+  {
+   "claim": "4 lugares y prohibición del río",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/navidad-con-calor-cuales-son-los-lugares-habilitados-para-banarse-en-san-juan-20261225085100",
+    "https://www.tiempodesanjuan.com/san-juan/verano-en-san-juan-cuales-son-los-cuatro-lugares-habilitados-para-banarse-y-disfrutar-del-agua_1798234073",
+    "https://www.diarioelzondasj.com.ar/locales/san-juan-habilito-cuatro-sectores-para-banistas-y-prohibio-el-rio-san-juan"
+   ]
+  },
+  {
+   "claim": "Las Moras cerrada",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/san-juan-refuerza-los-controles-en-rios-y-zonas-peligrosas-durante-el-verano-20261212095400"
+   ]
+  },
+  {
+   "claim": "Multa hasta $300.000",
+   "status": "atribuido a la Policía",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/entre-10-y-15-personas-por-fin-de-semana-desobedecen-los-controles-en-el-rio-san-juan-20261225145100"
+   ]
+  }
+ ],
+ "dropped": []
+}

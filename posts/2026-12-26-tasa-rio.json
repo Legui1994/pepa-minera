@@ -1,0 +1,180 @@
+{
+ "id": "2026-12-26-tasa-rio",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "sorprendida",
+   "pose_height": 560,
+   "pose_dx": 235,
+   "kicker": "VACACIONES 2027",
+   "title": [
+    "¿Vas a",
+    "*Río*? Hay",
+    "tasa nueva"
+   ],
+   "title_size": 122,
+   "sub": "Cuánto es y desde cuándo",
+   "background": "playa_rio"
+  },
+  {
+   "type": "timeline",
+   "kicker": "LA FECHA",
+   "title": "¿Desde cuándo se paga?",
+   "events": [
+    {
+     "year": "23 DIC",
+     "title": "Salió la ley",
+     "sub": "La publicó Río de Janeiro"
+    },
+    {
+     "year": "ENE Y FEB",
+     "title": "No se paga",
+     "sub": "Si viajás en el verano, zafás",
+     "highlight": true
+    },
+    {
+     "year": "23 MAR",
+     "title": "Empieza el cobro",
+     "sub": "Justo antes de Semana Santa"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 370,
+   "source": "Fuentes: Diario Huarpe (26/12) y O Tempo, de Brasil (23/12)",
+   "bg": "playa_rio"
+  },
+  {
+   "type": "bars",
+   "kicker": "CUÁNTO SALE",
+   "title": "De 20 reales por día a 128 la semana",
+   "lead": "Por persona, en reales",
+   "bars": [
+    {
+     "name": "1 día",
+     "value": 20,
+     "label": "R$ 20"
+    },
+    {
+     "name": "4 días",
+     "value": 80,
+     "label": "R$ 80"
+    },
+    {
+     "name": "7 días",
+     "value": 128,
+     "label": "R$ 128",
+     "note": "es el máximo",
+     "hl": true
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 200,
+   "pose": "explicando",
+   "pose_height": 270,
+   "source": "Fuentes: Diario Huarpe (26/12) y O Tempo, de Brasil (23/12). El valor puede actualizarse",
+   "bg": "playa_rio"
+  },
+  {
+   "type": "versus",
+   "kicker": "¿A QUIÉN LE TOCA?",
+   "title": "Quién paga y quién no",
+   "left": {
+    "title": "Paga",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "Si dormís en hotel, hostal o posada",
+     "Si alquilás por una app",
+     "Si bajás de un crucero a pasear"
+    ]
+   },
+   "right": {
+    "title": "No paga",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Menores de 12 años",
+     "Quien vive en el estado de Río",
+     "Quien va a trabajar en un evento"
+    ]
+   },
+   "pose": "pensando",
+   "pose_height": 340,
+   "source": "Fuentes: Diario Huarpe (26/12) y O Tempo, de Brasil (23/12)",
+   "bg": "playa_rio"
+  },
+  {
+   "type": "points",
+   "kicker": "PARA NO COMPLICARTE",
+   "title": "Antes de reservar",
+   "bullets": [
+    {
+     "text": "Preguntá si la tasa ya está incluida en el precio"
+    },
+    {
+     "text": "La cobra el alojamiento, la app o el crucero"
+    },
+    {
+     "text": "Pasada la semana seguida, no se suma más"
+    },
+    {
+     "text": "Es para la ciudad de Río, no para todo Brasil"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 39,
+   "source": "Fuentes: Diario Huarpe (26/12) y O Tempo, de Brasil (23/12) · consejos de Pepa",
+   "bg": "playa_rio"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Buen viaje!",
+   "bubble_dy": 60,
+   "kicker": "TUS VACACIONES",
+   "title": "¿Brasil, Chile o San Juan?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos dónde pasás el verano",
+    "Mandale esto a quien ya sacó pasaje"
+   ],
+   "bg": "playa_rio"
+  }
+ ],
+ "caption": "🏖️ ¿Vas a Río de Janeiro? Desde el 23 de marzo de 2027 los turistas van a pagar una tasa nueva.\n\n💵 Cuánto sale, por persona\n• 1 día: 20 reales\n• 4 días: 80 reales\n• 7 días: 128 reales, y ahí se corta\n\n📅 Si viajás en enero o febrero, no la pagás.\n\n🧳 La pagan quienes se alojan en hoteles, hostales o alquileres por app, y quienes bajan de un crucero.\n\n🚫 No pagan los menores de 12 años, los que viven en el estado de Río ni quienes trabajan en un evento.\n\n👉 Es solo para la ciudad de Río, no para todo Brasil. Antes de reservar, preguntá si ya está incluida en el precio.\n\n¿Dónde pasás el verano? 👇\n\nFuentes: Diario Huarpe y O Tempo (Brasil).\n\n#vacaciones #Brasil #RioDeJaneiro #SanJuan #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Vas a Río? Hay tasa nueva. Cuánto es y desde cuándo.",
+  "Pepa Minera. ¿Desde cuándo se paga? 23 DIC: Salió la ley. La publicó Río de Janeiro ENE Y FEB: No se paga. Si viajás en el verano, zafás 23 MAR: Empieza el cobro. Justo antes de Semana Santa",
+  "Pepa Minera. De 20 reales por día a 128 la semana. Por persona, en reales. 1 día: R$ 20. 4 días: R$ 80. 7 días: R$ 128.",
+  "Pepa Minera. Quién paga y quién no. Paga: Si dormís en hotel, hostal o posada, Si alquilás por una app, Si bajás de un crucero a pasear. No paga: Menores de 12 años, Quien vive en el estado de Río, Quien va a trabajar en un evento.",
+  "Pepa Minera. Antes de reservar. Preguntá si la tasa ya está incluida en el precio. La cobra el alojamiento, la app o el crucero. Pasada la semana seguida, no se suma más. Es para la ciudad de Río, no para todo Brasil.",
+  "Pepa Minera. ¿Brasil, Chile o San Juan? Contanos dónde pasás el verano. Mandale esto a quien ya sacó pasaje."
+ ],
+ "fact_check": [
+  {
+   "claim": "Fecha, montos, exentos",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/brasil-cobrara-una-nueva-tasa-turistica-a-los-argentinos-que-vacacionen-en-rio-20261226123300",
+    "https://www.otempo.com.br/brasil/2026/12/23/turista-pagara-taxa-de-turismo-de-ate-r-20-no-rio-de-janeiro-em-2027",
+    "https://www.melhoresdestinos.com.br/taxa-turismo-rio-de-janeiro.html"
+   ]
+  }
+ ],
+ "dropped": []
+}

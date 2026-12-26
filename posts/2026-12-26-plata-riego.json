@@ -1,0 +1,197 @@
+{
+ "id": "2026-12-26-plata-riego",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "pensando",
+   "pose_height": 560,
+   "pose_dx": 235,
+   "kicker": "MINERÍA Y AGRO",
+   "title": [
+    "*$33.000*",
+    "*millones*",
+    "para el riego"
+   ],
+   "title_size": 116,
+   "sub": "¿Cuánto ya está hecho?",
+   "background": "canal_agua"
+  },
+  {
+   "type": "bars",
+   "kicker": "IGLESIA Y JÁCHAL",
+   "title": "La mayoría todavía no empezó",
+   "lead": "Fondos mineros 2024-2026, en millones de pesos",
+   "bars": [
+    {
+     "name": "Terminado",
+     "value": 3522,
+     "label": "$3.522"
+    },
+    {
+     "name": "En obra",
+     "value": 736,
+     "label": "$736"
+    },
+    {
+     "name": "En trámite",
+     "value": 20537,
+     "label": "$20.537",
+     "hl": true
+    },
+    {
+     "name": "Aprobado",
+     "value": 5197,
+     "label": "$5.197",
+     "note": "faltan papeles"
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 180,
+   "pose": "sorprendida",
+   "pose_height": 260,
+   "source": "Fuente: relevamiento de Tiempo de San Juan (26/12). Total: $29.992 millones",
+   "bg": "canal_agua"
+  },
+  {
+   "type": "points",
+   "kicker": "IGLESIA",
+   "title": "Los canales que más pierden",
+   "bullets": [
+    {
+     "text": "Se llegó a perder hasta la mitad del agua por filtraciones"
+    },
+    {
+     "text": "Canales Chita y Romo: 47 km para rehacer, ya licitados"
+    },
+    {
+     "text": "Son para unos 400 productores de Bella Vista y Tudcum"
+    },
+    {
+     "text": "Vicuña pone otros $450 millones para cambiar 209 compuertas y distribuidores"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 37,
+   "source": "Fuente: relevamiento de Tiempo de San Juan (26/12)",
+   "bg": "canal_agua"
+  },
+  {
+   "type": "points",
+   "kicker": "JÁCHAL",
+   "title": "Una terminada, dos en espera",
+   "bullets": [
+    {
+     "text": "Canal del Norte: puentes y pasantes terminados, $2.654 millones"
+    },
+    {
+     "text": "Azud Pachimoco: en trámite, $3.753 millones"
+    },
+    {
+     "text": "Defensas del río Shuclian: aprobadas, $1.205 millones"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 420,
+   "bullet_size": 41,
+   "source": "Fuente: relevamiento de Tiempo de San Juan (26/12)",
+   "bg": "canal_agua"
+  },
+  {
+   "type": "points",
+   "kicker": "CALINGASTA",
+   "title": "Casi todo es canal de tierra",
+   "bullets": [
+    {
+     "text": "El 97% de los canales no está impermeabilizado"
+    },
+    {
+     "text": "Los Azules y El Pachón pusieron más de $3.500 millones este año, por fuera de esos fondos"
+    },
+    {
+     "text": "4 desarenadores en Barreal, para frenar el barro"
+    },
+    {
+     "text": "Ayudarían a regar unas 3.400 hectáreas"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 37,
+   "source": "Fuentes: Tiempo de San Juan (26/12) y Minería y Desarrollo",
+   "bg": "canal_agua"
+  },
+  {
+   "type": "points",
+   "kicker": "DE DÓNDE SALE",
+   "title": "¿Quién pone la plata?",
+   "bullets": [
+    {
+     "text": "Las minas en producción aportan una parte de lo que exportan"
+    },
+    {
+     "text": "Va a un fondo para obras del departamento"
+    },
+    {
+     "text": "Las eligen el Gobierno, las empresas y la Cámara Minera"
+    },
+    {
+     "text": "En Calingasta es aporte directo de las empresas"
+    }
+   ],
+   "pose": "pensando",
+   "pose_height": 370,
+   "bullet_size": 39,
+   "source": "Fuente: relevamiento de Tiempo de San Juan (26/12)",
+   "bg": "canal_agua"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Llega bien el agua a tu finca?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos de qué zona sos",
+    "Mandale esto a un productor"
+   ],
+   "bg": "canal_agua"
+  }
+ ],
+ "caption": "🚜 Más de $33.000 millones de la minería para el riego en Iglesia, Jáchal y Calingasta. ¿Cuánto ya está hecho?\n\n📊 Fondos mineros en Iglesia y Jáchal: $29.992 millones\n• Terminado: $3.522 millones\n• En obra: $736 millones\n• En trámite: $20.537 millones\n• Aprobado, con papeles pendientes: $5.197 millones\n\n💧 Iglesia: van a rehacer 47 km de los canales Chita y Romo, para unos 400 productores. Vicuña suma $450 millones.\n\n🌱 Jáchal: el Canal del Norte ya está terminado. Pachimoco y las defensas del Shuclian esperan.\n\n🏔️ Calingasta: el 97% de los canales no está impermeabilizado. Los Azules y El Pachón pusieron más de $3.500 millones este año.\n\nDatos del relevamiento de Tiempo de San Juan.\n\n¿Llega bien el agua a tu finca? Contanos de qué zona sos 👇\n\n#SanJuan #mineria #riego #Calingasta #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. $33.000 millones para el riego. ¿Cuánto ya está hecho?",
+  "Pepa Minera. La mayoría todavía no empezó. Fondos mineros 2024-2026, en millones de pesos. Terminado: $3.522. En obra: $736. En trámite: $20.537. Aprobado: $5.197.",
+  "Pepa Minera. Los canales que más pierden. Se llegó a perder hasta la mitad del agua por filtraciones. Canales Chita y Romo: 47 km para rehacer, ya licitados. Son para unos 400 productores de Bella Vista y Tudcum. Vicuña pone otros $450 millones para cambiar 209 compuertas y distribuidores.",
+  "Pepa Minera. Una terminada, dos en espera. Canal del Norte: puentes y pasantes terminados, $2.654 millones. Azud Pachimoco: en trámite, $3.753 millones. Defensas del río Shuclian: aprobadas, $1.205 millones.",
+  "Pepa Minera. Casi todo es canal de tierra. El 97% de los canales no está impermeabilizado. Los Azules y El Pachón pusieron más de $3.500 millones este año, por fuera de esos fondos. 4 desarenadores en Barreal, para frenar el barro. Ayudarían a regar unas 3.400 hectáreas.",
+  "Pepa Minera. ¿Quién pone la plata? Las minas en producción aportan una parte de lo que exportan. Va a un fondo para obras del departamento. Las eligen el Gobierno, las empresas y la Cámara Minera. En Calingasta es aporte directo de las empresas.",
+  "Pepa Minera. ¿Llega bien el agua a tu finca? Contanos de qué zona sos. Mandale esto a un productor."
+ ],
+ "fact_check": [
+  {
+   "claim": "Montos y estado de obras",
+   "status": "atribuido a Tiempo de San Juan; suma verificada 29.992",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/iglesia-jachal-y-calingasta-la-mineria-vuelca-millones-para-mejorar-el-riego-del-agro-sanjuanino_1797988254"
+   ]
+  },
+  {
+   "claim": "97% sin impermeabilizar, 3.400 ha",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/iglesia-jachal-y-calingasta-la-mineria-vuelca-millones-para-mejorar-el-riego-del-agro-sanjuanino_1797988254",
+    "https://www.mineriaydesarrollo.com/noticias/2025/11/06/22654-glencore-pachon-entrego-estudios-al-gobierno-de-san-juan-para-modernizar-el-riego-en-calingasta"
+   ]
+  }
+ ],
+ "dropped": []
+}

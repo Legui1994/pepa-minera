@@ -1,0 +1,202 @@
+{
+ "id": "2026-12-26-volvio-el-rio",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "sorprendida",
+   "pose_height": 560,
+   "pose_dx": 235,
+   "kicker": "SARMIENTO · 25 DE MAYO",
+   "title": [
+    "Volvió",
+    "el *río*"
+   ],
+   "title_size": 150,
+   "sub": "Hacía al menos 15 años que no llegaba",
+   "background": "rio_puente_viejo"
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ PASÓ",
+   "title": "El agua llegó a Cochagual",
+   "bullets": [
+    {
+     "text": "El río San Juan llegó hasta la zona del Puente Viejo, sobre la ruta 246"
+    },
+    {
+     "text": "Es el límite entre Sarmiento y 25 de Mayo, a unos 3 km de Tupelí"
+    },
+    {
+     "text": "Por ahora no trae mucha agua"
+    },
+    {
+     "text": "Se espera que aumente en los próximos días"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 370,
+   "bullet_size": 39,
+   "source": "Fuentes: Diario Huarpe, 0264 Noticias y Canal 13 (26/12)",
+   "bg": "rio_puente_viejo"
+  },
+  {
+   "type": "timeline",
+   "kicker": "EL RECORRIDO",
+   "title": "Así fue bajando el agua",
+   "events": [
+    {
+     "year": "ANTES",
+     "title": "Calle Rodríguez y Alto de Sierra",
+     "sub": "Mucha gente fue a mirar"
+    },
+    {
+     "year": "CAUCETE",
+     "title": "Pasó bajo el puente",
+     "sub": "También después de 15 años"
+    },
+    {
+     "year": "MIÉ 23",
+     "title": "Lo esperaban en Cochagual",
+     "sub": "Hidráulica limpió el cauce antes"
+    },
+    {
+     "year": "AHORA",
+     "title": "Puente Viejo de Cochagual",
+     "sub": "Vecinos fueron a sacar fotos",
+     "highlight": true
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 310,
+   "source": "Fuentes: Diario Huarpe y 0264 Noticias (23 y 26/12)",
+   "bg": "rio_puente_viejo"
+  },
+  {
+   "type": "versus",
+   "kicker": "¿CUÁNTO HACÍA?",
+   "title": "Los medios no coinciden",
+   "left": {
+    "title": "15 años",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Diario Huarpe",
+     "Canal 13"
+    ]
+   },
+   "right": {
+    "title": "Más de 20",
+    "color": [
+     176,
+     92,
+     40
+    ],
+    "item_size": 36,
+    "items": [
+     "0264 Noticias"
+    ]
+   },
+   "pose": "pensando",
+   "pose_height": 340,
+   "source": "Fuentes: Diario Huarpe, 0264 Noticias y Canal 13 (26/12)",
+   "verdict": "Hacía mucho que no pasaba",
+   "bg": "rio_puente_viejo"
+  },
+  {
+   "type": "points",
+   "kicker": "SI VAS A MIRAR",
+   "title": "Que sea solo un lindo recuerdo",
+   "bullets": [
+    {
+     "text": "Miralo desde lejos y no bajes al cauce"
+    },
+    {
+     "text": "Bañarse está prohibido en todo el río"
+    },
+    {
+     "text": "El agua puede subir: no dejes el auto cerca"
+    },
+    {
+     "text": "Hacé caso a la Policía, que está en los cruces"
+    },
+    {
+     "text": "Emergencias: 911"
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 370,
+   "bullet_size": 39,
+   "source": "Fuentes: Diario Huarpe (25 y 26/12) · consejos de Pepa",
+   "bg": "rio_puente_viejo"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "kicker": "TU RECUERDO",
+   "title": "¿Te acordás del río con agua?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos qué hacías ahí de chico",
+    "Mandale esto a alguien de Sarmiento o 25 de Mayo"
+   ],
+   "bg": "rio_puente_viejo"
+  }
+ ],
+ "caption": "🌊 Volvió el río. El agua del río San Juan llegó a Cochagual, en el límite entre Sarmiento y 25 de Mayo.\n\n📍 Está en la zona del Puente Viejo, sobre la ruta 246, a unos 3 km de Tupelí.\n\n🗓️ ¿Hace cuánto no pasaba? Diario Huarpe y Canal 13 hablan de 15 años. 0264 Noticias dice que son más de 20.\n\n💧 Por ahora no trae mucha agua, pero se espera que aumente en los próximos días.\n\n⚠️ Si vas a mirar\n• Miralo desde lejos y no bajes al cauce\n• Bañarse está prohibido en todo el río\n• No dejes el auto cerca del agua\n• Emergencias: 911\n\n¿Te acordás del río con agua? Contanos qué hacías ahí de chico 👇\n\nFuentes: Diario Huarpe, 0264 Noticias y Canal 13.\n\n#SanJuan #RioSanJuan #Sarmiento #25deMayo #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Volvió el río. Hacía al menos 15 años que no llegaba.",
+  "Pepa Minera. El agua llegó a Cochagual. El río San Juan llegó hasta la zona del Puente Viejo, sobre la ruta 246. Es el límite entre Sarmiento y 25 de Mayo, a unos 3 km de Tupelí. Por ahora no trae mucha agua. Se espera que aumente en los próximos días.",
+  "Pepa Minera. Así fue bajando el agua. ANTES: Calle Rodríguez y Alto de Sierra. Mucha gente fue a mirar CAUCETE: Pasó bajo el puente. También después de 15 años MIÉ 23: Lo esperaban en Cochagual. Hidráulica limpió el cauce antes AHORA: Puente Viejo de Cochagual. Vecinos fueron a sacar fotos",
+  "Pepa Minera. Los medios no coinciden. 15 años: Diario Huarpe, Canal 13. Más de 20: 0264 Noticias.",
+  "Pepa Minera. Que sea solo un lindo recuerdo. Miralo desde lejos y no bajes al cauce. Bañarse está prohibido en todo el río. El agua puede subir: no dejes el auto cerca. Hacé caso a la Policía, que está en los cruces. Emergencias: 911.",
+  "Pepa Minera. ¿Te acordás del río con agua? Contanos qué hacías ahí de chico. Mandale esto a alguien de Sarmiento o 25 de Mayo."
+ ],
+ "fact_check": [
+  {
+   "claim": "Llegada, lugar, aumento esperado",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/el-rio-san-juan-llego-al-puente-en-cochagual-limite-entre-sarmiento-y-25-de-mayo-20261226150600",
+    "https://www.0264noticias.com.ar/noticias/2026/12/26/122232-el-rio-san-juan-volvio-a-llegar-al-puente-viejo-de-cochagual-luego-de-mas-de-dos-decadas",
+    "https://www.canal13sanjuan.com/municipales/sarmiento/tras-15-anos--el-rio-san-juan-volvio-a-sarmiento-y-sorprendio-a-los-vecinos_a6b2fd8f981a7620217414852"
+   ]
+  },
+  {
+   "claim": "15 o más de 20 años",
+   "status": "se muestran las dos versiones",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/el-rio-san-juan-llego-al-puente-en-cochagual-limite-entre-sarmiento-y-25-de-mayo-20261226150600",
+    "https://www.0264noticias.com.ar/noticias/2026/12/26/122232-el-rio-san-juan-volvio-a-llegar-al-puente-viejo-de-cochagual-luego-de-mas-de-dos-decadas",
+    "https://www.canal13sanjuan.com/municipales/sarmiento/tras-15-anos--el-rio-san-juan-volvio-a-sarmiento-y-sorprendio-a-los-vecinos_a6b2fd8f981a7620217414852"
+   ]
+  },
+  {
+   "claim": "No abundante",
+   "status": "atribuible a Canal 13",
+   "sources": [
+    "https://www.canal13sanjuan.com/municipales/sarmiento/tras-15-anos--el-rio-san-juan-volvio-a-sarmiento-y-sorprendio-a-los-vecinos_a6b2fd8f981a7620217414852"
+   ]
+  },
+  {
+   "claim": "Recorrido, limpieza, Caucete 15 años",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/el-rio-san-juan-llego-al-puente-en-cochagual-limite-entre-sarmiento-y-25-de-mayo-20261226150600",
+    "https://www.0264noticias.com.ar/noticias/2026/12/23/121912-hidraulica-preve-que-el-agua-del-rio-san-juan-llegue-este-miercoles-al-puente-cochagual-que-une-a-25-de-mayo-y-sarmiento"
+   ]
+  }
+ ],
+ "dropped": []
+}
