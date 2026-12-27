@@ -1,0 +1,236 @@
+{
+ "id": "2026-12-27-voladura",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "sorprendida",
+   "pose_height": 560,
+   "pose_dx": -265,
+   "kicker": "MINERÍA POR DENTRO",
+   "title": [
+    "Explota",
+    "*100 veces*",
+    "por segundo"
+   ],
+   "title_size": 124,
+   "sub": "Así es una voladura en una mina",
+   "background": "voladura_mina"
+  },
+  {
+   "type": "points",
+   "kicker": "¿PARA QUÉ SIRVE?",
+   "title": "Partir la roca, no buscar el oro",
+   "bullets": [
+    {
+     "text": "La montaña es demasiado dura para cargarla con una pala"
+    },
+    {
+     "text": "La voladura la rompe en pedazos que entran en un camión"
+    },
+    {
+     "text": "El metal ni se ve: se separa después, en la planta"
+    },
+    {
+     "text": "Cuanto mejor se parte la roca, menos cuesta molerla"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 350,
+   "bullet_size": 40,
+   "source": "Fuentes: Guía de voladuras en banco (Ministerio de Transición Ecológica de España) y Univ. del Azuay",
+   "bg": "voladura_pozos"
+  },
+  {
+   "type": "timeline",
+   "kicker": "PASO A PASO",
+   "title": "De la perforadora al camión",
+   "events": [
+    {
+     "year": "PASO 1",
+     "title": "Perforar",
+     "sub": "Una máquina hace pozos en fila"
+    },
+    {
+     "year": "PASO 2",
+     "title": "Cargar",
+     "sub": "Solo personal habilitado"
+    },
+    {
+     "year": "PASO 3",
+     "title": "Despejar",
+     "sub": "Salen personas y máquinas",
+     "highlight": true
+    },
+    {
+     "year": "PASO 4",
+     "title": "Disparar",
+     "sub": "A distancia y en secuencia"
+    },
+    {
+     "year": "PASO 5",
+     "title": "Revisar",
+     "sub": "Recién ahí se vuelve a entrar"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 290,
+   "source": "Fuentes: guía de voladuras de España y procedimientos de canteras",
+   "bg": "voladura_pozos"
+  },
+  {
+   "type": "points",
+   "kicker": "EL SECRETO",
+   "title": "No explota todo junto",
+   "bullets": [
+    {
+     "text": "Entre un pozo y otro pasan milésimas de segundo"
+    },
+    {
+     "text": "En Veladero contaban de 10 a 100 milésimas"
+    },
+    {
+     "text": "Así tiembla menos el suelo y la roca se parte mejor"
+    },
+    {
+     "text": "Una voladura normal tenía de 100 a 150 pozos"
+    },
+    {
+     "text": "Para vos es un solo ¡BUM!"
+    }
+   ],
+   "pose": "festejando",
+   "pose_height": 350,
+   "bullet_size": 39,
+   "source": "Fuentes: Diario de Cuyo, sobre Veladero (nota de 2009), y guía de España",
+   "bg": "voladura_pozos"
+  },
+  {
+   "type": "points",
+   "kicker": "LO MÁS IMPORTANTE",
+   "title": "Que no quede nadie cerca",
+   "bullets": [
+    {
+     "text": "Vigías cortan todos los caminos de acceso"
+    },
+    {
+     "text": "En algunas operaciones despejan más de 500 metros"
+    },
+    {
+     "text": "Después se espera y se revisa pozo por pozo"
+    },
+    {
+     "text": "A veces una carga no explota: por eso nadie entra antes del aviso"
+    },
+    {
+     "text": "¿Encontraste un explosivo? No lo toques, alejate y llamá al 911",
+     "warn": true
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 330,
+   "bullet_size": 37,
+   "source": "Fuentes: procedimientos de canteras y WorkSafe (Australia)",
+   "bg": "voladura_mina"
+  },
+  {
+   "type": "versus",
+   "kicker": "¿SABÍAS?",
+   "title": "Lo que se cree y lo que es",
+   "left": {
+    "title": "Se cree",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "Es una sola explosión gigante",
+     "El oro sale volando",
+     "Cualquier minero la hace"
+    ]
+   },
+   "right": {
+    "title": "La verdad",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Son más de cien pozos, uno atrás de otro",
+     "Solo se rompe la roca",
+     "Solo gente capacitada y habilitada"
+    ]
+   },
+   "pose": "guino",
+   "pose_height": 340,
+   "source": "Fuentes: Diario de Cuyo (2009) y guía de voladuras de España",
+   "bg": "voladura_mina"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡BUM!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Viste o sentiste alguna?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos dónde fue",
+    "¿Seguimos con el viaje del oro? Comentá \"ORO\""
+   ],
+   "bg": "voladura_mina"
+  }
+ ],
+ "caption": "💥 Explota 100 veces por segundo. Así es una voladura en una mina.\n\n1️⃣ Perforar: una máquina hace pozos en fila\n2️⃣ Cargar: solo personal habilitado\n3️⃣ Despejar: salen personas y máquinas\n4️⃣ Disparar: a distancia y en secuencia\n5️⃣ Revisar: recién ahí se vuelve a entrar\n\n🤫 El secreto: no explota todo junto. Entre un pozo y otro pasan milésimas de segundo. Así tiembla menos el suelo y la roca se parte mejor.\n\n🪨 ¿Y el oro? Ni se ve. La voladura solo rompe la roca. El metal se separa después, en la planta.\n\n⚠️ Si encontrás un explosivo, no lo toques. Alejate y llamá al 911.\n\n¿Viste o sentiste alguna voladura? Contanos dónde 👇\nY si querés que sigamos con el viaje del oro, comentá ORO.\n\nLos números de Veladero son de una nota de Diario de Cuyo de 2009.\n\nFuentes: Diario de Cuyo, guía de voladuras del Gobierno de España y WorkSafe.\n\n#Mineria #Voladura #SanJuan #Veladero #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Explota 100 veces por segundo. Así es una voladura en una mina.",
+  "Pepa Minera. Partir la roca, no buscar el oro. La montaña es demasiado dura para cargarla con una pala. La voladura la rompe en pedazos que entran en un camión. El metal ni se ve: se separa después, en la planta. Cuanto mejor se parte la roca, menos cuesta molerla.",
+  "Pepa Minera. De la perforadora al camión. PASO 1: Perforar. Una máquina hace pozos en fila PASO 2: Cargar. Solo personal habilitado PASO 3: Despejar. Salen personas y máquinas PASO 4: Disparar. A distancia y en secuencia PASO 5: Revisar. Recién ahí se vuelve a entrar",
+  "Pepa Minera. No explota todo junto. Entre un pozo y otro pasan milésimas de segundo. En Veladero contaban de 10 a 100 milésimas. Así tiembla menos el suelo y la roca se parte mejor. Una voladura normal tenía de 100 a 150 pozos. Para vos es un solo ¡BUM!.",
+  "Pepa Minera. Que no quede nadie cerca. Vigías cortan todos los caminos de acceso. En algunas operaciones despejan más de 500 metros. Después se espera y se revisa pozo por pozo. A veces una carga no explota: por eso nadie entra antes del aviso. ¿Encontraste un explosivo? No lo toques, alejate y llamá al 911.",
+  "Pepa Minera. Lo que se cree y lo que es. Se cree: Es una sola explosión gigante, El oro sale volando, Cualquier minero la hace. La verdad: Son más de cien pozos, uno atrás de otro, Solo se rompe la roca, Solo gente capacitada y habilitada.",
+  "Pepa Minera. ¿Viste o sentiste alguna? Contanos dónde fue. ¿Seguimos con el viaje del oro? Comentá \"ORO\"."
+ ],
+ "fact_check": [
+  {
+   "claim": "100 explosiones por segundo, 10 a 100 ms, 100 a 150 pozos (Veladero, 2009)",
+   "status": "atribuido (por buscador)",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/noticias/voladuras-100-explosiones-por-segundo-1013541.html",
+    "https://noalamina.org/argentina/san-juan/item/3017-veladero-a-100-explosiones-por-segundo"
+   ]
+  },
+  {
+   "claim": "Secuencia: mejor fragmentación y menos vibración",
+   "status": "ok",
+   "sources": [
+    "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/mineria/Explosivos/Guias/Guia_buenas_practicas_diseno_ejecucion_voladuras_banco.pdf",
+    "https://noalamina.org/argentina/san-juan/item/3017-veladero-a-100-explosiones-por-segundo"
+   ]
+  },
+  {
+   "claim": "Vigías, anillos de más de 500 m, revisión",
+   "status": "atribuido (por buscador)",
+   "sources": [
+    "https://www.linkedin.com/pulse/procedimiento-de-voladura-cielo-abierto-para-canteras-cervantes"
+   ]
+  },
+  {
+   "claim": "Cargas que detonan tarde",
+   "status": "ok (por buscador)",
+   "sources": [
+    "https://www.worksafe.wa.gov.au/publications/mines-safety-significant-incident-report-no-219-delayed-detonation-explosives-blast"
+   ]
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,261 @@
+{
+ "id": "2026-12-27-mendoza-minera",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "pensando",
+   "pose_height": 560,
+   "pose_dx": 235,
+   "kicker": "MENDOZA · MINERÍA",
+   "title": [
+    "Mendoza",
+    "se juega",
+    "*dos minas*"
+   ],
+   "title_size": 124,
+   "sub": "Una tiene fecha límite: 31 de marzo",
+   "background": "sondeo_mendoza"
+  },
+  {
+   "type": "points",
+   "kicker": "1 · SAN JORGE",
+   "title": "Cobre en Uspallata",
+   "bullets": [
+    {
+     "text": "Quiere producir unas 40.000 toneladas de cobre por año"
+    },
+    {
+     "text": "Tendría 16 años de vida, con chance de ampliarse"
+    },
+    {
+     "text": "La empresa estima 3.900 empleos en la obra, entre directos e indirectos"
+    },
+    {
+     "text": "Con la mina en marcha: 800 directos y 1.600 indirectos"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 340,
+   "bullet_size": 39,
+   "source": "Fuentes: Los Andes, El Economista y El Sol · estimaciones de la empresa",
+   "bg": "sondeo_mendoza"
+  },
+  {
+   "type": "timeline",
+   "kicker": "SAN JORGE",
+   "title": "El camino hasta acá",
+   "events": [
+    {
+     "year": "DIC 2025",
+     "title": "El Senado ratificó el permiso ambiental"
+    },
+    {
+     "year": "MAY 2026",
+     "title": "Entró al RIGI",
+     "sub": "Por US$613 millones"
+    },
+    {
+     "year": "HOY",
+     "title": "Busca financiamiento",
+     "sub": "Sin eso no arranca",
+     "highlight": true
+    },
+    {
+     "year": "JUN 2027",
+     "title": "Empezaría la obra",
+     "sub": "Según su cronograma"
+    },
+    {
+     "year": "ENE 2029",
+     "title": "Empezaría a producir",
+     "sub": "Si todo sale en fecha"
+    }
+   ],
+   "pose": "pensando",
+   "pose_height": 290,
+   "source": "Fuentes: Mendoza Today, Mejor Energía y Salta Mining",
+   "bg": "sondeo_mendoza"
+  },
+  {
+   "type": "points",
+   "kicker": "2 · POTASIO RÍO COLORADO",
+   "title": "La que tiene reloj",
+   "bullets": [
+    {
+     "text": "Está en Malargüe: el potasio se usa como fertilizante"
+    },
+    {
+     "text": "Subió el plan de inversión a US$1.132 millones"
+    },
+    {
+     "text": "Antes del 31 de marzo, la planta piloto tiene que producir y vender"
+    },
+    {
+     "text": "Si no llega, se cae el nuevo acuerdo y vuelven las condiciones de 2023",
+     "warn": true
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 340,
+   "bullet_size": 39,
+   "source": "Fuentes: Diario de Cuyo, Mnews y Shale24 (diciembre)",
+   "bg": "sondeo_mendoza"
+  },
+  {
+   "type": "bars",
+   "kicker": "POTASIO, AÑO POR AÑO",
+   "title": "La plata fuerte llega al tercer año",
+   "lead": "Inversión prevista, en millones de dólares",
+   "bars": [
+    {
+     "name": "Año 1",
+     "value": 34,
+     "label": "34"
+    },
+    {
+     "name": "Año 2",
+     "value": 41,
+     "label": "41"
+    },
+    {
+     "name": "Año 3",
+     "value": 385,
+     "label": "385"
+    },
+    {
+     "name": "Año 4",
+     "value": 521,
+     "label": "521",
+     "hl": true
+    },
+    {
+     "name": "Año 5",
+     "value": 152,
+     "label": "152"
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 130,
+   "pose": "senalando",
+   "pose_height": 260,
+   "source": "Fuente: Diario de Cuyo, con datos del decreto 2913 de Mendoza",
+   "bg": "sondeo_mendoza"
+  },
+  {
+   "type": "versus",
+   "kicker": "SIN VUELTAS",
+   "title": "¿Se hacen o no?",
+   "left": {
+    "title": "A favor",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "San Jorge tiene el RIGI y el permiso ambiental",
+     "Potasio subió sus garantías a US$150 millones"
+    ]
+   },
+   "right": {
+    "title": "Lo que falta",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "San Jorge: conseguir la plata",
+     "Hubo planteos en la Justicia contra su permiso",
+     "Potasio: el acuerdo debe pasar por la Legislatura"
+    ]
+   },
+   "pose": "pensando",
+   "pose_height": 340,
+   "source": "Fuentes: Diario de Cuyo, Mendoza Today y Mendoza Minera",
+   "bg": "sondeo_mendoza"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "kicker": "TU OPINIÓN",
+   "title": "¿Mendoza se hace minera?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos qué pensás, con respeto",
+    "Mandale esto a un mendocino"
+   ],
+   "bg": "sondeo_mendoza"
+  }
+ ],
+ "caption": "⛏️ Mendoza se juega dos minas, y una tiene fecha límite.\n\n🟠 San Jorge (cobre, Uspallata)\n• Entró al RIGI en mayo, por US$613 millones\n• Todavía busca financiamiento\n• La obra empezaría en junio de 2027, según su cronograma\n• La empresa estima 3.900 empleos en la construcción, entre directos e indirectos\n\n⚪ Potasio Río Colorado (Malargüe)\n• Subió su plan de inversión a US$1.132 millones\n• Antes del 31 de marzo, la planta piloto tiene que producir y vender\n• Si no llega, se cae el nuevo acuerdo y vuelven las condiciones de 2023\n\n⚖️ Lo que falta: la plata de San Jorge, que enfrentó planteos en la Justicia, y que la Legislatura trate el acuerdo de Potasio.\n\n¿Mendoza se hace minera? Contanos qué pensás 👇\n\nFuentes: Diario de Cuyo, Mendoza Today, Los Andes, Mnews y Shale24.\n\n#Mendoza #Mineria #Cobre #Malargue #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Mendoza se juega dos minas. Una tiene fecha límite: 31 de marzo.",
+  "Pepa Minera. Cobre en Uspallata. Quiere producir unas 40.000 toneladas de cobre por año. Tendría 16 años de vida, con chance de ampliarse. La empresa estima 3.900 empleos en la obra, entre directos e indirectos. Con la mina en marcha: 800 directos y 1.600 indirectos.",
+  "Pepa Minera. El camino hasta acá. DIC 2025: El Senado ratificó el permiso ambiental. MAY 2026: Entró al RIGI. Por US$613 millones HOY: Busca financiamiento. Sin eso no arranca JUN 2027: Empezaría la obra. Según su cronograma ENE 2029: Empezaría a producir. Si todo sale en fecha",
+  "Pepa Minera. La que tiene reloj. Está en Malargüe: el potasio se usa como fertilizante. Subió el plan de inversión a US$1.132 millones. Antes del 31 de marzo, la planta piloto tiene que producir y vender. Si no llega, se cae el nuevo acuerdo y vuelven las condiciones de 2023.",
+  "Pepa Minera. La plata fuerte llega al tercer año. Inversión prevista, en millones de dólares. Año 1: 34. Año 2: 41. Año 3: 385. Año 4: 521. Año 5: 152.",
+  "Pepa Minera. ¿Se hacen o no? A favor: San Jorge tiene el RIGI y el permiso ambiental, Potasio subió sus garantías a US$150 millones. Lo que falta: San Jorge: conseguir la plata, Hubo planteos en la Justicia contra su permiso, Potasio: el acuerdo debe pasar por la Legislatura.",
+  "Pepa Minera. ¿Mendoza se hace minera? Contanos qué pensás, con respeto. Mandale esto a un mendocino."
+ ],
+ "fact_check": [
+  {
+   "claim": "Potasio: 1.132,6 M, 31/3, garantías, desembolsos",
+   "status": "ok",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/cuyo-minero/mendoza-renegocio-potasio-rio-colorado-inversion-garantias-y-fecha-limite-la-planta-piloto-n6591876",
+    "https://mnews.com.ar/noticias_mendoza/188529-Incumplimientos-en-Potasio-Rio-Colorado-el-Gobierno-renegocio-con-Minera-Aguilar",
+    "https://www.shale24.com/mineria/mendoza-relanza-potasio-rio-colorado-mas-inversion-nuevas-garantias-produccion-industrial-2031-n2379"
+   ]
+  },
+  {
+   "claim": "Venta a terceros y vuelta a 2023",
+   "status": "atribuido (por buscador)",
+   "sources": [
+    "https://mnews.com.ar/noticias_mendoza/188529-Incumplimientos-en-Potasio-Rio-Colorado-el-Gobierno-renegocio-con-Minera-Aguilar"
+   ]
+  },
+  {
+   "claim": "Legislatura",
+   "status": "atribuido (por buscador)",
+   "sources": [
+    "https://www.mendozaminera.com/post/potasio-r%C3%ADo-colorado-mendoza-aprueba-un-plan-de-us-1-132-millones-y-le-pone-fecha-a-la-planta-pilot"
+   ]
+  },
+  {
+   "claim": "San Jorge RIGI 613 M, junio 2027, enero 2029",
+   "status": "ok (por buscador)",
+   "sources": [
+    "https://mase.lmneuquen.com/mineria/rigi-aprobado-psj-cobre-mendocino-recibira-usd-613-millones-e-inicia-obras-2027-n1240170",
+    "https://saltamining.com/contenido/8359/psj-cobre-mendocino-ingreso-al-rigi-y-compromete-inversiones-por-mas-de-usd-613-"
+   ]
+  },
+  {
+   "claim": "Financiamiento pendiente, planteos judiciales",
+   "status": "atribuido (por buscador)",
+   "sources": [
+    "https://mendozatoday.com.ar/sociedad/san-jorge-cierra-2026-con-el-rigi-aprobado-y-el-financiamiento-todavia-pendiente/",
+    "https://www.losandes.com.ar/economia/que-inversiones-planean-las-companias-mineras-mendoza-el-proximo-ano-n6014906"
+   ]
+  },
+  {
+   "claim": "40.000 t, 16 años, 3.900 y 2.400 empleos",
+   "status": "dato de la empresa",
+   "sources": [
+    "https://www.losandes.com.ar/economia/argentina-mining-psj-extraera-40000-toneladas-cobre-ano-n5968307",
+    "https://eleconomista.com.ar/energia/boom-minero-uspallata-proyecto-cobre-promete-contratar-90-empresas-mendocinas-n92651"
+   ]
+  }
+ ],
+ "dropped": []
+}
