@@ -89,6 +89,59 @@ def pozos():
             if x < 560 and y < 1010: continue
             el(d, x, y, 47 * k, 20 * k, (232, 206, 168), 5); el(d, x, y, 22 * k, 9 * k, (44, 28, 26), 4); x2 = x + 40 * k; ln(d, [(x2, y - 2), (x2, y - 58 * k)], INK, 9 * k); pol(d, [(x2, y - 60 * k), (x2 + 36 * k, y - 47 * k), (x2, y - 33 * k)], RO if (c + f) % 2 else AM, 4)
     pegar(b, L); brillo(b, [(250, 962, 240, 24)], (40, 24, 14, 170), 12); L, d = capa(); perforadora(d, 262, 960, .92); el(d, 375, 968, 60, 20, (236, 206, 160), 5); pegar(b, L); N.grano(b, 'voladura_pozos')
+def atardecer(hy, nubes=5, sem=2, arriba=(70, 122, 160), abajo=(250, 206, 146)):   # cielo pintado hasta hy
+    y = np.linspace(0, 1, H)[:, None, None] * H / hy; y = y.clip(0, 1) ** 1.3; a = np.broadcast_to(np.array(arriba) * (1 - y) + np.array(abajo) * y, (H, W, 3)); b = Image.fromarray(a.astype('uint8').copy()).convert('RGBA'); L, d = capa(); r = random.Random(sem)
+    for _ in range(nubes):
+        x, y = r.uniform(0, W), r.uniform(hy * .3, hy * .78); k = r.uniform(.6, 1.1); P = [(x + (i - 3) * 52 * k, y - (34 - abs(i - 3) * 11) * k * r.uniform(.6, 1.2), (56 - abs(i - 3) * 9) * k) for i in range(7)]
+        for o, c in ((5, INK), (0, (244, 214, 180))): [el(d, X, Y, R + o, R * .7 + o, c, 0) for X, Y, R in P]
+        for X, Y, R in P: el(d, X, Y + R * .22, R * .9, R * .4, (232, 182, 146), 0)
+    pegar(b, L); return b
+def oleoducto():
+    hz = 790; b = atardecer(hz); L, d = capa(); r = random.Random(5); ST = (208, 164, 100)
+    d.rectangle([0, hz * S, W * S, 1000 * S], fill=(44, 132, 150)); ln(d, [(0, hz), (W, hz)], INK, 6)
+    for _ in range(46): x, y = r.uniform(0, W), r.uniform(hz + 12, 900); ln(d, [(x, y), (x + 40, y - 3), (x + r.uniform(60, 110), y)], r.choice(((120, 196, 202), (224, 240, 232))), 4)
+    # petrolero
+    pol(d, [(96, 800), (520, 800), (486, 862), (132, 862)], (176, 58, 46), 7); pol(d, [(88, 772), (530, 772), (520, 802), (96, 802)], (60, 62, 76), 7); rr(d, 116, 690, 206, 774, 6, CR, 7); [rr(d, 128 + i * 26, 706, 146 + i * 26, 726, 3, (120, 180, 196), 3) for i in range(3)]; rr(d, 138, 650, 178, 692, 4, RO, 6)
+    for x in (270, 350, 430): ln(d, [(x, 772), (x, 722)], INK, 9); ln(d, [(x - 24, 734), (x + 24, 734)], INK, 7)
+    ln(d, [(230, 762), (510, 762)], (244, 180, 50), 8)
+    pol(d, [(-20, 906), (240, 884), (560, 900), (860, 876), (1100, 890), (1100, 1400), (-20, 1400)], ST, 7)
+    for _ in range(340): x, y = r.uniform(0, W), r.uniform(910, H); el(d, x, y, 3, 2, r.choice(((160, 120, 70), (236, 200, 136))), 0)
+    matas(d, r, 40, 930, 1330, ((128, 132, 70), (108, 114, 58), (168, 160, 88)))
+    A, Z = np.array((560., 896.)), np.array((-60., 1296.))   # el cano, que llega hasta el mar
+    f = lambda t, o: tuple(A + (Z - A) * t + np.array((0, o * (8 + 34 * t)))); T = np.linspace(0, 1, 20)
+    for t in (.12, .3, .52, .8): x, y = f(t, 1); k = 8 + 34 * t; pol(d, [(x - k * .7, y - 4), (x + k * .7, y - 4), (x + k, y + k * 1.1), (x - k, y + k * 1.1)], GR, 5)
+    pol(d, [f(t, -1) for t in T] + [f(t, 1) for t in T[::-1]], (54, 148, 140), 7); d.polygon([(x * S, y * S) for x, y in [f(t, -.6) for t in T] + [f(t, -.25) for t in T[::-1]]], fill=(150, 214, 200))
+    for t in (.2, .41, .66, .9): ln(d, [f(t, -1.25), f(t, 1.25)], INK, 8 + 12 * t); ln(d, [f(t, -1.15), f(t, 1.15)], AM, 3 + 6 * t)
+    pegar(b, L); N.grano(b, 'oleoducto_mar')
+def electrico():
+    b = Image.open(B + 'runa_vereda.png').convert('RGB').resize((W, H), Image.LANCZOS).convert('RGBA'); brillo(b, [(470, 1176, 290, 22)], (24, 16, 20, 190), 13); L, d = capa(); C, X0, Y0 = (226, 232, 236), 40, 1170
+    q = lambda P: [(X0 + x, Y0 + y) for x, y in P]
+    c = q([(0, -78), (4, -122), (60, -152), (150, -168), (214, -232), (262, -250), (360, -248), (430, -222), (494, -170), (548, -156), (566, -120), (562, -66), (540, -48), (20, -48)]); pol(d, c, C, 8)
+    pol(d, q([(176, -168), (228, -220), (272, -234), (314, -235), (314, -166)]), (74, 104, 126), 6); pol(d, q([(330, -166), (330, -235), (360, -233), (416, -210), (462, -168)]), (74, 104, 126), 6)
+    ln(d, q([(322, -160), (318, -58)]), (120, 130, 138), 5); ln(d, q([(158, -160), (166, -60)]), (120, 130, 138), 5); ln(d, q([(14, -84), (556, -88)]), (176, 186, 192), 6); [rr(d, X0 + x, Y0 - 142, X0 + x + 34, Y0 - 132, 4, (120, 130, 138), 3) for x in (270, 400)]
+    pol(d, q([(8, -122), (56, -146), (66, -128), (12, -108)]), (255, 240, 180), 5); pol(d, q([(560, -128), (522, -146), (520, -128), (562, -108)]), RO, 5)
+    for x in (118, 446): el(d, X0 + x, Y0 - 44, 54, 54, (50, 46, 54), 8); el(d, X0 + x, Y0 - 44, 33, 33, GR, 6); [ln(d, [(X0 + x, Y0 - 44), (X0 + x + 29 * math.cos(a), Y0 - 44 + 29 * math.sin(a))], (96, 100, 110), 6) for a in np.arange(.3, 6.2, 1.257)]
+    # cargador
+    x, y = 720, 1130; P = [(x - 58, y - 150), (x - 120, y - 60), (x - 118, y + 6), (572, y - 86)]; T = np.linspace(0, 1, 24); cu = [tuple(sum(k * np.array(p) for k, p in zip(((1 - t) ** 3, 3 * t * (1 - t) ** 2, 3 * t * t * (1 - t), t ** 3), P))) for t in T]; ln(d, cu, INK, 17); ln(d, cu, (74, 142, 82), 8)
+    rr(d, x - 78, y - 8, x + 78, y + 26, 8, GR); rr(d, x - 60, y - 290, x + 60, y, 26, (74, 142, 82), 8); rr(d, x - 40, y - 264, x + 40, y - 190, 10, (30, 44, 56), 6); [rr(d, x - 30 + i * 21, y - 246, x - 16 + i * 21, y - 208, 3, (130, 224, 150), 0) for i in range(3)]
+    pol(d, [(x + 12, y - 172), (x - 26, y - 104), (x - 2, y - 104), (x - 12, y - 52), (x + 28, y - 122), (x + 4, y - 122)], AM, 6)
+    k = .92; L = L.transpose(Image.FLIP_LEFT_RIGHT); w, h = L.size; L2 = Image.new('RGBA', L.size); g = L.resize((round(w * k), round(h * k)), Image.LANCZOS)   # cargador a la izquierda: Pepa va a la derecha
+    L2.paste(g, (round(-(W - 838) * k * S), round(1192 * (1 - k) * S))); pegar(b, L2); N.grano(b, 'auto_electrico')
+def obelisco():
+    hy = 930; b = atardecer(hy, 6, 8, (58, 96, 140), (252, 190, 128)); L, d = capa(); r = random.Random(12)
+    for col, y0, w0 in (((150, 128, 150), 640, 96), ((120, 96, 122), 760, 120)):
+        x = -30
+        while x < 1100:
+            w = r.uniform(.7, 1.3) * w0; y = y0 + r.uniform(-60, 90); rr(d, x, y, x + w, 1000, 2, col, 6)
+            for i in range(int(w // 30)): [d.rectangle([(x + 14 + i * 28) * S, (y + 22 + j * 36) * S, (x + 26 + i * 28) * S, (y + 40 + j * 36) * S], fill=(255, 220, 140) if r.random() < .4 else tuple(v - 24 for v in col)) for j in range(9)]
+            x += w
+    pol(d, [(-20, 960), (1100, 960), (1100, 1400), (-20, 1400)], (96, 92, 104), 7); pol(d, [(-20, 948), (1100, 948), (1100, 986), (-20, 986)], (74, 132, 78), 6)
+    for i in range(1, 7):
+        for t in (.12, .36, .62, .88): X = lambda u: 860 + (i * 310 - 1500) * (.16 + u); y = 990 + 400 * t; ln(d, [(X(t), y), (X(t + .1), y + 40)], CR, 5 + 7 * t)
+    x = 862; pol(d, [(x - 40, 420), (x, 350), (x + 40, 420), (x + 58, 944), (x - 58, 944)], (246, 238, 220), 8); pol(d, [(x + 6, 362), (x + 40, 420), (x + 58, 944), (x + 14, 944)], (214, 198, 182), 0); ln(d, [(x - 40, 420), (x + 40, 420)], INK, 6); [rr(d, x - 8, y, x + 8, y + 24, 3, INK, 0) for y in (440, 900)]; ln(d, [(x - 40, 420), (x, 350), (x + 40, 420), (x + 58, 944), (x - 58, 944), (x - 40, 420)], INK, 8); rr(d, x - 90, 940, x + 90, 972, 4, (222, 210, 194), 7)
+    for cx, cy, k, c in ((160, 1030, .62, AM), (470, 1012, .5, RO), (690, 1120, .85, (40, 116, 104))):   # colectivos y autos
+        rr(d, cx - 120 * k, cy - 120 * k, cx + 120 * k, cy, 18 * k, c, 6); [rr(d, cx - 104 * k + i * 54 * k, cy - 100 * k, cx - 62 * k + i * 54 * k, cy - 58 * k, 5, (160, 212, 220), 4) for i in range(4)]; ln(d, [(cx - 114 * k, cy - 34 * k), (cx + 114 * k, cy - 34 * k)], CR, 8 * k); [rueda(d, cx + o * k, cy, 21 * k) for o in (-70, 70)]
+    pegar(b, L); N.grano(b, 'obelisco_2027')
 def uno(n): globals()[n]()
 if __name__ == '__main__':
-    with Pool(4) as p: p.map(uno, sys.argv[1:] or ['tren', 'sondeo', 'voladura', 'pozos'])
+    with Pool(4) as p: p.map(uno, sys.argv[1:] or ['tren', 'sondeo', 'voladura', 'pozos', 'oleoducto', 'electrico', 'obelisco'])

@@ -1,0 +1,263 @@
+{
+ "id": "2026-12-27-economia-2027",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "pensando",
+   "pose_height": 560,
+   "pose_dx": -262,
+   "kicker": "ECONOMÍA · 2027",
+   "title": [
+    "¿Dólar a",
+    "*$2.028*?"
+   ],
+   "title_size": 150,
+   "sub": "Lo que esperan los economistas",
+   "background": "obelisco_2027"
+  },
+  {
+   "type": "points",
+   "kicker": "¿DE DÓNDE SALE?",
+   "title": "La encuesta del Banco Central",
+   "bullets": [
+    {
+     "text": "Todos los meses, el Banco Central consulta a bancos y consultoras"
+    },
+    {
+     "text": "Les pregunta qué esperan del dólar, los precios y la actividad"
+    },
+    {
+     "text": "Se llama REM: Relevamiento de Expectativas de Mercado"
+    },
+    {
+     "text": "Es una estimación: no es una promesa ni una meta del Gobierno",
+     "warn": true
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 350,
+   "bullet_size": 40,
+   "source": "Fuente: encuesta del Banco Central (REM), publicada el 4 de diciembre",
+   "bg": "obelisco_2027"
+  },
+  {
+   "type": "bars",
+   "kicker": "INFLACIÓN",
+   "title": "Bajaría, pero seguiría alta",
+   "lead": "Cuánto subirían los precios en todo el año",
+   "bars": [
+    {
+     "name": "2026",
+     "value": 31.1,
+     "label": "31,1%"
+    },
+    {
+     "name": "2027",
+     "value": 23.2,
+     "label": "23,2%",
+     "hl": true
+    },
+    {
+     "name": "2028",
+     "value": 17.1,
+     "label": "17,1%"
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 210,
+   "pose": "senalando",
+   "pose_height": 290,
+   "source": "Fuente: encuesta del Banco Central (REM), publicada el 4 de diciembre",
+   "bg": "obelisco_2027"
+  },
+  {
+   "type": "bars",
+   "kicker": "DÓLAR MAYORISTA",
+   "title": "Subiría alrededor de un 25%",
+   "lead": "Es el que usan bancos y empresas. En el banco se paga un poco más",
+   "bars": [
+    {
+     "name": "Dic 2026",
+     "value": 1616,
+     "label": "$1.616"
+    },
+    {
+     "name": "Dic 2027",
+     "value": 2028,
+     "label": "$2.028",
+     "hl": true
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 250,
+   "pose": "sorprendida",
+   "pose_height": 300,
+   "source": "Fuente: encuesta del Banco Central (REM), publicada el 4 de diciembre",
+   "bg": "obelisco_2027"
+  },
+  {
+   "type": "bars",
+   "kicker": "CRECIMIENTO",
+   "title": "La economía crecería más",
+   "lead": "Cuánto crecería la actividad del país en el año",
+   "bars": [
+    {
+     "name": "2026",
+     "value": 0.6,
+     "label": "0,6%"
+    },
+    {
+     "name": "2027",
+     "value": 1.7,
+     "label": "1,7%",
+     "hl": true
+    },
+    {
+     "name": "2028",
+     "value": 2.9,
+     "label": "2,9%"
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 210,
+   "pose": "festejando",
+   "pose_height": 290,
+   "source": "Fuente: encuesta del Banco Central (REM), publicada el 4 de diciembre",
+   "bg": "obelisco_2027"
+  },
+  {
+   "type": "versus",
+   "kicker": "¡OJO!",
+   "title": "¿Y si se equivocan?",
+   "left": {
+    "title": "Hace un año decían",
+    "color": [
+     44,
+     86,
+     130
+    ],
+    "item_size": 36,
+    "items": [
+     "La inflación de 2026 iba a ser del 20,1%"
+    ]
+   },
+   "right": {
+    "title": "Lo que calculan hoy",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "2026 terminaría en 31,1%"
+    ]
+   },
+   "pose": "preocupada",
+   "pose_height": 340,
+   "source": "Fuentes: Diario de Cuyo (7/1/2026) y REM de noviembre",
+   "verdict": "Mirá la tendencia, no el número exacto.",
+   "bg": "obelisco_2027"
+  },
+  {
+   "type": "timeline",
+   "kicker": "AÑO DE ELECCIONES",
+   "title": "Las fechas para anotar",
+   "events": [
+    {
+     "year": "DESDE FEB",
+     "title": "Votan algunas provincias",
+     "sub": "Neuquén abre el 14 de febrero"
+    },
+    {
+     "year": "AGOSTO",
+     "title": "No hay PASO",
+     "sub": "Se suspendieron por ley para 2027"
+    },
+    {
+     "year": "24 OCT",
+     "title": "Elección de presidente",
+     "sub": "Quién gobierna lo decide tu voto",
+     "highlight": true
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 330,
+   "source": "Fuentes: Chequeado, Noticias Argentinas y Primera Página",
+   "bg": "obelisco_2027"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Cómo creés que viene el 2027?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos qué esperás, con respeto",
+    "Guardalo y lo revisamos en un año"
+   ],
+   "bg": "obelisco_2027"
+  }
+ ],
+ "caption": "📊 ¿Cómo viene el 2027? Esto esperan los economistas que consulta el Banco Central.\n\n💵 Dólar mayorista: $2.028 en diciembre de 2027. Hoy calculan $1.616 para este diciembre.\n🛒 Inflación: 23,2% en el año. Para 2026 calculan 31,1%.\n📈 Crecimiento: 1,7%. Para 2026 calculan 0,6%.\n\n⚠️ Ojo: hace un año decían que la inflación de 2026 iba a ser del 20,1%. Hoy calculan 31,1%. Sirve para ver la tendencia, no para jugarte la plata.\n\n🗳️ Además, es año de elecciones\n• No hay PASO: se suspendieron por ley\n• El 24 de octubre se elige presidente\n\nNo es un consejo de inversión, y acá no tomamos partido.\n\n¿Cómo creés que viene tu 2027? Contanos, con respeto 👇\n\nFuentes: Banco Central (REM), Diario Río Negro, Diario de Cuyo, Chequeado y Noticias Argentinas.\n\n#Economia #Dolar #Inflacion #Argentina #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Dólar a $2.028? Lo que esperan los economistas.",
+  "Pepa Minera. La encuesta del Banco Central. Todos los meses, el Banco Central consulta a bancos y consultoras. Les pregunta qué esperan del dólar, los precios y la actividad. Se llama REM: Relevamiento de Expectativas de Mercado. Es una estimación: no es una promesa ni una meta del Gobierno.",
+  "Pepa Minera. Bajaría, pero seguiría alta. Cuánto subirían los precios en todo el año. 2026: 31,1%. 2027: 23,2%. 2028: 17,1%.",
+  "Pepa Minera. Subiría alrededor de un 25%. Es el que usan bancos y empresas. En el banco se paga un poco más. Dic 2026: $1.616. Dic 2027: $2.028.",
+  "Pepa Minera. La economía crecería más. Cuánto crecería la actividad del país en el año. 2026: 0,6%. 2027: 1,7%. 2028: 2,9%.",
+  "Pepa Minera. ¿Y si se equivocan? Hace un año decían: La inflación de 2026 iba a ser del 20,1%. Lo que calculan hoy: 2026 terminaría en 31,1%.",
+  "Pepa Minera. Las fechas para anotar. DESDE FEB: Votan algunas provincias. Neuquén abre el 14 de febrero AGOSTO: No hay PASO. Se suspendieron por ley para 2027 24 OCT: Elección de presidente. Quién gobierna lo decide tu voto",
+  "Pepa Minera. ¿Cómo creés que viene el 2027? Contanos qué esperás, con respeto. Guardalo y lo revisamos en un año."
+ ],
+ "fact_check": [
+  {
+   "claim": "REM noviembre: 31,1 / 23,2 / 17,1; 1.616 / 2.028; 0,6 / 1,7 / 2,9",
+   "status": "ok (por buscador)",
+   "sources": [
+    "https://www.rionegro.com.ar/economia/inflacion-en-2027-el-mercado-anticipa-seis-meses-sin-bajar-del-16-y-una-suba-de-precios-del-232-para-todo-el-ano-4828548/",
+    "https://www.reconquistahoy.com/94312-el-banco-central-publico-las-nuevas-proyecciones-economicas-el-mercado-estima-una-inflacion-del-18-para-noviembre-y-un-dolar-a-2028-para-diciembre-de-2027",
+    "https://diarioneuquino.com.ar/el-mercado-elevo-las-proyecciones-de-inflacion-y-dolar-para-2026-y-recorto-la-expectativa-de-crecimiento/"
+   ]
+  },
+  {
+   "claim": "REM dic 2025: 20,1%",
+   "status": "ok (por buscador; Hoydia publico 18%)",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/economia/las-consultoras-que-releva-el-bcra-estimaron-una-inflacion-de-23-en-diciembre-1817971.html"
+   ]
+  },
+  {
+   "claim": "Suba del dolar 25,5%",
+   "status": "calculo propio",
+   "sources": [
+    "https://www.reconquistahoy.com/94312-el-banco-central-publico-las-nuevas-proyecciones-economicas-el-mercado-estima-una-inflacion-del-18-para-noviembre-y-un-dolar-a-2028-para-diciembre-de-2027"
+   ]
+  },
+  {
+   "claim": "24/10 presidente; Neuquen 14/2",
+   "status": "ok (por buscador)",
+   "sources": [
+    "https://noticiasargentinas.com/politica/elecciones-2027--cuando-se-elige-al-proximo-presidente-y-cuales-son-las-fechas-clave-del-calendario-electoral_a6aa14575c762f75a9308cbcf",
+    "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+   ]
+  },
+  {
+   "claim": "PASO suspendidas por ley (16/12)",
+   "status": "ok (por buscador)",
+   "sources": [
+    "https://primerapagina.info/politica/diputados-convirtio-en-ley-la-suspension-de-las-paso--no-habra-primarias-en-2027_a6b230096d642ae6fefe00172",
+    "https://www.lanacion.com.ar/politica/diputados-el-gobierno-aprobo-en-general-la-reforma-que-suspende-las-paso-y-redefine-las-reglas-nid16122026/"
+   ]
+  }
+ ],
+ "dropped": []
+}

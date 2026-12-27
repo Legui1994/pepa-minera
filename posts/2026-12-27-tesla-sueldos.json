@@ -1,0 +1,243 @@
+{
+ "id": "2026-12-27-tesla-sueldos",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "sorprendida",
+   "pose_height": 450,
+   "pose_dx": 300,
+   "kicker": "LLEGÓ TESLA",
+   "title": [
+    "¿Cuántos",
+    "*sueldos*",
+    "sale uno?"
+   ],
+   "title_size": 128,
+   "sub": "La cuenta, con sueldos de San Juan",
+   "background": "auto_electrico"
+  },
+  {
+   "type": "points",
+   "kicker": "LOS PRECIOS",
+   "title": "Desde US$41.590",
+   "bullets": [
+    {
+     "text": "Model 3: desde US$41.590"
+    },
+    {
+     "text": "Model Y, más grande: desde US$44.590"
+    },
+    {
+     "text": "El más caro de la lista: US$54.590"
+    },
+    {
+     "text": "Las primeras entregas están previstas para marzo y abril"
+    },
+    {
+     "text": "La reserva cuesta US$250 y no se devuelve",
+     "warn": true
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 350,
+   "bullet_size": 40,
+   "source": "Fuentes: Diario Río Negro, Cuyomotor y Cholila Online",
+   "bg": "auto_electrico"
+  },
+  {
+   "type": "bars",
+   "kicker": "LA CUENTA",
+   "title": "El más barato: $68,8 millones",
+   "lead": "Cuántos sueldos brutos completos hacen falta para comprarlo",
+   "bars": [
+    {
+     "name": "San Juan",
+     "value": 34,
+     "label": "34",
+     "note": "promedio",
+     "hl": true
+    },
+    {
+     "name": "País",
+     "value": 29,
+     "label": "29",
+     "note": "promedio"
+    },
+    {
+     "name": "Minería SJ",
+     "value": 9.7,
+     "label": "casi 10",
+     "note": "y petróleo"
+    }
+   ],
+   "base_y": 850,
+   "bar_w": 210,
+   "pose": "pensando",
+   "pose_height": 260,
+   "source": "Promedios brutos de septiembre (Diario de Cuyo y El Zonda) · dólar Banco Nación a $1.655",
+   "bg": "auto_electrico"
+  },
+  {
+   "type": "versus",
+   "kicker": "LA COMPARACIÓN",
+   "title": "Tesla y el eléctrico más vendido",
+   "left": {
+    "title": "Tesla Model 3",
+    "color": [
+     44,
+     86,
+     130
+    ],
+    "item_size": 36,
+    "items": [
+     "Desde US$41.590",
+     "534 km por carga, según la marca",
+     "34 sueldos promedio de San Juan"
+    ]
+   },
+   "right": {
+    "title": "BYD Dolphin Mini",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Desde US$23.990",
+     "280 km por carga, según la marca",
+     "Casi 20 sueldos promedio de San Juan"
+    ]
+   },
+   "pose": "explicando",
+   "pose_height": 340,
+   "source": "Fuentes: Diario Río Negro y La Nación (noviembre) · versiones más baratas",
+   "bg": "auto_electrico"
+  },
+  {
+   "type": "points",
+   "kicker": "ANTES DE SOÑAR",
+   "title": "Lo que conviene preguntar",
+   "bullets": [
+    {
+     "text": "¿Dónde lo cargo? Tesla e YPF planean 17 estaciones, sobre todo en Buenos Aires y rutas clave"
+    },
+    {
+     "text": "Para San Juan no encontramos ninguna anunciada"
+    },
+    {
+     "text": "¿Dónde lo reparo? Consultalo antes de reservar"
+    },
+    {
+     "text": "Sumá patente, seguro y la instalación para cargarlo en casa"
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 330,
+   "bullet_size": 38,
+   "source": "Fuente: Autoblog, sobre el acuerdo entre Tesla e YPF",
+   "bg": "auto_electrico"
+  },
+  {
+   "type": "points",
+   "kicker": "EL DATO MINERO",
+   "title": "Un auto eléctrico lleva mucho cobre",
+   "bullets": [
+    {
+     "text": "Auto a nafta: unos 23 kilos"
+    },
+    {
+     "text": "Auto eléctrico: de 53 a 83 kilos, según el estudio"
+    },
+    {
+     "text": "Por eso el mundo mira proyectos de cobre como los de San Juan"
+    }
+   ],
+   "pose": "guino",
+   "pose_height": 400,
+   "bullet_size": 42,
+   "source": "Fuentes: Asociación Internacional del Cobre y Agencia Internacional de Energía",
+   "bg": "auto_electrico"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Contame!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Te comprarías un auto eléctrico?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos: ¿sí, no o ni loco?",
+    "Etiquetá al más fierrero del grupo"
+   ],
+   "bg": "auto_electrico"
+  }
+ ],
+ "caption": "🚗⚡ Llegó Tesla a la Argentina. ¿Cuántos sueldos sale uno?\n\nEl más barato, el Model 3, arranca en US$41.590. Son unos $68,8 millones al dólar del Banco Nación ($1.655).\n\n💰 La cuenta, con sueldos brutos promedio de septiembre\n• San Juan: 34 sueldos completos\n• Promedio del país: 29\n• Minería y petróleo en San Juan: casi 10\n\nO sea: casi 3 años de sueldo sin gastar un peso. 😅\n\n🔋 El eléctrico más vendido del país, el BYD Dolphin Mini, arranca en US$23.990: casi 20 sueldos.\n\n⛏️ El dato minero: un auto eléctrico lleva de 53 a 83 kilos de cobre. Uno a nafta, unos 23.\n\n📌 No es una publicidad ni una recomendación de compra. Los precios pueden cambiar.\n\n¿Te comprarías uno? Contanos 👇\n\nFuentes: Diario Río Negro, La Nación, Autoblog, Diario de Cuyo y El Zonda.\n\n#Tesla #AutosElectricos #SanJuan #Sueldos #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Cuántos sueldos sale uno? La cuenta, con sueldos de San Juan.",
+  "Pepa Minera. Desde US$41.590. Model 3: desde US$41.590. Model Y, más grande: desde US$44.590. El más caro de la lista: US$54.590. Las primeras entregas están previstas para marzo y abril. La reserva cuesta US$250 y no se devuelve.",
+  "Pepa Minera. El más barato: $68,8 millones. Cuántos sueldos brutos completos hacen falta para comprarlo. San Juan: 34. País: 29. Minería SJ: casi 10.",
+  "Pepa Minera. Tesla y el eléctrico más vendido. Tesla Model 3: Desde US$41.590, 534 km por carga, según la marca, 34 sueldos promedio de San Juan. BYD Dolphin Mini: Desde US$23.990, 280 km por carga, según la marca, Casi 20 sueldos promedio de San Juan.",
+  "Pepa Minera. Lo que conviene preguntar. ¿Dónde lo cargo? Tesla e YPF planean 17 estaciones, sobre todo en Buenos Aires y rutas clave. Para San Juan no encontramos ninguna anunciada. ¿Dónde lo reparo? Consultalo antes de reservar. Sumá patente, seguro y la instalación para cargarlo en casa.",
+  "Pepa Minera. Un auto eléctrico lleva mucho cobre. Auto a nafta: unos 23 kilos. Auto eléctrico: de 53 a 83 kilos, según el estudio. Por eso el mundo mira proyectos de cobre como los de San Juan.",
+  "Pepa Minera. ¿Te comprarías un auto eléctrico? Contanos: ¿sí, no o ni loco? Etiquetá al más fierrero del grupo."
+ ],
+ "fact_check": [
+  {
+   "claim": "Precios Tesla, 534 km, reserva, entregas",
+   "status": "ok (por buscador)",
+   "sources": [
+    "https://www.rionegro.com.ar/autos/tesla-en-la-argentina-modelos-precios-y-autonomia-4812171/",
+    "https://cuyomotor.com.ar/2026/11/21/tesla-lanzo-el-model-3-en-argentina/",
+    "https://cholilaonline.ar/2026/11/tesla-argentina-precios-model-3-model-y-financiacion-entrega.html"
+   ]
+  },
+  {
+   "claim": "Sueldos: SJ 2.027.234; pais 2.368.158; mineria 7.081.431",
+   "status": "ok",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/economia/san-juan-las-pocas-provincias-donde-crecio-el-salario-privado-medio-la-caida-nacional-n6592051",
+    "https://www.diarioelzondasj.com.ar/economia/san-juan-mineria-y-petroleo-pagan-7081431-y-amplian-la-brecha-salarial"
+   ]
+  },
+  {
+   "claim": "Cuenta: 41.590 x 1.655 = 68.831.450; 33,95 / 29,07 / 9,72 sueldos",
+   "status": "calculo propio",
+   "sources": [
+    "https://www.bna.com.ar/"
+   ]
+  },
+  {
+   "claim": "BYD 23.990; otros medios 22.990; 280 km; el mas vendido",
+   "status": "ok (por buscador)",
+   "sources": [
+    "https://www.lanacion.com.ar/autos/cuanto-cuesta-en-noviembre-el-byd-dolphin-mini-el-auto-electrico-mas-vendido-del-pais-nid24112026/",
+    "https://autotest.com.ar/noticias/el-auto-electrico-que-ya-vende-mas-que-uno-de-los-0-km-mas-baratos/"
+   ]
+  },
+  {
+   "claim": "17 estaciones YPF",
+   "status": "ok (por buscador)",
+   "sources": [
+    "https://autoblog.com.ar/ypf-anuncio-donde-se-instalaran-los-primeros-supercargadores-de-tesla-en-argentina/"
+   ]
+  },
+  {
+   "claim": "Cobre 23 / 53 / 83 kg",
+   "status": "ok (por buscador)",
+   "sources": [
+    "https://mining.com/web/copper-demand-electric-vehicles-nine-times-higher-2027-study/",
+    "https://meltvalue.com/how-much-copper-is-in-an-electric-car"
+   ]
+  }
+ ],
+ "dropped": []
+}

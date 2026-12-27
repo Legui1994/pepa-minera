@@ -1,0 +1,248 @@
+{
+ "id": "2026-12-27-vaca-muerta-2027",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "festejando",
+   "pose_height": 560,
+   "pose_dx": 250,
+   "kicker": "VACA MUERTA · 2027",
+   "title": [
+    "El caño que",
+    "*llega al mar*"
+   ],
+   "title_size": 128,
+   "sub": "Son 437 km, y ya está casi listo",
+   "background": "oleoducto_mar"
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ ES",
+   "title": "El oleoducto Vaca Muerta Sur",
+   "bullets": [
+    {
+     "text": "Lleva petróleo desde Allen hasta Punta Colorada, en la costa de Río Negro"
+    },
+    {
+     "text": "Son 437 kilómetros, con una inversión de US$3.000 millones"
+    },
+    {
+     "text": "La obra está al 90%, según el gobernador de Río Negro"
+    },
+    {
+     "text": "Ahí el petróleo se carga en barcos para vender al mundo"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 340,
+   "bullet_size": 37,
+   "source": "Fuentes: Noticias NQN, DataPortuaria e Industrial Info (diciembre)",
+   "bg": "oleoducto_mar"
+  },
+  {
+   "type": "timeline",
+   "kicker": "LO QUE VIENE",
+   "title": "2027, paso a paso",
+   "events": [
+    {
+     "year": "ENERO",
+     "title": "Se llena el caño",
+     "sub": "Podría arrancar en estos días"
+    },
+    {
+     "year": "MARZO",
+     "title": "Primer barco con petróleo",
+     "sub": "Puede correrse a abril",
+     "highlight": true
+    },
+    {
+     "year": "JUNIO",
+     "title": "Llega el buque de gas",
+     "sub": "Enfría el gas para poder exportarlo"
+    },
+    {
+     "year": "FIN DE AÑO",
+     "title": "Primera exportación de ese gas",
+     "sub": "Fecha prevista por la empresa"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 310,
+   "source": "Fuentes: Noticias NQN, Mejor Energía y Diario Río Negro",
+   "bg": "oleoducto_mar"
+  },
+  {
+   "type": "bars",
+   "kicker": "EXPORTACIÓN DE PETRÓLEO",
+   "title": "Argentina vendería mucho más",
+   "lead": "Barriles por día que salen al mundo, promedio del año",
+   "bars": [
+    {
+     "name": "2026",
+     "value": 358,
+     "label": "358.000"
+    },
+    {
+     "name": "2027",
+     "value": 496,
+     "label": "496.000",
+     "note": "estimado",
+     "hl": true
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 250,
+   "pose": "sorprendida",
+   "pose_height": 300,
+   "source": "Fuente: Bloomberg Línea, según la estimación de una consultora",
+   "bg": "oleoducto_mar"
+  },
+  {
+   "type": "points",
+   "kicker": "EL TRABAJO",
+   "title": "¿A quién buscan?",
+   "bullets": [
+    {
+     "text": "Soldadores, mecánicos, electricistas y choferes de carga pesada"
+    },
+    {
+     "text": "Un soldador: de $3,2 a $8,5 millones brutos por mes, según Adecco"
+    },
+    {
+     "text": "Para 2027, Adecco estima de 500 a 700 contrataciones en Neuquén y Río Negro"
+    },
+    {
+     "text": "Piden certificaciones y experiencia: no viajes sin tener algo confirmado",
+     "warn": true
+    }
+   ],
+   "pose": "pensando",
+   "pose_height": 330,
+   "bullet_size": 37,
+   "source": "Fuente: iProfesional, con la guía salarial 2026/2027 de Adecco",
+   "bg": "oleoducto_mar"
+  },
+  {
+   "type": "versus",
+   "kicker": "SIN VUELTAS",
+   "title": "Lo bueno y lo que hay que mirar",
+   "left": {
+    "title": "A favor",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Entrarían más dólares al país",
+     "La producción de Neuquén creció 22% en un año"
+    ]
+   },
+   "right": {
+    "title": "Tené en cuenta",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "El trabajo crece en las obras, no tanto en los pozos",
+     "El gas por barco podría demorarse a 2028",
+     "Son planes: las fechas pueden cambiar"
+    ]
+   },
+   "pose": "preocupada",
+   "pose_height": 340,
+   "source": "Fuentes: Vaca Muerta News, La Radio Pública y Global Energy Monitor",
+   "bg": "oleoducto_mar"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Contame!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Te irías a trabajar a Vaca Muerta?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos tu oficio",
+    "Mandale esto a quien esté pensando en ir"
+   ],
+   "bg": "oleoducto_mar"
+  }
+ ],
+ "caption": "🛢️ Vaca Muerta está por llegar al mar.\n\nEl oleoducto Vaca Muerta Sur une Allen con Punta Colorada, en la costa de Río Negro. Son 437 km y la obra está al 90%, según el gobernador.\n\n📅 Lo que viene en 2027\n• Enero: se llena el caño. Podría arrancar en estos días\n• Marzo o abril: primer barco con petróleo\n• Junio: llega el buque para exportar gas\n• Fin de año: primera exportación de ese gas\n\n📈 El país pasaría de exportar 358.000 barriles por día a 496.000, según una consultora.\n\n👷 ¿Y el trabajo? Buscan soldadores, mecánicos, electricistas y choferes. Adecco estima de 500 a 700 contrataciones en 2027 en Neuquén y Río Negro.\n\n⚠️ Piden certificaciones y experiencia. No viajes sin algo confirmado y nunca pagues por un puesto.\n\n¿Te irías a trabajar allá? Contanos 👇\n\nFuentes: Noticias NQN, DataPortuaria, Bloomberg Línea, iProfesional y Mejor Energía.\n\n#VacaMuerta #Petroleo #Trabajo #Argentina #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. El caño que llega al mar. Son 437 km, y ya está casi listo.",
+  "Pepa Minera. El oleoducto Vaca Muerta Sur. Lleva petróleo desde Allen hasta Punta Colorada, en la costa de Río Negro. Son 437 kilómetros, con una inversión de US$3.000 millones. La obra está al 90%, según el gobernador de Río Negro. Ahí el petróleo se carga en barcos para vender al mundo.",
+  "Pepa Minera. 2027, paso a paso. ENERO: Se llena el caño. Podría arrancar en estos días MARZO: Primer barco con petróleo. Puede correrse a abril JUNIO: Llega el buque de gas. Enfría el gas para poder exportarlo FIN DE AÑO: Primera exportación de ese gas. Fecha prevista por la empresa",
+  "Pepa Minera. Argentina vendería mucho más. Barriles por día que salen al mundo, promedio del año. 2026: 358.000. 2027: 496.000.",
+  "Pepa Minera. ¿A quién buscan? Soldadores, mecánicos, electricistas y choferes de carga pesada. Un soldador: de $3,2 a $8,5 millones brutos por mes, según Adecco. Para 2027, Adecco estima de 500 a 700 contrataciones en Neuquén y Río Negro. Piden certificaciones y experiencia: no viajes sin tener algo confirmado.",
+  "Pepa Minera. Lo bueno y lo que hay que mirar. A favor: Entrarían más dólares al país, La producción de Neuquén creció 22% en un año. Tené en cuenta: El trabajo crece en las obras, no tanto en los pozos, El gas por barco podría demorarse a 2028, Son planes: las fechas pueden cambiar.",
+  "Pepa Minera. ¿Te irías a trabajar a Vaca Muerta? Contanos tu oficio. Mandale esto a quien esté pensando en ir."
+ ],
+ "fact_check": [
+  {
+   "claim": "VMOS 90%, llenado, marzo/abril, 437 km, US$3.000 M",
+   "status": "ok (por buscador)",
+   "sources": [
+    "https://www.noticiasnqn.com.ar/noticias/2026/12/20/365443-vmos-alcanzo-el-90por_ciento-de-avance-y-preve-exportar-petroleo-desde-rio-negro-en-marzo",
+    "https://noticiasnqn.com.ar/noticias/2026/12/26/366204-rio-negro-weretilneck-anticipo-el-inicio-del-llenado-del-oleoducto-vaca-muerta-oil-sur",
+    "https://dataportuaria.com/es/argentina/ambiente-y-energia/el-oleoducto-vmos-comenzaria-a-llenarse-en-los-proximos-dias",
+    "https://www.industrialinfo.com/news/article/el-proyecto-de-oleoducto-vmos-en-argentina-con-una-inversin-de-us3000-millones-alcanza-un-90-de-avan--365681"
+   ]
+  },
+  {
+   "claim": "358.000 a 496.000 b/d",
+   "status": "atribuido a consultora (por buscador)",
+   "sources": [
+    "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/"
+   ]
+  },
+  {
+   "claim": "GNL junio 2027 y ultimo trimestre",
+   "status": "ok (por buscador)",
+   "sources": [
+    "https://www.mejorenergia.com.ar/noticias/2026/12/22/7831-southern-energy-prepara-la-llegada-del-primer-buque-de-gnl-a-rio-negro",
+    "https://www.rionegro.com.ar/energia/southern-energy-avanza-con-las-obras-para-iniciar-la-exportacion-de-gnl-desde-rio-negro-4765608/"
+   ]
+  },
+  {
+   "claim": "Riesgo 2028",
+   "status": "atribuido (por buscador)",
+   "sources": [
+    "https://www.gem.wiki/Argentina_LNG_Terminal"
+   ]
+  },
+  {
+   "claim": "Adecco 500-700, soldador 3,2 a 8,5 M",
+   "status": "atribuido (por buscador)",
+   "sources": [
+    "https://www.iprofesional.com/actualidad/472630-vaca-muerta-busca-soldadores-choferes-y-electricistas-sueldos-de-hasta-8-millones-500-mil-pesos"
+   ]
+  },
+  {
+   "claim": "Produccion +22,2% noviembre",
+   "status": "ok (por buscador)",
+   "sources": [
+    "https://vacamuertanews.com/actualidad/con-mas-de-720-mil-barriles-diarios-vaca-muerta-concentro-casi-el-98-del-petroleo-producido-en-noviembre.htm"
+   ]
+  },
+  {
+   "claim": "Empleo crece en obras",
+   "status": "atribuido (por buscador)",
+   "sources": [
+    "https://laradiopublica.com.ar/vaca-muerta-trabajo-puestos-mas-buscados-sueldos-petroleros/"
+   ]
+  }
+ ],
+ "dropped": []
+}
