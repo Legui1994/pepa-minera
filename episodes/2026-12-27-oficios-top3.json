@@ -1,0 +1,407 @@
+{
+ "id": "2026-12-27-oficios-top3",
+ "entra": 2,
+ "cola": 2.0,
+ "frases": [
+  {
+   "fondo": "runa_avenida",
+   "corre": -350,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿QUÉ OFICIOS",
+       "FACTURAN MÁS?"
+      ],
+      "cuerpo": 118
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "saluda",
+     "cintura"
+    ],
+    [
+     0.3,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.68,
+     "abre",
+     "abre"
+    ]
+   ],
+   "saltos": [
+    [
+     "tito",
+     0.75
+    ]
+   ]
+  },
+  {
+   "fondo": "runa_vereda",
+   "corre": 0,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "PUESTO 3",
+      "valor": "Chofer de apps",
+      "abajo": "Más de $4 millones al mes, según IDESA",
+      "color": "cobre"
+     }
+    ],
+    [
+     0.6,
+     {
+      "tipo": "tarjeta",
+      "arriba": "¡OJO!",
+      "valor": "64 horas semanales",
+      "abajo": "Y el auto tiene sus gastos",
+      "color": "rojo"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.3,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.6,
+     "lado",
+     "suelta"
+    ]
+   ]
+  },
+  {
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¡UN MONTÓN",
+       "DE HORAS!"
+      ],
+      "cuerpo": 126
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ],
+    [
+     0.2,
+     "abre",
+     "abre"
+    ]
+   ]
+  },
+  {
+   "fondo": "casa_electricista",
+   "corre": 0,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "PUESTO 2",
+      "valor": "Electricista",
+      "abajo": "Más de $5 millones al mes, según IDESA",
+      "color": "cobre"
+     }
+    ],
+    [
+     0.62,
+     {
+      "tipo": "tarjeta",
+      "arriba": "PUESTO 2",
+      "valor": "37 horas semanales",
+      "abajo": "Cada visita ronda los $35.000",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.35,
+     "arriba",
+     "cintura"
+    ],
+    [
+     0.65,
+     "lado",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿Y CUÁL ES",
+       "EL PRIMERO?"
+      ],
+      "cuerpo": 126
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "suelta"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "fondo": "casa_plomero",
+   "corre": 0,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "¡PUESTO 1!",
+      "valor": "Plomero",
+      "abajo": "Hasta $7,5 millones al mes, según IDESA",
+      "color": "teal"
+     }
+    ],
+    [
+     0.55,
+     {
+      "tipo": "tarjeta",
+      "arriba": "CADA VISITA",
+      "valor": "$50.000",
+      "abajo": "en promedio",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.3,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.6,
+     "lado",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.4,
+     "suelta",
+     "cintura"
+    ]
+   ],
+   "saltos": [
+    [
+     "tito",
+     0.02
+    ],
+    [
+     "pepita",
+     0.1
+    ]
+   ]
+  },
+  {
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿TODO ESO",
+       "ES GANANCIA?"
+      ],
+      "cuerpo": 118
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "abre",
+     "abre"
+    ]
+   ]
+  },
+  {
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "NO TODO QUEDA",
+      "valor": "Restale gastos",
+      "abajo": "Herramientas, viajes e impuestos",
+      "color": "rojo"
+     }
+    ],
+    [
+     0.6,
+     {
+      "tipo": "tarjeta",
+      "arriba": "Y ADEMÁS",
+      "valor": "No es fijo",
+      "abajo": "Depende de cuánto trabajo haya",
+      "color": "cobre"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.3,
+     "lado",
+     "suelta"
+    ],
+    [
+     0.62,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ]
+  },
+  {
+   "fondo": "runa_avenida",
+   "corre": -350,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿QUÉ OFICIO",
+       "QUERÉS APRENDER?"
+      ],
+      "cuerpo": 92
+     }
+    ],
+    [
+     1.02,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "SEGUÍ A",
+       "PEPA MINERA"
+      ],
+      "cuerpo": 132
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.8,
+     "saluda",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "abre",
+     "abre"
+    ],
+    [
+     0.8,
+     "saluda",
+     "cintura"
+    ]
+   ],
+   "saltos": [
+    [
+     "pepita",
+     0.6
+    ],
+    [
+     "tito",
+     1.05
+    ]
+   ]
+  }
+ ]
+}
