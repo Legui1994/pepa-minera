@@ -139,7 +139,7 @@ def t_de(d): return next((f / FPS for f in range(N) if recorrido(f / FPS) >= d -
 TP = [t_de(k * PASO) for k in range(1, 9)]
 def polvo(fr, X, Y, u, esc=1., sem=0):
     if not 0 <= u < 1: return
-    r = np.random.default_rng(sem); L = np.zeros((H, W), np.float32)
+    r = np.random.default_rng(sem); L = np.zeros(fr.shape[:2], np.float32)
     for _ in range(7): a, v = r.uniform(-1, 1), r.uniform(.4, 1); cv2.circle(L, (int(X + a * 95 * esc * (.3 + u)), int(Y - v * 46 * esc * u)), int((12 + 26 * v * u) * esc), .5 * (1 - u) ** 1.4, -1, cv2.LINE_AA)
     L = cv2.GaussianBlur(L, (0, 0), 5)[..., None]; fr *= 1 - L; fr += L * np.array((250, 214, 160), np.float32)
 

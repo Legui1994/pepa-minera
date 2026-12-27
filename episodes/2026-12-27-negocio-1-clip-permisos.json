@@ -14,7 +14,7 @@
        "¿QUERÉS PONER UN",
        "CARRO DE COMIDA?"
       ],
-      "cuerpo": 96
+      "cuerpo": 88
      }
     ],
     [
@@ -40,7 +40,7 @@
      "abre"
     ]
    ],
-   "fondo": "mesa_entradas",
+   "fondo": "mesa_entradas_v",
    "corre": 0
   },
   {
@@ -231,7 +231,7 @@
        "¿Y EN UN",
        "TERRENO PRIVADO?"
       ],
-      "cuerpo": 98
+      "cuerpo": 92
      }
     ]
    ],
@@ -278,7 +278,7 @@
        "PREGUNTÁ ANTES",
        "DE GASTAR"
       ],
-      "cuerpo": 112
+      "cuerpo": 100
      }
     ]
    ],

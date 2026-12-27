@@ -66,14 +66,14 @@ def taller_carro():
     ln(d, [(520, 240), (520, 450)], INK, 30); ln(d, [(520, 240), (520, 450)], AM, 17); rr(d, 466, 212, 574, 266, 9, (110, 116, 126), 7); pol(d, [(620, 250), (700, 250), (700, 430), (660, 470), (620, 430)], RO, 8)
     carro(d, 1280, 1170, 1.05, (222, 226, 230), (150, 156, 164), 'A ESTRENAR', False); [ln(d, [(1280 + o, 470), (1280 + o, -10)], INK, 8) for o in (-420, 420)]
     rr(d, 2060, 930, 2330, 1180, 14, RO, 9); [ln(d, [(2064, y), (2326, y)], INK, 6) for y in (1010, 1090)]; [rr(d, 2160, y, 2230, y + 16, 5, AM, 5) for y in (962, 1042, 1122)]; el(d, 330, 1130, 100, 100, (60, 54, 60), 10); el(d, 330, 1130, 44, 44, GR, 9); el(d, 210, 1170, 70, 70, (60, 54, 60), 9); el(d, 210, 1170, 30, 30, GR, 8); pegar(b, L); N.grano(b, 'taller_carro')
-def mesa_entradas():
-    b, L, d = pared((238, 212, 168), (208, 172, 124), 1080); rr(d, 760, 90, 1800, 250, 22, TE, 10); tx(d, 1280, 172, 'MESA DE ENTRADAS', 92, CR)
+def mesa_entradas(v=False):
+    b, L, d = pared((238, 212, 168), (208, 172, 124), 1080); rr(d, *((930, 60, 1630, 150) if v else (760, 90, 1800, 250)), 22, TE, 10); tx(d, 1280, 106 if v else 172, 'MESA DE ENTRADAS', 58 if v else 92, CR)
     for x in (250, 2030): rr(d, x, 130, x + 300, 520, 12, (150, 206, 226), 10); ln(d, [(x + 150, 130), (x + 150, 520)], INK, 9); ln(d, [(x, 325), (x + 300, 325)], INK, 9)
     rr(d, 880, 330, 1680, 760, 12, (120, 84, 60), 9); [rr(d, 900 + i * 194, 350 + j * 200, 1078 + i * 194, 532 + j * 200, 6, (232, 206, 160), 6) for i in range(4) for j in range(2)]
     rn = random.Random(2); [rr(d, 916 + i * 194 + q * 28, 372 + j * 200, 940 + i * 194 + q * 28, 530 + j * 200, 3, rn.choice((RO, TE, AM, AZ, CR)), 5) for i in range(4) for j in range(2) for q in range(5)]
     rr(d, 560, 860, 2000, 1200, 16, (166, 104, 62), 11); [rr(d, 600 + i * 340, 940, 900 + i * 340, 1170, 8, (190, 126, 78), 7) for i in range(4)]; rr(d, 520, 820, 2040, 880, 14, (214, 150, 96), 10)
     for i, a in enumerate((0, 10, 20)): rr(d, 760 + a, 796 - a * 1.5, 1010 + a, 822 - a * 1.5, 4, CR, 6)
-    rr(d, 1140, 762, 1240, 822, 10, RO, 7); ln(d, [(1190, 762), (1190, 720)], INK, 26); el(d, 1190, 706, 26, 22, RO, 7); rr(d, 1420, 690, 1700, 820, 12, (70, 74, 84), 8); rr(d, 1440, 706, 1680, 800, 6, (120, 190, 200), 5); rr(d, 1290, 800, 1390, 822, 5, AM, 6); pegar(b, L); N.grano(b, 'mesa_entradas')
+    rr(d, 1140, 762, 1240, 822, 10, RO, 7); ln(d, [(1190, 762), (1190, 720)], INK, 26); el(d, 1190, 706, 26, 22, RO, 7); rr(d, 1420, 690, 1700, 820, 12, (70, 74, 84), 8); rr(d, 1440, 706, 1680, 800, 6, (120, 190, 200), 5); rr(d, 1290, 800, 1390, 822, 5, AM, 6); pegar(b, L); N.grano(b, 'mesa_entradas_v' if v else 'mesa_entradas')
 def parada_escuela():
     b = base('runa_avenida', (1.02, 1., .98)); brillo(b, [(1300, 1176, 1200, 44)], (30, 20, 30, 140), 18); L, d = capa()
     rr(d, 1560, 520, 2590, 1130, 10, (236, 206, 156), 10); pol(d, [(1510, 530), (2070, 330), (2620, 530)], (196, 92, 60), 10); rr(d, 1850, 560, 2300, 660, 14, AZ, 8); tx(d, 2075, 612, 'ESCUELA', 74, CR); [rr(d, x, 720, x + 150, 900, 8, (150, 206, 226), 8) or ln(d, [(x + 75, 720), (x + 75, 900)], INK, 7) for x in (1620, 2330)]; rr(d, 1980, 740, 2180, 1130, 10, (150, 84, 52), 9); el(d, 2150, 950, 9, 9, AM, 4)
@@ -110,5 +110,5 @@ def cuentas():
     rr(d, 640, 890, 1920, 944, 14, (214, 150, 96), 10); [rr(d, x, 944, x + 60, 1230, 8, MA, 9) for x in (690, 1810)]
     rr(d, 1120, 700, 1440, 890, 18, RO, 10); rr(d, 1160, 640, 1400, 716, 10, (70, 74, 84), 8); tx(d, 1280, 678, '$ 0', 52, AM); [rr(d, 1150 + i * 56, 740 + j * 44, 1192 + i * 56, 772 + j * 44, 6, CR, 5) for i in range(5) for j in range(2)]; rr(d, 1140, 838, 1420, 880, 6, GR, 7)
     [el(d, 860 + (j % 2) * 5, 872 - j * 22, 54, 18, AM, 6) for j in range(6)]; [el(d, 990, 872 - j * 22, 54, 18, AM, 6) for j in range(3)]; el(d, 1640, 800, 104, 78, (236, 150, 164), 9); [rr(d, x, 860, x + 34, 890, 5, (236, 150, 164), 7) for x in (1572, 1674)]; el(d, 1742, 806, 24, 28, (214, 116, 136), 7); el(d, 1690, 776, 8, 10, INK, 0); pol(d, [(1650, 740), (1690, 690), (1706, 748)], (214, 116, 136), 7); rr(d, 1600, 718, 1650, 730, 4, INK, 0); pegar(b, L); N.grano(b, 'cuentas_pizarra')
-T = dict(cuentas_pizarra=cuentas, carro_dia=carro_dia, carro_noche=carro_noche, taller_carro=taller_carro, mesa_entradas=mesa_entradas, parada_escuela=parada_escuela, generador_noche=generador, feria_emprendedores=feria, pileta_dia=pileta)
+T = dict(cuentas_pizarra=cuentas, carro_dia=carro_dia, carro_noche=carro_noche, taller_carro=taller_carro, mesa_entradas=mesa_entradas, mesa_entradas_v=lambda: mesa_entradas(True), parada_escuela=parada_escuela, generador_noche=generador, feria_emprendedores=feria, pileta_dia=pileta)
 if __name__ == '__main__': [T[n]() for n in (sys.argv[1:] or T)]
