@@ -61,7 +61,7 @@ def arbol(im, cx, piso, h):
     G = Image.new('RGBA', im.size); e = ImageDraw.Draw(G); e.ellipse([cx - h * .5, piso - h * .06, cx + h * .5, piso + h * .1], fill=(255, 206, 110, 120)); e.ellipse([cx - r * 2.4, y - r * 2.4, cx + r * 2.4, y + r * 2.4], fill=(255, 226, 130, 200)); im.alpha_composite(G.filter(ImageFilter.GaussianBlur(30)))
     d.polygon(q(E), fill=(255, 214, 90)); d.line(q(E + E[:1]), fill=INK, width=5 * S, joint='curve'); im.alpha_composite(T.resize(im.size, Image.LANCZOS)); luces(im, L)
 def grano(im, n):
-    r = np.random.default_rng(3); a = np.asarray(im.convert('RGB')).astype(float) + ((r.random((1350, 1080)) - .5) * 12)[..., None]; Image.fromarray(a.clip(0, 255).astype('uint8')).save(A + f'backgrounds/{n}.png')
+    r = np.random.default_rng(3); a = np.asarray(im.convert('RGB')).astype(float) + ((r.random((im.height, im.width)) - .5) * 12)[..., None]; Image.fromarray(a.clip(0, 255).astype('uint8')).save(A + f'backgrounds/{n}.png')
 def estrellas(im, y):
     rn = random.Random(4); d = ImageDraw.Draw(im)
     for _ in range(120): x, z, r = rn.uniform(330, 1080), rn.uniform(0, y), rn.choice((1, 1.6, 2.4)); d.ellipse([x - r, z - r, x + r, z + r], fill=(255, 246, 214))

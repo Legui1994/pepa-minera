@@ -1,0 +1,433 @@
+{
+ "id": "2026-12-26-libreta-auh-video",
+ "entra": 2,
+ "cola": 2.0,
+ "frases": [
+  {
+   "fondo": "barriletes_plaza",
+   "corre": 0,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "LIBRETA AUH:",
+       "VENCE EL 31"
+      ],
+      "cuerpo": 128
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "saluda",
+     "cintura"
+    ],
+    [
+     0.33,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.62,
+     "abre",
+     "abre"
+    ]
+   ],
+   "saltos": [
+    [
+     "tito",
+     0.64
+    ]
+   ]
+  },
+  {
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "LIBRETA AUH",
+      "valor": "Hasta $274.451",
+      "abajo": "por hijo. Es el 20% que ANSES te retuvo",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.35,
+     "cintura",
+     "pecho"
+    ],
+    [
+     0.68,
+     "arriba",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "fondo": "oficina_anses",
+   "corre": 0,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿HASTA CUÁNDO",
+       "HAY TIEMPO?"
+      ],
+      "cuerpo": 112
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "suelta",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ],
+    [
+     0.3,
+     "abre",
+     "abre"
+    ]
+   ]
+  },
+  {
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "EN LA OFICINA",
+      "valor": "Miércoles 30",
+      "abajo": "es el último día en persona",
+      "color": "cobre"
+     }
+    ],
+    [
+     0.42,
+     {
+      "tipo": "tarjeta",
+      "arriba": "JUEVES 31",
+      "valor": "Solo por internet",
+      "abajo": "Las oficinas cierran por asueto",
+      "color": "rojo"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.42,
+     "lado",
+     "suelta"
+    ],
+    [
+     0.75,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "fondo": "living_casa",
+   "corre": 0,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿CÓMO",
+       "SE HACE?"
+      ],
+      "cuerpo": 138
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "suelta"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "EN MI ANSES",
+      "valor": "Hijos > Libreta AUH",
+      "abajo": "¿Hay algo pendiente? Descargala",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.4,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.72,
+     "lado",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ]
+  },
+  {
+   "fondo": "runa_vereda",
+   "corre": 0,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "A FIRMAR",
+      "valor": "Salud y escuela",
+      "abajo": "La escuela, desde los 5 años",
+      "color": "cobre"
+     }
+    ],
+    [
+     0.62,
+     {
+      "tipo": "tarjeta",
+      "arriba": "ÚLTIMO PASO",
+      "valor": "Foto y listo",
+      "abajo": "La subís en Mi ANSES",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "presenta"
+    ],
+    [
+     0.62,
+     "arriba",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "cintura"
+    ],
+    [
+     0.66,
+     "arriba",
+     "arriba"
+    ]
+   ],
+   "saltos": [
+    [
+     "pepita",
+     0.8
+    ]
+   ]
+  },
+  {
+   "fondo": "runa_avenida",
+   "corre": -350,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿Y SI NO LA",
+       "PRESENTO?"
+      ],
+      "cuerpo": 126
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "abre",
+     "abre"
+    ]
+   ]
+  },
+  {
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "¡OJO!",
+      "valor": "Perdés esa plata",
+      "abajo": "y te pueden suspender el pago",
+      "color": "rojo"
+     }
+    ],
+    [
+     0.5,
+     {
+      "tipo": "tarjeta",
+      "arriba": "ES GRATIS",
+      "valor": "No des tu clave",
+      "abajo": "Dudas: llamá al 130",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.3,
+     "lado",
+     "suelta"
+    ],
+    [
+     0.52,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.76,
+     "alto",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ]
+  },
+  {
+   "fondo": "barriletes_plaza",
+   "corre": 0,
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "PASALO A QUIEN",
+       "COBRA AUH"
+      ],
+      "cuerpo": 112
+     }
+    ],
+    [
+     1.02,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "SEGUÍ A",
+       "PEPA MINERA"
+      ],
+      "cuerpo": 132
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.8,
+     "saluda",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "abre",
+     "abre"
+    ],
+    [
+     0.8,
+     "saluda",
+     "cintura"
+    ]
+   ],
+   "saltos": [
+    [
+     "pepita",
+     0.1
+    ],
+    [
+     "tito",
+     1.05
+    ]
+   ]
+  }
+ ]
+}
