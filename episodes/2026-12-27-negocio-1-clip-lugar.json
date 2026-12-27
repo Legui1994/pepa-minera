@@ -1,0 +1,380 @@
+{
+ "id": "2026-12-27-negocio-1-clip-lugar",
+ "entra": 0,
+ "cola": 1.6,
+ "frases": [
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "UN CARRO DE COMIDA PERDIÓ",
+      "valor": "40%",
+      "abajo": "de sus ventas",
+      "color": "rojo"
+     }
+    ],
+    [
+     0.72,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¡MIRÁ",
+       "POR QUÉ!"
+      ],
+      "cuerpo": 150
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "fondo": "carro_noche",
+   "corre": 0,
+   "saltos": [
+    [
+     "pepita",
+     0.75
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "LA MUDANZA DE 2025",
+      "valor": "San Luis → Alberdi",
+      "abajo": "en la misma zona",
+      "color": "cobre"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "lado",
+     "cintura"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿TAN POQUITO",
+       "SE NOTA?"
+      ],
+      "cuerpo": 122
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¡MUCHÍSIMO!"
+      ],
+      "cuerpo": 136,
+      "oro": [
+       0
+      ]
+     }
+    ],
+    [
+     0.3,
+     {
+      "tipo": "barras",
+      "arriba": "SUS VENTAS, SEGÚN CONTÓ",
+      "barras": [
+       [
+        "Antes",
+        100,
+        "100",
+        "teal"
+       ],
+       [
+        "Un año después",
+        60,
+        "60",
+        "rojo"
+       ]
+      ],
+      "en": [
+       0.05,
+       0.4
+      ],
+      "color": "rojo"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.5,
+     "lado",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ],
+   "saltos": [
+    [
+     "tito",
+     0.02
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿Y POR QUÉ?"
+      ],
+      "cuerpo": 140,
+      "oro": [
+       0
+      ]
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "abre",
+     "abre"
+    ],
+    [
+     0.6,
+     "suelta",
+     "cintura"
+    ]
+   ],
+   "fondo": "parada_escuela",
+   "corre": 0
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "ANTES TENÍAN CERCA",
+      "valor": "La parada y la escuela",
+      "abajo": "¡Pasaba gente todo el día!",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "lado",
+     "cintura"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "NO ALCANZA CON",
+       "UN CARRO LINDO"
+      ],
+      "cuerpo": 112
+     }
+    ],
+    [
+     0.55,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¡IMPORTA DÓNDE",
+       "LO PONÉS!"
+      ],
+      "cuerpo": 112
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "saltos": [
+    [
+     "pepita",
+     0.6
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "MIRÁ EL VIDEO",
+       "COMPLETO"
+      ],
+      "cuerpo": 118
+     }
+    ],
+    [
+     0.45,
+     {
+      "tipo": "tarjeta",
+      "arriba": "EN YOUTUBE",
+      "valor": "Pepa Minera",
+      "abajo": "Ideas de negocios en San Juan",
+      "color": "rojo"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.6,
+     "saluda",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.6,
+     "saluda",
+     "cintura"
+    ]
+   ],
+   "fondo": "carro_noche",
+   "corre": 0,
+   "saltos": [
+    [
+     "pepita",
+     0.4
+    ],
+    [
+     "tito",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

@@ -46,6 +46,7 @@ def escena(f):
     for c in E['carteles']:
         if c['de'] <= t < c['a']:
             s = Z.back(cl((t - c['de']) / .26)); al = cl((c['a'] - t) / .08)
+            if c['tipo'] in ('lista', 'cuenta', 'barras'): import carteles as Kt; g = Kt.cartel(c, t); m = min(1., 1000 / g.width); Z.put(im, g, W / 2, 190 + g.height * m / 2, m if c.get('sigue') else s * m, wv * .3, al); continue
             Z.put(im, Z.outlined(tuple(c['lineas']), c.get('cuerpo', 126), tuple(c.get('oro', [1]))), W / 2, 365, s, wv, al) if c['tipo'] == 'texto' else Z.put(im, Z.tarjeta(c['arriba'], c['valor'], c['abajo'], dict(teal=Z.TEAL, rojo=Z.RED, cobre=Z.COPPER)[c.get('color', 'teal')]), W / 2, 390, s, wv * .5, al)
     so_(fr, Vv.pre(np.array(im))); return fr, u
 def cuadro(f):

@@ -1,0 +1,368 @@
+{
+ "id": "2026-12-27-negocio-1-clip-permisos",
+ "entra": 3,
+ "cola": 1.6,
+ "frases": [
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿QUERÉS PONER UN",
+       "CARRO DE COMIDA?"
+      ],
+      "cuerpo": 96
+     }
+    ],
+    [
+     0.6,
+     {
+      "tipo": "tarjeta",
+      "arriba": "EN CAPITAL PIDEN",
+      "valor": "5 cosas",
+      "abajo": "guardate la lista",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ],
+   "fondo": "mesa_entradas",
+   "corre": 0
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "lista",
+      "arriba": "LO QUE TE PIDEN",
+      "items": [
+       "Habilitación comercial",
+       "Curso de alimentos",
+       "Seguro",
+       "Sin deuda municipal",
+       "Carro aprobado"
+      ],
+      "en": [
+       0.05,
+       0.5,
+       9,
+       9,
+       9
+      ],
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "lado",
+     "cintura"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "lista",
+      "arriba": "LO QUE TE PIDEN",
+      "items": [
+       "Habilitación comercial",
+       "Curso de alimentos",
+       "Seguro",
+       "Sin deuda municipal",
+       "Carro aprobado"
+      ],
+      "en": [
+       0,
+       0,
+       0.03,
+       0.28,
+       0.68
+      ],
+      "color": "teal",
+      "sigue": 1
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "lado",
+     "cintura"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿ME PONGO",
+       "DONDE QUIERO?"
+      ],
+      "cuerpo": 118
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¡NO!"
+      ],
+      "cuerpo": 190,
+      "oro": [
+       0
+      ]
+     }
+    ],
+    [
+     0.1,
+     {
+      "tipo": "tarjeta",
+      "arriba": "TE FALTA",
+      "valor": "El permiso del lugar",
+      "abajo": "Dura hasta un año",
+      "color": "rojo"
+     }
+    ],
+    [
+     0.52,
+     {
+      "tipo": "tarjeta",
+      "arriba": "TIENEN PRIORIDAD",
+      "valor": "Los de Capital",
+      "abajo": "y los que ya trabajan de esto",
+      "color": "cobre"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.5,
+     "lado",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ],
+   "saltos": [
+    [
+     "tito",
+     0.02
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿Y EN UN",
+       "TERRENO PRIVADO?"
+      ],
+      "cuerpo": 98
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ],
+   "fondo": "carro_dia",
+   "corre": 0
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "TAMBIÉN SE PUEDE",
+      "valor": "Con autorización",
+      "abajo": "de la Municipalidad",
+      "color": "teal"
+     }
+    ],
+    [
+     0.55,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "PREGUNTÁ ANTES",
+       "DE GASTAR"
+      ],
+      "cuerpo": 112
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.5,
+     "lado",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "MIRÁ EL VIDEO",
+       "COMPLETO"
+      ],
+      "cuerpo": 118
+     }
+    ],
+    [
+     0.45,
+     {
+      "tipo": "tarjeta",
+      "arriba": "EN YOUTUBE",
+      "valor": "Pepa Minera",
+      "abajo": "Ideas de negocios en San Juan",
+      "color": "rojo"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.6,
+     "saluda",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.6,
+     "saluda",
+     "cintura"
+    ]
+   ],
+   "fondo": "carro_noche",
+   "corre": 0,
+   "saltos": [
+    [
+     "pepita",
+     0.4
+    ],
+    [
+     "tito",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

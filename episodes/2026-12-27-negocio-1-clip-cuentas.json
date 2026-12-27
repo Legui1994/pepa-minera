@@ -1,0 +1,420 @@
+{
+ "id": "2026-12-27-negocio-1-clip-cuentas",
+ "entra": 0,
+ "cola": 1.6,
+ "frases": [
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿CUÁNTO TE QUEDA",
+       "CON UN CARRO?"
+      ],
+      "cuerpo": 98
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "fondo": "cuentas_pizarra",
+   "corre": 0,
+   "saltos": [
+    [
+     "pepita",
+     0.5
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "cuenta",
+      "arriba": "UNA NOCHE · EJEMPLO",
+      "filas": [
+       [
+        "40 ventas de $6.000",
+        "$240.000",
+        "n"
+       ],
+       [
+        "Mercadería",
+        "− $80.000",
+        "r"
+       ],
+       [
+        "Generador",
+        "− $20.000",
+        "r"
+       ],
+       [
+        "Queda por noche",
+        "$140.000",
+        "v"
+       ]
+      ],
+      "en": [
+       0.1,
+       9,
+       9,
+       9
+      ],
+      "color": "cobre"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "lado",
+     "cintura"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "cuenta",
+      "arriba": "UNA NOCHE · EJEMPLO",
+      "filas": [
+       [
+        "40 ventas de $6.000",
+        "$240.000",
+        "n"
+       ],
+       [
+        "Mercadería",
+        "− $80.000",
+        "r"
+       ],
+       [
+        "Generador",
+        "− $20.000",
+        "r"
+       ],
+       [
+        "Queda por noche",
+        "$140.000",
+        "v"
+       ]
+      ],
+      "en": [
+       0,
+       0.1,
+       0.4,
+       0.68
+      ],
+      "color": "cobre",
+      "sigue": 1
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "24 NOCHES · EJEMPLO",
+      "valor": "$3.360.000",
+      "abajo": "¿Todo ganancia?",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "saltos": [
+    [
+     "pepita",
+     0.5
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¡PARÁ!"
+      ],
+      "cuerpo": 190,
+      "oro": [
+       0
+      ]
+     }
+    ],
+    [
+     0.12,
+     {
+      "tipo": "lista",
+      "arriba": "FALTA PAGAR",
+      "items": [
+       "Monotributo",
+       "Seguro",
+       "Gas",
+       "A quien te ayuda"
+      ],
+      "en": [
+       0.2,
+       0.42,
+       0.55,
+       0.68
+      ],
+      "color": "rojo"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.5,
+     "lado",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "¿Y SI VENDO",
+      "valor": "40% menos?",
+      "abajo": "en un mes flojo",
+      "color": "rojo"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "barras",
+      "arriba": "LO QUE QUEDA · EJEMPLO",
+      "barras": [
+       [
+        "Mes bueno",
+        336,
+        "$3,3 M",
+        "teal"
+       ],
+       [
+        "Con 40% menos",
+        182,
+        "$1,8 M",
+        "rojo"
+       ]
+      ],
+      "en": [
+       0.02,
+       0.2
+      ],
+      "color": "rojo"
+     }
+    ],
+    [
+     0.68,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¡Y LOS GASTOS",
+       "SIGUEN AHÍ!"
+      ],
+      "cuerpo": 118
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.5,
+     "lado",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "MIRÁ EL VIDEO",
+       "COMPLETO"
+      ],
+      "cuerpo": 118
+     }
+    ],
+    [
+     0.45,
+     {
+      "tipo": "tarjeta",
+      "arriba": "EN YOUTUBE",
+      "valor": "Pepa Minera",
+      "abajo": "Ideas de negocios en San Juan",
+      "color": "rojo"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.6,
+     "saluda",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.6,
+     "saluda",
+     "cintura"
+    ]
+   ],
+   "fondo": "carro_noche",
+   "corre": 0,
+   "saltos": [
+    [
+     "pepita",
+     0.4
+    ],
+    [
+     "tito",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

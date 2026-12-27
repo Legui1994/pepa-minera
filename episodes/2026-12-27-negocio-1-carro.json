@@ -1,0 +1,2060 @@
+{
+ "id": "2026-12-27-negocio-1-carro",
+ "entra": 0,
+ "cola": 6.0,
+ "frases": [
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿CUÁNTO CUESTA",
+       "UN CARRO DE COMIDA?"
+      ],
+      "cuerpo": 98
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "saluda",
+     "cintura"
+    ],
+    [
+     0.3,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.7,
+     "abre",
+     "abre"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "fondo": "carro_noche",
+   "corre": 0,
+   "saltos": [
+    [
+     "tito",
+     0.45
+    ]
+   ]
+  },
+  {
+   "plano": "pepita",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿Y CUÁNTO",
+       "TE QUEDA?"
+      ],
+      "cuerpo": 124
+     }
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "abre",
+     "abre"
+    ],
+    [
+     0.6,
+     "suelta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "lista",
+      "arriba": "EN ESTE VIDEO",
+      "items": [
+       "Las cuentas",
+       "Los permisos",
+       "El lugar"
+      ],
+      "en": [
+       0.3,
+       0.55,
+       0.8
+      ],
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "fondo": "carro_dia",
+   "corre": 0
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿QUÉ LES PASÓ",
+       "A LOS CARROS?"
+      ],
+      "cuerpo": 112
+     }
+    ],
+    [
+     0.5,
+     {
+      "tipo": "tarjeta",
+      "arriba": "UNO DE ELLOS PERDIÓ",
+      "valor": "40%",
+      "abajo": "de sus ventas",
+      "color": "rojo"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.55,
+     "arriba",
+     "arriba"
+    ]
+   ],
+   "fondo": "carro_noche",
+   "corre": 0,
+   "saltos": [
+    [
+     "pepita",
+     0.55
+    ]
+   ]
+  },
+  {
+   "plano": "fondo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "IDEAS DE NEGOCIOS",
+       "EN SAN JUAN"
+      ],
+      "cuerpo": 150,
+      "y": 90
+     }
+    ],
+    [
+     0.45,
+     {
+      "tipo": "tarjeta",
+      "arriba": "IDEA N° 1",
+      "valor": "Carro de comida",
+      "abajo": "¿Conviene?",
+      "color": "rojo",
+      "y": 70
+     }
+    ]
+   ],
+   "fondo": "carro_dia",
+   "corre": 0
+  },
+  {
+   "plano": "pepita",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿CARRO",
+       "O LOCAL?"
+      ],
+      "cuerpo": 130
+     }
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "abre",
+     "abre"
+    ],
+    [
+     0.6,
+     "suelta",
+     "cintura"
+    ]
+   ],
+   "fondo": "carro_dia",
+   "corre": 0
+  },
+  {
+   "plano": "tito",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "PARA ARRANCAR",
+      "valor": "Menos plata",
+      "abajo": "que un local",
+      "color": "teal"
+     }
+    ],
+    [
+     0.45,
+     {
+      "tipo": "tarjeta",
+      "arriba": "CLÁSICO SANJUANINO",
+      "valor": "Pancho y lomo",
+      "abajo": "",
+      "color": "cobre"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "lado",
+     "cintura"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "HAY CARROS CON",
+      "valor": "Más de 20 años",
+      "abajo": "trabajando en San Juan",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "fondo": "carro_noche",
+   "corre": 0
+  },
+  {
+   "plano": "tito",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "ARRANCÓ",
+       "DE CERO"
+      ],
+      "cuerpo": 136
+     }
+    ],
+    [
+     0.42,
+     {
+      "tipo": "tarjeta",
+      "arriba": "UNA HISTORIA REAL",
+      "valor": "Lo despidieron",
+      "abajo": "y salió a buscar trabajo",
+      "color": "rojo"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.5,
+     "lado",
+     "pecho"
+    ]
+   ]
+  },
+  {
+   "plano": "fondo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "lista",
+      "arriba": "PASO A PASO",
+      "items": [
+       "Trabajó en el carro de otro",
+       "Juntó la plata",
+       "Compró su propio carro"
+      ],
+      "en": [
+       0.05,
+       0.45,
+       0.7
+      ],
+      "color": "teal",
+      "ancho": 1060
+     }
+    ]
+   ],
+   "fondo": "taller_carro",
+   "corre": 0
+  },
+  {
+   "plano": "pepita",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¡QUÉ GRANDE!"
+      ],
+      "cuerpo": 120,
+      "oro": [
+       0
+      ]
+     }
+    ],
+    [
+     0.4,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "ACORDATE",
+       "DE ÉL"
+      ],
+      "cuerpo": 136
+     }
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "fondo": "taller_carro",
+   "corre": 0,
+   "saltos": [
+    [
+     "pepita",
+     0.05
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿CUÁNTO SALE",
+       "UN CARRO?"
+      ],
+      "cuerpo": 122
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "abre",
+     "abre"
+    ],
+    [
+     0.6,
+     "suelta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "tito",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "CARRITO FIJO CON COCINA",
+      "valor": "$1,5 a $4 millones",
+      "abajo": "según una guía del rubro",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "lado",
+     "cintura"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "fondo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "TRÁILER NUEVO Y EQUIPADO",
+      "valor": "$5 a $9 millones",
+      "abajo": "según una guía del rubro",
+      "color": "cobre"
+     }
+    ]
+   ]
+  },
+  {
+   "plano": "pepita",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "lista",
+      "arriba": "TAMBIÉN HAY QUE PAGAR",
+      "items": [
+       "Permisos",
+       "Mercadería",
+       "Equipos"
+      ],
+      "en": [
+       0.45,
+       0.6,
+       0.8
+      ],
+      "color": "cobre"
+     }
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "abre",
+     "abre"
+    ],
+    [
+     0.6,
+     "suelta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "CON TODO",
+      "valor": "$4 a $17 millones",
+      "abajo": "según una guía del rubro",
+      "color": "rojo"
+     }
+    ],
+    [
+     0.62,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¡PEDÍ TRES",
+       "PRESUPUESTOS!"
+      ],
+      "cuerpo": 118
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.5,
+     "lado",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "pepita",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿Y SI NO TENGO",
+       "ESA PLATA?"
+      ],
+      "cuerpo": 106
+     }
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ],
+   "fondo": "mesa_entradas",
+   "corre": 0
+  },
+  {
+   "plano": "tito",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "MICROCRÉDITOS",
+      "valor": "Hasta $3 millones",
+      "abajo": "de la provincia, en 2026",
+      "color": "teal"
+     }
+    ],
+    [
+     0.62,
+     {
+      "tipo": "tarjeta",
+      "arriba": "LOS RECIBIERON",
+      "valor": "101",
+      "abajo": "emprendedores",
+      "color": "cobre"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿QUERÉS PONER UN",
+       "CARRO EN CAPITAL?"
+      ],
+      "cuerpo": 98
+     }
+    ],
+    [
+     0.6,
+     {
+      "tipo": "tarjeta",
+      "arriba": "LA ORDENANZA PIDE",
+      "valor": "5 cosas",
+      "abajo": "mirá la lista",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "fondo": "mesa_entradas",
+   "corre": 0
+  },
+  {
+   "plano": "tito",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "lista",
+      "arriba": "LO QUE TE PIDEN",
+      "items": [
+       "Habilitación comercial",
+       "Curso de alimentos",
+       "Seguro",
+       "Sin deuda municipal",
+       "Carro aprobado"
+      ],
+      "en": [
+       0.05,
+       0.5,
+       9,
+       9,
+       9
+      ],
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "lado",
+     "cintura"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "tito",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "lista",
+      "arriba": "LO QUE TE PIDEN",
+      "items": [
+       "Habilitación comercial",
+       "Curso de alimentos",
+       "Seguro",
+       "Sin deuda municipal",
+       "Carro aprobado"
+      ],
+      "en": [
+       0,
+       0,
+       0.03,
+       0.28,
+       0.68
+      ],
+      "color": "teal",
+      "sigue": 1
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "lado",
+     "cintura"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "pepita",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿ME PONGO",
+       "DONDE QUIERO?"
+      ],
+      "cuerpo": 108
+     }
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "saltos": [
+    [
+     "pepita",
+     0.05
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¡NO!"
+      ],
+      "cuerpo": 190,
+      "oro": [
+       0
+      ]
+     }
+    ],
+    [
+     0.1,
+     {
+      "tipo": "tarjeta",
+      "arriba": "TE FALTA",
+      "valor": "El permiso del lugar",
+      "abajo": "Dura hasta un año",
+      "color": "rojo"
+     }
+    ],
+    [
+     0.52,
+     {
+      "tipo": "tarjeta",
+      "arriba": "TIENEN PRIORIDAD",
+      "valor": "Los de Capital",
+      "abajo": "y los que ya trabajan de esto",
+      "color": "cobre"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.5,
+     "lado",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ],
+   "saltos": [
+    [
+     "tito",
+     0.02
+    ]
+   ]
+  },
+  {
+   "plano": "pepita",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿Y EN UN",
+       "TERRENO PRIVADO?"
+      ],
+      "cuerpo": 98
+     }
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ],
+   "fondo": "carro_dia",
+   "corre": 0
+  },
+  {
+   "plano": "tito",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "TAMBIÉN SE PUEDE",
+      "valor": "Con autorización",
+      "abajo": "de la Municipalidad",
+      "color": "teal"
+     }
+    ],
+    [
+     0.55,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "PREGUNTÁ ANTES",
+       "DE GASTAR"
+      ],
+      "cuerpo": 100
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.5,
+     "lado",
+     "pecho"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "LO QUE NADIE",
+       "TE CUENTA"
+      ],
+      "cuerpo": 126
+     }
+    ],
+    [
+     0.5,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿QUÉ LES PASÓ",
+       "A LOS CARROS?"
+      ],
+      "cuerpo": 112
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "abre",
+     "abre"
+    ],
+    [
+     0.6,
+     "suelta",
+     "cintura"
+    ]
+   ],
+   "fondo": "carro_noche",
+   "corre": 0,
+   "saltos": [
+    [
+     "pepita",
+     0.02
+    ]
+   ]
+  },
+  {
+   "plano": "tito",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "LA MUDANZA DE 2025",
+      "valor": "San Luis → Alberdi",
+      "abajo": "en la misma zona",
+      "color": "cobre"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "lado",
+     "cintura"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "pepita",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿TAN POQUITO",
+       "SE NOTA?"
+      ],
+      "cuerpo": 118
+     }
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¡MUCHÍSIMO!"
+      ],
+      "cuerpo": 130,
+      "oro": [
+       0
+      ]
+     }
+    ],
+    [
+     0.2,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿TE ACORDÁS",
+       "DE ÉL?"
+      ],
+      "cuerpo": 120
+     }
+    ],
+    [
+     0.55,
+     {
+      "tipo": "barras",
+      "arriba": "SUS VENTAS, SEGÚN CONTÓ",
+      "barras": [
+       [
+        "Antes",
+        100,
+        "100",
+        "teal"
+       ],
+       [
+        "Un año después",
+        60,
+        "60",
+        "rojo"
+       ]
+      ],
+      "en": [
+       0.05,
+       0.4
+      ],
+      "color": "rojo"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.5,
+     "lado",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ],
+   "saltos": [
+    [
+     "tito",
+     0.02
+    ]
+   ]
+  },
+  {
+   "plano": "pepita",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿Y POR QUÉ?"
+      ],
+      "cuerpo": 130,
+      "oro": [
+       0
+      ]
+     }
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "abre",
+     "abre"
+    ],
+    [
+     0.6,
+     "suelta",
+     "cintura"
+    ]
+   ],
+   "fondo": "parada_escuela",
+   "corre": 0
+  },
+  {
+   "plano": "fondo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "ANTES TENÍAN CERCA",
+      "valor": "La parada y la escuela",
+      "abajo": "¡Pasaba gente todo el día!",
+      "color": "teal"
+     }
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "NO ALCANZA CON",
+       "UN CARRO LINDO"
+      ],
+      "cuerpo": 104
+     }
+    ],
+    [
+     0.55,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¡IMPORTA DÓNDE",
+       "LO PONÉS!"
+      ],
+      "cuerpo": 112
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "saltos": [
+    [
+     "pepita",
+     0.6
+    ]
+   ]
+  },
+  {
+   "plano": "fondo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "EL GASTO",
+       "ESCONDIDO"
+      ],
+      "cuerpo": 140
+     }
+    ],
+    [
+     0.42,
+     {
+      "tipo": "tarjeta",
+      "arriba": "GENERADOR",
+      "valor": "$20.000 por noche",
+      "abajo": "solo de combustible",
+      "color": "rojo"
+     }
+    ]
+   ],
+   "fondo": "generador_noche",
+   "corre": 0
+  },
+  {
+   "plano": "pepita",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿CUÁNTOS PANCHOS",
+       "SON?"
+      ],
+      "cuerpo": 98
+     }
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "cuenta",
+      "arriba": "UN EJEMPLO",
+      "filas": [
+       [
+        "Vendés el pancho a",
+        "$3.000",
+        "n"
+       ],
+       [
+        "Mercadería",
+        "− $1.000",
+        "r"
+       ],
+       [
+        "Te queda",
+        "$2.000",
+        "v"
+       ]
+      ],
+      "en": [
+       0.12,
+       0.38,
+       0.55
+      ],
+      "color": "cobre"
+     }
+    ],
+    [
+     0.7,
+     {
+      "tipo": "tarjeta",
+      "arriba": "SOLO PARA LA LUZ",
+      "valor": "10 panchos",
+      "abajo": "todas las noches",
+      "color": "rojo"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "saltos": [
+    [
+     "tito",
+     0.72
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿CUÁNTO TE QUEDA",
+       "POR MES?"
+      ],
+      "cuerpo": 108
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "fondo": "cuentas_pizarra",
+   "corre": 0,
+   "saltos": [
+    [
+     "pepita",
+     0.05
+    ]
+   ]
+  },
+  {
+   "plano": "tito",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "cuenta",
+      "arriba": "UNA NOCHE · EJEMPLO",
+      "filas": [
+       [
+        "40 ventas de $6.000",
+        "$240.000",
+        "n"
+       ],
+       [
+        "Mercadería",
+        "− $80.000",
+        "r"
+       ],
+       [
+        "Generador",
+        "− $20.000",
+        "r"
+       ],
+       [
+        "Queda por noche",
+        "$140.000",
+        "v"
+       ]
+      ],
+      "en": [
+       0.1,
+       9,
+       9,
+       9
+      ],
+      "color": "cobre"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "lado",
+     "cintura"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "tito",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "cuenta",
+      "arriba": "UNA NOCHE · EJEMPLO",
+      "filas": [
+       [
+        "40 ventas de $6.000",
+        "$240.000",
+        "n"
+       ],
+       [
+        "Mercadería",
+        "− $80.000",
+        "r"
+       ],
+       [
+        "Generador",
+        "− $20.000",
+        "r"
+       ],
+       [
+        "Queda por noche",
+        "$140.000",
+        "v"
+       ]
+      ],
+      "en": [
+       0,
+       0.1,
+       0.4,
+       0.68
+      ],
+      "color": "cobre",
+      "sigue": 1
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "24 NOCHES · EJEMPLO",
+      "valor": "$3.360.000",
+      "abajo": "¿Todo ganancia?",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "saltos": [
+    [
+     "pepita",
+     0.5
+    ]
+   ]
+  },
+  {
+   "plano": "tito",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¡PARÁ!"
+      ],
+      "cuerpo": 180,
+      "oro": [
+       0
+      ]
+     }
+    ],
+    [
+     0.12,
+     {
+      "tipo": "lista",
+      "arriba": "FALTA PAGAR",
+      "items": [
+       "Monotributo",
+       "Seguro",
+       "Gas",
+       "A quien te ayuda"
+      ],
+      "en": [
+       0.2,
+       0.42,
+       0.55,
+       0.68
+      ],
+      "color": "rojo"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.5,
+     "lado",
+     "pecho"
+    ]
+   ]
+  },
+  {
+   "plano": "pepita",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "¿Y SI VENDO",
+      "valor": "40% menos?",
+      "abajo": "como le pasó a él",
+      "color": "rojo"
+     }
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "barras",
+      "arriba": "LO QUE QUEDA POR MES · EJEMPLO",
+      "barras": [
+       [
+        "Mes bueno",
+        336,
+        "$3,3 M",
+        "teal"
+       ],
+       [
+        "Con 40% menos",
+        182,
+        "$1,8 M",
+        "rojo"
+       ]
+      ],
+      "en": [
+       0.02,
+       0.2
+      ],
+      "color": "rojo"
+     }
+    ],
+    [
+     0.68,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¡Y LOS GASTOS",
+       "SIGUEN AHÍ!"
+      ],
+      "cuerpo": 112
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "alto",
+     "cintura"
+    ],
+    [
+     0.5,
+     "lado",
+     "pecho"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "suelta",
+     "suelta"
+    ]
+   ]
+  },
+  {
+   "plano": "pepita",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿CONVIENE",
+       "O NO?"
+      ],
+      "cuerpo": 136
+     }
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "abre",
+     "abre"
+    ],
+    [
+     0.6,
+     "suelta",
+     "cintura"
+    ]
+   ],
+   "fondo": "carro_dia",
+   "corre": 0
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "PUEDE FUNCIONAR",
+      "valor": "Antes de comprar",
+      "abajo": "hacé estas 3 cosas",
+      "color": "teal"
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "tito",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "lista",
+      "arriba": "ANTES DE COMPRAR",
+      "items": [
+       "Contá cuánta gente pasa",
+       "Probá con algo chico",
+       "Vendé algo distinto"
+      ],
+      "en": [
+       0.1,
+       9,
+       9
+      ],
+      "color": "teal",
+      "sigue": 0
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "lado",
+     "cintura"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "fondo": "parada_escuela",
+   "corre": 0
+  },
+  {
+   "plano": "pepita",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "lista",
+      "arriba": "ANTES DE COMPRAR",
+      "items": [
+       "Contá cuánta gente pasa",
+       "Probá con algo chico",
+       "Vendé algo distinto"
+      ],
+      "en": [
+       0,
+       0.1,
+       9
+      ],
+      "color": "teal",
+      "sigue": 1
+     }
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ],
+   "fondo": "feria_emprendedores",
+   "corre": 0
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "lista",
+      "arriba": "ANTES DE COMPRAR",
+      "items": [
+       "Contá cuánta gente pasa",
+       "Probá con algo chico",
+       "Vendé algo distinto"
+      ],
+      "en": [
+       0,
+       0,
+       0.05
+      ],
+      "color": "teal",
+      "sigue": 1
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "pepita",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿HAY LUGAR PARA",
+       "CARROS NUEVOS?"
+      ],
+      "cuerpo": 100
+     }
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ],
+   "fondo": "carro_noche",
+   "corre": 0,
+   "saltos": [
+    [
+     "pepita",
+     0.05
+    ]
+   ]
+  },
+  {
+   "plano": "tito",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "tarjeta",
+      "arriba": "CALLE ALBERDI",
+      "valor": "18 espacios",
+      "abajo": "en preparación",
+      "color": "teal"
+     }
+    ],
+    [
+     0.5,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "AVERIGUÁ",
+       "SI QUEDAN"
+      ],
+      "cuerpo": 126
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "lado",
+     "cintura"
+    ],
+    [
+     0.5,
+     "presenta",
+     "cintura"
+    ]
+   ]
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿VOS LO",
+       "PONDRÍAS?"
+      ],
+      "cuerpo": 136
+     }
+    ],
+    [
+     0.4,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "¿QUÉ",
+       "VENDERÍAS?"
+      ],
+      "cuerpo": 136
+     }
+    ],
+    [
+     0.72,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "COMENTALO",
+       "ACÁ ABAJO"
+      ],
+      "cuerpo": 126
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "cintura",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "presenta",
+     "cintura"
+    ],
+    [
+     0.5,
+     "abre",
+     "abre"
+    ]
+   ]
+  },
+  {
+   "plano": "fondo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "LA PRÓXIMA IDEA"
+      ],
+      "cuerpo": 130,
+      "oro": [
+       0
+      ],
+      "y": 80
+     }
+    ],
+    [
+     0.22,
+     {
+      "tipo": "tarjeta",
+      "arriba": "IDEA N° 2",
+      "valor": "Una pileta",
+      "abajo": "para pasar el día",
+      "color": "rojo"
+     }
+    ]
+   ],
+   "fondo": "pileta_dia",
+   "corre": 0
+  },
+  {
+   "plano": "duo",
+   "carteles": [
+    [
+     0,
+     {
+      "tipo": "texto",
+      "lineas": [
+       "SUSCRIBITE A",
+       "PEPA MINERA"
+      ],
+      "cuerpo": 130
+     }
+    ]
+   ],
+   "tito": [
+    [
+     0,
+     "saluda",
+     "cintura"
+    ]
+   ],
+   "pepita": [
+    [
+     0,
+     "arriba",
+     "arriba"
+    ],
+    [
+     0.5,
+     "saluda",
+     "cintura"
+    ]
+   ],
+   "fondo": "carro_noche",
+   "corre": 0,
+   "saltos": [
+    [
+     "pepita",
+     0.05
+    ],
+    [
+     "tito",
+     0.3
+    ]
+   ]
+  }
+ ]
+}
