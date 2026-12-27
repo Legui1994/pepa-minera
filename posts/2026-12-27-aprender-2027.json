@@ -1,0 +1,224 @@
+{
+ "id": "2026-12-27-aprender-2027",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "saltando",
+   "pose_height": 560,
+   "pose_dx": 265,
+   "kicker": "AÑO NUEVO, VERSIÓN MEJORADA",
+   "title": [
+    "5 cosas para",
+    "*aprender*",
+    "en 2027"
+   ],
+   "title_size": 124,
+   "sub": "Y dónde hacerlo gratis",
+   "background": "libros_2027"
+  },
+  {
+   "type": "points",
+   "kicker": "1 · EXCEL",
+   "title": "Lo piden en miles de avisos",
+   "bullets": [
+    {
+     "text": "Apareció en 3.565 avisos de trabajo en cinco meses"
+    },
+    {
+     "text": "Empezá por lo básico: sumas, filtros y tablas"
+    },
+    {
+     "text": "Gratis: guías en español en la web de Microsoft"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 340,
+   "bullet_size": 37,
+   "source": "Fuente: Forbes Argentina, con avisos de ZonaJobs de marzo a julio de 2026",
+   "bg": "libros_2027"
+  },
+  {
+   "type": "points",
+   "kicker": "2 · INTELIGENCIA ARTIFICIAL",
+   "title": "Que trabaje para vos",
+   "bullets": [
+    {
+     "text": "Es la habilidad técnica más nombrada en una encuesta a empresas: 52%"
+    },
+    {
+     "text": "Probala para tu CV, un mail o un presupuesto"
+    },
+    {
+     "text": "Gratis: curso de 33 horas en Capacítate para el Empleo"
+    },
+    {
+     "text": "Se equivoca: revisá siempre lo que te da",
+     "warn": true
+    }
+   ],
+   "pose": "sorprendida",
+   "pose_height": 340,
+   "bullet_size": 37,
+   "source": "Fuentes: iProfesional y Generación Estudiantil",
+   "bg": "libros_2027"
+  },
+  {
+   "type": "points",
+   "kicker": "3 · INGLÉS",
+   "title": "Con 15 minutos por día alcanza para empezar",
+   "bullets": [
+    {
+     "text": "Lo pidieron 2.533 avisos en cinco meses"
+    },
+    {
+     "text": "Hacé el test de nivel gratis del British Council"
+    },
+    {
+     "text": "Para el oído: \"6 Minute English\", de la BBC"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 340,
+   "bullet_size": 37,
+   "source": "Fuentes: Forbes Argentina, con avisos de ZonaJobs, y British Council",
+   "bg": "libros_2027"
+  },
+  {
+   "type": "points",
+   "kicker": "4 · UN OFICIO",
+   "title": "Sin secundario completo",
+   "bullets": [
+    {
+     "text": "Electricidad, máquinas pesadas, auxiliar minero…"
+    },
+    {
+     "text": "La UNSJ prevé al menos 21 cursos gratis en 2027"
+    },
+    {
+     "text": "Te anotás en tu municipio: preguntá en enero"
+    },
+    {
+     "text": "Todavía no hay fechas confirmadas"
+    }
+   ],
+   "pose": "pala",
+   "pose_height": 360,
+   "bullet_size": 37,
+   "source": "Fuente: Acero y Roca · en seis departamentos de San Juan",
+   "bg": "libros_2027"
+  },
+  {
+   "type": "points",
+   "kicker": "5 · MANEJAR TU PLATA",
+   "title": "Que te rinda más",
+   "bullets": [
+    {
+     "text": "Anotá todo lo que gastás durante un mes"
+    },
+    {
+     "text": "Pagá primero la deuda con más interés"
+    },
+    {
+     "text": "Guardá un poco apenas cobrás, no lo que sobra"
+    },
+    {
+     "text": "El Banco Central da cursos virtuales gratis: consultá fechas"
+    }
+   ],
+   "pose": "pensando",
+   "pose_height": 360,
+   "bullet_size": 37,
+   "source": "Consejos de Pepa · cursos: Univ. Nac. de Río Cuarto",
+   "bg": "libros_2027"
+  },
+  {
+   "type": "points",
+   "kicker": "EL TRUCO",
+   "title": "15 minutos por día = 91 horas al año",
+   "bullets": [
+    {
+     "text": "Elegí una sola, no las cinco"
+    },
+    {
+     "text": "Ponele día y hora, como un turno"
+    },
+    {
+     "text": "Contáselo a alguien: cuesta más aflojar"
+    }
+   ],
+   "pose": "festejando",
+   "pose_height": 340,
+   "bullet_size": 37,
+   "source": "Consejo de Pepa · 15 minutos x 365 días",
+   "bg": "libros_2027"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Vamos!",
+   "bubble_dy": 60,
+   "kicker": "TE TOCA",
+   "title": "¿Con cuál arrancás vos?",
+   "wrap": 860,
+   "bullets": [
+    "Comentá el número: 1, 2, 3, 4 o 5",
+    "Guardalo para enero y seguinos"
+   ],
+   "bg": "libros_2027"
+  }
+ ],
+ "caption": "📚 5 cosas para aprender en 2027, y dónde hacerlo gratis.\n\n1️⃣ Excel: lo pidieron 3.565 avisos de trabajo en cinco meses\n2️⃣ Inteligencia artificial: la habilidad técnica más nombrada en una encuesta a empresas\n3️⃣ Inglés: 15 minutos por día para empezar\n4️⃣ Un oficio: la UNSJ prevé al menos 21 cursos gratis, sin secundario completo\n5️⃣ Manejar tu plata: que te rinda más\n\n💡 15 minutos por día son 91 horas al año.\n\nElegí una sola y arrancá. ¿Cuál va a ser la tuya? Comentá el número 👇\n\n🔖 Guardalo para enero y mandáselo a quien quiere un cambio.\n\nLas fechas de los cursos de la UNSJ todavía no están confirmadas: preguntá en tu municipio.\n\nFuentes: Forbes Argentina (avisos de ZonaJobs), iProfesional, British Council y Acero y Roca.\n\n#Aprender #CursosGratis #Trabajo #SanJuan #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. 5 cosas para aprender en 2027. Y dónde hacerlo gratis.",
+  "Pepa Minera. Lo piden en miles de avisos. Apareció en 3.565 avisos de trabajo en cinco meses. Empezá por lo básico: sumas, filtros y tablas. Gratis: guías en español en la web de Microsoft.",
+  "Pepa Minera. Que trabaje para vos. Es la habilidad técnica más nombrada en una encuesta a empresas: 52%. Probala para tu CV, un mail o un presupuesto. Gratis: curso de 33 horas en Capacítate para el Empleo. Se equivoca: revisá siempre lo que te da.",
+  "Pepa Minera. Con 15 minutos por día alcanza para empezar. Lo pidieron 2.533 avisos en cinco meses. Hacé el test de nivel gratis del British Council. Para el oído: \"6 Minute English\", de la BBC.",
+  "Pepa Minera. Sin secundario completo. Electricidad, máquinas pesadas, auxiliar minero…. La UNSJ prevé al menos 21 cursos gratis en 2027. Te anotás en tu municipio: preguntá en enero. Todavía no hay fechas confirmadas.",
+  "Pepa Minera. Que te rinda más. Anotá todo lo que gastás durante un mes. Pagá primero la deuda con más interés. Guardá un poco apenas cobrás, no lo que sobra. El Banco Central da cursos virtuales gratis: consultá fechas.",
+  "Pepa Minera. 15 minutos por día = 91 horas al año. Elegí una sola, no las cinco. Ponele día y hora, como un turno. Contáselo a alguien: cuesta más aflojar.",
+  "Pepa Minera. ¿Con cuál arrancás vos? Comentá el número: 1, 2, 3, 4 o 5. Guardalo para enero y seguinos."
+ ],
+ "fact_check": [
+  {
+   "claim": "Excel 3.565 avisos e inglés 2.533, ZonaJobs marzo a julio 2026",
+   "status": "atribuido (por buscador)",
+   "sources": [
+    "https://www.forbesargentina.com/liderazgo/que-trabajos-buscan-hoy-empresas-argentinas-cuales-son-habilidades-mas-requeridas-n95419/amp"
+   ]
+  },
+  {
+   "claim": "IA y automatización 52%",
+   "status": "atribuido (por buscador)",
+   "sources": [
+    "https://www.iprofesional.com/management/468390-las-habilidades-mas-importantes-para-conseguir-trabajo-hoy-en-la-argentina"
+   ]
+  },
+  {
+   "claim": "Curso de IA de 33 horas, gratis",
+   "status": "ok (por buscador)",
+   "sources": [
+    "https://www.promodescuentos.com/ofertas/fundacion-carlos-slim-curso-gratis-haz-que-la-ia-trabaje-para-ti-33-horas-en-linea-1219087",
+    "https://generacionestudiantil.com/2026/11/01/aprende-a-dominar-la-inteligencia-artificial-con-el-curso-en-linea-y-sin-costo-que-ofrece-la-fundacion-carlos-slim/"
+   ]
+  },
+  {
+   "claim": "UNSJ: al menos 21 cursos gratis 2027",
+   "status": "atribuido; fechas a confirmar",
+   "sources": [
+    "https://aceroyroca.com/2026/11/11/noticias-cursos-gratis-unsj-2027-oficios-san-juan/"
+   ]
+  },
+  {
+   "claim": "15 min x 365 = 91 h",
+   "status": "cálculo propio",
+   "sources": []
+  }
+ ],
+ "dropped": []
+}
