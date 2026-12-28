@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, actua_3d as A, boca_es as Bo
 from guion_mozos import G as GU, COLA
 R, FPS, W, H, HP, PXU = A.R, A.FPS, A.W, A.H, A.HP, A.PXU; v3, sm, llave, brazo, parpado, vida, salto = A.v3, A.sm, A.llave, A.brazo, A.parpado, A.vida, A.salto; DV = os.environ.get('VOZM', R + 'assets/voces/mozos'); nz = A.nz
-A.G.update(bandeja=((-1.16, 2.10, .75), (-.55, .05, .6), (0, 1, .05), 'palma', (-.5, -1, -.1), 1), bandeja2=((-1.10, 1.95, .95), (-.45, .05, .7), (0, 1, .05), 'palma', (-.5, -1, -.1), 1), anota=((-.80, 1.34, 1.42), (.75, .55, .1), (.1, 0, -1), 'agarra', (-1, -.3, .4), 1), escribe=((-.62, 1.62, 1.75), (.8, .35, 0), (0, -.2, -1), 'agarra', (-1, -.2, .5), 1),
+A.G.update(bandeja=((-1.16, 2.10, .75), (-.55, .05, .6), (0, 1, .05), 'palma', (-.5, -1, -.1), 1), bandeja2=((-1.10, 1.95, .95), (-.45, .05, .7), (0, 1, .05), 'palma', (-.5, -1, -.1), 1), anota=((-1.22, 1.02, 1.30), (.75, .55, .1), (.1, 0, -1), 'agarra', (-1, -.3, .4), 1), escribe=((-.12, 1.22, 1.72), (.8, .35, 0), (0, -.2, -1), 'agarra', (-1, -.2, .5), 1),
     pun1=((-1.52, 3.30, .20), (-.1, 1, 0), (0, 0, 1), 'agarra', (-1, -.5, 0), .1), pun2=((-1.62, 2.92, .25), (-.2, 1, 0), (0, 0, 1), 'agarra', (-1, -.6, 0), .1), pun3=((-1.70, 2.50, .25), (-.3, 1, 0), (0, 0, 1), 'agarra', (-.9, -.8, 0), .1), oreja=((-1.22, 2.72, .55), (.35, 1, .1), (.2, 0, 1), 'palma', (-1, -.5, .1), .8))
 # ---------- tiempos ----------
 C = {}
@@ -69,7 +69,7 @@ def dato(t):   # libreta de comandas: niega, y anota que hay tiempo
     a, no, pl, se, os_, ti = P('dato'), P('dato', 'no'), P('dato', 'plata'), P('dato', 'semestre'), P('dato', 'o'), P('dato', 'tiempo'); fin = P('dato', fin=True)
     e = {**brazo([(0, 'anota')], t, 'i'), **brazo([(0, 'escribe'), (no - .15, 'saluda'), (P('dato', 'espera') - .1, 'escribe'), (os_ - .1, 'abre'), (ti - .15, 'arriba'), (fin - .35, 'escribe')], t, 'd')}; esc = P('dato', 'espera') < t < os_ - .15 or t > fin; 
     if esc: e['md'] = e['md'] + v3(.07 * math.sin(t * 17), .05 * math.sin(t * 8.3), 0)
-    ni = math.sin((t - no) * 15) * sm(no - .1, no, t) * (1 - sm(no + .55, no + .75, t)); e['md'] = e['md'] + v3(.13 * ni, 0, 0); e['libreta'] = ('i', (.05, 1, -.22), (0, .2, 1), .05, 1.25); e['lapiz'] = ('d', (-.75, -.35, -.25) if e['gd'] == 'agarra' and e['md'][1] < 2.2 else (-.2, 1, .1), (0, 0, 1), .12, 1.15) if e['gd'] == 'agarra' else None; y, ap = salto(t, ti - .05, .44, .3)
+    ni = math.sin((t - no) * 15) * sm(no - .1, no, t) * (1 - sm(no + .55, no + .75, t)); e['md'] = e['md'] + v3(.13 * ni, 0, 0); e['libreta'] = ('i', (.10, 1, -.22), (0, .2, 1), .05, 1.12); e['lapiz'] = ('d', (-.75, -.35, -.25) if e['gd'] == 'agarra' and e['md'][1] < 2.2 else (-.2, 1, .1), (0, 0, 1), .12, 1.15) if e['gd'] == 'agarra' else None; y, ap = salto(t, ti - .05, .44, .3)
     return base({**e, 'y': y, 'ap': ap, 'gira_t': 9 * ni, 'inclina': 5. if esc else 0.}, t, [(0, 0), (a, 10), (no - .1, 0), (se, -8), (os_ - .1, 6), (ti, 0)], (no - .15, os_ - .1), ceja=(1., .1) if a < t < no - .1 else None, mira=(-.35, -.7) if esc else llave([(0, (0, 0)), (a, (.3, .3)), (no - .1, (0, 0))], t, .13))
 def clase(t):
     q = [P(f'clase{i}') for i in (1, 2, 3)]; K = [(0, 'pun3'), (P('clase0'), 'pun2'), (q[0] - .15, 'pun1'), (q[1] - .2, 'pun2'), (q[2] - .2, 'pun3')]; I = [P('clase1', 'uelcam'), P('clase2', 'ar'), P('clase3', 'jir')]; e = {**brazo(K, t, 'i'), **brazo([(0, 'cintura'), (P('clase0', 'tres') - .1, 'arriba'), (q[0] - .1, 'cintura')] + [z for i, j in zip(I, (P('clase2'), P('clase3'), 99)) for z in ((i - .15, 'abre'), (j - .25, 'cintura'))][:5], t, 'd')}
@@ -78,7 +78,7 @@ def clase(t):
 def curso(t):
     a, ho, aso, cu, dm, pr = P('curso'), P('curso', 'hotel'), P('curso', 'asociación'), P('curso', 'cursos'), P('curso', 'dos'), P('curso', 'preguntá'); e = {**brazo([(0, 'cintura'), (P('curso', 'restaurante') - .1, 'abre'), (aso - .15, 'cintura'), (dm - .1, 'arriba'), (P('curso', 'más', fin=True) + .05, 'cintura')], t, 'i'), **brazo([(0, 'cintura'), (ho - .15, 'abre'), (aso - .15, 'presenta'), (P('curso', 'personal') - .1, 'pecho'), (dm - .1, 'arriba'), (pr - .1, 'senala'), (P('curso', 'trabajo'), 'saluda')], t, 'd')}; y, ap = salto(t, dm, .42, .26)
     return base({**e, 'y': y, 'ap': ap, 'inclina': llave([(0, 0), (a, 4), (aso, 0), (pr - .1, 6)], t)}, t, [(0, 0), (a, -10), (P('curso', 'restaurante') - .1, 10), (aso - .1, -14), (cu, 4), (dm, 0), (pr - .1, 12), (pr + .8, 0)], (aso - .15, dm - .1, pr - .1), mira=llave([(0, (0, 0)), (aso - .1, (.4, .4)), (cu, (0, 0)), (pr - .1, (.4, 0)), (pr + .5, (0, 0))], t, .13))
-CAB = (v3(-.02, 4.50, -.10), v3(-.20, 1, .05))   # cómo queda la campana arriba del casco
+CAB = (v3(-.06, 4.80, .16), v3(-.20, 1, .05))   # cómo queda la campana arriba del casco
 def vuelo():   # la campana sale disparada, gira arriba y le cae en la cabeza
     a = P('final3') - .10; return a, a + 1.05
 def tapa_en(t):
@@ -113,8 +113,8 @@ def RUI():
 def pizarra(fr, t, dx):
     import short2d as Z; from PIL import Image, ImageDraw
     if t < P('clase0') - .4: return
-    d = ImageDraw.Draw(Image.new('L', (4, 4))); B, Bl, Am = lambda s: Z.F(s), (250, 246, 232), (250, 210, 96); T = [((540, 318), '3 FRASES PARA ATENDER', B(50), Am, (t - P('clase0')) / .8, 'mm')]
-    for i, (k, w, en_, es) in enumerate((('clase1', 'uelcam', 'Welcome! Table for two?', 'uélcom · téibol for tu'), ('clase2', 'ar', 'Are you ready to order?', 'ar iu rédi tu órder'), ('clase3', 'jir', 'Here is your bill', 'jir is ior bil'))): y = 440 + 158 * i; T += [((172, y - 46), ('PARA RECIBIR', 'PARA TOMAR EL PEDIDO', 'PARA COBRAR')[i], Z.F(32, 'Bold'), (160, 210, 196), (t - P(k)) / .5, 'lm'), ((172, y + 6), en_, B(60), Bl, (t - P(k, w) + .1) / 1.1, 'lm'), ((172, y + 60), es, Z.F(40, 'Bold'), Am, (t - P(k, w) - .6) / .8, 'lm')]
+    d = ImageDraw.Draw(Image.new('L', (4, 4))); B, Bl, Am = lambda s: Z.F(s), (250, 246, 232), (250, 210, 96); T = [((540, 296), '3 FRASES PARA ATENDER', B(50), Am, (t - P('clase0')) / .8, 'mm')]
+    for i, (k, w, en_, es) in enumerate((('clase1', 'uelcam', 'Welcome! Table for two?', 'uélcom · téibol for tu'), ('clase2', 'ar', 'Are you ready to order?', 'ar iu rédi tu órder'), ('clase3', 'jir', 'Here is your bill', 'jir is ior bil'))): y = 408 + 134 * i; T += [((172, y - 46), ('PARA RECIBIR', 'PARA TOMAR EL PEDIDO', 'PARA COBRAR')[i], Z.F(32, 'Bold'), (160, 210, 196), (t - P(k)) / .5, 'lm'), ((172, y + 6), en_, B(60), Bl, (t - P(k, w) + .1) / 1.1, 'lm'), ((172, y + 60), es, Z.F(40, 'Bold'), Am, (t - P(k, w) - .6) / .8, 'lm')]
     for q in T:
         r = tiza(d, *q)
         if r is None: continue
@@ -124,7 +124,7 @@ def pompa(fr, x, y, r, a=1.):   # burbuja de jabón de dibujito
     if r < 3 or a <= 0 or not (-r < x < W + r and -r < y < H + r): return
     m = np.zeros(fr.shape[:2], np.uint8); X0, Y0_, X1, Y1 = [int(max(0, v)) for v in (x - r - 6, y - r - 6, x + r + 7, y + r + 7)]; q = np.zeros((Y1 - Y0_, X1 - X0), np.uint8); c = lambda dx=0, dy=0: (int((x + dx - X0) * 16), int((y + dy - Y0_) * 16)); S = fr[Y0_:Y1, X0:X1]
     if S.shape[:2] != q.shape: q = q[:S.shape[0], :S.shape[1]].copy()
-    for f, col, al in ((lambda q: cv2.circle(q, c(), int(r * 16), 255, -1, cv2.LINE_AA, 4), (214, 240, 246), .38), (lambda q: cv2.circle(q, c(), int(r * 16), 255, max(3, int(r * .11)), cv2.LINE_AA, 4), INK, .95), (lambda q: cv2.ellipse(q, c(), (int(r * .68 * 16), int(r * .68 * 16)), 0, 195, 260, 255, max(3, int(r * .15)), cv2.LINE_AA, 4), (255, 255, 255), 1.), (lambda q: cv2.ellipse(q, c(), (int(r * .74 * 16), int(r * .74 * 16)), 0, 20, 75, 255, max(2, int(r * .08)), cv2.LINE_AA, 4), (250, 170, 190), .9)): q[:] = 0; f(q); k = q[..., None] / 255. * al * a; S[:] = S * (1 - k) + np.array(col) * k
+    for f, col, al in ((lambda q: cv2.circle(q, c(), int(r * 16), 255, -1, cv2.LINE_AA, 4), (226, 246, 250), .5), (lambda q: cv2.circle(q, c(), int(r * 16), 255, max(3, int(r * .11)), cv2.LINE_AA, 4), INK, .95), (lambda q: cv2.ellipse(q, c(), (int(r * .68 * 16), int(r * .68 * 16)), 0, 195, 260, 255, max(3, int(r * .15)), cv2.LINE_AA, 4), (255, 255, 255), 1.), (lambda q: cv2.ellipse(q, c(), (int(r * .74 * 16), int(r * .74 * 16)), 0, 20, 75, 255, max(2, int(r * .08)), cv2.LINE_AA, 4), (250, 170, 190), .9)): q[:] = 0; f(q); k = q[..., None] / 255. * al * a; S[:] = S * (1 - k) + np.array(col) * k
 INK = (54, 34, 20)
 def pompas():   # (nace, x0, y0, radio, sube, deriva, dura). Avisos chiquitos antes; fiesta al destapar
     if 'pom' in C: return C['pom']
@@ -168,6 +168,8 @@ def globo_cliente(im, t):   # el pedido llega de afuera de cuadro: falta una let
         e = A.rebote((t - i) / .3); o = sm(f - .14, f, t); Z.put(im, C[k], 600 + 200 * (1 - e), 390, e * (1 - .4 * o), 2.5 * math.sin(t * 5), 1 - o)
 def intriga(im, t):
     import short2d as Z; from PIL import Image, ImageDraw
+    h = P('gancho1', 'pidió') - .16
+    if t < h: Z.put(im, Z.outlined(('ME PIDIERON', 'UN PLATO', 'EN INGLÉS…'), 122, (2,)), W / 2, 330, .8 + .2 * A.rebote((t + .1) / .3), 0, 1 - sm(h - .14, h, t))
     a, b = P('gancho2', 'qué') - .05, C['ESC'][0][2] - .1; m = P('gancho2', 'te') - .05
     if a < t < b:
         o = 1 - sm(b - .14, b, t); Z.put(im, Z.outlined(('¿QUÉ HAY', 'ACÁ ABAJO?'), 124, (1,)), W / 2, 330, A.rebote((t - a) / .3), 0, o); x, y = proy(TR + v3(0, 1.1, 0)); k = 'fle'
@@ -178,7 +180,7 @@ def despedida(im, t):
     import short2d as Z
     a, s = P('chau', 'qué') - .1, P('chau', 'seguí') - .1
     if a < t < s: Z.put(im, Z.outlined(('¿QUÉ PALABRA', 'TE CUESTA?'), 118, (1,)), W / 2, 330, A.rebote((t - a) / .3), 0, 1 - sm(s - .14, s, t))
-    if t > s: Z.put(im, Z.outlined(('SEGUÍ A',), 92, ()), W / 2, 260, A.rebote((t - s) / .3)); Z.put(im, pastilla('@PEPAMINERA', Z.TEAL, 100), W / 2, 410, A.rebote((t - s - .1) / .3) if t > s + .1 else 0)
+    if t > s: Z.put(im, Z.outlined(('SEGUÍ A',), 92, ()), W / 2, 260, A.rebote((t - s) / .3)); Z.put(im, pastilla('PEPA MINERA', Z.TEAL, 100), W / 2, 410, A.rebote((t - s - .1) / .3) if t > s + .1 else 0)
 def grupos():   # subtítulos: de a 3 o 4 palabras, la que suena va en dorado
     if 'sub' in C: return C['sub']
     S = []
@@ -189,8 +191,9 @@ def grupos():   # subtítulos: de a 3 o 4 palabras, la que suena va en dorado
             l = 3 if tk.startswith('2027') else 1; T.append((tk, w[i][1], w[i + l - 1][2])); i += l
         assert i == len(w), (n, i, len(w)); g = []
         for k, x in enumerate(T):
+            if g and sum(len(y[0]) + 1 for y in g) + len(x[0]) > 23: S.append(g); g = []
             g.append(x); largo = sum(len(y[0]) + 1 for y in g)
-            if x[0][-1] in '.?!:…' or largo > 17 or (x[0][-1] == ',' and largo > 8): S.append(g); g = []
+            if x[0][-1] in '.?!:…' or largo > 16 or (x[0][-1] == ',' and largo > 8): S.append(g); g = []
         g and S.append(g)
     for i, g in enumerate(S): S[i] = (g[0][1] - .06, min(g[-1][2] + .30, S[i + 1][0][1] - .06 if i + 1 < len(S) else 1e9), g)
     C['sub'] = S; return S
