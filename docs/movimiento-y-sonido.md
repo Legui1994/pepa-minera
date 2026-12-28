@@ -30,4 +30,8 @@ Efectos extra en un guion: `"efectos": [[0.5, "roca"]]` dentro de una frase (0 a
 | HyperFrames (HeyGen, Apache-2.0) | 100/100, 85 avisos sin revisar uno por uno | No instalada: es para interfaces y apps |
 | MCP para Blender (GPL-3.0) | 100/100, 123 avisos (maneja claves de otros servicios y ejecuta código) | No instalada: además necesita Blender en una compu y rehacer a Pepa en 3D |
 
+## Pepa con volumen (Blender, prueba del 28/12/2026)
+
+`pepa_volumen.py` le da espesor al dibujo original con el módulo `bpy`, sin el conector MCP. `prueba_volumen.py` es la prueba de 9 segundos. **No usar en publicaciones hasta que Legui lo apruebe.** Ángulo recomendado: hasta 35 grados; más allá los costados del casco y las botas se ven estirados.
+
 Un aviso del escáner no prueba que algo sea malo; ante la duda no se instala.
