@@ -1,0 +1,220 @@
+{
+ "id": "2026-12-28-ayuda-escolar",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "sorprendida",
+   "pose_height": 560,
+   "pose_dx": 250,
+   "kicker": "ANSES · AYUDA ESCOLAR",
+   "title": [
+    "Quedan 3 días:",
+    "*$85.000*",
+    "por hijo"
+   ],
+   "title_size": 108,
+   "sub": "¿Todavía no la cobraste?",
+   "background": "mochila_certificado"
+  },
+  {
+   "type": "points",
+   "kicker": "¿TE TOCA?",
+   "title": "Para quién es esta plata",
+   "bullets": [
+    {
+     "text": "Cobrás AUH o asignación familiar por hijo"
+    },
+    {
+     "text": "Tu hijo tiene entre 45 días y 18 años, y va al jardín, la primaria o la secundaria"
+    },
+    {
+     "text": "Si tiene discapacidad, no hay límite de edad"
+    },
+    {
+     "text": "Es una vez por año y por cada hijo"
+    },
+    {
+     "text": "¿Ya la cobraste en 2026? No se paga dos veces",
+     "warn": true
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 330,
+   "bullet_size": 37,
+   "source": "Fuentes: ANSES, Diario de Cuyo (28/12) y A24",
+   "bg": "mochila_certificado"
+  },
+  {
+   "type": "timeline",
+   "kicker": "OJO CON LA FECHA",
+   "title": "El jueves vence y no atienden",
+   "events": [
+    {
+     "year": "LUN A MIÉ",
+     "title": "28, 29 y 30: en la oficina",
+     "sub": "El miércoles es el último día en persona"
+    },
+    {
+     "year": "JUEVES 31",
+     "title": "Solo por internet",
+     "sub": "Las oficinas cierran por asueto. Ese día vence",
+     "highlight": true
+    },
+    {
+     "year": "DESPUÉS",
+     "title": "Sin certificado, no se cobra",
+     "sub": "Hasta hoy no vimos anunciada una prórroga"
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 330,
+   "source": "Fuentes: Diario de Cuyo, A24 y Boletín Oficial (asueto del 31/12)",
+   "bg": "mochila_certificado"
+  },
+  {
+   "type": "points",
+   "kicker": "PASO A PASO",
+   "title": "Se hace desde el celular",
+   "bullets": [
+    {
+     "text": "Entrá a mi ANSES con tu CUIL y tu clave"
+    },
+    {
+     "text": "Tocá Hijos y después Presentar un Certificado Escolar"
+    },
+    {
+     "text": "Tocá Generar Certificado, uno por cada hijo, y descargalo"
+    },
+    {
+     "text": "Llevalo a la escuela para que lo completen y firmen"
+    },
+    {
+     "text": "Sacale una foto clara y tocá Subir Certificado"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 330,
+   "bullet_size": 37,
+   "source": "Fuentes: ANSES, Diario de Cuyo (28/12) y A24",
+   "bg": "mochila_certificado"
+  },
+  {
+   "type": "points",
+   "kicker": "PARA QUE NO TE LO RECHACEN",
+   "title": "Revisalo antes de subirlo",
+   "bullets": [
+    {
+     "text": "Que sea el certificado del ciclo 2026"
+    },
+    {
+     "text": "Sin tachones y con letra clara"
+    },
+    {
+     "text": "Con la firma de la escuela"
+    },
+    {
+     "text": "Que esté marcado Alumno Regular"
+    },
+    {
+     "text": "La escuela puede estar cerrada por vacaciones: llamá hoy mismo",
+     "warn": true
+    }
+   ],
+   "pose": "pensando",
+   "pose_height": 340,
+   "bullet_size": 39,
+   "source": "Fuente: Diario de Cuyo (28/12) · consejo de Pepa",
+   "bg": "mochila_certificado"
+  },
+  {
+   "type": "points",
+   "kicker": "CUÁNDO SE COBRA",
+   "title": "Y después, ¿qué pasa?",
+   "bullets": [
+    {
+     "text": "El pago puede tardar unos 60 días, según medios"
+    },
+    {
+     "text": "Llega a la misma cuenta donde cobrás la asignación"
+    },
+    {
+     "text": "Seguí el estado en mi ANSES"
+    },
+    {
+     "text": "El monto puede cambiar según la zona"
+    },
+    {
+     "text": "Es gratis: no le pases tu clave a nadie",
+     "warn": true
+    }
+   ],
+   "pose": "festejando",
+   "pose_height": 340,
+   "bullet_size": 39,
+   "source": "Fuentes: A24 e iProfesional. Confirmá tu monto en mi ANSES",
+   "bg": "mochila_certificado"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Avisale!",
+   "bubble_dy": 60,
+   "kicker": "PASALO",
+   "title": "¿Conocés a alguien que no la cobró?",
+   "wrap": 860,
+   "bullets": [
+    "Mandale esto hoy: vence el jueves",
+    "Es gratis. Dudas: llamá al 130"
+   ],
+   "bg": "mochila_certificado"
+  }
+ ],
+ "caption": "🎒 Quedan 3 días: $85.000 por hijo. Es la Ayuda Escolar Anual de ANSES y el certificado 2026 vence el jueves 31 de diciembre.\n\n✅ ¿Te toca?\n• Cobrás AUH o asignación familiar por hijo\n• Tu hijo tiene entre 45 días y 18 años y va al jardín, la primaria o la secundaria\n• Con discapacidad, no hay límite de edad\n• Todavía no la cobraste en 2026\n\n⚠️ El jueves 31 las oficinas no atienden por asueto. En persona, el último día es el miércoles 30. El 31, solo por internet.\n\n📲 Cómo se hace\n1. Entrá a mi ANSES con tu CUIL y tu clave\n2. Hijos > Presentar un Certificado Escolar\n3. Tocá Generar Certificado y descargalo\n4. Hacelo completar y firmar en la escuela\n5. Sacale una foto y subila\n\n🏫 La escuela puede estar cerrada por vacaciones: llamá hoy mismo.\n\n💰 El pago puede tardar unos 60 días, según medios. Confirmá tu monto en mi ANSES.\n\n🆓 Es gratis. No le pases tu clave a nadie. Dudas: 130\n\nMandáselo a esa mamá o ese papá que todavía no la cobró 💛\n\nFuentes: ANSES, Diario de Cuyo, A24, iProfesional y Boletín Oficial.\n\n#ANSES #AyudaEscolar #AUH #SanJuan #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Quedan 3 días: $85.000 por hijo. ¿Todavía no la cobraste?",
+  "Pepa Minera. Para quién es esta plata. Cobrás AUH o asignación familiar por hijo. Tu hijo tiene entre 45 días y 18 años, y va al jardín, la primaria o la secundaria. Si tiene discapacidad, no hay límite de edad. Es una vez por año y por cada hijo. ¿Ya la cobraste en 2026? No se paga dos veces.",
+  "Pepa Minera. El jueves vence y no atienden. LUN A MIÉ: 28, 29 y 30: en la oficina. El miércoles es el último día en persona JUEVES 31: Solo por internet. Las oficinas cierran por asueto. Ese día vence DESPUÉS: Sin certificado, no se cobra. Hasta hoy no vimos anunciada una prórroga",
+  "Pepa Minera. Se hace desde el celular. Entrá a mi ANSES con tu CUIL y tu clave. Tocá Hijos y después Presentar un Certificado Escolar. Tocá Generar Certificado, uno por cada hijo, y descargalo. Llevalo a la escuela para que lo completen y firmen. Sacale una foto clara y tocá Subir Certificado.",
+  "Pepa Minera. Revisalo antes de subirlo. Que sea el certificado del ciclo 2026. Sin tachones y con letra clara. Con la firma de la escuela. Que esté marcado Alumno Regular. La escuela puede estar cerrada por vacaciones: llamá hoy mismo.",
+  "Pepa Minera. Y después, ¿qué pasa? El pago puede tardar unos 60 días, según medios. Llega a la misma cuenta donde cobrás la asignación. Seguí el estado en mi ANSES. El monto puede cambiar según la zona. Es gratis: no le pases tu clave a nadie.",
+  "Pepa Minera. ¿Conocés a alguien que no la cobró? Mandale esto hoy: vence el jueves. Es gratis. Dudas: llamá al 130."
+ ],
+ "fact_check": [
+  {
+   "claim": "$85.000 por hijo; plazo 31/12/2026; pasos; edades",
+   "status": "ok (Diario de Cuyo leido 28/12; resto por buscador)",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/economia/sandra-pettovello-confirmo-el-decreto-1152026-anses-pagara-85000-extra-n6592234",
+    "https://www.a24.com/previsional/anses-ultimos-dias-el-certificado-ayuda-escolar-y-cobrar-85000-n1628771",
+    "https://www.argentina.gob.ar/servicio/tramitar-la-ayuda-escolar-anual"
+   ]
+  },
+  {
+   "claim": "Asueto 31/12, oficinas cerradas",
+   "status": "ok (verificado para libreta-auh)",
+   "sources": [
+    "https://www.boletinoficial.gob.ar/detalleAviso/primera/352083/20261221"
+   ]
+  },
+  {
+   "claim": "Pago en unos 60 dias",
+   "status": "por buscador, atribuido a medios",
+   "sources": [
+    "https://www.a24.com/previsional/como-solicitar-la-ayuda-escolar-anual-anses-antes-del-cierre-diciembre-n1604067",
+    "https://www.iprofesional.com/economia/445066-ayuda-escolar-2026-de-anses-como-cobrarla-requisitos-y-paso-a-paso"
+   ]
+  },
+  {
+   "claim": "Una fuente menciona $99.036 desde junio",
+   "status": "no confirmado: no se usa; se pide confirmar el monto",
+   "sources": []
+  }
+ ],
+ "dropped": []
+}

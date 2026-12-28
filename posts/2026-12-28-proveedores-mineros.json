@@ -1,0 +1,221 @@
+{
+ "id": "2026-12-28-proveedores-mineros",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "saltando",
+   "pose_height": 560,
+   "pose_dx": 250,
+   "kicker": "MINERÍA · SAN JUAN",
+   "title": [
+    "¿Querés",
+    "*venderle*",
+    "a las minas?"
+   ],
+   "title_size": 108,
+   "sub": "Registro previsto para febrero",
+   "background": "camion_proveedor"
+  },
+  {
+   "type": "points",
+   "kicker": "LA NOTICIA",
+   "title": "Un registro para negocios locales",
+   "bullets": [
+    {
+     "text": "Se llama REPROMIN: es el registro de proveedores mineros"
+    },
+    {
+     "text": "Está previsto que arranque el 1 de febrero de 2027"
+    },
+    {
+     "text": "La meta de la ley: hasta 60% de las compras a proveedores locales"
+    },
+    {
+     "text": "Las mineras van a tener que consultarlo antes de contratar"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 350,
+   "bullet_size": 39,
+   "source": "Fuentes: Comunicaciones Mineras, Diario Huarpe y Canal 13 San Juan",
+   "bg": "camion_proveedor"
+  },
+  {
+   "type": "points",
+   "kicker": "NO ES SOLO PARA GRANDES",
+   "title": "¿Quién se puede anotar?",
+   "bullets": [
+    {
+     "text": "Empresas y también personas"
+    },
+    {
+     "text": "Monotributistas y responsables inscriptos"
+    },
+    {
+     "text": "Negocios que venden, fabrican, construyen o dan servicios"
+    },
+    {
+     "text": "Hay requisitos más simples para las pymes"
+    }
+   ],
+   "pose": "festejando",
+   "pose_height": 360,
+   "bullet_size": 40,
+   "source": "Fuentes: Achilles, que va a manejar el registro (en Comunicaciones Mineras), Diario Huarpe y Diario El Zonda",
+   "bg": "camion_proveedor"
+  },
+  {
+   "type": "points",
+   "kicker": "ANDÁ JUNTANDO",
+   "title": "Los papeles que te van a pedir",
+   "bullets": [
+    {
+     "text": "CUIT e inscripción fiscal"
+    },
+    {
+     "text": "Una cuenta bancaria"
+    },
+    {
+     "text": "Si sos una sociedad, los papeles de la sociedad"
+    },
+    {
+     "text": "Domicilio legal y fiscal, y un local habilitado, para ser proveedor local"
+    },
+    {
+     "text": "Antigüedad: 12 o 24 meses, según el caso"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 330,
+   "bullet_size": 37,
+   "source": "Fuentes: Comunicaciones Mineras y Diario El Zonda. La lista final la publica el Ministerio de Minería",
+   "bg": "camion_proveedor"
+  },
+  {
+   "type": "versus",
+   "kicker": "SIN VUELTAS",
+   "title": "¿Qué ganás con anotarte?",
+   "left": {
+    "title": "A favor",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Te pueden invitar a cotizar",
+     "Te enterás de futuras compras",
+     "Accedés a capacitación"
+    ]
+   },
+   "right": {
+    "title": "Tené en cuenta",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "No te asegura un contrato",
+     "Las mineras piden calidad y seguridad",
+     "Algunos pagos pueden demorar"
+    ]
+   },
+   "pose": "pensando",
+   "pose_height": 340,
+   "source": "Fuentes: Diario El Zonda y Comunicaciones Mineras",
+   "bg": "camion_proveedor"
+  },
+  {
+   "type": "timeline",
+   "kicker": "QUÉ HACER",
+   "title": "Usá enero para prepararte",
+   "events": [
+    {
+     "year": "AHORA",
+     "title": "Poné tus papeles al día",
+     "sub": "CUIT, impuestos y habilitación"
+    },
+    {
+     "year": "ENERO",
+     "title": "Armá tu presentación",
+     "sub": "Una hoja: qué hacés, fotos y clientes"
+    },
+    {
+     "year": "FEBRERO",
+     "title": "Buscá la inscripción",
+     "sub": "La va a informar el Ministerio de Minería",
+     "highlight": true
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 330,
+   "source": "Fuentes: Comunicaciones Mineras y Diario Huarpe · consejos de Pepa",
+   "bg": "camion_proveedor"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Contame!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Qué le venderías a una mina?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos tu rubro y de dónde sos",
+    "Mandale esto a alguien con un negocio"
+   ],
+   "bg": "camion_proveedor"
+  }
+ ],
+ "caption": "⛏️ ¿Tenés un taller, un transporte, una cocina o un emprendimiento? San Juan prepara un registro para venderle a las minas.\n\n📋 Se llama REPROMIN y está previsto que arranque el 1 de febrero de 2027. Las mineras van a tener que consultarlo antes de contratar. La meta de la ley: hasta 60% de las compras a proveedores locales.\n\n✅ Quién se puede anotar\n• Empresas y personas\n• Monotributistas y responsables inscriptos\n\n🗂️ Andá juntando\n• CUIT e inscripción fiscal\n• Cuenta bancaria\n• Papeles de la sociedad, si tenés\n• Para ser proveedor local: domicilio legal y fiscal, y local habilitado\n• Antigüedad: 12 o 24 meses, según el caso\n\n⚠️ Sin vueltas: anotarse no asegura un contrato. Las mineras piden calidad y seguridad, y algunos pagos pueden demorar.\n\n📌 La lista final de requisitos y la forma de anotarse las tiene que publicar el Ministerio de Minería. Todavía no está abierta.\n\n¿Qué le venderías a una mina? Contanos 👇\n\nFuentes: Comunicaciones Mineras, Diario Huarpe, Diario El Zonda y Canal 13 San Juan.\n\n#Minería #SanJuan #Proveedores #Emprendedores #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Querés venderle a las minas? Registro previsto para febrero.",
+  "Pepa Minera. Un registro para negocios locales. Se llama REPROMIN: es el registro de proveedores mineros. Está previsto que arranque el 1 de febrero de 2027. La meta de la ley: hasta 60% de las compras a proveedores locales. Las mineras van a tener que consultarlo antes de contratar.",
+  "Pepa Minera. ¿Quién se puede anotar? Empresas y también personas. Monotributistas y responsables inscriptos. Negocios que venden, fabrican, construyen o dan servicios. Hay requisitos más simples para las pymes.",
+  "Pepa Minera. Los papeles que te van a pedir. CUIT e inscripción fiscal. Una cuenta bancaria. Si sos una sociedad, los papeles de la sociedad. Domicilio legal y fiscal, y un local habilitado, para ser proveedor local. Antigüedad: 12 o 24 meses, según el caso.",
+  "Pepa Minera. ¿Qué ganás con anotarte? A favor: Te pueden invitar a cotizar, Te enterás de futuras compras, Accedés a capacitación. Tené en cuenta: No te asegura un contrato, Las mineras piden calidad y seguridad, Algunos pagos pueden demorar.",
+  "Pepa Minera. Usá enero para prepararte. AHORA: Poné tus papeles al día. CUIT, impuestos y habilitación ENERO: Armá tu presentación. Una hoja: qué hacés, fotos y clientes FEBRERO: Buscá la inscripción. La va a informar el Ministerio de Minería",
+  "Pepa Minera. ¿Qué le venderías a una mina? Contanos tu rubro y de dónde sos. Mandale esto a alguien con un negocio."
+ ],
+ "fact_check": [
+  {
+   "claim": "1 de febrero, papeles iniciales, monotributistas y personas, pagos que demoran",
+   "status": "ok, leido (una fuente: Comunicaciones Mineras, con Achilles)",
+   "sources": [
+    "https://comunicacionesmineras.com/noticias/san-juan-pone-en-marcha-un-registro-de-proveedores-mineros-y-abre-una-oportunidad-para-mendoza"
+   ]
+  },
+  {
+   "claim": "Consulta previa obligatoria, requisitos simples para pymes, 60%",
+   "status": "ok, leido",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/mineria-en-san-juan-que-deberan-cumplir-las-empresas-para-contratar-trabajadores-y-proveedores-locales-202612110180",
+    "https://www.canal13sanjuan.com/san-juan/que-cambia-con-la-ley-de-proveedores-mineros-de-san-juan--metas--registro-y-controles_a6b10184659d8ba7b5a2f5ae4"
+   ]
+  },
+  {
+   "claim": "Domicilio, establecimiento, antiguedad, clases, no asegura contrato",
+   "status": "ok, leido",
+   "sources": [
+    "https://www.diarioelzondasj.com.ar/economia/san-juan-licita-el-repromin-con-apertura-de-ofertas-en-octubre"
+   ]
+  },
+  {
+   "claim": "Requisitos y canal definitivos",
+   "status": "pendientes del Ministerio: se dice",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/mineria-en-san-juan-que-deberan-cumplir-las-empresas-para-contratar-trabajadores-y-proveedores-locales-202612110180"
+   ]
+  }
+ ],
+ "dropped": []
+}
