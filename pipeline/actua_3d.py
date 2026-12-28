@@ -26,8 +26,9 @@ def anda(ph, amp, base=.21):   # caminata: apoyo de talón, planta, despegue de 
         e['pie_' + k] = (x, y, z); e['pt_' + k] = pt
     b = 2 * math.pi * 2 * ph; e['baja'] = amp * (-.075 + .075 * math.cos(b - 2.6)); s = math.sin(2 * math.pi * ph - 1.65); e['inclina'] = 5. * amp; e['ladea'] = 2.6 * amp * math.sin(2 * math.pi * ph + 1.4); e['gira_t'] = 5 * amp * s; e['casco_g'] = (2.5 * amp * math.sin(b - 1.6), 0); e['_br'] = s; return e
 def vel(amp, T): return 2 * .56 * amp / (.58 * T)   # unidades por segundo para que el pie apoyado no patine
-def vida(e, t, hab=0.):   # respiración al compás y ojos despiertos
-    e['aplaste'] = e.get('aplaste', 0) + .014 * com(t); e['ladea'] = e.get('ladea', 0) + 1.3 * math.sin(t * 2.2) * (1 + hab); e['casco_g'] = tuple(np.array(e.get('casco_g', (0, 0))) + (1.2 * com(t - .12), 0)); return e
+VIENTO = 0.   # 0: día calmo (lo normal). 1: día de viento, se hamaca y se le mueve el casco. Se pone en 1 solo si la noticia o el pronóstico hablan de viento
+def vida(e, t, hab=0.):   # respiración suave; el vaivén es solo con viento
+    e['aplaste'] = e.get('aplaste', 0) + (.007 + .007 * VIENTO) * com(t * (.5 + .5 * VIENTO)); e['ladea'] = e.get('ladea', 0) + 1.3 * math.sin(t * 2.2) * (VIENTO + .5 * hab); e['casco_g'] = tuple(np.array(e.get('casco_g', (0, 0))) + (1.2 * VIENTO * com(t - .12), 0)); return e
 def salto(t, t0, dur=.62, alt=.55):   # agacharse, estirarse, volar, caer
     u = (t - t0) / dur; y = alt * 4 * u * (1 - u) if 0 < u < 1 else 0.; a = -.14 * sm(t0 - .24, t0 - .06, t) * (1 - sm(t0 - .05, t0 + .05, t)) + .09 * sm(t0 - .02, t0 + .08, t) * (1 - sm(t0 + .12, t0 + .4, t)); q = t - t0 - dur; return y, a - (.15 * math.exp(-7 * q) * math.cos(17 * q) if 0 <= q < 1 else 0)
 # ---------- voz ----------
@@ -97,8 +98,8 @@ def corazon(fr, x, y, r, a, gi):
 def gotas(fr, t, k, delante, tope=None, n=170):   # lluvia de dibujito: rayitas inclinadas. Las de adelante rebotan en lo primero que tocan (el paraguas)
     import cv2; g = np.random.default_rng(3 + delante); x0, v, fa, l = g.uniform(-100, W + 200, n), g.uniform(1500, 2100, n) * (1. if delante else .75), g.uniform(0, 1, n), g.uniform(34, 62, n); m = np.zeros(fr.shape[:2], np.uint8); sp = np.zeros_like(m)
     for i in range(int(n * k)):
-        ciclo = (H + 200) / v[i]; q = (t / ciclo + fa[i]) % 1.; y = q * (H + 200) - 100; x = x0[i] - .16 * y; suelo = PISO + 60 + 250 * fa[(i * 7) % n]; xi = int(np.clip(x, 0, W - 1)); lim = min(suelo, tope[xi] if delante and tope is not None and i % 3 else 9999)
-        if y < lim: cv2.line(m, (int(x), int(y)), (int(x + .16 * l[i]), int(y - l[i])), 255, 4 if delante else 3, cv2.LINE_AA)
+        ciclo = (H + 200) / v[i]; q = (t / ciclo + fa[i]) % 1.; y = q * (H + 200) - 100; x = x0[i] - (.03 + .13 * VIENTO) * y; suelo = PISO + 60 + 250 * fa[(i * 7) % n]; xi = int(np.clip(x, 0, W - 1)); lim = min(suelo, tope[xi] if delante and tope is not None and i % 3 else 9999)
+        if y < lim: cv2.line(m, (int(x), int(y)), (int(x + (.03 + .13 * VIENTO) * l[i]), int(y - l[i])), 255, 4 if delante else 3, cv2.LINE_AA)
         elif y < lim + v[i] * .10 and 0 < x < W: u = (y - lim) / (v[i] * .10); [cv2.circle(sp, (int(x + s_ * 16 * u), int(lim - 15 * math.sin(math.pi * u * .8))), 4, 255, -1, cv2.LINE_AA) for s_ in (-1, .2, 1)]
     for q, a in ((m, .62 if delante else .4), (sp, .8)): z = q[..., None] / 255. * a; fr[:] = fr * (1 - z) + np.array((206, 230, 240)) * z
 def armar(d, sal, a=0., b=DUR):
@@ -109,7 +110,7 @@ def armar(d, sal, a=0., b=DUR):
         q = BG[n]; x = np.clip(q.shape[1] / 2 + desp, W / 2 + 1, q.shape[1] - W / 2 - 1); return cv2.getRectSubPix(q, (W, H), (float(x), q.shape[0] / 2)).astype(np.float32)
     tt = np.arange(0, 4.01, .02); f_ = np.array([fase(x) for x in tt]); av = np.r_[0, np.cumsum(np.diff(f_[:, 0]) * 2 * .56 * f_[1:, 1] / .58)] * PXU * np.sin(np.radians(52)); total = av[-1]
     def cuadro(f):
-        t = f / FPS; n, u, du = en(t); desp = {'hola': -total / 2, 'camina': -total / 2 + np.interp(u, tt, av), 'cierre': 0.}.get(n, 14 * math.sin(u * .7)); fr = fondo(FONDO[n], desp); im = cv2.cvtColor(cv2.imread(f'{d}/{f:04d}.png', -1), cv2.COLOR_BGRA2RGBA)
+        t = f / FPS; n, u, du = en(t); desp = {'hola': -total / 2, 'camina': -total / 2 + np.interp(u, tt, av), 'cierre': 0.}.get(n, 14 * VIENTO * math.sin(u * .7)); fr = fondo(FONDO[n], desp); im = cv2.cvtColor(cv2.imread(f'{d}/{f:04d}.png', -1), cv2.COLOR_BGRA2RGBA)
         if n == 'lluvia': k = sm(0, .5, u) * .9 + .1; L = fr.mean(-1, keepdims=True); fr = (fr * .45 + L * .55) * np.array((.60, .70, .84)); gotas(fr, t, k, 0)
         if n == 'sol': fr = np.minimum(255, fr * np.array((1.05, 1.0, .90)) + 6)
         dy = BAJA.get(n, 0); piso = PISO + dy; e = pose(t); y = e.get('y', 0.); x = W / 2 + (e.get('x', 0) + .10) * PXU; s = np.zeros((H, W), np.uint8); cv2.ellipse(s, (int(x), piso - 15), (int(250 * (1 - .35 * min(1, y)) * (.72 if n == 'camina' and .3 < u < 3.2 else 1)), int(44 * (1 - .35 * min(1, y)))), 0, 0, 360, 255, -1, cv2.LINE_AA); k = cv2.GaussianBlur(s, (0, 0), 5)[..., None] / 255. * .42; fr = fr * (1 - k) + np.array((48, 28, 22)) * k

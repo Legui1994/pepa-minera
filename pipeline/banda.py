@@ -31,8 +31,9 @@ def musica(dur, rng):
         elif j == 0: [p(tono('xilo', m, .3 + l * .3), t + d * BEAT, .23, -.15) for d, m, l in MEL[c % 8] if q + d < fin - .2]
         if c % 8 == 7 and j == 1: p(lee('bat_madera')[0], t + SWING * BEAT, .10, .3); p(lee('bat_madera')[0], t + BEAT, .13, .3)
     t = fin * BEAT; [p(tono('piano', x, 1.3), t, .2, -.2) for x in (55, 59, 62, 67)]; p(AR.bajo(AR.NOTE(43), .9), t, .5); p(tono('xilo', 91, .4), t, .2); p(lee('bat_plato')[0], t, .06); return b
-AMB = dict(viento='puna cordillera veladero nieve glaciar altura campamento mina_ cerro volcan andes tajo', plaza='plaza parque barrilete campo finca vin', arroyo='rio dique laguna agua', taller='taller planta fabrica tren camion sondeo pozos oleoducto voladura', calle='calle avenida vereda ciudad centro obelisco ruta', interior='oficina living casa cocina aula sala banco hotel escritorio')
-def ambiente(n): return next((k for k, v in AMB.items() if any(w in n.lower() for w in v.split())), 'viento')
+AMB = dict(viento='viento zonda',   # viento solo si la historia habla de viento: lo pidió Legui
+     plaza='plaza parque barrilete campo finca vin', arroyo='rio dique laguna agua', taller='taller planta fabrica tren camion sondeo pozos oleoducto voladura', calle='calle avenida vereda ciudad centro obelisco ruta', interior='oficina living casa cocina aula sala banco hotel escritorio')
+def ambiente(n): return next((k for k, v in AMB.items() if any(w in n.lower() for w in v.split())), None)   # sin ambiente propio: queda la música
 # tipo de evento -> (muestra, volumen, paneo)
 EV = dict(whoosh=('whoosh_suave', .42, 0), pop=('cartel', .42, 0), pop_globo=('cartel', .4, .2), tarjeta=('tarjeta', .55, 0), pagina=('pagina', .4, 0), tic=('tic', .20, -.15), boing=('resorte', .26, .1), boing_baja=('resorte', .18, .2), caida=('caida', .62, 0), sello=('sello', .5, -.1), moneda=('moneda', .32, .1), caja=('caja', .38, .1), lapiz=('lapiz', .3, 0), campanita=('campanita', .28, .1),
           martillo=('martillo', .3, .1), roca=('roca', .5, 0), camion=('camion', .25, 0), cohete=('explosion', .5, .15), explosion=('explosion', .6, 0), error=('error', .4, 0), logro=('logro', .32, 0), fanfarria=('fanfarria', .34, 0), aplauso=('aplauso', .3, 0), redoble=('redoble', .3, 0), maquina=('maquina', .35, 0))
@@ -40,6 +41,7 @@ def pista(eventos, dur, seed=7, con_musica=True, fondos=()):
     """Igual que audio_reel.pista, con la banda y el banco. fondos: [(segundo, nombre)] para el ambiente. El golpe de cada sonido cae en el cuadro pedido."""
     rng = np.random.default_rng(seed); n = int(np.ceil(dur * SR)); mus = musica(dur, rng) if con_musica else np.zeros((n, 2)); fx = np.zeros((n, 2)); am = np.zeros(n)
     for i, (t, nom) in enumerate(fondos):
+        if not ambiente(nom): continue
         x, _ = lee('amb_' + ambiente(nom)); a, b = int(t * SR), int((fondos[i + 1][0] if i + 1 < len(fondos) else dur) * SR); b = min(n, b); m = b - a
         if m < SR // 4: continue
         x = x / (np.sqrt((x ** 2).mean()) + 1e-9) * .035; y = np.resize(x, m).copy(); q = min(m // 2, int(.25 * SR)); y[:q] *= np.linspace(0, 1, q); y[-q:] *= np.linspace(1, 0, q); am[a:b] += y

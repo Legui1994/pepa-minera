@@ -12,7 +12,7 @@ Personalidad: **juguetona, dibujito de los años 30**. Nunca se toca el dibujo d
 | Cierre | Iris que se cierra sobre la cara de Tito (0,5 s) | `movimiento.cierre` |
 | Caídas | Sacudón corto de 3 o 4 cuadros | `movimiento.golpe` |
 | Efectos | Salen de los mismos datos que la imagen: caen en el mismo cuadro | `pepa_presenta.eventos` |
-| Ambiente | Viento, calle, plaza, taller, arroyo o interior según el fondo | `banda.AMB` |
+| Ambiente | Calle, plaza, taller, arroyo o interior según el fondo; viento solo si se habla de viento | `banda.AMB` |
 
 Efectos extra en un guion: `"efectos": [[0.5, "roca"]]` dentro de una frase (0 a 1). Tipos: ver `banda.EV`. En temas serios (accidentes, duelo) no van rebotes ni efectos cómicos.
 
@@ -37,6 +37,8 @@ Se hace con el módulo `bpy`, sin el conector MCP. Los colores, la cara y las pu
 - `pepa_3d.py`: el modelo. Codos, rodillas, guantes con dedos (abierta, palma, puño, señala, agarra), cara que se pinta en cada cuadro y accesorios (micrófono, paraguas, anteojos de sol).
 - `boca_es.py`: encuentra el momento de cada letra en el audio y le da su forma. Los labios se tocan en m, b y p; los dientes se ven en f y s; la o y la u son redondas.
 - `actua_3d.py`: señas, saludos, caminata y armado del video.
+
+Aprobada por Legui el 28/12/2026 para los próximos videos. Viento (vaivén, casco que se mueve, lluvia inclinada y sonido): solo si la noticia o el pronóstico hablan de viento (`VIENTO = 1` y un ambiente con «viento» en el nombre). El resto de los días, quieta y firme.
 
 Reglas: girarla hasta unos 60 grados cuando se le tiene que ver la cara; nunca un solo dedo hacia arriba; en la caminata, brazo y pierna van cruzados y el fondo corre a la velocidad del pie apoyado; elegir fondos con piso donde pararse (`BAJA`). Tarda unos 6 segundos por cuadro en cada núcleo.
 
