@@ -30,8 +30,14 @@ Efectos extra en un guion: `"efectos": [[0.5, "roca"]]` dentro de una frase (0 a
 | HyperFrames (HeyGen, Apache-2.0) | 100/100, 85 avisos sin revisar uno por uno | No instalada: es para interfaces y apps |
 | MCP para Blender (GPL-3.0) | 100/100, 123 avisos (maneja claves de otros servicios y ejecuta código) | No instalada: además necesita Blender en una compu y rehacer a Pepa en 3D |
 
-## Pepa con volumen (Blender, prueba del 28/12/2026)
+## Pepa con volumen (Blender, 28/12/2026)
 
-`pepa_volumen.py` le da espesor al dibujo original con el módulo `bpy`, sin el conector MCP. `prueba_volumen.py` es la prueba de 9 segundos. **No usar en publicaciones hasta que Legui lo apruebe.** Casco, botas y brazos se modelaron siguiendo la lámina de Legui (`assets/referencias/pepa_angulos.png`), así que ya se puede mostrar girada, casi de perfil y de espalda. Falta: que hable y que doble los codos.
+Se hace con el módulo `bpy`, sin el conector MCP. Los colores, la cara y las puntas salen del dibujo original; casco, botas y brazos siguen la lámina de Legui (`assets/referencias/pepa_angulos.png`).
+
+- `pepa_3d.py`: el modelo. Codos, rodillas, guantes con dedos (abierta, palma, puño, señala, agarra), cara que se pinta en cada cuadro y accesorios (micrófono, paraguas, anteojos de sol).
+- `boca_es.py`: encuentra el momento de cada letra en el audio y le da su forma. Los labios se tocan en m, b y p; los dientes se ven en f y s; la o y la u son redondas.
+- `actua_3d.py`: señas, saludos, caminata y armado del video.
+
+Reglas: girarla hasta unos 60 grados cuando se le tiene que ver la cara; nunca un solo dedo hacia arriba; en la caminata, brazo y pierna van cruzados y el fondo corre a la velocidad del pie apoyado; elegir fondos con piso donde pararse (`BAJA`). Tarda unos 6 segundos por cuadro en cada núcleo.
 
 Un aviso del escáner no prueba que algo sea malo; ante la duda no se instala.

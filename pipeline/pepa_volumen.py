@@ -81,7 +81,7 @@ def casco3(padre):
         lz = BC * math.sqrt(1 - (x0 * 1.25 / AC) ** 2) * .985; raya([sup(x0 * (1 + .25 * abs(u) ** 2), lz * u) for u in np.linspace(-1, 1, 15)], 1.9)
     for d in (-1, 1):
         for k, (z, y0, y1) in enumerate(((26, .30, .70), (13, .22, .72), (0, .26, .66))): raya([(d * AC * math.sqrt(max(0, 1 - y ** 2 - (z / BC) ** 2)) * 1.015, -HC * y * 1.01, z) for y in np.linspace(y0, y1, 5)], 1.5)
-    raya([(AC * 1.0 * math.cos(a), -5, BC * 1.0 * math.sin(a)) for a in np.linspace(0, 2 * math.pi, 40)], 1.8)
+    raya([((AC + 1.2) * math.cos(a), -5.5, (BC + 1.2) * math.sin(a)) for a in np.linspace(0, 2 * math.pi, 40)], 2.2)
     e.location = ((244 - OX) / 100, 0, (OY - 83) / 100); return e
 def bota3(n, x, padre, lado):   # la punta mira hacia +z; el ángulo lo da la animación
     e = bpy.data.objects.new(n, None); bpy.context.scene.collection.objects.link(e); e.parent = padre; H = lambda q: np.asarray(q, float) + (OX, OY, 0)
