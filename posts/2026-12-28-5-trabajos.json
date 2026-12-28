@@ -1,0 +1,204 @@
+{
+ "id": "2026-12-28-5-trabajos",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "saltando",
+   "pose_height": 560,
+   "pose_dx": 240,
+   "kicker": "SAN JUAN · TRABAJO · 28/12",
+   "title": [
+    "Vicuña busca",
+    "*operadores*"
+   ],
+   "title_size": 124,
+   "sub": "Y hay 4 trabajos más en San Juan",
+   "background": "vicuna_amanecer"
+  },
+  {
+   "type": "job",
+   "pose": "sorprendida",
+   "kicker": "NUEVO · 1 DE 5",
+   "puesto": "Operadores/as de equipos mineros",
+   "empresa": "Vicuña",
+   "lugar": "San Juan",
+   "jornada": "Datos de un aviso anterior",
+   "requisitos": [
+    "5 años de experiencia",
+    "Secundario completo y licencia profesional",
+    "Disponibilidad para trabajar 14x14"
+   ],
+   "postular": "Web de Vicuña › Trabajá con nosotros",
+   "source": "Fuente: Diario Huarpe (25/12). Mirá los requisitos en el portal",
+   "bg": "vicuna_tarde"
+  },
+  {
+   "type": "job",
+   "pose": "explicando",
+   "kicker": "NUEVO · 2 DE 5",
+   "puesto": "Supervisor/a de logística",
+   "empresa": "Vicuña",
+   "lugar": "San Juan",
+   "jornada": "Datos de un aviso anterior",
+   "requisitos": [
+    "5 años de experiencia en transporte",
+    "Excel, Power BI y SAP",
+    "Inglés intermedio"
+   ],
+   "postular": "Web de Vicuña › Trabajá con nosotros",
+   "source": "Fuente: Diario Huarpe (25/12). Mirá los requisitos en el portal",
+   "bg": "ruta_camiones_pacifico"
+  },
+  {
+   "type": "job",
+   "pose": "preocupada",
+   "kicker": "CIERRA EL MIÉRCOLES · 3 DE 5",
+   "puesto": "Técnico/a de mantenimiento",
+   "empresa": "Randstad, para una cadena de supermercados",
+   "lugar": "San Juan",
+   "jornada": "Part-time · turnos rotativos",
+   "requisitos": [
+    "Técnico electricista, electromecánico o similar",
+    "Experiencia comprobable",
+    "Secundario completo y movilidad propia"
+   ],
+   "postular": "En randstad.com.ar, buscá «mantenimiento»",
+   "source": "Cierra el 30/12 · Fuente: Randstad, visto el 28/12",
+   "bg": "gondola_super"
+  },
+  {
+   "type": "job",
+   "pose": "festejando",
+   "kicker": "EN LA MONTAÑA · 4 DE 5",
+   "puesto": "Ayudante de terreno y muestreo",
+   "empresa": "Randstad",
+   "lugar": "San Juan",
+   "jornada": "14x14 · trabajo eventual",
+   "requisitos": [
+    "Buen estado físico para la alta montaña",
+    "Manejar camioneta 4x4",
+    "El aviso no pide años de experiencia"
+   ],
+   "postular": "En randstad.com.ar, buscá «ayudante»",
+   "source": "Cierra el 15/1 · Fuente: Randstad, visto el 28/12",
+   "bg": "veladero_nevado"
+  },
+  {
+   "type": "job",
+   "pose": "senalando",
+   "kicker": "8 VACANTES · 5 DE 5",
+   "puesto": "Riggers y operadores de hidrogrúa",
+   "empresa": "Randstad, para una empresa minera",
+   "lugar": "San Juan",
+   "jornada": "14x14 · contrato de 3 meses",
+   "requisitos": [
+    "Certificación vigente",
+    "Licencia C3 para al menos 4 de los puestos",
+    "Ingreso inmediato"
+   ],
+   "postular": "En randstad.com.ar, buscá «hidrogrúa»",
+   "source": "Cierra el 21/1 · Fuente: Randstad, visto el 28/12",
+   "bg": "montaje_estructura"
+  },
+  {
+   "type": "points",
+   "kicker": "LO QUE VIENE EN 2027",
+   "title": "Los perfiles que va a necesitar Josemaría",
+   "bullets": [
+    {
+     "text": "Operadores de maquinaria pesada"
+    },
+    {
+     "text": "Personal de cocina industrial"
+    },
+    {
+     "text": "Operarios, geólogos e ingenieros"
+    },
+    {
+     "text": "La obra crecería desde el primer trimestre"
+    },
+    {
+     "text": "Todavía no son puestos abiertos: cargá tu CV en la web de Vicuña",
+     "warn": true
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 330,
+   "bullet_size": 39,
+   "source": "Fuente: Diario Huarpe (25/12), según el CEO de Vicuña",
+   "bg": "vicuna_amanecer"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Contame!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Qué trabajo estás buscando?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos tu oficio y de dónde sos",
+    "Mandale esto a alguien que lo necesite"
+   ],
+   "bg": "vicuna_amanecer"
+  }
+ ],
+ "caption": "👷 5 trabajos abiertos en San Juan, y dos son de Vicuña.\n\n🆕 NUEVOS\n1. Operadores/as de equipos mineros, Vicuña\n2. Supervisor/a de logística, Vicuña\n→ vicuna.hiringroom.com/jobs, o su web oficial, en «Trabajá con nosotros»\n\n⏰ CIERRA EL MIÉRCOLES 30/12\n3. Técnico/a de mantenimiento, part-time\n→ randstad.com.ar/trabajos/tecnicoa-de-mantenimiento-parttime_san-juan_47127032\n\n⛏️ EN LA MINA, 14x14\n4. Ayudante de terreno (15/1): el aviso no pide años de experiencia\n→ randstad.com.ar/trabajos/ayudante_san-juan_47920967\n5. Riggers e hidrogrúa (21/1): 8 vacantes\n→ randstad.com.ar/trabajos/operadora_san-juan_47948130\n\n📌 Los requisitos de Vicuña son de avisos anteriores: miralos en el portal antes de postularte.\n\n⚠️ Nunca pagues ni pases códigos por un trabajo. Pepa difunde avisos: no recibe CV.\n\n¿Qué trabajo buscás? Contanos 👇\n\nFuentes: Diario Huarpe y Randstad. Revisado el 28/12.\n\n#empleo #SanJuan #mineria #trabajo #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Vicuña busca operadores. Y hay 4 trabajos más en San Juan.",
+  "Pepa Minera. Operadores/as de equipos mineros. Vicuña. San Juan. Datos de un aviso anterior. 5 años de experiencia. Secundario completo y licencia profesional. Disponibilidad para trabajar 14x14. Para postularte: Web de Vicuña › Trabajá con nosotros.",
+  "Pepa Minera. Supervisor/a de logística. Vicuña. San Juan. Datos de un aviso anterior. 5 años de experiencia en transporte. Excel, Power BI y SAP. Inglés intermedio. Para postularte: Web de Vicuña › Trabajá con nosotros.",
+  "Pepa Minera. Técnico/a de mantenimiento. Randstad, para una cadena de supermercados. San Juan. Part-time · turnos rotativos. Técnico electricista, electromecánico o similar. Experiencia comprobable. Secundario completo y movilidad propia. Para postularte: En randstad.com.ar, buscá «mantenimiento».",
+  "Pepa Minera. Ayudante de terreno y muestreo. Randstad. San Juan. 14x14 · trabajo eventual. Buen estado físico para la alta montaña. Manejar camioneta 4x4. El aviso no pide años de experiencia. Para postularte: En randstad.com.ar, buscá «ayudante».",
+  "Pepa Minera. Riggers y operadores de hidrogrúa. Randstad, para una empresa minera. San Juan. 14x14 · contrato de 3 meses. Certificación vigente. Licencia C3 para al menos 4 de los puestos. Ingreso inmediato. Para postularte: En randstad.com.ar, buscá «hidrogrúa».",
+  "Pepa Minera. Los perfiles que va a necesitar Josemaría. Operadores de maquinaria pesada. Personal de cocina industrial. Operarios, geólogos e ingenieros. La obra crecería desde el primer trimestre. Todavía no son puestos abiertos: cargá tu CV en la web de Vicuña.",
+  "Pepa Minera. ¿Qué trabajo estás buscando? Contanos tu oficio y de dónde sos. Mandale esto a alguien que lo necesite."
+ ],
+ "fact_check": [
+  {
+   "claim": "Vicuña: operadores y logistica publicados en su portal",
+   "status": "ok (nota 25/12; portal no abierto por nosotros)",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/trabajo-en-josemaria-2027-que-puestos-buscan-en-san-juan-y-como-postularse-20261225194700"
+   ]
+  },
+  {
+   "claim": "Requisitos de operadores: avisos anteriores",
+   "status": "por buscador",
+   "sources": [
+    "https://noticiasiglesia.com.ar/contenido/1181/vicuna-abre-nueva-vacante-para-operadorases-de-equipos-de-mina-en-iglesia",
+    "https://www.redimin.cl/proyecto-vicuna-en-san-juan-revisa-10-ofertas-para-operadores-y-profesionales"
+   ]
+  },
+  {
+   "claim": "Requisitos de logistica: avisos anteriores",
+   "status": "por buscador",
+   "sources": [
+    "https://www.mineracatch.com/oferta/418/"
+   ]
+  },
+  {
+   "claim": "Randstad x3",
+   "status": "ok, leidos 28/12",
+   "sources": [
+    "https://www.randstad.com.ar/trabajos/tecnicoa-de-mantenimiento-parttime_san-juan_47127032/",
+    "https://www.randstad.com.ar/trabajos/ayudante_san-juan_47920967/",
+    "https://www.randstad.com.ar/trabajos/operadora_san-juan_47948130/"
+   ]
+  },
+  {
+   "claim": "Perfiles 2027 Josemaria",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/trabajo-en-josemaria-2027-que-puestos-buscan-en-san-juan-y-como-postularse-20261225194700"
+   ]
+  }
+ ],
+ "dropped": []
+}
