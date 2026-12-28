@@ -138,6 +138,53 @@ def anteojos(padre):   # de sol, retro, para el pronóstico de calor
     q, t = V.tubo([U(262, 158, 131), U(270, 154, 133), U(278, 158, 131)], .04, 10); malla(q, t, 'puente', [color(TEAL)], .03, padre=e)
     for g, x in ((-1, 198), (1, 342)): q, t = V.tubo([U(x, 160, 106), U(x + g * 10, 158, 72), U(x + g * 16, 156, 30)], .035, 10); malla(q, t, 'patilla', [color(TEAL)], .03, padre=e)
     return e
+# ---------- de moza: bandeja, campana, jabón, libreta, lápiz, puntero, moño y repasador ----------
+def torno(P, n, c, padre, borde=.035, k=40, som=(.70, .66, .66)):   # sólido de revolución: P = [(radio, alto)]
+    q = [(r * math.cos(a), h, r * math.sin(a)) for r, h in P for a in np.linspace(0, 2 * math.pi, k, endpoint=False)]; m = len(P); return malla(q, [(i * k + j, i * k + (j + 1) % k, (i + 1) * k + (j + 1) % k, (i + 1) * k + j) for i in range(m - 1) for j in range(k)] + [tuple(range(k)), tuple(range((m - 1) * k, m * k))], n, [color(c, som)], borde, padre=padre)
+PLATA, PLATA2 = (206, 212, 210), (244, 246, 240)
+def bandeja():   # el origen es donde la sostiene la mano; la tapa mira a +y
+    e = vacio('bandeja'); torno([(.30, .0), (.74, .02), (.86, .09), (.84, .115), (.72, .05), (.02, .05)], 'fuente', PLATA, e); q, t = V.tubo([(.85 * math.cos(a), .105, .85 * math.sin(a)) for a in np.linspace(0, 2 * math.pi, 60)], .022, 8); malla(q, t, 'filo', [color(PLATA2)], .016, padre=e); return e
+def campana():
+    e = vacio('campana'); R_, A_ = .62, .60; torno([(R_ + .05, 0), (R_ + .05, .05), (R_, .06)] + [(R_ * math.cos(a), .06 + A_ * math.sin(a)) for a in np.linspace(.05, 1.50, 14)], 'domo', PLATA, e, som=(.72, .74, .78)); torno([(.05, .64), (.05, .72), (.11, .77), (.12, .84), (.06, .91), (.01, .92)], 'perilla', ORO, e, .028, 20)
+    for a0, a1, w, g in ((2.02, 2.42, .055, .3), (1.80, 1.90, .04, .3)):   # reflejos pintados
+        for u, z in ((np.linspace(g, 1.12, 12), 0),): q, t = [], []; q = [(1.03 * R_ * math.cos(b) * math.cos(a), .06 + 1.03 * A_ * math.sin(b), 1.03 * R_ * math.cos(b) * math.sin(a)) for b in u for a in (a0 + (a1 - a0) * .5 * (1 - math.sin(math.pi * (b - g) / (1.12 - g))), a1 - (a1 - a0) * .5 * (1 - math.sin(math.pi * (b - g) / (1.12 - g))))]; malla(q, [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(len(u) - 1)], 'reflejo', [color((255, 255, 248), (1, 1, 1))], 0, padre=e)
+    return e
+def jabon():   # pan de jabón con su nombre en relieve, plato y espuma
+    from PIL import Image, ImageDraw, ImageFont
+    e = vacio('jabon'); torno([(.30, 0), (.52, .05), (.50, .075), (.30, .04), (.02, .04)], 'plato', (252, 246, 230), e, .028); f = lambda P: (lambda q: np.linalg.norm(np.maximum(q, 0), axis=-1) + np.minimum(q.max(-1), 0) - 9)(np.abs(P * (1, 1, 1)) - (30, 11, 13)); q, t = sdf(f, (-42, -23, -25), (42, 23, 25), 1.6); o = malla(q / 100 + (0, .27, 0), t, 'pan', [color((244, 150, 168), (.80, .66, .74))], .035, padre=e)
+    im = Image.new('RGB', (600, 260), (250, 176, 190)); d = ImageDraw.Draw(im); d.rounded_rectangle((8, 8, 592, 252), 60, outline=(206, 92, 118), width=10); d.text((300, 132), 'SOAP', font=ImageFont.truetype(FUENTE, 178), fill=(255, 246, 236), anchor='mm', stroke_width=11, stroke_fill=(176, 62, 92)); a = .29; q = [(-a, .27 - .115, .222), (a, .27 - .115, .222), (a, .27 + .115, .222), (-a, .27 + .115, .222)]; o = malla(q, [(0, 1, 2, 3)], 'nombre', [lee_textura('jabon', np.array(im))], 0, suave=False, padre=e); u = o.data.uv_layers.new(); [setattr(u.data[l.index], 'uv', ((0, 0), (1, 0), (1, 1), (0, 1))[l.vertex_index]) for l in o.data.loops]
+    g = np.random.default_rng(3)
+    for i in range(15): b = 2 * math.pi * i / 15 + g.uniform(-.1, .1); r = g.uniform(.05, .10); o = bola((238, 248, 250), r, e, .02); z = .20 * math.sin(b) + .04; o.location = Bl((.40 * math.cos(b), .07 + r * .5, z if z < .16 else .27))
+    for x, y, z, r in ((-.24, .47, .0, .09), (-.10, .49, .05, .07), (-.33, .42, .06, .06)): o = bola((238, 248, 250), r, e, .02); o.location = Bl((x, y, z))
+    return e
+def libreta():   # de comandas; se agarra de abajo, la hoja mira a +z
+    from PIL import Image, ImageDraw, ImageFont
+    e = vacio('libreta'); L = lambda x0, x1, y0, y1, z0, z1, c, b=.035: malla([(x, y, z) for x in (x0, x1) for y in (y0, y1) for z in (z0, z1)], [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)], 'hoja', [color(c)], b, suave=False, padre=e); L(-.36, .36, -.1, .95, -.05, .0, ROJO_M); L(-.32, .32, -.06, .88, 0, .05, (252, 244, 222)); im = Image.new('RGB', (480, 700), (252, 244, 222)); d = ImageDraw.Draw(im); f = lambda z: ImageFont.truetype(FUENTE, z); d.text((240, 74), 'PEDIDO', font=f(84), fill=ROJO_M, anchor='mm'); [d.line((40, y, 440, y), fill=(150, 176, 180), width=6) for y in range(150, 690, 92)];
+    q = [(-.32, -.06, .055), (.32, -.06, .055), (.32, .88, .055), (-.32, .88, .055)]; o = malla(q, [(0, 1, 2, 3)], 'renglones', [lee_textura('libreta', np.array(im))], 0, suave=False, padre=e); u = o.data.uv_layers.new(); [setattr(u.data[l.index], 'uv', ((0, 0), (1, 0), (1, 1), (0, 1))[l.vertex_index]) for l in o.data.loops]
+    for i in range(6): x = -.26 + i * .104; q, t = V.tubo([(x, .95 + .07 * math.sin(a), .0 + .08 * math.cos(a)) for a in np.linspace(0, 2 * math.pi, 14)], .014, 6); malla(q, t, 'aro', [color(PLATA)], .012, padre=e)
+    return e
+def lapiz(): e = vacio('lapiz'); cil((0, -.42, 0), (0, .34, 0), .05, .05, 'cuerpo', (240, 176, 40), e, 8, .024); cil((0, .34, 0), (0, .50, 0), .05, .012, 'punta', (240, 214, 170), e, 8, .022); cil((0, .46, 0), (0, .52, 0), .018, .004, 'mina', INK, e, 8, 0); cil((0, -.50, 0), (0, -.42, 0), .053, .053, 'goma', (236, 130, 128), e, 8, .024); return e
+def puntero(): e = vacio('puntero'); cil((0, -.55, 0), (0, 1.62, 0), .042, .026, 'vara', (176, 112, 60), e, 12, .026); o = bola(ROJO_M, .065, e); o.location = Bl((0, 1.66, 0)); cil((0, -.62, 0), (0, -.28, 0), .062, .058, 'mango', TEAL, e, 12, .026); return e
+ROJO_M = (206, 62, 46)
+def monio(padre):   # corbata moño, abajo de la sonrisa
+    e = vacio('monio', padre); U = lambda x, y, z: v3((x - V.OX) / 100, (V.OY - y) / 100, z / 100); cx, cy, cz = MON
+    for g in (-1, 1):
+        def ala(P): x = P[..., 0] * g; h = 5 + .40 * np.clip(x, 0, 60); return np.maximum(np.maximum(np.sqrt((P[..., 1] / h) ** 2 + (P[..., 2] / 7.) ** 2) * 6.5 - 6.5, x - 33 + .010 * P[..., 1] ** 2), -x)
+        q, t = sdf(ala, (-40, -26, -12), (40, 26, 12), 1.5); malla(q / 100 + U(cx, cy, cz), t, 'ala', [color(ROJO_M, (.74, .62, .66))], .036, padre=e)
+        for y in (-5, 5): q, t = V.tubo([U(cx + g * (8 + 15 * u), cy + y * (.4 + .9 * u), cz + 7.6 - 1.4 * u) for u in (0, .5, 1)], .011, 6); malla(q, t, 'pliegue', [color(INK)], 0, padre=e)
+    q, t = sdf(lambda P: np.linalg.norm(P / (8, 9.5, 9), axis=-1) * 8 - 8, (-12, -13, -13), (12, 13, 13), 1.2); malla(q / 100 + U(cx, cy, cz + 2), t, 'nudo', [color((232, 92, 66), (.74, .62, .66))], .034, padre=e); return e
+MON = (262, 307, 80)
+class Repasador:   # paño blanco con guardas, colgado del antebrazo
+    n, m = 22, 10
+    def __init__(s, padre):
+        from PIL import Image, ImageDraw
+        im = Image.new('RGB', (400, 800), (252, 246, 230)); d = ImageDraw.Draw(im); [d.rectangle((0, y, 400, y + h), fill=c) for y0 in (0, 1) for y, h, c in ((40 if y0 else 730, 22, ROJO_M), (74 if y0 else 706, 8, ROJO_M))]; s.o = malla(np.random.rand((s.n + 1) * (s.m + 1), 3), [(i * (s.m + 1) + j, i * (s.m + 1) + j + 1, (i + 1) * (s.m + 1) + j + 1, (i + 1) * (s.m + 1) + j) for i in range(s.n) for j in range(s.m)], 'repasador', [lee_textura('repasador', np.array(im))], .034, padre=padre); g = s.o.modifiers.new('g', 'SOLIDIFY'); g.thickness = .05; g.offset = 0; s.o.modifiers.move(1, 0); u = s.o.data.uv_layers.new(); [setattr(u.data[l.index], 'uv', ((l.vertex_index % (s.m + 1)) / s.m, (l.vertex_index // (s.m + 1)) / s.n)) for l in s.o.data.loops]
+    def pon(s, a, b, t):   # a, b: codo y muñeca
+        ej = nz(b - a); c = a + (b - a) * .58; eh = nz(ej * (1, .30, 1)); la = nz(np.cross(ej, v3(0, 1, 0))); la = la if la[2] > 0 else -la; P = []; r = .165
+        for i in range(s.n + 1):
+            u = i / s.n * 2 - 1; L = max(0, abs(u) * 1.15 - .22); g = 1 if u > 0 else -1; th = min(1, abs(u) * 1.15 / .22) * math.pi / 2; k = min(1, L * 2.2)
+            for j in range(s.m + 1): w = j / s.m - .5; P.append(c + (ej * (1 - k) + eh * k) * w * (.56 + .16 * L) + la * g * (r * math.sin(th) + .05 * k * math.sin(w * 9 + g) * (g > 0) + .03 * L) + v3(.03 * L * math.sin(2.6 * t), r * math.cos(th) - L * (.92 if g > 0 else .74), 0))
+        X = np.array(P); s.o.data.vertices.foreach_set('co', np.c_[X[:, 0], -X[:, 2], X[:, 1]].ravel()); s.o.data.update()
 # ---------- cara viva: una capa que se pinta en cada cuadro ----------
 CX0, CY0, CS, CE = 162, 76, 232, 4   # recuadro de la cara en el dibujo y resolución
 CEJAS = ([(206.5, 114.5), (213, 104.5), (222, 97.5), (232, 95.2), (238.5, 100)], [(296.5, 100), (303, 95.2), (312, 97.5), (320.5, 104), (327, 112.5)])
@@ -162,7 +209,8 @@ def capa_cara(e):
     Bo.dibuja(b := a.astype(float), CE, 266 - CX0, 229 - CY0, e['boca']); return b
 def base_cara():   # la piel sin boca, ojos ni cejas (eso va en la capa viva)
     a = V.A[..., :3].astype(np.float32).copy(); g = GF(np.random.default_rng(3).normal(0, 3, a.shape[:2] + (1,)), (1.6, 1.6, 0)) * 2.4; m = np.zeros(a.shape[:2], np.float32); p = lambda x, y: (int((x + V.P0) * V.K), int((y + V.P0) * V.K)); cv2.ellipse(m, p(268, 250), (int(60 * V.K), int(41 * V.K)), 0, 0, 360, 1., -1); cv2.fillPoly(m, [np.int32([p(*q) for q in ((203, 122), (203, 108), (222, 92), (243, 92), (243, 104), (222, 110))]), np.int32([p(*q) for q in ((293, 104), (293, 92), (315, 92), (331, 106), (331, 118), (318, 110))])], 1.); k = GF(m, 3)[..., None]; return a * (1 - k) + (AMA + g) * k
-BASE = dict(giro=0., x=0., y=0., z=0., aplaste=0., inclina=0., ladea=0., gira_t=0., mi=v3(-1.50, 2.24, .10), md=v3(1.72, 2.24, .10), ai=(-1., .26, 0), ad=(1., .26, 0), ni=(0, .1, 1.), nd=(0, .1, 1.), gi='palma', gd='palma', pi=(-.2, -1, .2), pd=(.2, -1, .2), sigue_i=0., sigue_d=0., casco=v3(0, 0, 0), casco_g=(0., 0.), pie_i=(-.43, 0., 0.), pie_d=(.58, 0., 0.), abre=66., pt_i=0., pt_d=0., par=(1., 1.), par_ab=(0., 0.), mira=(0., 0.), pupila=1., ceja=(0., 0.), ceja_g=(0., 0.), boca=Bo.REPOSO, feliz=0., mic=None, paraguas=None, anteojos=None)
+PUESTO = dict(anteojos=anteojos, monio=monio)   # van con el cuerpo
+BASE = dict(giro=0., x=0., y=0., z=0., aplaste=0., inclina=0., ladea=0., gira_t=0., mi=v3(-1.50, 2.24, .10), md=v3(1.72, 2.24, .10), ai=(-1., .26, 0), ad=(1., .26, 0), ni=(0, .1, 1.), nd=(0, .1, 1.), gi='palma', gd='palma', pi=(-.2, -1, .2), pd=(.2, -1, .2), sigue_i=0., sigue_d=0., casco=v3(0, 0, 0), casco_g=(0., 0.), pie_i=(-.43, 0., 0.), pie_d=(.58, 0., 0.), abre=66., pt_i=0., pt_d=0., par=(1., 1.), par_ab=(0., 0.), mira=(0., 0.), pupila=1., ceja=(0., 0.), ceja_g=(0., 0.), boca=Bo.REPOSO, feliz=0., mic=None, paraguas=None, anteojos=None, bandeja=None, campana=None, jabon=None, libreta=None, lapiz=None, puntero=None, monio=None, repasador=None)
 SI, SD, HI, HD, CENTRO = v3(-.82, 2.45, -.06), v3(1.04, 2.45, -.06), v3(-.24, 1.60, .0), v3(.44, 1.60, .0), v3(.10, 1.50, 0)
 def lleva(g): g = (g + 180) % 360 - 180; a = abs(g); return math.copysign(np.interp(a, (0, 78, 102, 180), (0, 12, 168, 180)), g) - g
 class Pepa:
@@ -181,22 +229,27 @@ class Pepa:
         N, K = s.mc.node_tree.nodes, s.mc.node_tree.links; tx = next(n for n in N if n.type == 'TEX_IMAGE'); mu = next(n for n in N if n.type == 'MIX'); la = N.new('ShaderNodeTexImage'); la.image = bpy.data.images.load(V.TMP + 'la.png'); la.extension = 'EXTEND'; s.mx = N.new('ShaderNodeMix'); s.mx.data_type = 'RGBA'; K.new(tx.outputs[0], s.mx.inputs[6]); K.new(la.outputs[0], s.mx.inputs[7]); K.new(s.mx.outputs[2], mu.inputs[6])
         em_ = next(n for n in N if n.type == 'EMISSION'); s.im = bpy.data.images.new('cara', CS * CE, CS * CE, alpha=True); s.im.alpha_mode = 'CHANNEL_PACKED'; uvn = N.new('ShaderNodeUVMap'); uvn.uv_map = 'cara'; ci = N.new('ShaderNodeTexImage'); ci.image = s.im; s.ci = ci; ci.extension = 'CLIP'; K.new(uvn.outputs[0], ci.inputs[0]); ce = N.new('ShaderNodeMix'); ce.data_type = 'RGBA'; K.new(ci.outputs[1], ce.inputs[0]); K.new(mu.outputs[2], ce.inputs[6]); K.new(ci.outputs[0], ce.inputs[7]); K.new(ce.outputs[2], em_.inputs[0]); dp = next(n for n in N if n.type == 'VECT_MATH'); rp = next(n for n in N if n.type == 'VALTORGB'); su = N.new('ShaderNodeMath'); su.operation = 'ADD'; su.inputs[1].default_value = .12; K.new(dp.outputs['Value'], su.inputs[0]); K.new(su.outputs[0], rp.inputs[0])
     def usa(s, n):
-        if n not in s.acc: s.acc[n] = {'mic': microfono, 'paraguas': paraguas}[n]() if n != 'anteojos' else anteojos(s.t); s.acc[n].parent = s.t if n == 'anteojos' else s.r
+        if n not in s.acc: s.acc[n] = dict(mic=microfono, paraguas=paraguas, bandeja=bandeja, campana=campana, jabon=jabon, libreta=libreta, lapiz=lapiz, puntero=puntero)[n]() if n not in PUESTO else PUESTO[n](s.t); s.acc[n].parent = s.t if n in PUESTO else s.r
         return s.acc[n]
     def pose(s, e):
         e = {**BASE, **e}; g = e['giro']; a = e['aplaste']; s.r.matrix_basis = Matrix.Translation(Bl((e['x'], e['y'], e['z']))) @ Matrix.Rotation(math.radians(g), 4, 'Z') @ Matrix.Diagonal((1 - a * .55, 1 - a * .55, 1 + a, 1)); T = rot('y', e['gira_t']) @ rot('z', e['ladea']) @ rot('x', e['inclina']); tp = lambda p: T @ (np.array(p) - CENTRO) + CENTRO + v3(0, e.get('baja', 0.), 0); s.t.matrix_basis = matriz(T, tp(v3(0, 0, 0)))
         cg = math.cos(math.radians(g)); s.ca.location = s.ca0 + np.array(Bl(e['casco'])); s.ca.rotation_euler = (math.radians(-14 + e['casco_g'][0]), math.radians(-20 * max(0., cg) - 3 * (1 - max(0., cg)) + e['casco_g'][1]), 0); s.mx.inputs[0].default_value = sm(24, 46, abs((g + e['gira_t'] + 180) % 360 - 180)); w = lleva(g)
         for o in s.manos.values(): o.hide_render = True; o.children[0].hide_render = True
         for k, S0, l in (('i', SI, -1), ('d', SD, 1)):   # brazo: hombro -> codo -> muñeca
-            sg = e['sigue_' + k]; Rg = rot('y', w * (1 - sg)); S = tp(S0); c0 = v3(.10, 0, 0); M = Rg @ (np.array(e['m' + k]) - c0) + c0; di = nz(Rg @ np.array(e['a' + k], float)); no = Rg @ np.array(e['n' + k], float); no = nz(no - di * (no @ di)); X = np.cross(di, no); B = np.stack([X, di, no], 1); o = s.manos[e['g' + k], l]; o.hide_render = o.children[0].hide_render = False; o.matrix_basis = matriz(B, M); s.br[k].pon(S, codo(S, M, Rg @ np.array(e['p' + k], float), 1.06 + .16 * max(0, np.linalg.norm(M - S) - 1), .46), M + di * .02); s.B = getattr(s, 'B', {}); s.B[k] = (B, M)
+            sg = e['sigue_' + k]; Rg = rot('y', w * (1 - sg)); S = tp(S0); c0 = v3(.10, 0, 0); M = Rg @ (np.array(e['m' + k]) - c0) + c0; di = nz(Rg @ np.array(e['a' + k], float)); no = Rg @ np.array(e['n' + k], float); no = nz(no - di * (no @ di)); X = np.cross(di, no); B = np.stack([X, di, no], 1); o = s.manos[e['g' + k], l]; o.hide_render = o.children[0].hide_render = False; o.matrix_basis = matriz(B, M); Q = codo(S, M, Rg @ np.array(e['p' + k], float), 1.06 + .16 * max(0, np.linalg.norm(M - S) - 1), .46); s.br[k].pon(S, Q, M + di * .02); s.codos = getattr(s, 'codos', {}); s.codos[k] = (Q, M); s.B = getattr(s, 'B', {}); s.B[k] = (B, M)
         for k, H0, l in (('i', HI, -1), ('d', HD, 1)):   # pierna: cadera -> rodilla -> tobillo; el pie gira con la pose
             p = np.array(e['pie_' + k], float); c = abs(cg); y = l * (e['abre'] * (.92 * c + .08) if e['abre'] > 20 else e['abre']); pt = e['pt_' + k]; F = rot('y', y) @ rot('x', -pt); al = .84 * max(0, math.sin(math.radians(-pt))) + .30 * max(0, math.sin(math.radians(pt))); q = p + (0, al, 0); s.bo[k].matrix_basis = matriz(F, q, .93); tob = q + F @ v3(0, .70, -.03); H = tp(H0) if e.get('cadera', 1) else H0; s.pi[k].pon(H, codo(H, tob, rot('y', y * .5) @ v3(0, 0, 1.), max(.95, np.linalg.norm(tob - H) * 1.004), .42), tob, .46)
-        for n in ('mic', 'paraguas', 'anteojos'):
+        if e['repasador'] or hasattr(s, 'rep'):   # colgado del antebrazo
+            s.rep = getattr(s, 'rep', None) or Repasador(s.r); s.rep.o.hide_render = not e['repasador']; e['repasador'] and s.rep.pon(*s.codos[e['repasador']], e.get('t', 0.))
+        for n in ('mic', 'paraguas', 'anteojos', 'bandeja', 'campana', 'jabon', 'libreta', 'lapiz', 'puntero', 'monio'):
             q = e[n]
             if q is None and n not in s.acc: continue
             o = s.usa(n); [setattr(x, 'hide_render', q is None) for x in o.children_recursive]
-            if q is None or n == 'anteojos': o.matrix_basis = o.matrix_basis if n != 'anteojos' or q is None else matriz(np.eye(3), v3(0, q if isinstance(q, float) else 0, 0)); continue
-            B, M = s.B[q[0]]; c = M + B @ v3((-1 if q[0] == 'd' else 1) * -.03, .40, .165); ej = nz(np.array(q[1], float)); fr = nz(np.array(q[2] if len(q) > 2 else (0, 0, 1.), float)); fr = nz(fr - ej * (fr @ ej)); o.matrix_basis = matriz(np.stack([np.cross(ej, fr), ej, fr], 1), c + ej * (q[3] if len(q) > 3 else 0), q[4] if len(q) > 4 else 1.)
+            if q is None or n == 'monio': continue
+            if n == 'anteojos': o.matrix_basis = o.matrix_basis if q is None else matriz(np.eye(3), v3(0, q if isinstance(q, float) else 0, 0)); continue
+            if q[0] in ('abs', 'cabeza'):   # suelto en el aire, o apoyado sobre el casco
+                ej = nz(np.array(q[1], float)); fr = nz(np.array(q[2], float)); fr = nz(fr - ej * (fr @ ej)); Mb = np.stack([np.cross(ej, fr), ej, fr], 1); o.matrix_basis = matriz(*((T @ Mb, tp(q[3])) if q[0] == 'cabeza' else (Mb, np.array(q[3], float))), q[4] if len(q) > 4 else 1.); continue
+            B, M = s.B[q[0]]; c = M + B @ (v3(0, .50, .17) if n in ('bandeja', 'campana', 'jabon') and e['g' + q[0]] == 'palma' else v3((-1 if q[0] == 'd' else 1) * -.03, .40, .165)) + (np.array(q[5], float) if len(q) > 5 else 0); ej = nz(np.array(q[1], float)); fr = nz(np.array(q[2] if len(q) > 2 else (0, 0, 1.), float)); fr = nz(fr - ej * (fr @ ej)); o.matrix_basis = matriz(np.stack([np.cross(ej, fr), ej, fr], 1), c + ej * (q[3] if len(q) > 3 else 0), q[4] if len(q) > 4 else 1.)
             if n == 'paraguas': k = e.get('abre_par', 1.); te = next(x for x in o.children if x.name.startswith('tela')); te.scale = (k, k, 1 + .25 * (1 - min(1, k))); [setattr(x, 'hide_render', False) for x in te.children]
         c = capa_cara(e)[::-1]; c = np.clip(c / 255., 0, 1).astype(np.float32); s.vu = getattr(s, 'vu', 0) + 1; im = bpy.data.images.new(f'cara{s.vu}', CS * CE, CS * CE, alpha=True); im.alpha_mode = 'CHANNEL_PACKED'; im.pixels.foreach_set(c.ravel()); im.update(); v = s.ci.image; s.ci.image = im; bpy.data.images.remove(v); return e   # imagen nueva en cada cuadro: con datos persistentes, si no, la cara sale un cuadro tarde
 if __name__ == '__main__':
