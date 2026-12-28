@@ -10,6 +10,7 @@ from PIL import Image, ImageDraw
 import pepa_presenta as PP
 PP.W, PP.H, PP.GY = 1920, 1080, 1010
 import dialogo as D
+PP.CENTRO = (960, 560)
 Z, sm, cl, E, FPS = PP.Z, PP.sm, PP.cl, PP.E, PP.FPS; W, H, GY = PP.W, PP.H, PP.GY; D.W, D.H, D.GY = W, H, GY
 LUGAR = dict(tito=(330, .70), pepita=(1600, .56)); CAM = dict(duo=(960, 540, 1.), tito=(645, 600, 1.34), pepita=(1280, 660, 1.42), fondo=(960, 560, 1.06))
 def carga(p):
@@ -19,6 +20,7 @@ def carga(p):
         if q != a or 'fondo' in l: K.append((s, q, 'fondo' in l or q == 'fondo' or a == 'fondo')); a = q
     E['cam'] = K; E['entra_t'] = -9.
     for w in ('tito', 'pepita'): D.C[w]['sal'] = [s for s in D.C[w]['sal'] if s > .3]
+    E['saltos'] = [s for w in ('tito', 'pepita') for s in D.C[w]['sal']]
 def camara(t):
     K = E['cam']; i = max(k for k, x in enumerate(K) if x[0] <= t + 1e-6); a = K[i]; b = K[i + 1][0] if i + 1 < len(K) else E['dur']; c = np.array(CAM[a[1]], float)
     if not a[2] and i: k = sm(a[0], a[0] + .34, t); c = np.array(CAM[K[i - 1][1]], float) * (1 - k) + c * k
@@ -27,9 +29,13 @@ def camara(t):
 def fondo(n): a = cv2.imread(PP.R + f'assets/backgrounds/{n}.png')[..., ::-1]; k = 2160 / a.shape[1]; k = max(k, H * 1.12 / a.shape[0]); return cv2.resize(a, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
 from carteles import cartel
 PLANO_X = dict(duo=960, fondo=960, tito=1375, pepita=570)
+def panea(i, t):
+    (cx, cy, z), _ = camara(t); a = fondo(E['fondos'][i][1]); h, w = a.shape[:2]; fx = 1 + (z - 1) * .55; bx = w / 2 + (cx - 960) * .5; by = h * .53 + (cy - 540) * .4; x0 = np.clip(bx - 960 / fx, 0, w - W / fx); y0 = np.clip(by - 540 / fx, 0, h - H / fx)
+    return cv2.warpAffine(a, np.float32([[fx, 0, -fx * x0], [0, fx, -fx * y0]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
 def cuadro(f):
-    t = f / FPS; (cx, cy, z), pl = camara(t); i = max(k for k, b in enumerate(E['fondos']) if b[0] <= t + 1e-6); a = fondo(E['fondos'][i][1]); h, w = a.shape[:2]; fx = 1 + (z - 1) * .55; bx = w / 2 + (cx - 960) * .5; by = h * .53 + (cy - 540) * .4; x0 = np.clip(bx - 960 / fx, 0, w - W / fx); y0 = np.clip(by - 540 / fx, 0, h - H / fx)
-    fr = cv2.warpAffine(a, np.float32([[fx, 0, -fx * x0], [0, fx, -fx * y0]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32); ac = E['cam'][max(k for k, x in enumerate(E['cam']) if x[0] <= t + 1e-6)]
+    t = f / FPS; (cx, cy, z), pl = camara(t); i = max(k for k, b in enumerate(E['fondos']) if b[0] <= t + 1e-6); fr = panea(i, t); q = (t - E['fondos'][i][0]) / PP.Mo.IRIS
+    if i and q < 1: fr = PP.Mo.iris(panea(i - 1, t), fr, q, W / 2, H * .55)
+    ac = E['cam'][max(k for k, x in enumerate(E['cam']) if x[0] <= t + 1e-6)]
     if pl != 'fondo':
         for q in ('tito', 'pepita'):
             x, e = LUGAR[q]; X = (x - cx) * z + 960; e = e * z; G = (GY + (0 if q == 'tito' else 18) - cy) * z + 540
@@ -42,8 +48,8 @@ def cuadro(f):
     im = Image.new('RGBA', (W, H)); wv = math.sin(t * 2.2)
     for c in E['carteles']:
         if c['de'] <= t < c['a']:
-            s = Z.back(cl((t - c['de']) / .26)) if not c.get('sigue') else 1.; al = cl((c['a'] - t) / .08); g = cartel(c, t); m = c.get('escala', .92 if c['tipo'] != 'texto' else 1.); m = min(m, dict(duo=1000, fondo=1300).get(pl, 930) / g.width); y = c.get('y', 60) + g.height * m / 2
-            Z.put(im, g, c.get('x', PLANO_X[pl]), y, s * m, wv * (.5 if c['tipo'] == 'texto' else .3), al)
+            g = cartel(c, t); m = c.get('escala', .92 if c['tipo'] != 'texto' else 1.); m = min(m, dict(duo=1000, fondo=1300).get(pl, 930) / g.width); y = c.get('y', 60) + g.height * m / 2
+            PP.Mo.pone(im, c, t, c.get('x', PLANO_X[pl]), y, m, wv * (.5 if c['tipo'] == 'texto' else 1.))
     PP.Vv.sobre(fr, PP.Vv.pre(np.array(im))); return Image.fromarray(fr.clip(0, 255).astype(np.uint8))
 def mira(o, T):
     with PP.Pool(4) as p: F = p.map(cuadro, [int(float(x) * FPS) for x in T.split(',')], 1)

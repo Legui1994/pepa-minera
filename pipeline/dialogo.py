@@ -17,8 +17,8 @@ def carga(p):
         if 'fondo' in l: E['fondos'].append([a if i != E['entra'] else E['entra_t'] - .05, l['fondo'], l.get('corre', 0)])
         q = [(a if f == 0 else t['start'] + d * f, c) for f, c in l['carteles']]
         for k, (s, c) in enumerate(q): E['carteles'].append({**c, 'de': s + .02, 'a': q[k + 1][0] if k + 1 < len(q) else (E['entra_t'] - .05 if i + 1 == E['entra'] else b)})
-        [sal[w].append(t['start'] + d * f) for w, f in l.get('saltos', [])]
-    E['saltos'] = [s + .02 for s in sal['tito'] + sal['pepita']]; en_ = E['entra_t']
+        [sal[w].append(t['start'] + d * f) for w, f in l.get('saltos', [])]; E.setdefault('efectos', []).extend((t['start'] + d * f, x) for f, x in l.get('efectos', []))
+    sal = {w: [round(s / .5) * .5 for s in x] for w, x in sal.items()}; E['saltos'] = sal['tito'] + sal['pepita'] + ([E['entra_t']] if E['entra_t'] > .3 else []); en_ = E['entra_t']
     for w in ('tito', 'pepita'):
         o = 'pepita' if w == 'tito' else 'tito'; g = []; ca = []; per = []
         for i, (l, t) in enumerate(zip(L, T)):
@@ -38,7 +38,7 @@ def pose(q, t):
     c = C[q]; e = {}; v = salto(q, t) / .72; k0 = c['cara'][0]; w = lambda j, s=False: float(canal(t, [(-1, 1, k0[j])] + [(x[0], .3, x[j]) for x in c['cara'][1:]], s)); gol = sum(math.exp(-((t - g - .06) / .10) ** 2) for g in c['gol']); f = 0 if q == 'tito' else 1.3; hab = any(a <= t <= b for a, b in c['tu']); viv = 1.5 if hab else .8
     e['giro'] = w(1) + 1.8 * math.sin(t * 1.9 + f); e['rol'] = w(2) + 1.5 * viv * math.sin(t * (2.3 + .3 * f) + f); e['mirx'], e['miry'], e['cej'] = w(3, True), w(4, True), w(5, True) + .3 * gol; e['enojo'] = e['incl'] = e['casco'] = 0.
     for l, s in (('i', 1), ('d', -1)): e['pie_' + l] = (s * (.50 + .1 * v), 0., 0.); e['g' + l] = s * (28 + 12 * v); e['t' + l] = 14 * v
-    e['y'] = salto(q, t); e['alto'] = .014 * math.sin(t * 3.1 + f) + .05 * gol; a = -.025 * gol + .008 * math.sin(t * 3.1 + 1 + f)
+    e['y'] = salto(q, t); e['alto'] = .020 * PP.Mo.compas(t) + .05 * gol; a = -.025 * gol - .012 * PP.Mo.compas(t)
     for s in c['sal']: u = t - s - VU; a += .12 * sm(s - .2, s - .05, t) * (1 - sm(s - .04, s + .05, t)) - .07 * sm(s - .02, s + .05, t) * (1 - sm(s + .12, s + .4, t)) + (.12 * math.exp(-8 * u) * math.cos(19 * u) if u > 0 else 0)
     e['ap'] = a
     for l, g, s in (('i', c['gi'], 1), ('d', c['gd'], -1)): e['m' + l], e['f' + l], e['p' + l], e['s' + l], e['c' + l] = A.manos(g, t, 0, 0, s); e['m' + l] = e['m' + l] + np.array((0, (.06 if hab else .025) * math.sin(t * (5.2 if hab else 2.6) + s + f), 0))
@@ -62,7 +62,7 @@ def cuadro(f):
         PP.Vv.sobre(fr, pj)
     return Image.fromarray(fr.clip(0, 255).astype(np.uint8))
 if __name__ == '__main__':
-    cv2.setNumThreads(1); m = sys.argv[1]; carga(sys.argv[2]); PP.cuadro = cuadro
+    cv2.setNumThreads(1); m = sys.argv[1]; carga(sys.argv[2]); PP.cuadro = cuadro; PP.CENTRO = (lugar('tito', E['dur'])[0], GY - 440)
     if m == 'bocas': w = R + f'build/{E["id"]}.16k.wav'; subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', R + f'audio/{E["id"]}.wav', '-ac', '1', '-ar', '16000', w]); subprocess.check_call([R + 'tools/Rhubarb-Lip-Sync-1.13.0-Linux/rhubarb', '-q', '-r', 'phonetic', '-f', 'json', '--extendedShapes', 'GHX', '-o', R + f'build/{E["id"]}_visemes.json', w])
     if m == 'ver': PP.mira(sys.argv[3], sys.argv[4])
     if m == 'video': PP.exporta()
