@@ -10,7 +10,7 @@ G = [
  ('clase1', 'Para recibir: Welcome! Table for two?', 'para recibir uelcam teibol for tu', .20, 'clase'),
  ('clase2', 'Para tomar el pedido: Are you ready to order?', 'para tomar el pedido ar iu redi tu order', .45, 'clase'),
  ('clase3', 'Y para cobrar: Here is your bill.', 'y para cobrar jir is ior bil', .45, 'clase'),
- ('curso', '¿Trabajás en un hotel o restaurante? La asociación da cursos de inglés al personal de sus socios, y en 2027 va a sumar más. Preguntá en tu trabajo.', 'trabajás en un hotel o restaurante la asociación da cursos de inglés al personal de sus socios y en dos mil veintisiete va a sumar más preguntá en tu trabajo', .60, 'curso'),
+ ('curso', '¿Trabajás en un hotel o restaurante? La asociación da cursos de inglés al personal de sus socios, y en 2027 va a sumar más. Preguntá en tu trabajo.', 'trabajás en un hotel o restaurante la asociación da cursos de inglés al personal de sus socios y en dos mil veintisiete va a sumar más preguntá en tu trabajo', 1.50, 'curso'),
  ('final1', '¡Ah, la campana! El cliente me pidió soup: sopa.', 'ah la campana el cliente me pidió sup sopa', .60, 'final'),
  ('final2', 'Y yo le traje…', None, .25, 'final'),
  ('final3', '¡Soap! ¡Jabón!', 'soup jabón', .75, 'final'),
