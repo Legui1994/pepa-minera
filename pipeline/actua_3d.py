@@ -112,7 +112,7 @@ def armar(d, sal, a=0., b=DUR):
         t = f / FPS; n, u, du = en(t); desp = {'hola': -total / 2, 'camina': -total / 2 + np.interp(u, tt, av), 'cierre': 0.}.get(n, 14 * math.sin(u * .7)); fr = fondo(FONDO[n], desp); im = cv2.cvtColor(cv2.imread(f'{d}/{f:04d}.png', -1), cv2.COLOR_BGRA2RGBA)
         if n == 'lluvia': k = sm(0, .5, u) * .9 + .1; L = fr.mean(-1, keepdims=True); fr = (fr * .45 + L * .55) * np.array((.60, .70, .84)); gotas(fr, t, k, 0)
         if n == 'sol': fr = np.minimum(255, fr * np.array((1.05, 1.0, .90)) + 6)
-        dy = BAJA.get(n, 0); piso = PISO + dy; e = pose(t); y = e.get('y', 0.); x = W / 2 + (e.get('x', 0) + .10) * PXU; s = np.zeros((H, W), np.uint8); cv2.ellipse(s, (int(x), piso - 4), (int(250 * (1 - .35 * min(1, y)) * (.72 if n == 'camina' and .3 < u < 3.2 else 1)), int(44 * (1 - .35 * min(1, y)))), 0, 0, 360, 255, -1, cv2.LINE_AA); k = cv2.GaussianBlur(s, (0, 0), 5)[..., None] / 255. * .42; fr = fr * (1 - k) + np.array((48, 28, 22)) * k
+        dy = BAJA.get(n, 0); piso = PISO + dy; e = pose(t); y = e.get('y', 0.); x = W / 2 + (e.get('x', 0) + .10) * PXU; s = np.zeros((H, W), np.uint8); cv2.ellipse(s, (int(x), piso - 15), (int(250 * (1 - .35 * min(1, y)) * (.72 if n == 'camina' and .3 < u < 3.2 else 1)), int(44 * (1 - .35 * min(1, y)))), 0, 0, 360, 255, -1, cv2.LINE_AA); k = cv2.GaussianBlur(s, (0, 0), 5)[..., None] / 255. * .42; fr = fr * (1 - k) + np.array((48, 28, 22)) * k
         z = np.zeros((H, W, 4), np.uint8); z[Y0 + dy:Y0 + dy + HP] = im[:H - Y0 - dy]; fr = fr.astype(np.float32); Vv.sobre(fr, Vv.pre(z))
         if n == 'lluvia': al = z[..., 3] > 128; tope = np.where(al.any(0), al.argmax(0), 9999); gotas(fr, t, sm(0, .5, u) * .9 + .1, 1, tope, 110)
         if n == 'saludos' and u > 3.08:
