@@ -18,8 +18,7 @@ if __name__ == '__main__' and sys.argv[1] != 'armar':
     import bpy, pepa_volumen as V
     from mathutils import Vector
     s, cam = V.escena(W, HP, 7.6, 2.4, 6); cam.location = (0, -16 * math.cos(.17), 2.62 + 16 * math.sin(.17)); cam.rotation_euler = (math.pi / 2 - .17, 0, 0); r, P = V.pepa(); T = V.rostros([('open', 'D'), ('blink', 'D')]); IM = {k: bpy.data.images.load(v) for k, v in T.items()}; tex = next(n for n in bpy.data.materials['cuerpof'].node_tree.nodes if n.type == 'TEX_IMAGE')
-    def grupo(n, p, hijos): e = bpy.data.objects.new(n, None); s.collection.objects.link(e); e.parent = r; e.location = p; [(setattr(P[h], 'parent', e), setattr(P[h], 'location', [-x for x in p])) for h in hijos]; return e
-    q = lambda x, y: ((x - V.OX) / 100, 0, (V.OY - y) / 100); bi, bd = grupo('bi', q(168, 236), ['brazo_i', 'guante_i']), grupo('bd', q(358, 236), ['brazo_d', 'guante_d']); arriba = grupo('arr', q(262, 330), ['cuerpo', 'casco']); [(setattr(b, 'parent', arriba), setattr(b, 'location', [a - c for a, c in zip(b.location, arriba.location)])) for b in (bi, bd)]
+    V.grupo('arr', 262, 330, 0, ['cuerpo', 'casco', 'bi', 'bd'], P, r); arriba, bi, bd = P['arr'], P['bi'], P['bd']
     MT = {}
     def mat(c, h=False): k = (c, h); MT[k] = MT.get(k) or V.material(f'm{len(MT)}', col=c, hull=h, som=(.62, .56, .56)); return MT[k]
     def malla(n, v, f, c, pa=None, borde=.045, suave=False):
@@ -42,7 +41,7 @@ if __name__ == '__main__' and sys.argv[1] != 'armar':
     def pone(t):
         a = aplaste(t); y = alto(t); g = math.radians(giro(t)); r.rotation_euler = (0, .035 * math.sin(math.pi * t), g); r.location = (0, 0, y); r.scale = (1 - a * .6, 1 - a * .6, 1 + a); arriba.rotation_euler = (0, .05 * math.sin(math.pi * t + .5), .06 * math.sin(math.pi * t)); v = min(1., y); k = sm(4.9, 5.2, t) * (1 - sm(8.6, 8.9, t))
         bi.rotation_euler = (0, .10 * com(t) + .55 * v, 0); bd.rotation_euler = (0, -.10 * com(t) - .55 * v - k * (.62 + .30 * math.sin((t - 4.9) * 4 * math.pi)), 0); sb.scale = [1 - .35 * v] * 3
-        w = carro(t); v2 = nor(w); ca.location = (*pt(w, 0), .10 + .012 * math.sin(t * 40)); ca.rotation_euler = (0, .02 * math.sin(t * 31), math.atan2(v2[1], v2[0]) - math.pi / 2)
+        V.acomoda(P, giro(t)); w = carro(t); v2 = nor(w); ca.location = (*pt(w, 0), .10 + .012 * math.sin(t * 40)); ca.rotation_euler = (0, .02 * math.sin(t * 31), math.atan2(v2[1], v2[0]) - math.pi / 2)
         pa = any(abs(t - b) < .06 for b in (1.2, 2.75, 5.0, 6.2, 7.5)); tex.image = IM['blink' if pa else 'open', 'D']
     d = sys.argv[1]; os.makedirs(d, exist_ok=True); L = [int(float(x) * DPS) for x in sys.argv[3].split(',')] if sys.argv[2] == 'ver' else range(int(sys.argv[2]), int(DUR * DPS), int(sys.argv[3])); s.render.threads_mode = 'FIXED'; s.render.threads = 4 if sys.argv[2] == 'ver' else 1
     for f in L: pone(f / DPS); s.render.filepath = os.path.join(d, f'{f:04d}.png'); bpy.ops.render.render(write_still=True)

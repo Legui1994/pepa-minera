@@ -32,6 +32,6 @@ Efectos extra en un guion: `"efectos": [[0.5, "roca"]]` dentro de una frase (0 a
 
 ## Pepa con volumen (Blender, prueba del 28/12/2026)
 
-`pepa_volumen.py` le da espesor al dibujo original con el módulo `bpy`, sin el conector MCP. `prueba_volumen.py` es la prueba de 9 segundos. **No usar en publicaciones hasta que Legui lo apruebe.** Ángulo recomendado: hasta 35 grados; más allá los costados del casco y las botas se ven estirados.
+`pepa_volumen.py` le da espesor al dibujo original con el módulo `bpy`, sin el conector MCP. `prueba_volumen.py` es la prueba de 9 segundos. **No usar en publicaciones hasta que Legui lo apruebe.** Casco, botas y brazos se modelaron siguiendo la lámina de Legui (`assets/referencias/pepa_angulos.png`), así que ya se puede mostrar girada, casi de perfil y de espalda. Falta: que hable y que doble los codos.
 
 Un aviso del escáner no prueba que algo sea malo; ante la duda no se instala.
