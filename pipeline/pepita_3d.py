@@ -57,15 +57,17 @@ def barbijo(padre, h):   # la cinta del casco: baja por los costados de la cara 
     P3.malla(q, f, 'cinta', [P3.color(FRESA, (.78, .66, .72))], .034, padre=e); c = np.array(U(270, 311, z(270, 305) + 3)); q, t = P3.sdf(lambda P: (lambda q: np.linalg.norm(np.maximum(q, 0), axis=-1) + np.minimum(q.max(-1), 0) - 2.5)(np.abs(P) - (9, 7, 2)), (-15, -13, -8), (15, 13, 8), 1.); P3.malla(q / 100 + c, t, 'hebilla', [P3.color((255, 236, 214))], .034, padre=e); return e
 class Pepita(P3.Pepa):
     def __init__(s, cabeza='liso', calidad=.9):
-        V.material, P3.capa_cara, P3.casco, t = material, capa_cara, casco, P3.TEAL; P3.TEAL = VIOLETA; super().__init__(calidad); P3.TEAL = t; s.jo = rulo(s.t) if cabeza == 'rulo' else None; s.ba = None
+        V.material, P3.capa_cara, P3.casco, t = material, capa_cara, casco, P3.TEAL; P3.TEAL = VIOLETA; super().__init__(calidad); P3.TEAL = t; s.jo = rulo(s.t) if cabeza == 'rulo' else None; s.ba = None; s.cb = s.ca.matrix_basis.copy()
     def pose(s, e):
         r = super().pose(e); s.r.matrix_basis = s.r.matrix_basis @ Matrix.Diagonal((1, 1, ALTO, 1)); q = r.get('casco_suelto')   # casco_suelto: (matriz, lugar) en el mundo, sin aplastarse ni seguir al cuerpo
         for o in s.ca.children_recursive: o.hide_render = bool(r.get('sin_casco'))
         if r.get('barbijo') and not s.ba: s.ba = barbijo(s.t, P3.relieve()[0])
         if s.ba: [setattr(o, 'hide_render', not r.get('barbijo')) for o in s.ba.children_recursive]
         if s.jo: [setattr(o, 'hide_render', not (r.get('sin_casco') or q)) for o in s.jo.children_recursive]
-        if q: s.ca.parent = None; s.ca.matrix_world = P3.matriz(np.asarray(q[0], float), np.asarray(q[1], float), q[2] if len(q) > 2 else 1.)
-        elif s.ca.parent is None: s.ca.parent = s.t; super().pose(e); s.r.matrix_basis = s.r.matrix_basis @ Matrix.Diagonal((1, 1, ALTO, 1))
+        w = (q[3] if len(q) > 3 else 1.) if q else 0.   # cuánto de suelto: 1 en el aire, 0 puesto; en el medio, viaja derechito de un lugar al otro
+        if s.ca.parent is None: s.ca.parent = s.t; s.ca.matrix_basis = s.cb; super().pose(e); s.r.matrix_basis = s.r.matrix_basis @ Matrix.Diagonal((1, 1, ALTO, 1))
+        if q:
+            bpy.context.view_layer.update(); m0 = s.ca.matrix_world.copy(); m1 = P3.matriz(np.asarray(q[0], float), np.asarray(q[1], float), q[2] if len(q) > 2 else 1.); l0, r0, e0 = m0.decompose(); l1, r1, e1 = m1.decompose(); s.ca.parent = None; s.ca.matrix_world = Matrix.LocRotScale(l0.lerp(l1, w), r0.slerp(r1, w), e0.lerp(e1, w)) if w < 1 else m1
         return r
 def camara(w, h, alto, cy=2.45, m=6): s, c = V.escena(w, h, alto, cy, m); s.render.threads_mode = 'FIXED'; s.render.threads = 1; return s, c
 nada = dict(sin_casco=1); BR = lambda i, d: {**{k + 'i': v for k, v in zip('mangp', i)}, **{k + 'd': v for k, v in zip('mangp', d)}}
