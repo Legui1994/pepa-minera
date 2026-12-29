@@ -1,0 +1,276 @@
+{
+ "id": "2026-12-29-surtido-trabajos",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "saltando",
+   "pose_height": 560,
+   "pose_dx": 250,
+   "kicker": "TRABAJO · 29 DE DICIEMBRE",
+   "title": [
+    "Del Banco",
+    "Central",
+    "*a la montaña*"
+   ],
+   "title_size": 118,
+   "sub": "10 trabajos bien distintos",
+   "background": "runa_vereda"
+  },
+  {
+   "type": "job",
+   "pose": "sorprendida",
+   "kicker": "HASTA 100 PUESTOS · 1 DE 10",
+   "puesto": "Jóvenes profesionales",
+   "empresa": "Banco Central de la República Argentina",
+   "lugar": "Consultá la sede en las bases",
+   "jornada": "No piden experiencia",
+   "requisitos": [
+    "Haberte recibido entre enero de 2023 y septiembre de 2026",
+    "Carrera de 4 años o más: economía, sistemas, ingeniería y otras",
+    "Inglés intermedio"
+   ],
+   "postular": "En bcra.gob.ar, hasta el 4 de enero",
+   "source": "Fuentes: Bloomberg Línea, BAE Negocios y Neuquén News",
+   "postular_nota": "Es gratis. Revisá bien: se envía una sola vez",
+   "bg": "obelisco_2027"
+  },
+  {
+   "type": "job",
+   "pose": "festejando",
+   "kicker": "EN SAN JUAN · 2 DE 10",
+   "puesto": "Ayudante de terreno y muestreo",
+   "empresa": "Randstad",
+   "lugar": "San Juan",
+   "jornada": "14x14 · trabajo eventual",
+   "requisitos": [
+    "Buen estado físico para la alta montaña",
+    "Manejar camioneta 4x4",
+    "El aviso no pide años de experiencia"
+   ],
+   "postular": "En randstad.com.ar, buscá «ayudante»",
+   "source": "Publicado el 17/12 · Cierra el 15/1 · Fuente: Randstad, visto el 29/12",
+   "bg": "veladero_nevado"
+  },
+  {
+   "type": "job",
+   "pose": "senalando",
+   "kicker": "EN SAN LUIS · 3 DE 10",
+   "puesto": "Operarios/as de producción",
+   "empresa": "Randstad, para una industria",
+   "lugar": "Parque Industrial de San Luis",
+   "jornada": "Turnos rotativos",
+   "requisitos": [
+    "Secundario completo, con analítico en mano",
+    "6 meses de experiencia en fábricas",
+    "Movilidad propia: suma, no es obligatoria"
+   ],
+   "postular": "En randstad.com.ar, buscá «producción»",
+   "source": "Publicado el 15/12 · Cierra el 13/1 · Fuente: Randstad, visto el 29/12",
+   "bg": "bodega_tanques"
+  },
+  {
+   "type": "job",
+   "pose": "explicando",
+   "kicker": "CON ALMUERZO · 4 DE 10",
+   "puesto": "Operario/a de depósito",
+   "empresa": "Randstad, para una empresa de pinturas",
+   "lugar": "Parque Industrial, Neuquén",
+   "jornada": "Lunes a viernes, de 8 a 17",
+   "requisitos": [
+    "Experiencia en depósito y carga pesada",
+    "Manejar autoelevador",
+    "Vivir cerca o tener cómo llegar"
+   ],
+   "postular": "En randstad.com.ar, buscá «operario»",
+   "source": "Publicado el 11/12 · Cierra el 9/1 · Fuente: Randstad, visto el 29/12",
+   "postular_nota": "Sueldo de convenio y almuerzo incluido",
+   "bg": "mono_estantes"
+  },
+  {
+   "type": "job",
+   "pose": "festejando",
+   "kicker": "¿TE GUSTA LA MONTAÑA? · 5 DE 10",
+   "puesto": "Vendedor/a de salón",
+   "empresa": "Randstad, para una marca de ropa outdoor",
+   "lugar": "Neuquén capital",
+   "jornada": "Atención al público",
+   "requisitos": [
+    "Secundario completo",
+    "Experiencia en ventas",
+    "Suma si hacés trekking o deportes al aire libre"
+   ],
+   "postular": "En randstad.com.ar, buscá «salón»",
+   "source": "Publicado el 9/12 · Cierra el 7/1 · Fuente: Randstad, visto el 29/12",
+   "bg": "cuesta_lago"
+  },
+  {
+   "type": "points",
+   "kicker": "MAIPÚ, MENDOZA · 6 Y 7 DE 10",
+   "title": "Electricista y mecánico/a",
+   "bullets": [
+    {
+     "text": "Son dos puestos de mantenimiento, uno para cada oficio"
+    },
+    {
+     "text": "Piden secundario técnico o título técnico"
+    },
+    {
+     "text": "Experiencia en plantas, edificios o vehículos"
+    },
+    {
+     "text": "También hay que auxiliar camiones"
+    },
+    {
+     "text": "Los dos cierran el 7 de enero"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 340,
+   "bullet_size": 39,
+   "source": "Fuente: Randstad, visto el 29/12. En randstad.com.ar, buscá «Maipú»",
+   "bg": "vinedo_sanjuan"
+  },
+  {
+   "type": "points",
+   "kicker": "ABRE UN SÚPER · 8 Y 9 DE 10",
+   "title": "Cajeros y repositores en Rincón de los Sauces",
+   "bullets": [
+    {
+     "text": "Es por la apertura de una sucursal, en Neuquén"
+    },
+    {
+     "text": "Jornada completa: 48 horas, con horario rotativo"
+    },
+    {
+     "text": "Secundario completo. La experiencia suma"
+    },
+    {
+     "text": "Es trabajo eventual y cierra el 20 de enero"
+    },
+    {
+     "text": "Solo para quienes ya viven en Rincón de los Sauces",
+     "warn": true
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 330,
+   "bullet_size": 38,
+   "source": "Fuente: Randstad, visto el 29/12. En randstad.com.ar, buscá «Rincón»",
+   "bg": "gondola_super"
+  },
+  {
+   "type": "job",
+   "pose": "sorprendida",
+   "kicker": "CRUZANDO EL OCÉANO · 10 DE 10",
+   "puesto": "Conductores/as de camiones",
+   "empresa": "Randstad",
+   "lugar": "Italia",
+   "jornada": "Contrato inicial de 12 meses",
+   "requisitos": [
+    "Licencia E1 argentina",
+    "De 2 a 3 años con tractor y semirremolque"
+   ],
+   "postular": "En randstad.com.ar, buscá «Italia»",
+   "source": "Publicado el 14/12 · Cierra el 12/1 · Fuente: Randstad, visto el 29/12",
+   "postular_nota": "Ofrecen alojamiento y capacitación",
+   "bg": "ruta_camiones_pacifico"
+  },
+  {
+   "type": "points",
+   "kicker": "SIGUEN ABIERTOS EN SAN JUAN",
+   "title": "Y estos ya te los contamos",
+   "bullets": [
+    {
+     "text": "Cierran mañana, 30/12: carnicero/a, preventista y técnico/a de mantenimiento",
+     "warn": true
+    },
+    {
+     "text": "8/1: técnico/a electrónico/a"
+    },
+    {
+     "text": "15/1: cortador/a de muestras"
+    },
+    {
+     "text": "21/1: riggers y operadores de hidrogrúa"
+    },
+    {
+     "text": "31/1: ingeniero/a de proyecto"
+    },
+    {
+     "text": "12/2: docentes para la Universidad Católica de Cuyo"
+    }
+   ],
+   "pose": "pensando",
+   "pose_height": 320,
+   "bullet_size": 36,
+   "source": "Fuentes: Randstad y Ofrecimientos Docentes, vistos el 29/12",
+   "bg": "vicuna_amanecer"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Contame!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Qué trabajo estás buscando?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos tu oficio y de dónde sos",
+    "Etiquetá a quien le sirva uno de estos"
+   ],
+   "bg": "runa_vereda"
+  }
+ ],
+ "caption": "💼 Del Banco Central a la montaña: 10 trabajos bien distintos para postularte hoy.\n\n🏦 1. Banco Central: hasta 100 jóvenes profesionales, sin experiencia. Hasta el 4/1 → bcra.gob.ar\n\n👇 Los demás, en randstad.com.ar/trabajos/ más esto:\n⛏️ 2. San Juan, ayudante de terreno (15/1) → ayudante_san-juan_47920967\n🏭 3. San Luis, producción (13/1) → operarioa-de-produccion_san-luis_47912071\n📦 4. Neuquén, depósito (9/1) → operarioa_neuquen_47896800\n🎒 5. Neuquén, ventas (7/1) → vendedora-de-salon_neuquen_47885215\n⚡ 6. Maipú, electricista (7/1) → tecnico-electricista_maipu_47885231\n🔧 7. Maipú, mecánico/a (7/1) → tecnicoa-mecanico_maipu_47885230\n🛒 8 y 9. Rincón de los Sauces, cajeros y repositores (20/1), solo residentes → cajeroa_rincon-de-los-sauces_47944576 y auxiliar-supermercado_rincon-de-los-sauces_47944575\n🚛 10. Italia, camiones (12/1) → conductora-de-camiones-para-italia_capital-federal_47906848\n\n📌 En la lámina 10 van los que siguen abiertos en San Juan. ¡Tres cierran mañana!\n\n⚠️ Nunca pagues ni pases códigos por un trabajo. Pepa difunde avisos: no recibe CV.\n\n¿Qué trabajo buscás y de dónde sos? 👇\n\nFuentes: Randstad, Bloomberg Línea, BAE Negocios y Ofrecimientos Docentes. Revisado el 29/12.\n\n#empleo #trabajo #SanJuan #Cuyo #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Del Banco Central a la montaña. 10 trabajos bien distintos.",
+  "Pepa Minera. Jóvenes profesionales. Banco Central de la República Argentina. Consultá la sede en las bases. No piden experiencia. Haberte recibido entre enero de 2023 y septiembre de 2026. Carrera de 4 años o más: economía, sistemas, ingeniería y otras. Inglés intermedio. En bcra.gob.ar, hasta el 4 de enero.",
+  "Pepa Minera. Ayudante de terreno y muestreo. Randstad. San Juan. 14x14 · trabajo eventual. Buen estado físico para la alta montaña. Manejar camioneta 4x4. El aviso no pide años de experiencia. En randstad.com.ar, buscá «ayudante».",
+  "Pepa Minera. Operarios/as de producción. Randstad, para una industria. Parque Industrial de San Luis. Turnos rotativos. Secundario completo, con analítico en mano. 6 meses de experiencia en fábricas. Movilidad propia: suma, no es obligatoria. En randstad.com.ar, buscá «producción».",
+  "Pepa Minera. Operario/a de depósito. Randstad, para una empresa de pinturas. Parque Industrial, Neuquén. Lunes a viernes, de 8 a 17. Experiencia en depósito y carga pesada. Manejar autoelevador. Vivir cerca o tener cómo llegar. En randstad.com.ar, buscá «operario».",
+  "Pepa Minera. Vendedor/a de salón. Randstad, para una marca de ropa outdoor. Neuquén capital. Atención al público. Secundario completo. Experiencia en ventas. Suma si hacés trekking o deportes al aire libre. En randstad.com.ar, buscá «salón».",
+  "Pepa Minera. Electricista y mecánico/a. Son dos puestos de mantenimiento, uno para cada oficio. Piden secundario técnico o título técnico. Experiencia en plantas, edificios o vehículos. También hay que auxiliar camiones. Los dos cierran el 7 de enero.",
+  "Pepa Minera. Cajeros y repositores en Rincón de los Sauces. Es por la apertura de una sucursal, en Neuquén. Jornada completa: 48 horas, con horario rotativo. Secundario completo. La experiencia suma. Es trabajo eventual y cierra el 20 de enero. Solo para quienes ya viven en Rincón de los Sauces.",
+  "Pepa Minera. Conductores/as de camiones. Randstad. Italia. Contrato inicial de 12 meses. Licencia E1 argentina. De 2 a 3 años con tractor y semirremolque. En randstad.com.ar, buscá «Italia».",
+  "Pepa Minera. Y estos ya te los contamos. Cierran mañana, 30/12: carnicero/a, preventista y técnico/a de mantenimiento. 8/1: técnico/a electrónico/a. 15/1: cortador/a de muestras. 21/1: riggers y operadores de hidrogrúa. 31/1: ingeniero/a de proyecto. 12/2: docentes para la Universidad Católica de Cuyo.",
+  "Pepa Minera. ¿Qué trabajo estás buscando? Contanos tu oficio y de dónde sos. Etiquetá a quien le sirva uno de estos."
+ ],
+ "fact_check": [
+  {
+   "claim": "9 avisos Randstad con cierre",
+   "status": "ok, leidos el 29/12",
+   "sources": [
+    "https://www.randstad.com.ar/trabajos/ayudante_san-juan_47920967/",
+    "https://www.randstad.com.ar/trabajos/operarioa-de-produccion_san-luis_47912071/",
+    "https://www.randstad.com.ar/trabajos/operarioa_neuquen_47896800/",
+    "https://www.randstad.com.ar/trabajos/vendedora-de-salon_neuquen_47885215/",
+    "https://www.randstad.com.ar/trabajos/tecnico-electricista_maipu_47885231/",
+    "https://www.randstad.com.ar/trabajos/tecnicoa-mecanico_maipu_47885230/",
+    "https://www.randstad.com.ar/trabajos/cajeroa_rincon-de-los-sauces_47944576/",
+    "https://www.randstad.com.ar/trabajos/auxiliar-supermercado_rincon-de-los-sauces_47944575/",
+    "https://www.randstad.com.ar/trabajos/conductora-de-camiones-para-italia_capital-federal_47906848/"
+   ]
+  },
+  {
+   "claim": "BCRA hasta 100, cierre 4/1",
+   "status": "ok (por buscador, varios medios); sede sin confirmar, se avisa",
+   "sources": [
+    "https://www.bloomberglinea.com/latinoamerica/argentina/el-bcra-abre-100-vacantes-para-jovenes-profesionales-quienes-pueden-postularse-y-cuando-es-el-examen/",
+    "https://neuquennews.com.ar/contenido/30499/el-bcra-busca-100-jovenes-profesionales-requisitos-e-inscripcion",
+    "https://www.baenegocios.com/economia/el-banco-central-busca-100-profesionales-requisitos-y-como-postularse/"
+   ]
+  },
+  {
+   "claim": "Descartado: tornero (CV a Gmail); clarkista y enologo/a de Mendoza (avisos dados de baja)",
+   "status": "no se usa",
+   "sources": []
+  }
+ ],
+ "dropped": []
+}
