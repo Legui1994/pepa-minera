@@ -110,6 +110,7 @@ def pose(t):
     elif k['s1'] + .30 <= t < p('tengo'): e['boca'] = UY if t < k['s2'] - .1 else Bo.FELIZ
     elif p('tengo', fin=True) + .1 < t < p('atado') - .05 or t > fin + .12 or p('atado', fin=True) + .1 < t < p('chau') - .1: e['boca'] = Bo.FELIZ
     else: e['boca'] = Bo.REPOSO
+    if p('casco') - .1 < t < k['arranca']: m_ = list(e['boca']); m_[0] *= .82; m_[2] = max(m_[2], .72); m_[3] *= .4; m_[5] = min(m_[5], -.6); e['boca'] = tuple(m_); e['ceja_g'] = (13., 13.)   # susto: boca ovalada y comisuras para abajo (la media luna parece sonrisa)
     e['ceja'] = tuple(np.array(e['ceja'], float) + .45 * g); pes = [.9, p('hola', 'uy') - .3, k['arranca'], p('nota1', 'ráfagas') - .1, p('nota1', 'noventa'), p('nota2') - .1, p('nota2', 'san'), k['frena'] + .2, p('c1') - .15, p('c2') - .15, p('c3') - .15, p('c3', 'árbol'), k['fr2'] + .1, k['pone'], k['atado'] - .1, p('chau') - .15, p('chau', 'contame') - .1]; e['par'] = (parpado(t, pes),) * 2; e['feliz'] = 1. if fin + .2 < t < fin + .72 or p('tengo', fin=True) - .05 < t < k['pone'] - .02 else 0.; e['t'] = t
     for c in ('pie_i', 'pie_d', 'mira', 'ceja', 'ceja_g', 'casco_g'): e[c] = tuple(float(x) for x in e[c])
     return e

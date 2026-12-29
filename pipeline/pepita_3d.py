@@ -59,13 +59,13 @@ class Pepita(P3.Pepa):
     def __init__(s, cabeza='liso', calidad=.9):
         V.material, P3.capa_cara, P3.casco, t = material, capa_cara, casco, P3.TEAL; P3.TEAL = VIOLETA; super().__init__(calidad); P3.TEAL = t; s.jo = rulo(s.t) if cabeza == 'rulo' else None; s.ba = None; s.cb = s.ca.matrix_basis.copy()
     def pose(s, e):
+        if s.ca.parent is None: s.ca.parent = s.t; s.ca.matrix_basis = s.cb   # se vuelve a prender ANTES de posar: posar dos veces en un cuadro atrasaba la cara
         r = super().pose(e); s.r.matrix_basis = s.r.matrix_basis @ Matrix.Diagonal((1, 1, ALTO, 1)); q = r.get('casco_suelto')   # casco_suelto: (matriz, lugar) en el mundo, sin aplastarse ni seguir al cuerpo
         for o in s.ca.children_recursive: o.hide_render = bool(r.get('sin_casco'))
         if r.get('barbijo') and not s.ba: s.ba = barbijo(s.t, P3.relieve()[0])
         if s.ba: [setattr(o, 'hide_render', not r.get('barbijo')) for o in s.ba.children_recursive]
         if s.jo: [setattr(o, 'hide_render', not (r.get('sin_casco') or q)) for o in s.jo.children_recursive]
         w = (q[3] if len(q) > 3 else 1.) if q else 0.   # cuánto de suelto: 1 en el aire, 0 puesto; en el medio, viaja derechito de un lugar al otro
-        if s.ca.parent is None: s.ca.parent = s.t; s.ca.matrix_basis = s.cb; super().pose(e); s.r.matrix_basis = s.r.matrix_basis @ Matrix.Diagonal((1, 1, ALTO, 1))
         if q:
             bpy.context.view_layer.update(); m0 = s.ca.matrix_world.copy(); m1 = P3.matriz(np.asarray(q[0], float), np.asarray(q[1], float), q[2] if len(q) > 2 else 1.); l0, r0, e0 = m0.decompose(); l1, r1, e1 = m1.decompose(); s.ca.parent = None; s.ca.matrix_world = Matrix.LocRotScale(l0.lerp(l1, w), r0.slerp(r1, w), e0.lerp(e1, w)) if w < 1 else m1
         return r
