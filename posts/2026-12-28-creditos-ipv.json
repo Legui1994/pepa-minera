@@ -18,7 +18,7 @@
     "para tu casa"
    ],
    "title_size": 94,
-   "sub": "Ya se anotaron casi 700 personas",
+   "sub": "La inscripción todavía no abrió",
    "background": "casa_en_obra"
   },
   {
@@ -51,7 +51,7 @@
   {
    "type": "points",
    "kicker": "REQUISITOS",
-   "title": "Qué necesitás para anotarte",
+   "title": "Qué vas a necesitar",
    "bullets": [
     {
      "text": "Terreno propio y escriturado"
@@ -80,7 +80,7 @@
    "kicker": "SIN VUELTAS",
    "title": "¿Quién entra y quién no?",
    "left": {
-    "title": "Puede anotarse",
+    "title": "Podrán anotarse",
     "color": [
      40,
      116,
@@ -140,12 +140,12 @@
   {
    "type": "timeline",
    "kicker": "CÓMO SIGUE",
-   "title": "Anotarse no alcanza: hay sorteo",
+   "title": "Hay sorteo, y todavía no abrió",
    "events": [
     {
      "year": "AHORA",
-     "title": "Inscripción por CiDi",
-     "sub": "Es Ciudadano Digital, por internet",
+     "title": "Juntá los papeles",
+     "sub": "La fecha para anotarse aún no se anunció",
      "highlight": true
     },
     {
@@ -161,7 +161,7 @@
    ],
    "pose": "senalando",
    "pose_height": 330,
-   "source": "Fuente: Diario Huarpe (28/12), según el ministro de Infraestructura",
+   "source": "Fuentes: Gobierno de San Juan (28/12), Tiempo de San Juan y Canal 13",
    "bg": "casa_en_obra"
   },
   {
@@ -171,31 +171,33 @@
    "bubble": "¡Contame!",
    "bubble_dy": 60,
    "kicker": "CONTANOS",
-   "title": "¿Te vas a anotar?",
+   "title": "¿Te vas a anotar cuando abra?",
    "wrap": 860,
    "bullets": [
     "Mandale esto a quien tiene un terreno",
-    "Guardalo para juntar los papeles"
+    "Ojo: hay un link falso dando vueltas"
    ],
    "bg": "casa_en_obra"
   }
  ],
- "caption": "🏠 ¿Tenés terreno propio en San Juan? Hay 1.000 créditos del IPV para construir tu casa, y ya se anotaron casi 700 personas.\n\n💰 Qué es Construí tu Hogar\n• Financia el 100% de una casa de hasta 70 m²\n• Tope: 70.000 UVI, unos $116 millones cuando se presentó\n• Se devuelve en 10 a 30 años, según los ingresos\n\n📋 Qué piden\n• Terreno propio y escriturado, con servicios básicos\n• Ser un grupo familiar\n• No tener otra vivienda ni haber recibido una del IPV\n• Ingresos familiares de entre 5 y 15 salarios mínimos: desde unos $2.032.000 por mes\n\n📲 Cómo anotarte\nPor internet, con tu usuario de Ciudadano Digital (CiDi).\n\n🎲 Es por sorteo. El Gobierno quiere hacer el primero entre fines de febrero y marzo, pero todavía no hay fecha fija.\n\n⚠️ Es un crédito, no un regalo: antes de firmar, preguntá cuánto es la cuota y cómo se actualiza. No encontramos publicada una fecha de cierre, así que consultala en el IPV.\n\n¿Te vas a anotar? Contanos 👇\n\nFuentes: Diario Huarpe (28/12), Canal 13 San Juan, Diario de Cuyo y San Juan 8.\n\n#SanJuan #IPV #CasaPropia #ConstruíTuHogar #PepaMinera",
+ "caption": "🏠 ¿Tenés terreno propio en San Juan? Hay 1.000 créditos del IPV para construir tu casa, y ya hubo casi 700 consultas.\n\n💰 Qué es Construí tu Hogar\n• Financia el 100% de una casa de hasta 70 m²\n• Tope: 70.000 UVI, unos $116 millones cuando se presentó\n• Se devuelve en 10 a 30 años, según los ingresos\n\n📋 Qué piden\n• Terreno propio y escriturado, con servicios básicos\n• Ser un grupo familiar\n• No tener otra vivienda ni haber recibido una del IPV\n• Ingresos familiares de entre 5 y 15 salarios mínimos: desde unos $2.032.000 por mes\n\n📲 Cómo anotarte\nLa inscripción a los sorteos todavía no abrió. El IPV anticipó que será por Ciudadano Digital (CiDi) y la fecha se va a anunciar por canales oficiales.\n\n🚨 Ojo: circula un link falso que empieza con «cidi punto uno». No cargues tus datos ahí.\n\n🎲 Es por sorteo. El Gobierno quiere hacer el primero entre fines de febrero y marzo, pero todavía no hay fecha fija.\n\n⚠️ Es un crédito, no un regalo: antes de firmar, preguntá cuánto es la cuota y cómo se actualiza.\n\n¿Te vas a anotar cuando abra? Contanos 👇\n\nFuentes: Diario Huarpe y Tiempo de San Juan (28/12), Canal 13 San Juan, Diario de Cuyo y San Juan 8.\n\n#SanJuan #IPV #CasaPropia #ConstruíTuHogar #PepaMinera",
  "alt_text": [
-  "Pepa Minera. ¿Tenés terreno? 1.000 créditos para tu casa. Ya se anotaron casi 700 personas.",
+  "Pepa Minera. ¿Tenés terreno? 1.000 créditos para tu casa. La inscripción todavía no abrió.",
   "Pepa Minera. Construí tu Hogar, del IPV. Es un crédito para construir en tu propio terreno. Financia el 100% de una casa de hasta 70 m². El tope son 70.000 UVI: unos $116 millones cuando se presentó. Te dan la plata por etapas, a medida que avanza la obra. Podés usar un modelo del IPV o tu propio proyecto.",
-  "Pepa Minera. Qué necesitás para anotarte. Terreno propio y escriturado. Que el lote tenga servicios básicos, como agua y luz. Ser un grupo familiar. No tener otra vivienda ni haber recibido una del IPV. Ingresos de la familia de entre 5 y 15 salarios mínimos.",
-  "Pepa Minera. ¿Quién entra y quién no? Puede anotarse: Familias que suman desde unos $2.032.000 por mes, Y hasta unos $6.096.000, Jubilados que cumplan los requisitos. Queda afuera: Quien vive solo o sola, Quien no tiene la escritura, Quien ya tiene otra casa.",
+  "Pepa Minera. Qué vas a necesitar. Terreno propio y escriturado. Que el lote tenga servicios básicos, como agua y luz. Ser un grupo familiar. No tener otra vivienda ni haber recibido una del IPV. Ingresos de la familia de entre 5 y 15 salarios mínimos.",
+  "Pepa Minera. ¿Quién entra y quién no? Podrán anotarse: Familias que suman desde unos $2.032.000 por mes, Y hasta unos $6.096.000, Jubilados que cumplan los requisitos. Queda afuera: Quien vive solo o sola, Quien no tiene la escritura, Quien ya tiene otra casa.",
   "Pepa Minera. Es un crédito: se devuelve. El plazo va de 10 a 30 años, según los ingresos. La cuota se actualiza con un índice atado a los salarios. El valor de la cuota todavía no lo vimos publicado. Antes de firmar, preguntá la cuota y cómo sube.",
-  "Pepa Minera. Anotarse no alcanza: hay sorteo. AHORA: Inscripción por CiDi. Es Ciudadano Digital, por internet FEB O MAR: Primer sorteo. Es la intención del Gobierno: aún no hay fecha fija DESPUÉS: Revisan los papeles. Si salís, evalúan tu caso antes de darte el crédito",
-  "Pepa Minera. ¿Te vas a anotar? Mandale esto a quien tiene un terreno. Guardalo para juntar los papeles."
+  "Pepa Minera. Hay sorteo, y todavía no abrió. AHORA: Juntá los papeles. La fecha para anotarse aún no se anunció FEB O MAR: Primer sorteo. Es la intención del Gobierno: aún no hay fecha fija DESPUÉS: Revisan los papeles. Si salís, evalúan tu caso antes de darte el crédito",
+  "Pepa Minera. ¿Te vas a anotar cuando abra? Mandale esto a quien tiene un terreno. Ojo: hay un link falso dando vueltas."
  ],
  "fact_check": [
   {
-   "claim": "Casi 700 anotados, 1.000 creditos, sorteo febrero/marzo, requisitos, CiDi",
-   "status": "ok, leido 28/12",
+   "claim": "Casi 700 consultas (Tiempo de San Juan); Diario Huarpe dijo inscriptos. Comunicado oficial: inscripcion a sorteos sin abrir",
+   "status": "corregido 28/12",
    "sources": [
-    "https://www.diariohuarpe.com/nota/casi-700-sanjuaninos-se-anotaron-para-acceder-a-los-creditos-del-ipv-y-cuando-seria-el-sorteo-20261228155900"
+    "https://www.diariohuarpe.com/nota/san-juan-alertan-por-un-enlace-falso-para-inscribirse-en-los-creditos-del-ipv-20261228194000",
+    "https://www.tiempodesanjuan.com/san-juan/advierten-por-un-link-falso-para-inscribirse-en-los-sorteos-del-ipv-que-deben-tener-en-cuenta-los-sanjuaninos_1798488877",
+    "https://www.tiempodesanjuan.com/san-juan/con-casi-700-consultas-en-casi-3-semanas-anticiparon-cuando-seria-el-primer-sorteo-de-la-operatoria-individual_1798488867"
    ]
   },
   {

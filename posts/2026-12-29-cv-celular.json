@@ -1,0 +1,246 @@
+{
+ "id": "2026-12-29-cv-celular",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "saludo",
+   "pose_height": 560,
+   "pose_dx": 250,
+   "kicker": "NOS PREGUNTARON · TRABAJO",
+   "title": [
+    "¿Cómo mando",
+    "*mi CV desde*",
+    "*el celular?*"
+   ],
+   "title_size": 100,
+   "sub": "Gratis y paso a paso",
+   "background": "celular_cv"
+  },
+  {
+   "type": "points",
+   "kicker": "PRIMERO",
+   "title": "Qué poner en tu CV",
+   "bullets": [
+    {
+     "text": "Nombre, teléfono, mail y dónde vivís"
+    },
+    {
+     "text": "Tus trabajos: lugar, tarea y años"
+    },
+    {
+     "text": "Hasta dónde estudiaste y qué cursos hiciste"
+    },
+    {
+     "text": "Licencia de conducir, si tenés, y de qué clase"
+    },
+    {
+     "text": "Con una hoja alcanza"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 350,
+   "bullet_size": 41,
+   "source": "Consejos de Pepa",
+   "bg": "celular_cv"
+  },
+  {
+   "type": "timeline",
+   "kicker": "ARMALO GRATIS",
+   "title": "Con Documentos de Google",
+   "events": [
+    {
+     "year": "PASO 1",
+     "title": "Bajá la app y escribí tus datos",
+     "sub": "Es gratis: solo necesitás una cuenta de Google"
+    },
+    {
+     "year": "PASO 2",
+     "title": "Tocá los tres puntitos",
+     "sub": "Elegí Compartir y exportar"
+    },
+    {
+     "year": "PASO 3",
+     "title": "Guardalo como PDF",
+     "sub": "Así se ve igual en cualquier pantalla",
+     "highlight": true
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 330,
+   "source": "Fuentes: guías de uso de Documentos de Google. El menú puede cambiar según tu celular",
+   "bg": "celular_cv"
+  },
+  {
+   "type": "points",
+   "kicker": "DÓNDE SE CARGA",
+   "title": "Lo subís en la página del aviso",
+   "bullets": [
+    {
+     "text": "Entrá a la web oficial de la empresa o la consultora"
+    },
+    {
+     "text": "Elegí el aviso y leé los requisitos"
+    },
+    {
+     "text": "Tocá Postularme y completá tus datos"
+    },
+    {
+     "text": "Subí el PDF y revisá tu teléfono"
+    },
+    {
+     "text": "En San Juan, sumate a sanjuantrabaja.sanjuan.gob.ar: botón Busco trabajo"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 330,
+   "bullet_size": 37,
+   "source": "Ejemplo: así funciona en randstad.com.ar. Cada web puede variar un poco",
+   "bg": "celular_cv"
+  },
+  {
+   "type": "points",
+   "kicker": "SI EL AVISO PIDE UN MAIL",
+   "title": "Copiá este mensaje",
+   "bullets": [
+    {
+     "text": "Asunto: el puesto y tu nombre"
+    },
+    {
+     "text": "«Hola, soy Ana Pérez, de Chimbas. Me postulo para el puesto de limpieza»"
+    },
+    {
+     "text": "«Tengo 3 años de experiencia. Adjunto mi CV. Mi teléfono es…»"
+    },
+    {
+     "text": "«Muchas gracias. Saludos»"
+    },
+    {
+     "text": "Antes de enviar, fijate que el PDF esté adjunto",
+     "warn": true
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 330,
+   "bullet_size": 37,
+   "source": "Ejemplo inventado por Pepa: cambialo por tus datos",
+   "bg": "celular_cv"
+  },
+  {
+   "type": "versus",
+   "kicker": "SIN VUELTAS",
+   "title": "Que tu CV juegue a favor",
+   "left": {
+    "title": "Suma",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "El archivo con tu nombre: CV Ana Pérez",
+     "Un teléfono que atiendas",
+     "Contar lo que sabés hacer"
+    ]
+   },
+   "right": {
+    "title": "Resta",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "Una foto borrosa del CV en papel",
+     "Mentir en la experiencia",
+     "Mandar el mismo mensaje a todos"
+    ]
+   },
+   "pose": "pensando",
+   "pose_height": 340,
+   "source": "Consejos de Pepa",
+   "bg": "celular_cv"
+  },
+  {
+   "type": "points",
+   "kicker": "CUIDATE",
+   "title": "Nadie serio te cobra por un trabajo",
+   "bullets": [
+    {
+     "text": "No pagues por una entrevista, un curso o un puesto",
+     "warn": true
+    },
+    {
+     "text": "No pases códigos que te llegan al celular",
+     "warn": true
+    },
+    {
+     "text": "No mandes la foto de tu DNI en el primer mensaje"
+    },
+    {
+     "text": "Si el aviso usa el nombre de una mina, buscalo en su web oficial"
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 350,
+   "bullet_size": 40,
+   "source": "En diciembre hubo avisos falsos con el nombre de Barrick. Fuente: Diario Huarpe",
+   "bg": "celular_cv"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Vos podés!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿De qué buscás trabajo?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos tu oficio y de dónde sos",
+    "Guardalo y mandáselo a quien lo necesite"
+   ],
+   "bg": "celular_cv"
+  }
+ ],
+ "caption": "📲 «¿Cómo mando el CV?» Es lo que más nos preguntan. Acá va, gratis y paso a paso.\n\n📝 Qué poner\n• Nombre, teléfono, mail y dónde vivís\n• Trabajos: lugar, tarea y años\n• Estudios, cursos y licencia de conducir\nCon una hoja alcanza.\n\n📄 Cómo armarlo\n1. Bajá la app Documentos de Google\n2. Escribí tus datos\n3. Tres puntitos > Compartir y exportar > Guardar como > PDF\n\n📤 Dónde mandarlo\n• En la web oficial del aviso: elegí el puesto, completá tus datos y subí el PDF\n• En San Juan, anotate también en sanjuantrabaja.sanjuan.gob.ar\n• Si piden un mail: poné el puesto y tu nombre en el asunto\n\n⚠️ Nunca pagues ni pases códigos por un trabajo.\n\n💛 Pepa no recibe CV, pero te orienta: contanos de qué buscás trabajo y de dónde sos 👇\n\nGuardalo para cuando lo necesites.\n\nFuentes: guías de Documentos de Google, Randstad, San Juan Trabaja y Diario Huarpe.\n\n#Trabajo #CV #SanJuan #Empleo #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Cómo mando mi CV desde el celular? Gratis y paso a paso.",
+  "Pepa Minera. Qué poner en tu CV. Nombre, teléfono, mail y dónde vivís. Tus trabajos: lugar, tarea y años. Hasta dónde estudiaste y qué cursos hiciste. Licencia de conducir, si tenés, y de qué clase. Con una hoja alcanza.",
+  "Pepa Minera. Con Documentos de Google. PASO 1: Bajá la app y escribí tus datos. Es gratis: solo necesitás una cuenta de Google PASO 2: Tocá los tres puntitos. Elegí Compartir y exportar PASO 3: Guardalo como PDF. Así se ve igual en cualquier pantalla",
+  "Pepa Minera. Lo subís en la página del aviso. Entrá a la web oficial de la empresa o la consultora. Elegí el aviso y leé los requisitos. Tocá Postularme y completá tus datos. Subí el PDF y revisá tu teléfono. En San Juan, sumate a sanjuantrabaja.sanjuan.gob.ar: botón Busco trabajo.",
+  "Pepa Minera. Copiá este mensaje. Asunto: el puesto y tu nombre. «Hola, soy Ana Pérez, de Chimbas. Me postulo para el puesto de limpieza». «Tengo 3 años de experiencia. Adjunto mi CV. Mi teléfono es…». «Muchas gracias. Saludos». Antes de enviar, fijate que el PDF esté adjunto.",
+  "Pepa Minera. Que tu CV juegue a favor. Suma: El archivo con tu nombre: CV Ana Pérez, Un teléfono que atiendas, Contar lo que sabés hacer. Resta: Una foto borrosa del CV en papel, Mentir en la experiencia, Mandar el mismo mensaje a todos.",
+  "Pepa Minera. Nadie serio te cobra por un trabajo. No pagues por una entrevista, un curso o un puesto. No pases códigos que te llegan al celular. No mandes la foto de tu DNI en el primer mensaje. Si el aviso usa el nombre de una mina, buscalo en su web oficial.",
+  "Pepa Minera. ¿De qué buscás trabajo? Contanos tu oficio y de dónde sos. Guardalo y mandáselo a quien lo necesite."
+ ],
+ "fact_check": [
+  {
+   "claim": "Menu Compartir y exportar > Guardar como > PDF",
+   "status": "ok (por buscador, varias guias)",
+   "sources": [
+    "https://ahount.com/internet/como-guardar-google-docs-como-pdf-en-equipos-de-escritorio-y-moviles/",
+    "https://smallpdf.com/es/blog/convertir-documento-google-a-pdf"
+   ]
+  },
+  {
+   "claim": "Avisos falsos con el nombre de Barrick",
+   "status": "ok, leido",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/intento-de-estafa-en-san-juan-con-falsa-promesa-de-trabajo-en-barrick-202612212510"
+   ]
+  },
+  {
+   "claim": "Ana Perez",
+   "status": "nombre inventado, se aclara",
+   "sources": []
+  }
+ ],
+ "dropped": []
+}

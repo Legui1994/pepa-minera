@@ -1,0 +1,216 @@
+{
+ "id": "2026-12-28-link-falso-ipv",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "preocupada",
+   "pose_height": 560,
+   "pose_dx": 250,
+   "kicker": "ALERTA · SAN JUAN",
+   "title": [
+    "Este link",
+    "del IPV",
+    "*es falso*"
+   ],
+   "title_size": 108,
+   "sub": "No cargues tus datos ahí",
+   "background": "link_anzuelo"
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ PASÓ",
+   "title": "Una página que se hace pasar por oficial",
+   "bullets": [
+    {
+     "text": "Ofrece anotarte en los sorteos de Construí tu Hogar, los créditos para hacer tu casa"
+    },
+    {
+     "text": "La dirección empieza con cidi.uno"
+    },
+    {
+     "text": "No es de CiDi, ni del IPV, ni del Ministerio"
+    },
+    {
+     "text": "No entres, no completes nada y no la compartas",
+     "warn": true
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 350,
+   "bullet_size": 39,
+   "source": "Fuentes: Gobierno de San Juan, en Diario Huarpe, Tiempo de San Juan y Diario de Cuyo (28/12)",
+   "bg": "link_anzuelo"
+  },
+  {
+   "type": "points",
+   "kicker": "LO QUE TENÉS QUE SABER",
+   "title": "La inscripción todavía no abrió",
+   "bullets": [
+    {
+     "text": "El Gobierno aún no anunció la fecha para anotarse en los sorteos"
+    },
+    {
+     "text": "El programa existe: son préstamos para construir en tu terreno"
+    },
+    {
+     "text": "Empezarían a darse en 2027"
+    },
+    {
+     "text": "Si alguien te ofrece anotarte hoy, desconfiá",
+     "warn": true
+    }
+   ],
+   "pose": "pensando",
+   "pose_height": 360,
+   "bullet_size": 40,
+   "source": "Fuentes: Gobierno de San Juan, en Diario Huarpe, Tiempo de San Juan y Diario de Cuyo (28/12)",
+   "bg": "link_anzuelo"
+  },
+  {
+   "type": "points",
+   "kicker": "DÓNDE MIRAR",
+   "title": "Los avisos oficiales salen acá",
+   "bullets": [
+    {
+     "text": "La página web del IPV"
+    },
+    {
+     "text": "Las redes del Ministerio de Infraestructura, Agua y Energía"
+    },
+    {
+     "text": "Los comunicados oficiales que publican los medios"
+    },
+    {
+     "text": "El trámite es gratis y personal: no hay intermediarios"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 350,
+   "bullet_size": 40,
+   "source": "Fuentes: Diario de Cuyo y 0264 Noticias (28/12)",
+   "bg": "link_anzuelo"
+  },
+  {
+   "type": "versus",
+   "kicker": "PARA NO CAER",
+   "title": "Mirá bien antes de tocar",
+   "left": {
+    "title": "Buena señal",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "La dirección termina en .gob.ar",
+     "Lo anunció el organismo",
+     "No te apuran"
+    ]
+   },
+   "right": {
+    "title": "Mala señal",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "Termina en algo raro, como .uno",
+     "Llega en una cadena de WhatsApp",
+     "Te piden plata, claves o códigos"
+    ]
+   },
+   "pose": "explicando",
+   "pose_height": 340,
+   "source": "Consejos de Pepa. Ante la duda, consultá en el organismo",
+   "bg": "link_anzuelo"
+  },
+  {
+   "type": "points",
+   "kicker": "¿YA CARGASTE TUS DATOS?",
+   "title": "Tranqui: hacé esto ahora",
+   "bullets": [
+    {
+     "text": "Cambiá la clave si la escribiste ahí, y en todo lugar donde uses la misma"
+    },
+    {
+     "text": "¿Pusiste datos del banco? Llamá al banco y pedí el bloqueo"
+    },
+    {
+     "text": "Guardá capturas y no borres los mensajes"
+    },
+    {
+     "text": "Denunciá en la comisaría más cercana, con tu DNI"
+    },
+    {
+     "text": "Avisale a quien te mandó el link"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 330,
+   "bullet_size": 37,
+   "source": "Fuentes: Policía de San Juan y Punto Biz",
+   "bg": "link_anzuelo"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Cuidate!",
+   "bubble_dy": 60,
+   "kicker": "PASALO",
+   "title": "Mandalo al grupo de la familia",
+   "wrap": 860,
+   "bullets": [
+    "Un mensaje tuyo puede evitar una estafa",
+    "Seguinos: contamos las novedades del IPV"
+   ],
+   "bg": "link_anzuelo"
+  }
+ ],
+ "caption": "🚨 ¿Te llegó un link para anotarte en los créditos del IPV? Ojo: es falso.\n\nEl Gobierno de San Juan avisó este lunes que circula una página trucha. Ofrece inscribirte en los sorteos de Construí tu Hogar, los préstamos para construir en tu terreno. La dirección empieza con «cidi punto uno» y no es de CiDi, ni del IPV, ni del Ministerio.\n\n📌 La inscripción a los sorteos todavía no abrió.\n\n✅ Los avisos oficiales salen por:\n• La página web del IPV\n• Las redes del Ministerio de Infraestructura, Agua y Energía\n• Los comunicados oficiales en los medios\n\n🔐 ¿Ya cargaste tus datos?\n1. Cambiá tu clave si la escribiste ahí\n2. Si pusiste datos del banco, llamá y pedí el bloqueo\n3. Guardá capturas\n4. Denunciá en la comisaría más cercana, con tu DNI\n\n💛 Mandalo al grupo de la familia: un mensaje tuyo puede evitar una estafa.\n\n¿Te llegó a vos? Contanos 👇 (sin pegar el link)\n\nFuentes: Diario Huarpe, Tiempo de San Juan, Diario de Cuyo, 0264 Noticias, Policía de San Juan y Punto Biz.\n\n#SanJuan #IPV #Estafa #Vivienda #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Este link del IPV es falso. No cargues tus datos ahí.",
+  "Pepa Minera. Una página que se hace pasar por oficial. Ofrece anotarte en los sorteos de Construí tu Hogar, los créditos para hacer tu casa. La dirección empieza con cidi.uno. No es de CiDi, ni del IPV, ni del Ministerio. No entres, no completes nada y no la compartas.",
+  "Pepa Minera. La inscripción todavía no abrió. El Gobierno aún no anunció la fecha para anotarse en los sorteos. El programa existe: son préstamos para construir en tu terreno. Empezarían a darse en 2027. Si alguien te ofrece anotarte hoy, desconfiá.",
+  "Pepa Minera. Los avisos oficiales salen acá. La página web del IPV. Las redes del Ministerio de Infraestructura, Agua y Energía. Los comunicados oficiales que publican los medios. El trámite es gratis y personal: no hay intermediarios.",
+  "Pepa Minera. Mirá bien antes de tocar. Buena señal: La dirección termina en .gob.ar, Lo anunció el organismo, No te apuran. Mala señal: Termina en algo raro, como .uno, Llega en una cadena de WhatsApp, Te piden plata, claves o códigos.",
+  "Pepa Minera. Tranqui: hacé esto ahora. Cambiá la clave si la escribiste ahí, y en todo lugar donde uses la misma. ¿Pusiste datos del banco? Llamá al banco y pedí el bloqueo. Guardá capturas y no borres los mensajes. Denunciá en la comisaría más cercana, con tu DNI. Avisale a quien te mandó el link.",
+  "Pepa Minera. Mandalo al grupo de la familia. Un mensaje tuyo puede evitar una estafa. Seguinos: contamos las novedades del IPV."
+ ],
+ "fact_check": [
+  {
+   "claim": "Enlace falso cidi.uno; no es oficial; inscripcion a sorteos sin abrir; canales oficiales",
+   "status": "ok, leido en 4 medios",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/san-juan-alertan-por-un-enlace-falso-para-inscribirse-en-los-creditos-del-ipv-20261228194000",
+    "https://www.tiempodesanjuan.com/san-juan/advierten-por-un-link-falso-para-inscribirse-en-los-sorteos-del-ipv-que-deben-tener-en-cuenta-los-sanjuaninos_1798488877",
+    "https://www.diariodecuyo.com.ar/san-juan/alerta-san-juan-advierten-un-link-falso-inscribirse-los-prestamos-construir-hogar-del-ipv-n6592265",
+    "https://www.diarioelzondasj.com.ar/locales/advierten-por-un-enlace-falso-para-inscribirse-al-ipv"
+   ]
+  },
+  {
+   "claim": "Gratis, personal, sin intermediarios",
+   "status": "ok, leido",
+   "sources": [
+    "https://www.0264noticias.com.ar/noticias/2026/12/28/122433-alertan-por-posibles-estafas-en-la-inscripcion-para-los-sorteos-del-ipv-mediante-un-link"
+   ]
+  },
+  {
+   "claim": "Que hacer si ya cargaste datos",
+   "status": "ok (por buscador)",
+   "sources": [
+    "https://policiadesanjuan.gob.ar/consejos/me-estafaron-por-internet",
+    "https://puntobiz.com.ar/lo-nuevo/como-evitar-en-estafas-bancarias-y-que-hacer-si-ya-caiste--202521711470"
+   ]
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,219 @@
+{
+ "id": "2026-12-29-viento-sur",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "sorprendida",
+   "pose_height": 560,
+   "pose_dx": 250,
+   "kicker": "CLIMA · SAN JUAN",
+   "title": [
+    "Miércoles 30:",
+    "*ráfagas de*",
+    "*90 km/h*"
+   ],
+   "title_size": 112,
+   "sub": "Alerta amarilla por viento sur",
+   "background": "viento_sur"
+  },
+  {
+   "type": "points",
+   "kicker": "LA ALERTA",
+   "title": "Llega el viento sur",
+   "bullets": [
+    {
+     "text": "Es el miércoles 30 de diciembre"
+    },
+    {
+     "text": "De 9 a 15, según lo publicado el lunes"
+    },
+    {
+     "text": "Viento de 40 a 60 km/h"
+    },
+    {
+     "text": "Las ráfagas pueden superar los 90 km/h"
+    },
+    {
+     "text": "El horario puede cambiar: mirá smn.gob.ar antes de salir",
+     "warn": true
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 350,
+   "bullet_size": 40,
+   "source": "Fuentes: SMN, en Diario Huarpe y 0264 Noticias (28/12)",
+   "bg": "viento_sur"
+  },
+  {
+   "type": "points",
+   "kicker": "¿TE TOCA?",
+   "title": "14 departamentos en alerta",
+   "bullets": [
+    {
+     "text": "Capital, Chimbas, Rawson, Santa Lucía y Pocito"
+    },
+    {
+     "text": "Albardón, Angaco, San Martín y 9 de Julio"
+    },
+    {
+     "text": "Caucete, 25 de Mayo y Valle Fértil"
+    },
+    {
+     "text": "Una parte de Rivadavia y una parte de Sarmiento"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 360,
+   "bullet_size": 41,
+   "source": "Fuente: SMN, en Diario Huarpe (28/12)",
+   "bg": "viento_sur"
+  },
+  {
+   "type": "bars",
+   "kicker": "CÓMO SIGUE LA SEMANA",
+   "title": "Del horno al alivio",
+   "lead": "Máximas previstas para San Juan",
+   "bars": [
+    {
+     "name": "Martes 29",
+     "value": 37,
+     "label": "37°"
+    },
+    {
+     "name": "Miércoles 30",
+     "value": 31,
+     "label": "31°",
+     "hl": true
+    },
+    {
+     "name": "Jueves 31",
+     "value": 33,
+     "label": "33°"
+    },
+    {
+     "name": "Viernes 1",
+     "value": 33,
+     "label": "33°"
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 180,
+   "pose": "festejando",
+   "pose_height": 270,
+   "source": "Fuente: SMN, en 0264 Noticias (28/12). Diario Huarpe da 29° para la Capital el miércoles",
+   "bg": "viento_sur"
+  },
+  {
+   "type": "points",
+   "kicker": "HACELO EL MARTES",
+   "title": "Prepará tu casa antes",
+   "bullets": [
+    {
+     "text": "Entrá macetas, sillas, juguetes y toldos"
+    },
+    {
+     "text": "Descolgá la ropa"
+    },
+    {
+     "text": "Cerrá bien puertas y ventanas"
+    },
+    {
+     "text": "Cargá el celular, por si se corta la luz"
+    },
+    {
+     "text": "Desarmá la pelopincho si la tapa puede volarse"
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 340,
+   "bullet_size": 40,
+   "source": "Fuentes: recomendaciones publicadas por Diario Huarpe · consejos de Pepa",
+   "bg": "viento_sur"
+  },
+  {
+   "type": "points",
+   "kicker": "MIENTRAS SOPLA",
+   "title": "Cuidate y cuidá a los tuyos",
+   "bullets": [
+    {
+     "text": "Quedate bajo techo y lejos de los vidrios"
+    },
+    {
+     "text": "No te refugies bajo árboles, postes ni carteles"
+    },
+    {
+     "text": "Si manejás, despacio y con más atención"
+    },
+    {
+     "text": "Si trabajás en altura, consultá antes con tu encargado"
+    },
+    {
+     "text": "Emergencias: 911. Protección Civil: 103. Bomberos: 100",
+     "warn": true
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 330,
+   "bullet_size": 37,
+   "source": "Fuente: Diario Huarpe (28/12) · consejos de Pepa",
+   "bg": "viento_sur"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Avisale!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Quién tiene ropa colgada?",
+   "wrap": 860,
+   "bullets": [
+    "Etiquetá a esa persona",
+    "Contanos de qué departamento sos"
+   ],
+   "bg": "viento_sur"
+  }
+ ],
+ "caption": "💨 Miércoles 30: alerta amarilla por viento sur en San Juan. Las ráfagas pueden superar los 90 km/h.\n\n🕘 De 9 a 15, según el aviso publicado el lunes. Puede cambiar: mirá smn.gob.ar antes de salir.\n\n📍 Dónde\nCapital, Chimbas, Rawson, Santa Lucía, Pocito, Albardón, Angaco, San Martín, 9 de Julio, Caucete, 25 de Mayo, Valle Fértil y partes de Rivadavia y Sarmiento.\n\n🌡️ La buena: afloja el calor. De 37° el martes a unos 31° el miércoles. Para el 31 y el 1 se esperan 33°.\n\n🏠 Antes de que llegue\n• Entrá macetas, sillas y toldos\n• Descolgá la ropa\n• Cerrá bien puertas y ventanas\n• Cargá el celular\n\n⚠️ Mientras sopla\n• Quedate bajo techo\n• No te refugies bajo árboles, postes ni carteles\n• Si manejás, despacio\n\n📞 911 emergencias · 103 Protección Civil · 100 Bomberos\n\n¿De qué departamento sos? Contanos 👇\n\nFuentes: Servicio Meteorológico Nacional, en Diario Huarpe y 0264 Noticias (28/12).\n\n#SanJuan #Clima #Viento #Alerta #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Miércoles 30: ráfagas de 90 km/h. Alerta amarilla por viento sur.",
+  "Pepa Minera. Llega el viento sur. Es el miércoles 30 de diciembre. De 9 a 15, según lo publicado el lunes. Viento de 40 a 60 km/h. Las ráfagas pueden superar los 90 km/h. El horario puede cambiar: mirá smn.gob.ar antes de salir.",
+  "Pepa Minera. 14 departamentos en alerta. Capital, Chimbas, Rawson, Santa Lucía y Pocito. Albardón, Angaco, San Martín y 9 de Julio. Caucete, 25 de Mayo y Valle Fértil. Una parte de Rivadavia y una parte de Sarmiento.",
+  "Pepa Minera. Del horno al alivio. Máximas previstas para San Juan. Martes 29: 37°. Miércoles 30: 31°. Jueves 31: 33°. Viernes 1: 33°.",
+  "Pepa Minera. Prepará tu casa antes. Entrá macetas, sillas, juguetes y toldos. Descolgá la ropa. Cerrá bien puertas y ventanas. Cargá el celular, por si se corta la luz. Desarmá la pelopincho si la tapa puede volarse.",
+  "Pepa Minera. Cuidate y cuidá a los tuyos. Quedate bajo techo y lejos de los vidrios. No te refugies bajo árboles, postes ni carteles. Si manejás, despacio y con más atención. Si trabajás en altura, consultá antes con tu encargado. Emergencias: 911. Protección Civil: 103. Bomberos: 100.",
+  "Pepa Minera. ¿Quién tiene ropa colgada? Etiquetá a esa persona. Contanos de qué departamento sos."
+ ],
+ "fact_check": [
+  {
+   "claim": "Alerta amarilla 30/12, 40-60 km/h, rafagas de mas de 90",
+   "status": "ok, leido en 2 medios",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/viento-en-san-juan-el-miercoles-a-que-hora-rige-la-alerta-amarilla-en-el-gran-san-juan-y-9-mas-20261228060755",
+    "https://www.0264noticias.com.ar/noticias/2026/12/28/122340-la-ultima-semana-del-ano-tendra-mucho-calor-alerta-por-viento-y-un-respiro-para-ano-nuevo"
+   ]
+  },
+  {
+   "claim": "14 departamentos y horario 9 a 15",
+   "status": "leido (Diario Huarpe); La Nacion da 6 a 12: se avisa que puede cambiar",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/viento-en-san-juan-el-miercoles-a-que-hora-rige-la-alerta-amarilla-en-el-gran-san-juan-y-9-mas-20261228060755",
+    "https://www.lanacion.com.ar/sociedad/se-activo-una-alerta-amarilla-por-tormentas-para-el-martes-29-y-miercoles-30-de-diciembre-las-nid28122026/"
+   ]
+  },
+  {
+   "claim": "Maximas",
+   "status": "ok, leido",
+   "sources": [
+    "https://www.0264noticias.com.ar/noticias/2026/12/28/122340-la-ultima-semana-del-ano-tendra-mucho-calor-alerta-por-viento-y-un-respiro-para-ano-nuevo",
+    "https://www.diariohuarpe.com/nota/viento-en-san-juan-el-miercoles-a-que-hora-rige-la-alerta-amarilla-en-el-gran-san-juan-y-9-mas-20261228060755"
+   ]
+  }
+ ],
+ "dropped": []
+}
