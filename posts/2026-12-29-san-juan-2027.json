@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-29-san-juan-2027",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "pensando",
+   "pose_height": 560,
+   "pose_dx": -262,
+   "kicker": "ECONOMÍA · SAN JUAN",
+   "title": [
+    "¿Qué va a",
+    "*mover* a San",
+    "Juan en 2027?"
+   ],
+   "title_size": 104,
+   "sub": "Lo que ven tres economistas",
+   "background": "sanjuan_2035"
+  },
+  {
+   "type": "points",
+   "kicker": "QUIÉNES OPINAN",
+   "title": "Tres economistas sanjuaninos",
+   "bullets": [
+    {
+     "text": "Son Luis Aveta, Gerardo Mestre y Fabián Ejarque"
+    },
+    {
+     "text": "Hicieron un balance de 2026 y contaron qué esperan para 2027"
+    },
+    {
+     "text": "La idea que queda: ni derrumbe, ni mejora automática"
+    },
+    {
+     "text": "Son opiniones y proyecciones: pueden no cumplirse",
+     "warn": true
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 350,
+   "bullet_size": 40,
+   "source": "Fuente: Aveta, Mestre y Ejarque, en Tiempo de San Juan (28/12)",
+   "bg": "sanjuan_2035"
+  },
+  {
+   "type": "points",
+   "kicker": "LO QUE PUEDE EMPUJAR",
+   "title": "Los motores que ven",
+   "bullets": [
+    {
+     "text": "Minería: el avance de Vicuña"
+    },
+    {
+     "text": "Obras: las rutas anunciadas y los US$ 600 millones del Bono San Juan"
+    },
+    {
+     "text": "La agroindustria local"
+    },
+    {
+     "text": "Los emprendedores y las empresas que se reconvierten"
+    }
+   ],
+   "pose": "festejando",
+   "pose_height": 350,
+   "bullet_size": 41,
+   "source": "Fuentes: Aveta, Mestre y Ejarque, en Tiempo de San Juan (28/12); La Picada (Bono San Juan)",
+   "bg": "vicuna_tarde"
+  },
+  {
+   "type": "bars",
+   "kicker": "LA PLATA DE LA PROVINCIA",
+   "title": "Un presupuesto 72% mayor",
+   "lead": "Lo que San Juan prevé gastar, en billones de pesos",
+   "bars": [
+    {
+     "name": "2026",
+     "value": 3.1,
+     "label": "$3,1"
+    },
+    {
+     "name": "2027",
+     "value": 5.3,
+     "label": "$5,3",
+     "hl": true
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 250,
+   "pose": "sorprendida",
+   "pose_height": 300,
+   "source": "Fuentes: 0264 Noticias (17/12) y Canal 13. Sin descontar la inflación, que en 2026 sería de alrededor del 31%",
+   "bg": "sanjuan_2035"
+  },
+  {
+   "type": "points",
+   "kicker": "LOS QUE VIENEN DETRÁS",
+   "title": "No todos van al mismo ritmo",
+   "bullets": [
+    {
+     "text": "Ejarque dice que la minería corre muy por delante"
+    },
+    {
+     "text": "Más atrás ve al comercio, la vitivinicultura y el olivo"
+    },
+    {
+     "text": "Por eso pide políticas para que la diferencia no se agrande"
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 370,
+   "bullet_size": 43,
+   "source": "Fuente: Aveta, Mestre y Ejarque, en Tiempo de San Juan (28/12)",
+   "bg": "vinedo_sanjuan"
+  },
+  {
+   "type": "versus",
+   "kicker": "SIN VUELTAS",
+   "title": "Las dos caras de San Juan",
+   "left": {
+    "title": "A favor",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Mestre calcula que la provincia crecería entre 2,8% y 3%",
+     "Ve margen para bajar algo el desempleo y la pobreza"
+    ]
+   },
+   "right": {
+    "title": "Lo que pesa",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "La pobreza es del 36,8% en el Gran San Juan",
+     "Muchas familias están endeudadas"
+    ]
+   },
+   "pose": "pensando",
+   "pose_height": 340,
+   "source": "Fuentes: Mestre, en Tiempo de San Juan, e INDEC (primer semestre de 2026)",
+   "verdict": "El desafío: que la mejora llegue a la mesa.",
+   "bg": "vicuna_amanecer"
+  },
+  {
+   "type": "versus",
+   "kicker": "¿Y EL PAÍS?",
+   "title": "No todos esperan lo mismo",
+   "left": {
+    "title": "Más optimista",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Aveta proyecta una inflación menor al 15% o 16%",
+     "Espera otro récord de exportaciones"
+    ]
+   },
+   "right": {
+    "title": "Más prudente",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "Mestre duda de que el país crezca el 4% previsto",
+     "La encuesta del Banco Central calcula 23,2% de inflación"
+    ]
+   },
+   "pose": "explicando",
+   "pose_height": 340,
+   "source": "Fuentes: Tiempo de San Juan (28/12) y REM del Banco Central (noviembre)",
+   "bg": "sanjuan_2035"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Te leo!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Y vos, cómo ves el 2027?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos de qué trabajás y qué esperás",
+    "Guardalo y lo revisamos en un año"
+   ],
+   "bg": "sanjuan_2035"
+  }
+ ],
+ "caption": "📈 ¿Qué va a mover a San Juan en 2027? Tres economistas sanjuaninos, Luis Aveta, Gerardo Mestre y Fabián Ejarque, contaron lo que esperan.\n\n🚀 Lo que puede empujar\n• El avance de Vicuña\n• Rutas y obras, con los US$ 600 millones del Bono San Juan\n• La agroindustria y los emprendedores\n\n💰 El presupuesto provincial pasa de $3,1 a $5,3 billones. Ojo: es sin descontar la inflación.\n\n⚖️ Las dos caras\n• Mestre calcula que la provincia crecería entre 2,8% y 3%\n• Ejarque avisa que el comercio, el vino y el olivo vienen más atrás que la minería\n• La pobreza en el Gran San Juan es del 36,8%, según el INDEC\n\nSon proyecciones: pueden no cumplirse. No es un consejo de inversión y acá no tomamos partido.\n\n¿Y vos, cómo ves el 2027? Contanos de qué trabajás 👇\n\nFuentes: Tiempo de San Juan, 0264 Noticias, Canal 13 San Juan, INDEC y Banco Central (REM).\n\n#SanJuan #Economia #Mineria #Trabajo #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Qué va a mover a San Juan en 2027? Lo que ven tres economistas.",
+  "Pepa Minera. Tres economistas sanjuaninos. Son Luis Aveta, Gerardo Mestre y Fabián Ejarque. Hicieron un balance de 2026 y contaron qué esperan para 2027. La idea que queda: ni derrumbe, ni mejora automática. Son opiniones y proyecciones: pueden no cumplirse.",
+  "Pepa Minera. Los motores que ven. Minería: el avance de Vicuña. Obras: las rutas anunciadas y los US$ 600 millones del Bono San Juan. La agroindustria local. Los emprendedores y las empresas que se reconvierten.",
+  "Pepa Minera. Un presupuesto 72% mayor. Lo que San Juan prevé gastar, en billones de pesos. 2026: $3,1. 2027: $5,3.",
+  "Pepa Minera. No todos van al mismo ritmo. Ejarque dice que la minería corre muy por delante. Más atrás ve al comercio, la vitivinicultura y el olivo. Por eso pide políticas para que la diferencia no se agrande.",
+  "Pepa Minera. Las dos caras de San Juan. A favor: Mestre calcula que la provincia crecería entre 2,8% y 3%, Ve margen para bajar algo el desempleo y la pobreza. Lo que pesa: La pobreza es del 36,8% en el Gran San Juan, Muchas familias están endeudadas.",
+  "Pepa Minera. No todos esperan lo mismo. Más optimista: Aveta proyecta una inflación menor al 15% o 16%, Espera otro récord de exportaciones. Más prudente: Mestre duda de que el país crezca el 4% previsto, La encuesta del Banco Central calcula 23,2% de inflación.",
+  "Pepa Minera. ¿Y vos, cómo ves el 2027? Contanos de qué trabajás y qué esperás. Guardalo y lo revisamos en un año."
+ ],
+ "fact_check": [
+  {
+   "claim": "Opiniones de Aveta, Mestre y Ejarque; 2,8-3%; motores; asimetrias; endeudamiento",
+   "status": "leido completo; atribuido",
+   "sources": [
+    "https://www.tiempodesanjuan.com/economia/el-balance-de-economistas-sanjuaninos-inflacion-exportaciones-elecciones-y-los-sectores-de-san-juan-que-seran-protagonistas-en-2027_1798503612"
+   ]
+  },
+  {
+   "claim": "Pobreza",
+   "status": "corregido: la nota dice 38-39%, INDEC primer semestre 2026 da 36,8%",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/de-acuerdo-al-indec-hay-207-mil-nuevos-pobres-en-san-juan-202692416490",
+    "https://www.indec.gob.ar/uploads/informesdeprensa/eph_pobreza_09_2670733F4C4D.pdf"
+   ]
+  },
+  {
+   "claim": "Presupuesto 3,1 a 5,3 billones, +71,7%",
+   "status": "ok (por buscador, varios medios)",
+   "sources": [
+    "https://www.0264noticias.com.ar/noticias/2026/12/17/121168-el-presupuesto-2027-de-san-juan-fue-aprobado-con-21-votos",
+    "https://www.canal13sanjuan.com/san-juan/san-juan-proyecta-gastos-por--5-3-billones-para-2027---en-que-se-usara-la-plata-_a6b1aa61de87555fbe9b545b7"
+   ]
+  },
+  {
+   "claim": "Bono San Juan US$ 600 M",
+   "status": "ok (por buscador); la calificacion AA de la nota no se confirmo y no se usa",
+   "sources": [
+    "https://lapicada.com.ar/2026/09/25/usd-600-millones-del-bono-san-juan-rutas-agua-cloacas-y-viviendas-entre-las-obras-previstas/"
+   ]
+  },
+  {
+   "claim": "REM 23,2% para 2027",
+   "status": "ok, verificado el 27/12",
+   "sources": [
+    "https://www.rionegro.com.ar/economia/inflacion-en-2027-el-mercado-anticipa-seis-meses-sin-bajar-del-16-y-una-suba-de-precios-del-232-para-todo-el-ano-4828548/"
+   ]
+  }
+ ],
+ "dropped": []
+}
