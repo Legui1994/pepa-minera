@@ -1,0 +1,287 @@
+{
+ "id": "2026-12-30-los-azules-cabral",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "sorprendida",
+   "pose_height": 560,
+   "pose_dx": 262,
+   "kicker": "SAN JUAN · CAPITAL",
+   "title": [
+    "¿Una minera",
+    "en el ex",
+    "*Cabral*?"
+   ],
+   "title_size": 124,
+   "sub": "Sería para unas 400 personas",
+   "background": "ex_super"
+  },
+  {
+   "type": "versus",
+   "kicker": "QUÉ SE SABE",
+   "title": "Dos diarios, dos versiones",
+   "left": {
+    "title": "Tiempo de San Juan",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "El trato está encaminado",
+     "Faltan estudios del edificio",
+     "Entrarían unos 400 puestos"
+    ]
+   },
+   "right": {
+    "title": "Diario Huarpe",
+    "color": [
+     176,
+     92,
+     40
+    ],
+    "item_size": 36,
+    "items": [
+     "La operación no está definida",
+     "Puede comprar o alquilar",
+     "No pudo confirmar los 400"
+    ]
+   },
+   "pose": "pensando",
+   "pose_height": 340,
+   "source": "Fuentes: Tiempo de San Juan y Diario Huarpe (29/12)",
+   "verdict": "Coinciden en algo: no está cerrado",
+   "bg": "ex_super"
+  },
+  {
+   "type": "points",
+   "kicker": "QUIÉN ES",
+   "title": "La minera es Los Azules",
+   "bullets": [
+    {
+     "text": "Es un proyecto de cobre, en Calingasta"
+    },
+    {
+     "text": "El ex Cabral está en Nuche y Urquiza, cerca de sus oficinas"
+    },
+    {
+     "text": "El súper cerró en noviembre y el local quedó libre"
+    },
+    {
+     "text": "En julio, su director ya decía que las oficinas «no aguantan»"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 350,
+   "bullet_size": 40,
+   "source": "Fuentes: Tiempo de San Juan, Diario Huarpe y Diario El Zonda (29/12)",
+   "bg": "runa_vereda"
+  },
+  {
+   "type": "bars",
+   "kicker": "LUGAR A LUGAR",
+   "title": "Dónde entraría la gente",
+   "lead": "Puestos de trabajo que caben en cada oficina",
+   "bars": [
+    {
+     "name": "Calingasta",
+     "value": 61,
+     "label": "61",
+     "note": "2 centros"
+    },
+    {
+     "name": "Central",
+     "value": 75,
+     "label": "75",
+     "note": "Capital"
+    },
+    {
+     "name": "Güemes",
+     "value": 90,
+     "label": "90",
+     "note": "en febrero"
+    },
+    {
+     "name": "Ex Cabral",
+     "value": 400,
+     "label": "400",
+     "note": "sin confirmar",
+     "hl": true
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 170,
+   "pose": "senalando",
+   "pose_height": 270,
+   "source": "Fuentes: Tiempo de San Juan, Diario Huarpe y Diario El Zonda (29/12)",
+   "bg": "sanjuan_2035"
+  },
+  {
+   "type": "points",
+   "kicker": "OJO CON ESTO",
+   "title": "¿Son 400 trabajos nuevos?",
+   "bullets": [
+    {
+     "text": "No es un aviso de trabajo: es la gente que entraría en el edificio",
+     "warn": true
+    },
+    {
+     "text": "Hoy trabajan unas 375 personas: 175 son de la empresa y 200, de contratistas"
+    },
+    {
+     "text": "Si arranca la obra, su director calcula de 3.000 a 6.000 personas en 2027"
+    },
+    {
+     "text": "Es una proyección: depende de permisos y de conseguir la plata"
+    }
+   ],
+   "pose": "preocupada",
+   "pose_height": 340,
+   "bullet_size": 38,
+   "source": "Fuentes: Tiempo de San Juan (29/12) y Diario Huarpe (19/12)",
+   "bg": "ex_super"
+  },
+  {
+   "type": "timeline",
+   "kicker": "LO QUE FALTA",
+   "title": "El camino de Los Azules",
+   "events": [
+    {
+     "year": "AHORA",
+     "title": "El permiso de agua",
+     "sub": "Votaron 3 a 3 en Hidráulica: sigue frenado",
+     "highlight": true
+    },
+    {
+     "year": "FEBRERO",
+     "title": "Abre la oficina de Güemes",
+     "sub": "Con lugar para unas 90 personas"
+    },
+    {
+     "year": "MITAD 2027",
+     "title": "Decide si construye",
+     "sub": "Es la fecha que se puso la empresa"
+    },
+    {
+     "year": "2030",
+     "title": "Primer cobre",
+     "sub": "Si todo lo anterior sale bien"
+    }
+   ],
+   "pose": "explicando",
+   "pose_height": 310,
+   "source": "Fuentes: Diario Huarpe (19 y 29/12) y Tiempo de San Juan (29/12)",
+   "bg": "mina_sanjuan"
+  },
+  {
+   "type": "points",
+   "kicker": "PARA ANOTARSE",
+   "title": "Dónde dejar tu CV",
+   "bullets": [
+    {
+     "text": "Correo de la empresa: cv@mcewencopper.com"
+    },
+    {
+     "text": "Su web: mcewencopper.com, sección «Carreras»"
+    },
+    {
+     "text": "Poné en el asunto tu oficio o profesión"
+    },
+    {
+     "text": "Aclará si sos de San Juan y si podés trabajar por turnos"
+    },
+    {
+     "text": "Nunca pagues ni pases códigos por un trabajo",
+     "warn": true
+    }
+   ],
+   "pose": "senalando",
+   "pose_height": 340,
+   "bullet_size": 39,
+   "source": "Fuente: página de empleos de McEwen Copper, dueña de Los Azules",
+   "bg": "celular_cv"
+  },
+  {
+   "type": "cta",
+   "pose": "saludo",
+   "pose_height": 440,
+   "bubble": "¡Contame!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Qué pondrías vos en el ex Cabral?",
+   "wrap": 860,
+   "bullets": [
+    "¿Oficinas, otro súper u otra cosa?",
+    "Mandale esto a quien compraba ahí"
+   ],
+   "bg": "ex_super"
+  }
+ ],
+ "caption": "🏢 ¿Una minera en el ex Cabral? Los Azules, el proyecto de cobre de Calingasta, busca oficinas grandes en Capital. Y el local de Nuche y Urquiza está entre las opciones.\n\n📰 Qué se sabe\n• Tiempo de San Juan: el trato está encaminado, pero faltan estudios del edificio. Entrarían unos 400 puestos.\n• Diario Huarpe: no está definido, y no pudo confirmar los 400.\nLos dos coinciden: todavía no está cerrado.\n\n📍 Lo que sí tiene fecha: en febrero abre una oficina en Güemes 480 Sur, para unas 90 personas.\n\n👷 ¿Son 400 trabajos nuevos? No es un aviso: es la gente que entraría en el edificio. Hoy trabajan unas 375 personas, entre la empresa y los contratistas.\n\n💧 Lo que falta: el permiso de agua sigue frenado, y la empresa quiere decidir a mitad de 2027 si construye.\n\n📩 ¿Querés dejar tu CV? cv@mcewencopper.com, el correo que figura en su página de empleos. Nunca pagues por un trabajo.\n\n¿Qué pondrías vos en el ex Cabral? 👇\n\nFuentes: Tiempo de San Juan, Diario Huarpe, Diario El Zonda y McEwen Copper.\n\n#SanJuan #LosAzules #Mineria #Trabajo #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Una minera en el ex Cabral? Sería para unas 400 personas.",
+  "Pepa Minera. Dos diarios, dos versiones. Tiempo de San Juan: El trato está encaminado, Faltan estudios del edificio, Entrarían unos 400 puestos. Diario Huarpe: La operación no está definida, Puede comprar o alquilar, No pudo confirmar los 400.",
+  "Pepa Minera. La minera es Los Azules. Es un proyecto de cobre, en Calingasta. El ex Cabral está en Nuche y Urquiza, cerca de sus oficinas. El súper cerró en noviembre y el local quedó libre. En julio, su director ya decía que las oficinas «no aguantan».",
+  "Pepa Minera. Dónde entraría la gente. Puestos de trabajo que caben en cada oficina. Calingasta: 61. Central: 75. Güemes: 90. Ex Cabral: 400.",
+  "Pepa Minera. ¿Son 400 trabajos nuevos? No es un aviso de trabajo: es la gente que entraría en el edificio. Hoy trabajan unas 375 personas: 175 son de la empresa y 200, de contratistas. Si arranca la obra, su director calcula de 3.000 a 6.000 personas en 2027. Es una proyección: depende de permisos y de conseguir la plata.",
+  "Pepa Minera. El camino de Los Azules. AHORA: El permiso de agua. Votaron 3 a 3 en Hidráulica: sigue frenado FEBRERO: Abre la oficina de Güemes. Con lugar para unas 90 personas MITAD 2027: Decide si construye. Es la fecha que se puso la empresa 2030: Primer cobre. Si todo lo anterior sale bien",
+  "Pepa Minera. Dónde dejar tu CV. Correo de la empresa: cv@mcewencopper.com. Su web: mcewencopper.com, sección «Carreras». Poné en el asunto tu oficio o profesión. Aclará si sos de San Juan y si podés trabajar por turnos. Nunca pagues ni pases códigos por un trabajo.",
+  "Pepa Minera. ¿Qué pondrías vos en el ex Cabral? ¿Oficinas, otro súper u otra cosa? Mandale esto a quien compraba ahí."
+ ],
+ "fact_check": [
+  {
+   "claim": "Ex Cabral: encaminado vs no definido; 400",
+   "status": "se muestran las dos versiones",
+   "sources": [
+    "https://www.tiempodesanjuan.com/economia/los-azules-desembarcaria-en-un-emblematico-inmueble-de-capital-con-oficinas-para-400-trabajadores_1798576017",
+    "https://www.diariohuarpe.com/nota/los-azules-busca-sede-definitiva-y-evaluara-si-compra-o-alquila-20261229220100",
+    "https://www.diarioelzondasj.com.ar/locales/los-azules-prepara-su-desembarco-en-un-emblematico-edificio-del-microcentro-sanjuanino"
+   ]
+  },
+  {
+   "claim": "75, 50+11, 90 en febrero, 375 (175+200)",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/economia/los-azules-desembarcaria-en-un-emblematico-inmueble-de-capital-con-oficinas-para-400-trabajadores_1798576017",
+    "https://www.diariohuarpe.com/nota/los-azules-busca-sede-definitiva-y-evaluara-si-compra-o-alquila-20261229220100",
+    "https://www.diarioelzondasj.com.ar/locales/los-azules-prepara-su-desembarco-en-un-emblematico-edificio-del-microcentro-sanjuanino"
+   ]
+  },
+  {
+   "claim": "Oficinas «no aguantan», julio",
+   "status": "ok, cita de Meding",
+   "sources": [
+    "https://www.tiempodesanjuan.com/economia/quieren-hacerse-millonarios-en-tres-semanas-la-queja-de-los-azules-por-los-precios-de-las-oficinas-que-busca-para-400-empleados-en-san-juan_1784040586"
+   ]
+  },
+  {
+   "claim": "3.000 a 6.000 en 2027; decisión mitad 2027; cobre 2030",
+   "status": "atribuido al CEO",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/los-azules-proyecta-contratar-hasta-6-000-trabajadores-en-2027-en-san-juan-20261219141200"
+   ]
+  },
+  {
+   "claim": "Agua 3 a 3",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/casemica-espera-que-aprueben-el-agua-de-los-azules-y-advierte-por-chile-20261229223200"
+   ]
+  },
+  {
+   "claim": "cv@mcewencopper.com",
+   "status": "por buscador: figura en la pagina de empleos de la empresa",
+   "sources": [
+    "https://mcewencopper.com/careers/",
+    "https://www.mcewenmining.com/careers/"
+   ]
+  }
+ ],
+ "dropped": []
+}
