@@ -172,7 +172,7 @@ if __name__ == '__main__':
     if L[0].startswith('anima'): i = int(L[0][5:]); Q = {f'a{f:02d}': saluda(f / 24) for f in range(i, 48, 4)}; L = list(Q)   # anima0 … anima3: un cuarto cada uno
     AL = 6.7; s, cam = V.escena(int(alto * .92), alto, AL, 3., 16); cam.location = (0, -16 * math.cos(.12), 2.75 + 16 * math.sin(.12)); cam.rotation_euler = (math.pi / 2 - .12, 0, 0); s.render.use_persistent_data = True; p = P3.Pepa(); propio = {}
     for n in L:
-        e = Q[n]; cam.data.ortho_scale = 7.7 if e.get('robot') else AL; p.pose({k: v for k, v in e.items() if k in P3.BASE or k in ('baja', 'cadera')})
+        e = Q[n]; an = 1.3 if e.get('robot') else .92; s.render.resolution_x = int(alto * an); s.camera.data.ortho_scale = AL * max(1, an); p.pose({k: v for k, v in e.items() if k in P3.BASE or k in ('baja', 'cadera')})
         for a in list(MANO) + list(CUERPO) + list(SUELO):
             q = e.get(a)
             if q is None and a not in propio: continue
