@@ -1,0 +1,246 @@
+{
+ "id": "2026-12-30-auh-prorroga",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_plazo",
+   "pose_height": 620,
+   "pose_dx": 190,
+   "kicker": "ANSES · LIBRETA AUH",
+   "title": [
+    "Tenés",
+    "*3 meses más*"
+   ],
+   "title_size": 138,
+   "sub": "Para cobrar lo que te guardaron",
+   "background": "living_casa"
+  },
+  {
+   "type": "timeline",
+   "kicker": "QUÉ CAMBIÓ",
+   "title": "ANSES corrió la fecha",
+   "events": [
+    {
+     "year": "30/12",
+     "title": "Se publicó la prórroga",
+     "sub": "Es la resolución 348/2026"
+    },
+    {
+     "year": "31 MARZO",
+     "title": "Es el nuevo último día",
+     "sub": "Vale para la Libreta 2026",
+     "highlight": true
+    },
+    {
+     "year": "DESPUÉS",
+     "title": "Perdés el derecho a esa plata",
+     "sub": "Por eso, no lo dejes para el final"
+    }
+   ],
+   "pose": "est_carnet",
+   "pose_height": 400,
+   "source": "Fuentes: Diario Huarpe, La Gaceta y El Litoral (30/12). Resolución 348/2026",
+   "bg": "mochila_libreta"
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ PLATA ES",
+   "title": "Es tuya: te la guardaron",
+   "bullets": [
+    {
+     "text": "Cada mes cobrás el 80% de la AUH. El otro 20% queda guardado"
+    },
+    {
+     "text": "Se junta y se paga cuando presentás la Libreta"
+    },
+    {
+     "text": "Puede llegar a $274.451 por hijo, si cobraste los 12 meses"
+    },
+    {
+     "text": "Con discapacidad, hasta $893.658"
+    },
+    {
+     "text": "Suele pagarse entre 30 y 60 días después"
+    }
+   ],
+   "pose": "est_asombro",
+   "pose_height": 390,
+   "bullet_size": 37,
+   "source": "Fuentes: Diario Huarpe, Ámbito, A24 y Calcular Sueldo. Tu monto exacto está en Mi ANSES",
+   "bg": "runa_vereda"
+  },
+  {
+   "type": "points",
+   "kicker": "FIJATE PRIMERO",
+   "title": "Quizás ya no tenés que hacer nada",
+   "bullets": [
+    {
+     "text": "Desde noviembre, ANSES cruza datos con Salud y Educación"
+    },
+    {
+     "text": "Si tus controles ya figuran, no hace falta la Libreta"
+    },
+    {
+     "text": "Entrá a Mi ANSES y tocá Hijos, después Libreta AUH"
+    },
+    {
+     "text": "¿Algo figura pendiente? Ahí sí: seguí los pasos de la próxima lámina"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 410,
+   "bullet_size": 39,
+   "source": "Fuentes: Diario Huarpe y Elonce",
+   "bg": "mesa_entradas"
+  },
+  {
+   "type": "points",
+   "kicker": "PASO A PASO",
+   "title": "Cómo se presenta",
+   "bullets": [
+    {
+     "text": "En Mi ANSES, tocá Generar Libreta y descargala"
+    },
+    {
+     "text": "Hacela firmar en el centro de salud"
+    },
+    {
+     "text": "Si tiene 5 años o más, también en la escuela"
+    },
+    {
+     "text": "Sacale una foto y tocá Subir Libreta AUH"
+    },
+    {
+     "text": "Repetilo por cada hijo que tengas a cargo"
+    }
+   ],
+   "pose": "est_celular",
+   "pose_height": 420,
+   "bullet_size": 39,
+   "source": "Fuentes: Diario Huarpe, Ámbito y El Destape",
+   "bg": "living_casa"
+  },
+  {
+   "type": "versus",
+   "kicker": "QUÉ TE PIDEN",
+   "title": "Según la edad de tu hijo",
+   "left": {
+    "title": "Hasta 4 años",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Controles de salud",
+     "Vacunas al día",
+     "La escuela, no"
+    ]
+   },
+   "right": {
+    "title": "Desde los 5 años",
+    "color": [
+     176,
+     92,
+     40
+    ],
+    "item_size": 36,
+    "items": [
+     "Controles de salud",
+     "Vacunas al día",
+     "Certificado de la escuela"
+    ]
+   },
+   "pose": "est_mochilera",
+   "pose_height": 390,
+   "source": "Fuente: Diario Huarpe (30/12)",
+   "verdict": "Un trámite por cada hijo",
+   "bg": "mochila_libreta"
+  },
+  {
+   "type": "points",
+   "kicker": "EL CONSEJO DE PEPA",
+   "title": "¿La escuela está cerrada?",
+   "bullets": [
+    {
+     "text": "Tranqui: para eso te sirven estos tres meses"
+    },
+    {
+     "text": "En enero, hacé los controles y las vacunas"
+    },
+    {
+     "text": "Cuando abra la escuela, pedí la firma"
+    },
+    {
+     "text": "Subila apenas la tengas: a fin de marzo se junta mucha gente"
+    },
+    {
+     "text": "Es gratis. Nadie de ANSES te pide la clave por WhatsApp",
+     "warn": true
+    }
+   ],
+   "pose": "est_jefa",
+   "pose_height": 400,
+   "bullet_size": 38,
+   "source": "Consejos de Pepa. Dudas: llamá gratis al 130",
+   "bg": "oficina_anses"
+  },
+  {
+   "type": "cta",
+   "pose": "est_festeja",
+   "pose_height": 480,
+   "bubble": "¡Hay tiempo!",
+   "bubble_dy": 60,
+   "kicker": "PASALO",
+   "title": "¿A quién le sirve saber esto?",
+   "wrap": 860,
+   "bullets": [
+    "Mandáselo a esa mamá, papá o abuela que cobra AUH",
+    "¿Te quedó una duda? Escribila en los comentarios"
+   ],
+   "bg": "runa_vereda"
+  }
+ ],
+ "caption": "📢 ¡Novedad! Tenés 3 meses más para presentar la Libreta AUH. El nuevo último día es el 31 de marzo de 2027.\n\n💰 QUÉ PLATA ES\nEs el 20% que ANSES te guarda cada mes. Puede llegar a $274.451 por hijo, o a $893.658 con discapacidad, si cobraste los 12 meses. Tu monto exacto está en Mi ANSES.\n\n🔎 FIJATE PRIMERO\nEntrá a Mi ANSES > Hijos > Libreta AUH. Si tus controles ya figuran, no tenés que hacer nada.\n\n📲 SI ALGO ESTÁ PENDIENTE\n1. Tocá Generar Libreta\n2. Hacela firmar en el centro de salud\n3. Si tiene 5 años o más, también en la escuela\n4. Sacale una foto y subila\n5. Repetilo por cada hijo\n\n🏫 ¿La escuela está cerrada? Hacé la parte de salud en enero y la firma de la escuela cuando abra.\n\n⚠️ Si no la presentás a tiempo, perdés esa plata.\n\n🆓 El trámite es gratis. Nunca pases tu clave. Dudas: 130\n\n📌 Antes publicamos que vencía el 31 de diciembre: ANSES lo cambió hoy.\n\nMandáselo a quien cobra AUH 💛\n\nFuentes: resolución 348/2026, Diario Huarpe, La Gaceta, El Litoral, Ámbito, A24 y Elonce. Revisado el 30/12.\n\n#ANSES #AUH #LibretaAUH #SanJuan #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Tenés 3 meses más. Para cobrar lo que te guardaron.",
+  "Pepa Minera. ANSES corrió la fecha. 30/12: Se publicó la prórroga. Es la resolución 348/2026 31 MARZO: Es el nuevo último día. Vale para la Libreta 2026 DESPUÉS: Perdés el derecho a esa plata. Por eso, no lo dejes para el final",
+  "Pepa Minera. Es tuya: te la guardaron. Cada mes cobrás el 80% de la AUH. El otro 20% queda guardado. Se junta y se paga cuando presentás la Libreta. Puede llegar a $274.451 por hijo, si cobraste los 12 meses. Con discapacidad, hasta $893.658. Suele pagarse entre 30 y 60 días después.",
+  "Pepa Minera. Quizás ya no tenés que hacer nada. Desde noviembre, ANSES cruza datos con Salud y Educación. Si tus controles ya figuran, no hace falta la Libreta. Entrá a Mi ANSES y tocá Hijos, después Libreta AUH. ¿Algo figura pendiente? Ahí sí: seguí los pasos de la próxima lámina.",
+  "Pepa Minera. Cómo se presenta. En Mi ANSES, tocá Generar Libreta y descargala. Hacela firmar en el centro de salud. Si tiene 5 años o más, también en la escuela. Sacale una foto y tocá Subir Libreta AUH. Repetilo por cada hijo que tengas a cargo.",
+  "Pepa Minera. Según la edad de tu hijo. Hasta 4 años: Controles de salud, Vacunas al día, La escuela, no. Desde los 5 años: Controles de salud, Vacunas al día, Certificado de la escuela.",
+  "Pepa Minera. ¿La escuela está cerrada? Tranqui: para eso te sirven estos tres meses. En enero, hacé los controles y las vacunas. Cuando abra la escuela, pedí la firma. Subila apenas la tengas: a fin de marzo se junta mucha gente. Es gratis. Nadie de ANSES te pide la clave por WhatsApp.",
+  "Pepa Minera. ¿A quién le sirve saber esto? Mandáselo a esa mamá, papá o abuela que cobra AUH. ¿Te quedó una duda? Escribila en los comentarios."
+ ],
+ "fact_check": [
+  {
+   "claim": "Prorroga al 31/3/2027, res. 348/2026",
+   "status": "ok, varias fuentes",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/anses-dio-tres-meses-mas-para-presentar-la-libreta-auh-y-cobrar-el-20-retenido-20261230140900",
+    "https://www.lagaceta.com.ar/nota/1169062/sociedad/anses-prorrogo-presentacion-libreta-auh-cual-nueva-fecha-limite-para-cobrar-20porciento-retenido.html",
+    "https://www.ellitoral.com/economia/anses-libretaauh-asignacionuniversalporhijo-prorroga-mianses-boletinoficial-resolucion3482026_0_n6edmXGnhC.html"
+   ]
+  },
+  {
+   "claim": "Montos maximos",
+   "status": "del post 26/12, segun medios",
+   "sources": []
+  },
+  {
+   "claim": "Verificacion automatica desde noviembre",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/anses-dio-tres-meses-mas-para-presentar-la-libreta-auh-y-cobrar-el-20-retenido-20261230140900",
+    "https://www.elonce.com/sociedad/anses-cambia-la-presentacion-de-la-libreta-auh-quienes-podran-evitar-el-tramite-manual.htm"
+   ]
+  }
+ ],
+ "dropped": []
+}

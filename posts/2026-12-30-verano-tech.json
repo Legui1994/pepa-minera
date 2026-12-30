@@ -1,0 +1,232 @@
+{
+ "id": "2026-12-30-verano-tech",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_robotito",
+   "pose_height": 600,
+   "pose_dx": 120,
+   "kicker": "VERANO TECH · SAN JUAN",
+   "title": [
+    "Robótica",
+    "*gratis*"
+   ],
+   "title_size": 150,
+   "sub": "Chicos de 9 a 18 años",
+   "background": "taller_robotica"
+  },
+  {
+   "type": "points",
+   "kicker": "DE QUÉ SE TRATA",
+   "title": "Un verano para crear cosas",
+   "bullets": [
+    {
+     "text": "Son talleres gratis del Gobierno de San Juan"
+    },
+    {
+     "text": "Para chicos y adolescentes de 9 a 18 años"
+    },
+    {
+     "text": "Del 11 de enero al 12 de febrero"
+    },
+    {
+     "text": "De lunes a viernes, a la mañana o a la tarde"
+    },
+    {
+     "text": "En cada taller hacen un proyecto propio"
+    }
+   ],
+   "pose": "est_festeja",
+   "pose_height": 370,
+   "bullet_size": 40,
+   "source": "Fuentes: Diario El Zonda, Diario Huarpe y El Monterizo",
+   "bg": "barriletes_plaza"
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ PUEDEN APRENDER",
+   "title": "Elegí el que más le guste",
+   "bullets": [
+    {
+     "text": "Robótica, también con inteligencia artificial"
+    },
+    {
+     "text": "Crear sus propios videojuegos"
+    },
+    {
+     "text": "Impresión 3D: diseñar una pieza y verla hecha"
+    },
+    {
+     "text": "Dibujo digital"
+    },
+    {
+     "text": "Realidad virtual y aumentada"
+    }
+   ],
+   "pose": "est_jugadora",
+   "pose_height": 420,
+   "bullet_size": 40,
+   "source": "Fuentes: Diario El Zonda y Diario Huarpe. La oferta puede cambiar según la sede",
+   "bg": "taller_robotica"
+  },
+  {
+   "type": "points",
+   "kicker": "¡A VOLAR!",
+   "title": "También hay aeromodelismo",
+   "bullets": [
+    {
+     "text": "Los chicos arman un avión en miniatura"
+    },
+    {
+     "text": "De paso, aprenden física y aerodinámica jugando"
+    },
+    {
+     "text": "Al final, prueban sus aviones y robots en una competencia"
+    },
+    {
+     "text": "Quizás ahí empieza una carrera: técnica, ingeniería o minería"
+    }
+   ],
+   "pose": "est_piloto",
+   "pose_height": 430,
+   "bullet_size": 40,
+   "source": "Fuente: Diario El Zonda · la última es opinión de Pepa",
+   "bg": "barriletes_plaza"
+  },
+  {
+   "type": "points",
+   "kicker": "DÓNDE SE HACE",
+   "title": "Capital y seis departamentos",
+   "bullets": [
+    {
+     "text": "Capital: en el CECI, Ignacio de la Roza y Catamarca"
+    },
+    {
+     "text": "Capital: en el Centro Tecnológico, Las Heras y Alberdi"
+    },
+    {
+     "text": "Iglesia, Jáchal y Calingasta"
+    },
+    {
+     "text": "Valle Fértil, Ullum y Sarmiento"
+    },
+    {
+     "text": "Preguntá en tu municipio la dirección exacta"
+    }
+   ],
+   "pose": "est_mochilera",
+   "pose_height": 400,
+   "bullet_size": 39,
+   "source": "Fuentes: Diario El Zonda y Diario Huarpe",
+   "bg": "pueblo_carteles"
+  },
+  {
+   "type": "points",
+   "kicker": "SI SOS DE SARMIENTO",
+   "title": "Hay 200 lugares",
+   "bullets": [
+    {
+     "text": "En Los Berros: en el CIC"
+    },
+    {
+     "text": "En Media Agua: en el Punto Digital de Villa Cabecera"
+    },
+    {
+     "text": "Son cinco talleres: robótica, 3D, dibujo, aviones y videojuegos"
+    },
+    {
+     "text": "El cupo es por el espacio y las computadoras: no esperes",
+     "warn": true
+    }
+   ],
+   "pose": "est_ia",
+   "pose_height": 430,
+   "bullet_size": 40,
+   "source": "Fuente: Diario Huarpe (30/12)",
+   "bg": "taller_robotica"
+  },
+  {
+   "type": "timeline",
+   "kicker": "CÓMO ANOTARTE",
+   "title": "Se hace por internet",
+   "events": [
+    {
+     "year": "AHORA",
+     "title": "Entrá a cecisanjuan.gob.ar",
+     "sub": "Buscá Verano Tech y completá los datos",
+     "highlight": true
+    },
+    {
+     "year": "11 ENERO",
+     "title": "Empiezan los talleres",
+     "sub": "Fijate la sede y el turno que elegiste"
+    },
+    {
+     "year": "12 FEB",
+     "title": "Competencia final",
+     "sub": "Los chicos muestran lo que hicieron"
+    }
+   ],
+   "pose": "est_sistemas",
+   "pose_height": 400,
+   "source": "Fuentes: Diario El Zonda y Diario Huarpe",
+   "bg": "living_casa"
+  },
+  {
+   "type": "cta",
+   "pose": "est_robotito",
+   "pose_height": 430,
+   "bubble": "¡Anotalos!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Qué taller elegirían tus hijos?",
+   "wrap": 860,
+   "bullets": [
+    "Etiquetá a esa mamá o papá que tiene que saberlo",
+    "Guardalo: empieza el 11 de enero"
+   ],
+   "bg": "taller_robotica"
+  }
+ ],
+ "caption": "🤖 Robótica, videojuegos e impresión 3D, gratis, para chicos de 9 a 18 años. ¡Ya se pueden anotar en Verano Tech 2027!\n\n📅 Del 11 de enero al 12 de febrero, de lunes a viernes, a la mañana o a la tarde.\n\n🎮 QUÉ PUEDEN APRENDER\n• Robótica, también con inteligencia artificial\n• Crear videojuegos\n• Impresión 3D\n• Aeromodelismo\n• Dibujo digital\n• Realidad virtual y aumentada\n\n📍 DÓNDE\n• Capital: CECI (Ignacio de la Roza y Catamarca) y Centro Tecnológico de Educación (Las Heras y Alberdi)\n• Iglesia, Jáchal, Calingasta, Valle Fértil, Ullum y Sarmiento\n\n⭐ En Sarmiento hay 200 lugares: en el CIC de Los Berros y en el Punto Digital de Media Agua.\n\n📲 CÓMO ANOTARSE\nEntrá a cecisanjuan.gob.ar y buscá Verano Tech.\n\n📌 Los talleres y los turnos pueden cambiar según la sede. Confirmalo al anotarte.\n\n🏆 El 12 de febrero cierran con una competencia, y los chicos muestran sus robots y aviones.\n\n¿Qué taller elegirían tus hijos? Contanos 👇\n\nFuentes: Diario El Zonda, Diario Huarpe y El Monterizo. Revisado el 30/12.\n\n#SanJuan #VeranoTech #robotica #chicos #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Robótica gratis. Chicos de 9 a 18 años.",
+  "Pepa Minera. Un verano para crear cosas. Son talleres gratis del Gobierno de San Juan. Para chicos y adolescentes de 9 a 18 años. Del 11 de enero al 12 de febrero. De lunes a viernes, a la mañana o a la tarde. En cada taller hacen un proyecto propio.",
+  "Pepa Minera. Elegí el que más le guste. Robótica, también con inteligencia artificial. Crear sus propios videojuegos. Impresión 3D: diseñar una pieza y verla hecha. Dibujo digital. Realidad virtual y aumentada.",
+  "Pepa Minera. También hay aeromodelismo. Los chicos arman un avión en miniatura. De paso, aprenden física y aerodinámica jugando. Al final, prueban sus aviones y robots en una competencia. Quizás ahí empieza una carrera: técnica, ingeniería o minería.",
+  "Pepa Minera. Capital y seis departamentos. Capital: en el CECI, Ignacio de la Roza y Catamarca. Capital: en el Centro Tecnológico, Las Heras y Alberdi. Iglesia, Jáchal y Calingasta. Valle Fértil, Ullum y Sarmiento. Preguntá en tu municipio la dirección exacta.",
+  "Pepa Minera. Hay 200 lugares. En Los Berros: en el CIC. En Media Agua: en el Punto Digital de Villa Cabecera. Son cinco talleres: robótica, 3D, dibujo, aviones y videojuegos. El cupo es por el espacio y las computadoras: no esperes.",
+  "Pepa Minera. Se hace por internet. AHORA: Entrá a cecisanjuan.gob.ar. Buscá Verano Tech y completá los datos 11 ENERO: Empiezan los talleres. Fijate la sede y el turno que elegiste 12 FEB: Competencia final. Los chicos muestran lo que hicieron",
+  "Pepa Minera. ¿Qué taller elegirían tus hijos? Etiquetá a esa mamá o papá que tiene que saberlo. Guardalo: empieza el 11 de enero."
+ ],
+ "fact_check": [
+  {
+   "claim": "Fechas, edades, sedes, talleres, web CECI",
+   "status": "ok, 2 leidas",
+   "sources": [
+    "https://www.diarioelzondasj.com.ar/locales/robotica-videojuegos-e-inteligencia-artificial-como-anotarse-a-los-talleres-gratuitos-de-verano-en-san-juan",
+    "https://www.diariohuarpe.com/nota/el-verano-tech-llega-a-sarmiento-con-talleres-para-los-peques-20261230190900"
+   ]
+  },
+  {
+   "claim": "Gratis",
+   "status": "ok: titulos de El Zonda y El Monterizo",
+   "sources": [
+    "https://elmonterizo.com/verano-tech-2027-abren-talleres-gratuitos-de-robotica-y-videojuegos-para-chicos-de-9-a-18-anos"
+   ]
+  },
+  {
+   "claim": "200 cupos en Sarmiento",
+   "status": "una fuente, cita al secretario",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/el-verano-tech-llega-a-sarmiento-con-talleres-para-los-peques-20261230190900"
+   ]
+  }
+ ],
+ "dropped": []
+}
