@@ -1,0 +1,277 @@
+{
+ "id": "2026-12-30-diez-trabajos",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_diario",
+   "pose_height": 600,
+   "pose_dx": 0,
+   "kicker": "TRABAJO · 30 DE DICIEMBRE",
+   "title": [
+    "10 trabajos",
+    "recién",
+    "*publicados*"
+   ],
+   "title_size": 112,
+   "sub": "Dos salieron hoy, 30/12",
+   "background": "runa_vereda"
+  },
+  {
+   "type": "job",
+   "pose": "est_radio",
+   "kicker": "EN SAN JUAN · 1 DE 10",
+   "puesto": "Supervisor/a de operaciones mina",
+   "empresa": "Vicuña",
+   "lugar": "San Juan · presencial",
+   "jornada": "Publicado el 24/12",
+   "requisitos": [
+    "10 años en minas a cielo abierto",
+    "3 años como supervisor/a o líder",
+    "Saber de perforación, voladura y carga"
+   ],
+   "postular": "En LinkedIn, buscá «Vicuña» y el puesto",
+   "source": "Fuente: Comunicaciones Mineras, visto el 30/12",
+   "bg": "vicuna_amanecer",
+   "pose_height": 430
+  },
+  {
+   "type": "job",
+   "pose": "est_sistemas",
+   "kicker": "EN SAN JUAN · 2 DE 10",
+   "puesto": "Analista de sistemas",
+   "empresa": "Minas Argentinas, mina Gualcamayo",
+   "lugar": "San Juan · viajás a la mina 1 o 2 veces por mes",
+   "jornada": "Jornada completa",
+   "requisitos": [
+    "Título o carrera en sistemas",
+    "Experiencia semi senior",
+    "Programación full stack y SQL"
+   ],
+   "postular": "CV a convocatorias@minasargentinas.com",
+   "source": "Publicado el 24/12 · Fuente: Comunicaciones Mineras, visto el 30/12",
+   "postular_nota": "Poné el nombre del puesto en el asunto",
+   "bg": "mina_oro_sanjuan",
+   "pose_height": 430
+  },
+  {
+   "type": "points",
+   "kicker": "DE HOY · 3 Y 4 DE 10",
+   "title": "Repositores y preventistas en San Luis",
+   "bullets": [
+    {
+     "text": "Son para una cadena de supermercados"
+    },
+    {
+     "text": "Secundario completo, con el analítico en mano"
+    },
+    {
+     "text": "Repositor/a: 24 horas semanales, con reposición y limpieza"
+    },
+    {
+     "text": "Preventista: experiencia en ventas, part time o full time"
+    },
+    {
+     "text": "Empezás enseguida. Cierran el 27 de febrero"
+    }
+   ],
+   "pose": "est_almacen",
+   "pose_height": 400,
+   "bullet_size": 38,
+   "source": "Publicados el 30/12 · Randstad. En randstad.com.ar, buscá «San Luis»",
+   "bg": "gondola_super"
+  },
+  {
+   "type": "job",
+   "pose": "est_albanil",
+   "kicker": "CIERRA EL 1/1 · 5 DE 10",
+   "puesto": "Ayudantes y oficiales de obra",
+   "empresa": "Servicio de Empleo Rionegrino",
+   "lugar": "Sierra Grande, Río Negro",
+   "jornada": "Obra del hospital Bianchi",
+   "requisitos": [
+    "Vivir en la provincia de Río Negro",
+    "Hay lugar para ayudantes y para oficiales especializados"
+   ],
+   "postular": "En trabajo.rionegro.gov.ar, cargá tu CV",
+   "source": "Publicado el 29/12 · Fuente: Comunicaciones Mineras, visto el 30/12",
+   "postular_nota": "Es solo para quienes viven en Río Negro",
+   "bg": "montaje_estructura",
+   "pose_height": 430
+  },
+  {
+   "type": "job",
+   "pose": "est_mecanica",
+   "kicker": "CIERRA EL 31/12 · 6 DE 10",
+   "puesto": "Ingeniero/a de mantenimiento",
+   "empresa": "Codelco · 2 vacantes",
+   "lugar": "Calama, Chile",
+   "jornada": "7x7 · contrato indefinido",
+   "requisitos": [
+    "Ingeniería mecánica, eléctrica, industrial o afín",
+    "5 años en mantenimiento minero",
+    "Licencia clase B con 2 años de antigüedad"
+   ],
+   "postular": "En empleos.codelco.cl",
+   "source": "Publicado el 27/12 · Fuente: Comunicaciones Mineras, visto el 30/12",
+   "bg": "atacama_concentradora",
+   "pose_height": 430
+  },
+  {
+   "type": "job",
+   "pose": "est_jefa",
+   "kicker": "EN MENDOZA · 7 DE 10",
+   "puesto": "Jefe/a de servicios generales",
+   "empresa": "Venoil Energía",
+   "lugar": "Mendoza",
+   "jornada": "Con viajes a los yacimientos",
+   "requisitos": [
+    "Estudios en administración, logística, hotelería o afines",
+    "Experiencia en servicios generales o contratos",
+    "Excel avanzado"
+   ],
+   "postular": "En el LinkedIn de Venoil Energía",
+   "source": "Publicado el 26/12 · Fuente: Comunicaciones Mineras, visto el 30/12",
+   "postular_nota": "El aviso no dice cuándo cierra: anotate pronto",
+   "bg": "vinedo_sanjuan",
+   "pose_height": 430
+  },
+  {
+   "type": "points",
+   "kicker": "PROYECTO MINERO EN SALTA · 8 Y 9 DE 10",
+   "title": "Auxiliar de logística y encargado/a de flota",
+   "bullets": [
+    {
+     "text": "Los dos piden secundario completo y 2 años de experiencia"
+    },
+    {
+     "text": "Auxiliar: llevar materiales y manejar 4x4 en montaña, con licencia B2"
+    },
+    {
+     "text": "Encargado/a: coordinar máquinas viales y camiones de riego"
+    },
+    {
+     "text": "Encargado/a: también piden certificado de cargas peligrosas"
+    },
+    {
+     "text": "Cierran el 22 de enero"
+    }
+   ],
+   "pose": "est_mochilera",
+   "pose_height": 370,
+   "bullet_size": 37,
+   "source": "Publicados el 24/12 · Randstad. En randstad.com.ar, buscá «Salta»",
+   "bg": "tren_puna"
+  },
+  {
+   "type": "job",
+   "pose": "est_lupa",
+   "kicker": "EN NEUQUÉN · 10 DE 10",
+   "puesto": "Pañolero/a",
+   "empresa": "Helmerich & Payne",
+   "lugar": "Neuquén",
+   "jornada": "Entrega y control de herramientas",
+   "requisitos": [
+    "Más de 3 años en puestos similares",
+    "Manejar autoelevador",
+    "Carnet de conducir categoría B"
+   ],
+   "postular": "En el LinkedIn de Helmerich & Payne",
+   "source": "Publicado el 22/12 · Fuente: Comunicaciones Mineras, visto el 30/12",
+   "postular_nota": "El aviso no dice cuándo cierra: anotate pronto",
+   "bg": "tablero_taller",
+   "pose_height": 420
+  },
+  {
+   "type": "points",
+   "kicker": "SIGUEN ABIERTOS EN SAN JUAN",
+   "title": "Y estos también te pueden servir",
+   "bullets": [
+    {
+     "text": "8/1: técnico/a electrónico/a"
+    },
+    {
+     "text": "15/1: ayudante de terreno y cortador/a de muestras"
+    },
+    {
+     "text": "21/1: riggers y operadores de hidrogrúa"
+    },
+    {
+     "text": "31/1: ingeniero/a de proyecto junior"
+    },
+    {
+     "text": "La fecha es el día en que cierra cada uno"
+    }
+   ],
+   "pose": "est_asombro",
+   "pose_height": 370,
+   "bullet_size": 39,
+   "source": "Fuente: Randstad, visto el 30/12. En randstad.com.ar, buscá «San Juan»",
+   "bg": "mina_sanjuan"
+  },
+  {
+   "type": "cta",
+   "pose": "est_diario",
+   "pose_height": 480,
+   "bubble": "¡Contame!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Cuál de estos es para vos?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos tu oficio y de dónde sos",
+    "Compartilo: a alguien le puede cambiar el año"
+   ],
+   "bg": "runa_vereda"
+  }
+ ],
+ "caption": "💼 10 trabajos recién publicados, del 22 al 30 de diciembre. ¡Dos salieron hoy!\n\n⛏️ SAN JUAN\n1. Supervisor/a de operaciones mina, Vicuña → linkedin.com/jobs/view/4504930034\n2. Analista de sistemas, Gualcamayo → convocatorias@minasargentinas.com\n\n🛒 SAN LUIS (27/2)\n3. Repositor/a → randstad.com.ar/trabajos/repositora-polivalente-importante-cadena_san-luis_47968725\n4. Preventista → randstad.com.ar/trabajos/preventista-importante-cadena_san-luis_47968728\n\n🧱 RÍO NEGRO, solo residentes (1/1)\n5. Ayudantes y oficiales para un hospital → trabajo.rionegro.gov.ar\n\n🔧 CHILE (31/12)\n6. Ingeniero/a de mantenimiento, Codelco → empleos.codelco.cl\n\n📋 MENDOZA\n7. Jefe/a de servicios generales → LinkedIn de Venoil Energía\n\n🚚 SALTA, proyecto minero (22/1)\n8. Auxiliar de logística → randstad.com.ar/trabajos/auxiliar-de-servicios-generales-y-logistica_salta_47951873\n9. Encargado/a de flota → randstad.com.ar/trabajos/encargadoa-de-flota-amarilla-y-riego-de-caminos_salta_47951871\n\n📦 NEUQUÉN\n10. Pañolero/a → LinkedIn de Helmerich & Payne\n\n📌 Entre paréntesis va el día de cierre. Si no figura, el aviso no lo dice: anotate cuanto antes.\n\n⚠️ Nunca pagues ni pases códigos por un trabajo. Pepa difunde avisos: no recibe CV.\n\n¿Qué trabajo buscás y de dónde sos? 👇\n\nFuentes: Randstad y Comunicaciones Mineras. Revisado el 30/12.\n\n#empleo #trabajo #SanJuan #Cuyo #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. 10 trabajos recién publicados. Dos salieron hoy, 30/12.",
+  "Pepa Minera. Supervisor/a de operaciones mina. Vicuña. San Juan · presencial. Publicado el 24/12. 10 años en minas a cielo abierto. 3 años como supervisor/a o líder. Saber de perforación, voladura y carga. En LinkedIn, buscá «Vicuña» y el puesto.",
+  "Pepa Minera. Analista de sistemas. Minas Argentinas, mina Gualcamayo. San Juan · viajás a la mina 1 o 2 veces por mes. Jornada completa. Título o carrera en sistemas. Experiencia semi senior. Programación full stack y SQL. CV a convocatorias@minasargentinas.com.",
+  "Pepa Minera. Repositores y preventistas en San Luis. Son para una cadena de supermercados. Secundario completo, con el analítico en mano. Repositor/a: 24 horas semanales, con reposición y limpieza. Preventista: experiencia en ventas, part time o full time. Empezás enseguida. Cierran el 27 de febrero.",
+  "Pepa Minera. Ayudantes y oficiales de obra. Servicio de Empleo Rionegrino. Sierra Grande, Río Negro. Obra del hospital Bianchi. Vivir en la provincia de Río Negro. Hay lugar para ayudantes y para oficiales especializados. En trabajo.rionegro.gov.ar, cargá tu CV.",
+  "Pepa Minera. Ingeniero/a de mantenimiento. Codelco · 2 vacantes. Calama, Chile. 7x7 · contrato indefinido. Ingeniería mecánica, eléctrica, industrial o afín. 5 años en mantenimiento minero. Licencia clase B con 2 años de antigüedad. En empleos.codelco.cl.",
+  "Pepa Minera. Jefe/a de servicios generales. Venoil Energía. Mendoza. Con viajes a los yacimientos. Estudios en administración, logística, hotelería o afines. Experiencia en servicios generales o contratos. Excel avanzado. En el LinkedIn de Venoil Energía.",
+  "Pepa Minera. Auxiliar de logística y encargado/a de flota. Los dos piden secundario completo y 2 años de experiencia. Auxiliar: llevar materiales y manejar 4x4 en montaña, con licencia B2. Encargado/a: coordinar máquinas viales y camiones de riego. Encargado/a: también piden certificado de cargas peligrosas. Cierran el 22 de enero.",
+  "Pepa Minera. Pañolero/a. Helmerich & Payne. Neuquén. Entrega y control de herramientas. Más de 3 años en puestos similares. Manejar autoelevador. Carnet de conducir categoría B. En el LinkedIn de Helmerich & Payne.",
+  "Pepa Minera. Y estos también te pueden servir. 8/1: técnico/a electrónico/a. 15/1: ayudante de terreno y cortador/a de muestras. 21/1: riggers y operadores de hidrogrúa. 31/1: ingeniero/a de proyecto junior. La fecha es el día en que cierra cada uno.",
+  "Pepa Minera. ¿Cuál de estos es para vos? Contanos tu oficio y de dónde sos. Compartilo: a alguien le puede cambiar el año."
+ ],
+ "fact_check": [
+  {
+   "claim": "Randstad: 5 avisos con fecha y cierre",
+   "status": "ok, leidos el 30/12",
+   "sources": [
+    "https://www.randstad.com.ar/trabajos/repositora-polivalente-importante-cadena_san-luis_47968725/",
+    "https://www.randstad.com.ar/trabajos/preventista-importante-cadena_san-luis_47968728/",
+    "https://www.randstad.com.ar/trabajos/preventista-importante-cadena_san-luis_47968729/",
+    "https://www.randstad.com.ar/trabajos/auxiliar-de-servicios-generales-y-logistica_salta_47951873/",
+    "https://www.randstad.com.ar/trabajos/encargadoa-de-flota-amarilla-y-riego-de-caminos_salta_47951871/"
+   ]
+  },
+  {
+   "claim": "Comunicaciones Mineras: 6 avisos",
+   "status": "ok, leidos el 30/12; portales finales sin abrir",
+   "sources": [
+    "https://comunicacionesmineras.com/empleos/vicuna-inicio-una-busqueda-de-supervisor-a-de-operaciones-mina",
+    "https://comunicacionesmineras.com/empleos/buscan-un-analista-en-sistemas-para-la-nueva-etapa-de-gualcamayo",
+    "https://comunicacionesmineras.com/empleos/busqueda-de-personal-para-obra-hospital-osvaldo-bianchi-de-rio-negro",
+    "https://comunicacionesmineras.com/empleos/codelco-busca-dos-ingenieros-as-de-mantenimiento-para-radomiro-tomic",
+    "https://comunicacionesmineras.com/empleos/venoil-busca-un-jefe-de-servicios-generales",
+    "https://comunicacionesmineras.com/empleos/helmerich-payne-busca-panolero-a-en-neuquen"
+   ]
+  },
+  {
+   "claim": "Descartado: planificador Catamarca (empresa sin nombre); tornero Mendoza (CV a Gmail)",
+   "status": "no se usa",
+   "sources": []
+  }
+ ],
+ "dropped": []
+}
