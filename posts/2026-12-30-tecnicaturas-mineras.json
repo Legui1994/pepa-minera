@@ -1,0 +1,307 @@
+{
+ "id": "2026-12-30-tecnicaturas-mineras",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_mochilera",
+   "pose_height": 610,
+   "pose_dx": 235,
+   "kicker": "SAN JUAN · ESTUDIO",
+   "title": [
+    "Estudiá *minería*",
+    "sin irte",
+    "de tu *pueblo*"
+   ],
+   "title_size": 112,
+   "sub": "3 carreras nuevas, de 2 años",
+   "background": "pueblo_carteles"
+  },
+  {
+   "type": "points",
+   "kicker": "LO PRINCIPAL",
+   "title": "Tres carreras nuevas para 2027",
+   "bullets": [
+    {
+     "text": "Operaciones de Mina, Topografía e Inteligencia Artificial para la Industria"
+    },
+    {
+     "text": "Son de la Universidad Nacional de San Juan"
+    },
+    {
+     "text": "Duran 2 años y se cursan a distancia"
+    },
+    {
+     "text": "Hay apoyo en aulas de tu departamento"
+    },
+    {
+     "text": "Hasta 25 estudiantes por departamento"
+    }
+   ],
+   "pose": "est_camina",
+   "pose_height": 460,
+   "bullet_size": 38,
+   "source": "Fuentes: Diario Huarpe, Tiempo de San Juan y Canal 13",
+   "bg": "runa_vereda"
+  },
+  {
+   "type": "points",
+   "kicker": "CARRERA 1",
+   "title": "Operaciones de Mina",
+   "bullets": [
+    {
+     "text": "Ayudás al ingeniero o a la ingeniera de minas en el trabajo diario"
+    },
+    {
+     "text": "Perforación, carga de explosivos y voladura"
+    },
+    {
+     "text": "Carga y transporte del mineral"
+    },
+    {
+     "text": "Cuidado de la calidad, el ambiente y la seguridad"
+    },
+    {
+     "text": "Informes técnicos"
+    }
+   ],
+   "pose": "est_radio",
+   "pose_height": 440,
+   "bullet_size": 39,
+   "source": "Fuente: UNSJ, Delegación Valles Sanjuaninos",
+   "bg": "voladura_pozos"
+  },
+  {
+   "type": "points",
+   "kicker": "CARRERA 2",
+   "title": "Topografía",
+   "bullets": [
+    {
+     "text": "Medís el terreno y ubicás cada cosa en el mapa"
+    },
+    {
+     "text": "Hace falta en las minas y en las obras"
+    },
+    {
+     "text": "Son 16 materias en 4 semestres, más prácticas y un trabajo final"
+    },
+    {
+     "text": "¿Ya trabajás de esto? La idea es que también puedas tener tu título"
+    }
+   ],
+   "pose": "est_topografa",
+   "pose_height": 460,
+   "bullet_size": 39,
+   "source": "Fuentes: Diario Huarpe y Diario El Zonda (diciembre)",
+   "bg": "mina_sanjuan"
+  },
+  {
+   "type": "points",
+   "kicker": "CARRERA 3",
+   "title": "Inteligencia Artificial para la Industria",
+   "bullets": [
+    {
+     "text": "No es aprender a charlar con un chat"
+    },
+    {
+     "text": "Es la inteligencia que va adentro de las máquinas"
+    },
+    {
+     "text": "Robots, equipos y procesos automáticos"
+    },
+    {
+     "text": "Sirve para la minería y para cualquier fábrica"
+    }
+   ],
+   "pose": "est_ia",
+   "pose_height": 450,
+   "bullet_size": 40,
+   "source": "Fuentes: Diario Huarpe y Canal 13 (diciembre)",
+   "bg": "sanjuan_2035"
+  },
+  {
+   "type": "timeline",
+   "kicker": "ANOTÁ LAS FECHAS",
+   "title": "No esperes al último día",
+   "events": [
+    {
+     "year": "28 DIC",
+     "title": "Abrió la inscripción",
+     "sub": "Es por internet"
+    },
+    {
+     "year": "1 FEB",
+     "title": "Empieza el curso de ingreso",
+     "sub": "¡Un día antes del cierre!"
+    },
+    {
+     "year": "2 FEB",
+     "title": "Último día para anotarte",
+     "sub": "Inclusive",
+     "highlight": true
+    },
+    {
+     "year": "22 MAR",
+     "title": "Empiezan las clases",
+     "sub": "A distancia, con tutorías"
+    }
+   ],
+   "pose": "est_fecha",
+   "pose_height": 360,
+   "source": "Fuentes: Diario Huarpe, Tiempo de San Juan y Canal 13",
+   "bg": "vinedo_sanjuan"
+  },
+  {
+   "type": "bars",
+   "kicker": "OJO CON EL CUPO",
+   "title": "¿Por qué conviene apurarse?",
+   "lead": "En las tecnicaturas mineras que ya dicta la UNSJ",
+   "bars": [
+    {
+     "name": "Interesados",
+     "value": 5000,
+     "label": "5.000",
+     "hl": true
+    },
+    {
+     "name": "Lugares",
+     "value": 250,
+     "label": "250"
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 220,
+   "pose": "est_asombro",
+   "pose_height": 350,
+   "source": "Fuente: balance 2026 de la UNSJ, en Diario Huarpe",
+   "bg": "estudio_noticias"
+  },
+  {
+   "type": "points",
+   "kicker": "PASO A PASO",
+   "title": "Cómo anotarte",
+   "bullets": [
+    {
+     "text": "Entrá a fi.unsj.edu.ar, la página de la Facultad de Ingeniería"
+    },
+    {
+     "text": "Buscá «Tecnicaturas» y elegí tu carrera"
+    },
+    {
+     "text": "Leé los requisitos y completá la inscripción"
+    },
+    {
+     "text": "Guardá el comprobante o sacale una foto"
+    },
+    {
+     "text": "Nadie te tiene que pedir plata por mensaje para darte un lugar",
+     "warn": true
+    }
+   ],
+   "pose": "est_espaldas",
+   "pose_height": 430,
+   "bullet_size": 39,
+   "source": "El enlace directo está en la descripción",
+   "bg": "runa_vereda"
+  },
+  {
+   "type": "points",
+   "kicker": "ANTES DE ANOTARTE",
+   "title": "Tres cosas para preguntar",
+   "bullets": [
+    {
+     "text": "¿Piden vivir en el departamento?"
+    },
+    {
+     "text": "¿Hay algo que pagar? Minería cubre las clases, pero no vimos que digan «gratis»"
+    },
+    {
+     "text": "¿Se puede entrar si debés materias del secundario?"
+    },
+    {
+     "text": "Tené a mano tu DNI y el certificado del secundario: suelen pedirlos"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 450,
+   "bullet_size": 39,
+   "source": "Las notas publicadas no aclaran estos puntos",
+   "bg": "living_casa"
+  },
+  {
+   "type": "cta",
+   "pose": "est_egresada",
+   "pose_height": 480,
+   "bubble": "¡Vos podés!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Cuál estudiarías vos?",
+   "wrap": 860,
+   "bullets": [
+    "Contame la carrera y de qué departamento sos",
+    "Mandale esto a quien quiere estudiar y no puede irse"
+   ],
+   "bg": "mina_sanjuan"
+  }
+ ],
+ "caption": "🎓 Estudiá minería sin irte de tu pueblo. San Juan suma 3 carreras universitarias nuevas para Calingasta, Iglesia, Jáchal y Sarmiento.\n\n📚 Cuáles son\n• Operaciones de Mina\n• Topografía\n• Inteligencia Artificial Aplicada a la Industria\n\n✅ Duran 2 años, son de la UNSJ y se cursan a distancia, con apoyo en aulas de cada departamento. Hay hasta 25 lugares por departamento.\n\n🗓️ Fechas\n• Inscripción: hasta el 2 de febrero inclusive\n• Curso de ingreso: empieza el 1 de febrero\n• Clases: desde el 22 de marzo\nAnotate antes de febrero, así no te perdés el comienzo.\n\n👉 Inscripción: fi.unsj.edu.ar/institucional/institucional/114\n\n📌 Preguntá en la Facultad si piden vivir en el departamento, si hay algo que pagar y qué papeles llevar. Las notas publicadas no lo aclaran.\n\n¿Cuál estudiarías vos? 👇 Y mandale esto a quien quiere estudiar y no puede irse 💛\n\nFuentes: UNSJ, Diario Huarpe, Tiempo de San Juan, Diario El Zonda y Canal 13.\n\n#SanJuan #Mineria #Estudiar #UNSJ #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Estudiá minería sin irte de tu pueblo. 3 carreras nuevas, de 2 años.",
+  "Pepa Minera. Tres carreras nuevas para 2027. Operaciones de Mina, Topografía e Inteligencia Artificial para la Industria. Son de la Universidad Nacional de San Juan. Duran 2 años y se cursan a distancia. Hay apoyo en aulas de tu departamento. Hasta 25 estudiantes por departamento.",
+  "Pepa Minera. Operaciones de Mina. Ayudás al ingeniero o a la ingeniera de minas en el trabajo diario. Perforación, carga de explosivos y voladura. Carga y transporte del mineral. Cuidado de la calidad, el ambiente y la seguridad. Informes técnicos.",
+  "Pepa Minera. Topografía. Medís el terreno y ubicás cada cosa en el mapa. Hace falta en las minas y en las obras. Son 16 materias en 4 semestres, más prácticas y un trabajo final. ¿Ya trabajás de esto? La idea es que también puedas tener tu título.",
+  "Pepa Minera. Inteligencia Artificial para la Industria. No es aprender a charlar con un chat. Es la inteligencia que va adentro de las máquinas. Robots, equipos y procesos automáticos. Sirve para la minería y para cualquier fábrica.",
+  "Pepa Minera. No esperes al último día. 28 DIC: Abrió la inscripción. Es por internet 1 FEB: Empieza el curso de ingreso. ¡Un día antes del cierre! 2 FEB: Último día para anotarte. Inclusive 22 MAR: Empiezan las clases. A distancia, con tutorías",
+  "Pepa Minera. ¿Por qué conviene apurarse? En las tecnicaturas mineras que ya dicta la UNSJ. Interesados: 5.000. Lugares: 250.",
+  "Pepa Minera. Cómo anotarte. Entrá a fi.unsj.edu.ar, la página de la Facultad de Ingeniería. Buscá «Tecnicaturas» y elegí tu carrera. Leé los requisitos y completá la inscripción. Guardá el comprobante o sacale una foto. Nadie te tiene que pedir plata por mensaje para darte un lugar.",
+  "Pepa Minera. Tres cosas para preguntar. ¿Piden vivir en el departamento? ¿Hay algo que pagar? Minería cubre las clases, pero no vimos que digan «gratis». ¿Se puede entrar si debés materias del secundario? Tené a mano tu DNI y el certificado del secundario: suelen pedirlos.",
+  "Pepa Minera. ¿Cuál estudiarías vos? Contame la carrera y de qué departamento sos. Mandale esto a quien quiere estudiar y no puede irse."
+ ],
+ "fact_check": [
+  {
+   "claim": "3 carreras, 2 anos, a distancia, 25 por departamento, fechas",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/san-juan-sumara-cinco-tecnicaturas-universitarias-en-departamentos-mineros-20261229224700",
+    "https://www.tiempodesanjuan.com/san-juan/san-juan-tendra-cinco-tecnicaturas-universitarias-en-departamentos-mineros-durante-2027_1798561799",
+    "https://www.diarioelzondasj.com.ar/locales/mineria-financiara-cinco-tecnicaturas-para-departamentos-de-san-juan-en-2027",
+    "https://www.canal13sanjuan.com/san-juan/san-juan-sumara-cinco-tecnicaturas-universitarias-en-departamentos-mineros-durante-2027_a6b33e6d181a76202179dc416"
+   ]
+  },
+  {
+   "claim": "Tareas de Operaciones de Mina",
+   "status": "por buscador: pagina de la UNSJ",
+   "sources": [
+    "https://www.vallessanjuaninos.unsj.edu.ar/institucional/institucional/163"
+   ]
+  },
+  {
+   "claim": "Topografia: 16 materias, titulo para quien ya trabaja; IA embebida",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/la-unsj-aprobo-dos-nuevas-carreras-a-distancia-vinculadas-a-la-mineria-20261251460",
+    "https://www.diarioelzondasj.com.ar/locales/la-unsj-sumo-dos-tecnicaturas-virtuales-orientadas-a-mineria-e-industria"
+   ]
+  },
+  {
+   "claim": "5.000 aspirantes para 250 vacantes",
+   "status": "una fuente, atribuido al balance de la UNSJ",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/san-juan-sumara-cinco-tecnicaturas-universitarias-en-departamentos-mineros-20261229224700"
+   ]
+  },
+  {
+   "claim": "Gratuidad y residencia",
+   "status": "no aclarado en las notas; se dice asi",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/san-juan-sumara-cinco-tecnicaturas-universitarias-en-departamentos-mineros-20261229224700",
+    "https://www.tiempodesanjuan.com/san-juan/san-juan-tendra-cinco-tecnicaturas-universitarias-en-departamentos-mineros-durante-2027_1798561799"
+   ]
+  }
+ ],
+ "dropped": []
+}

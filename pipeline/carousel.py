@@ -49,9 +49,11 @@ _poses = {}
 def pepa(name, height):
     """Pepa recortada (sin fondo blanco) con la altura pedida."""
     if name not in _poses:
-        rgb = np.array(Image.open(P(f'assets/poses/{name}.png')).convert('RGB'))
-        a = cutout_alpha(rgb)
-        im = Image.fromarray(np.dstack([rgb, a]), 'RGBA')
+        if name.startswith('est_'):   # poses de la Pepa 3D (pepa_estudia.py): ya vienen sin fondo
+            im = Image.open(P(f'assets/poses/{name}.png')).convert('RGBA')
+        else:
+            rgb = np.array(Image.open(P(f'assets/poses/{name}.png')).convert('RGB'))
+            im = Image.fromarray(np.dstack([rgb, cutout_alpha(rgb)]), 'RGBA')
         _poses[name] = im.crop(im.getbbox())
     im = _poses[name]
     return im.resize((round(im.width * height / im.height), height), Image.LANCZOS)
