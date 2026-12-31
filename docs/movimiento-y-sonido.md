@@ -29,6 +29,10 @@ Efectos extra en un guion: `"efectos": [[0.5, "roca"]]` dentro de una frase (0 a
 | mg-styles-15 (MIT) | 0 en las recetas | No instalada; ideas de ritmo |
 | HyperFrames (HeyGen, Apache-2.0) | 100/100, 85 avisos sin revisar uno por uno | No instalada: es para interfaces y apps |
 | MCP para Blender (GPL-3.0) | 100/100, 123 avisos (maneja claves de otros servicios y ejecuta código) | No instalada: además necesita Blender en una compu y rehacer a Pepa en 3D |
+| Humanizer (blader, MIT, 4440bf2) | 46/100: avisos por ejemplos de instalación en README y AGENTS, que no se copiaron. Skill leída entera | **Instalada**, adaptada al voseo en `pepa-textos` |
+| Marketing Skills (coreyhaines31, MIT, 47035bb) | De 53 partes se escaneó lo útil; `social`: 7/100 | **Instalada solo `social`** con 3 guías |
+| Social Media Skills (charlie947, MIT, 069809d) | 45/100: avisos en pruebas y perfiles, que no se copiaron. Casi todo es para LinkedIn o pide claves | **Instalado solo `hook-generator`** |
+| Remotion 4.0.553 (gratis para personas y equipos de hasta 3) | render: 12/100; markup y mapas: alerta alta, por mapas con claves. `ws` forzado a 8.23.4: npm audit en 0 | **En uso**: `carrusel_a_reel.py`; 5 guías sueltas de markup, sin mapas |
 
 ## Pepa con volumen (Blender, 28/12/2026)
 

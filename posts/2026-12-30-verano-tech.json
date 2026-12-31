@@ -18,7 +18,11 @@
    ],
    "title_size": 150,
    "sub": "Chicos de 9 a 18 años",
-   "background": "taller_robotica"
+   "background": "taller_robotica",
+   "reel": {
+    "foco": 88,
+    "dx": -20
+   }
   },
   {
    "type": "points",
@@ -72,7 +76,21 @@
    "pose_height": 420,
    "bullet_size": 40,
    "source": "Fuentes: Diario El Zonda y Diario Huarpe. La oferta puede cambiar según la sede",
-   "bg": "taller_robotica"
+   "bg": "taller_robotica",
+   "reel": {
+    "title": [
+     "Elegí el que",
+     "*más le guste"
+    ],
+    "items": [
+     "Robótica",
+     "Crear videojuegos",
+     "Impresión 3D",
+     "Realidad virtual"
+    ],
+    "foco": 5,
+    "fuente": "Fuentes: Diario El Zonda y Diario Huarpe"
+   }
   },
   {
    "type": "points",
@@ -96,7 +114,18 @@
    "pose_height": 430,
    "bullet_size": 40,
    "source": "Fuente: Diario El Zonda · la última es opinión de Pepa",
-   "bg": "barriletes_plaza"
+   "bg": "barriletes_plaza",
+   "reel": {
+    "title": [
+     "También arman",
+     "*un avión"
+    ],
+    "items": [
+     "Es el taller de aeromodelismo",
+     "Al final, compiten con sus aviones"
+    ],
+    "fuente": "Fuente: Diario El Zonda"
+   }
   },
   {
    "type": "points",
@@ -123,7 +152,20 @@
    "pose_height": 400,
    "bullet_size": 39,
    "source": "Fuentes: Diario El Zonda y Diario Huarpe",
-   "bg": "pueblo_carteles"
+   "bg": "pueblo_carteles",
+   "reel": {
+    "title": [
+     "Capital y",
+     "*6 departamentos"
+    ],
+    "items": [
+     "Iglesia, Jáchal y Calingasta",
+     "Valle Fértil, Ullum y Sarmiento"
+    ],
+    "fuente": "Fuentes: Diario El Zonda y Diario Huarpe. Consultá la sede",
+    "foco": 0,
+    "dx": 190
+   }
   },
   {
    "type": "points",
@@ -175,7 +217,13 @@
    "pose": "est_sistemas",
    "pose_height": 400,
    "source": "Fuentes: Diario El Zonda y Diario Huarpe",
-   "bg": "living_casa"
+   "bg": "living_casa",
+   "reel": {
+    "title": [
+     "Anotate por",
+     "*internet"
+    ]
+   }
   },
   {
    "type": "cta",
@@ -190,7 +238,17 @@
     "Etiquetá a esa mamá o papá que tiene que saberlo",
     "Guardalo: empieza el 11 de enero"
    ],
-   "bg": "taller_robotica"
+   "bg": "taller_robotica",
+   "reel": {
+    "title": [
+     "¿Qué taller",
+     "*elegirían?"
+    ],
+    "items": [
+     "Etiquetá a esa mamá o papá",
+     "Seguí a Pepa Minera"
+    ]
+   }
   }
  ],
  "caption": "🤖 Robótica, videojuegos e impresión 3D, gratis, para chicos de 9 a 18 años. ¡Ya se pueden anotar en Verano Tech 2027!\n\n📅 Del 11 de enero al 12 de febrero, de lunes a viernes, a la mañana o a la tarde.\n\n🎮 QUÉ PUEDEN APRENDER\n• Robótica, también con inteligencia artificial\n• Crear videojuegos\n• Impresión 3D\n• Aeromodelismo\n• Dibujo digital\n• Realidad virtual y aumentada\n\n📍 DÓNDE\n• Capital: CECI (Ignacio de la Roza y Catamarca) y Centro Tecnológico de Educación (Las Heras y Alberdi)\n• Iglesia, Jáchal, Calingasta, Valle Fértil, Ullum y Sarmiento\n\n⭐ En Sarmiento hay 200 lugares: en el CIC de Los Berros y en el Punto Digital de Media Agua.\n\n📲 CÓMO ANOTARSE\nEntrá a cecisanjuan.gob.ar y buscá Verano Tech.\n\n📌 Los talleres y los turnos pueden cambiar según la sede. Confirmalo al anotarte.\n\n🏆 El 12 de febrero cierran con una competencia, y los chicos muestran sus robots y aviones.\n\n¿Qué taller elegirían tus hijos? Contanos 👇\n\nFuentes: Diario El Zonda, Diario Huarpe y El Monterizo. Revisado el 30/12.\n\n#SanJuan #VeranoTech #robotica #chicos #PepaMinera",
