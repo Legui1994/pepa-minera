@@ -1,0 +1,303 @@
+[
+ {
+  "fecha": "2027-01-01",
+  "que": "Año Nuevo",
+  "estado": "fija",
+  "idea": "¿Trabajás hoy? Cómo se paga el feriado",
+  "anticipo": 2
+ },
+ {
+  "fecha": "2027-01-03",
+  "que": "70ª Cabalgata Doble Difunta Correa",
+  "estado": "a confirmar",
+  "idea": "La historia de la devoción, contada con respeto",
+  "anticipo": 3
+ },
+ {
+  "fecha": "2027-01-05",
+  "hasta": "2027-01-06",
+  "que": "Noche de Reyes",
+  "estado": "fija",
+  "idea": "Video de Pepita: «Queridos Reyes»",
+  "anticipo": 5
+ },
+ {
+  "fecha": "2027-01-08",
+  "que": "Cierra el aviso de técnico/a electrónico/a (Randstad)",
+  "estado": "confirmada",
+  "idea": "Últimos días para anotarse",
+  "anticipo": 4
+ },
+ {
+  "fecha": "2027-01-11",
+  "hasta": "2027-02-12",
+  "que": "Empieza Verano Tech",
+  "estado": "confirmada",
+  "idea": "Reel de robótica: ya está hecho",
+  "anticipo": 10,
+  "fuente": "Diario El Zonda y Diario Huarpe"
+ },
+ {
+  "fecha": "2027-01-15",
+  "que": "Terremoto de San Juan de 1944",
+  "estado": "fija",
+  "idea": "Cómo cambió la forma de construir y qué hacer en un sismo. Tono serio",
+  "anticipo": 10
+ },
+ {
+  "fecha": "2027-01-15",
+  "que": "Cierran ayudante de terreno y cortador/a de muestras (Randstad)",
+  "estado": "confirmada",
+  "idea": "Repaso de avisos que cierran esta semana",
+  "anticipo": 4
+ },
+ {
+  "fecha": "2027-01-21",
+  "que": "Cierra hidrogrúa y riggers (Randstad)",
+  "estado": "confirmada",
+  "idea": "Qué hace un rigger y cómo se certifica",
+  "anticipo": 5
+ },
+ {
+  "fecha": "2027-01-31",
+  "que": "Cierra ingeniero/a de proyecto junior (Randstad)",
+  "estado": "confirmada",
+  "idea": "Avisos para recién recibidos",
+  "anticipo": 5
+ },
+ {
+  "fecha": "2027-02-02",
+  "que": "Cierra la inscripción a las tecnicaturas mineras de la UNSJ",
+  "estado": "confirmada",
+  "idea": "Últimos días: 2 años, a distancia",
+  "anticipo": 10
+ },
+ {
+  "fecha": "2027-02-08",
+  "hasta": "2027-02-09",
+  "que": "Feriados de Carnaval",
+  "estado": "fija",
+  "idea": "Qué abre, quién trabaja y cómo se paga",
+  "anticipo": 7
+ },
+ {
+  "fecha": "2027-02-15",
+  "que": "Nace Domingo Faustino Sarmiento (1811)",
+  "estado": "fija",
+  "idea": "Sarmiento y la minería: datos que casi nadie cuenta. Verificar cada uno",
+  "anticipo": 10
+ },
+ {
+  "fecha": "2027-02-20",
+  "hasta": "2027-03-03",
+  "que": "Vuelta al cole: útiles y guardapolvo",
+  "estado": "a confirmar",
+  "idea": "Dónde conseguir ayuda y precios comparados",
+  "anticipo": 10
+ },
+ {
+  "fecha": "2027-02-26",
+  "que": "Último día del descuento del IPV",
+  "estado": "a confirmar",
+  "idea": "Cuánto ahorrás si pagás el año entero",
+  "anticipo": 7
+ },
+ {
+  "fecha": "2027-02-27",
+  "hasta": "2027-03-07",
+  "que": "Fiesta de la Vendimia de Mendoza; acto central el sábado 6 de marzo",
+  "estado": "confirmada",
+  "idea": "Trabajos de cosecha y qué se paga",
+  "anticipo": 14,
+  "fuente": "argentina.travel y El Sol"
+ },
+ {
+  "fecha": "2027-03-01",
+  "hasta": "2027-03-03",
+  "que": "Inicio de clases en San Juan (secundaria figura el 3 de marzo)",
+  "estado": "a confirmar",
+  "idea": "Calendario escolar en una lámina",
+  "anticipo": 10
+ },
+ {
+  "fecha": "2027-03-08",
+  "que": "Día de la Mujer",
+  "estado": "fija",
+  "idea": "Mujeres que trabajan en la mina: oficios y cursos",
+  "anticipo": 14
+ },
+ {
+  "fecha": "2027-03-24",
+  "que": "Día de la Memoria (feriado)",
+  "estado": "fija",
+  "idea": "Aviso de feriado, sobrio",
+  "anticipo": 5
+ },
+ {
+  "fecha": "2027-03-25",
+  "hasta": "2027-03-28",
+  "que": "Semana Santa",
+  "estado": "fija",
+  "idea": "Adónde ir en San Juan y qué abre",
+  "anticipo": 12
+ },
+ {
+  "fecha": "2027-03-31",
+  "que": "Vence la Libreta AUH 2026",
+  "estado": "confirmada",
+  "idea": "Quedan 15 días, quedan 3, último día",
+  "anticipo": 16,
+  "fuente": "Resolución 348/2026"
+ },
+ {
+  "fecha": "2027-04-02",
+  "que": "Día del Veterano de Malvinas (feriado)",
+  "estado": "fija",
+  "idea": "Sanjuaninos en Malvinas. Tono serio",
+  "anticipo": 10
+ },
+ {
+  "fecha": "2027-05-01",
+  "que": "Día del Trabajador",
+  "estado": "fija",
+  "idea": "Los oficios que mueven a San Juan",
+  "anticipo": 10
+ },
+ {
+  "fecha": "2027-05-07",
+  "que": "Día de la Minería",
+  "estado": "fija",
+  "idea": "LA fecha de Pepa: video especial con la familia entera",
+  "anticipo": 25,
+  "fuente": "Casa Rosada"
+ },
+ {
+  "fecha": "2027-05-25",
+  "que": "Feriado del 25 de Mayo",
+  "estado": "fija",
+  "idea": "Locro de los mineros en altura",
+  "anticipo": 7
+ },
+ {
+  "fecha": "2027-06-13",
+  "que": "Aniversario de la fundación de San Juan (1562)",
+  "estado": "fija",
+  "idea": "San Juan ayer y hoy",
+  "anticipo": 14
+ },
+ {
+  "fecha": "2027-06-20",
+  "que": "Día del Padre y Día de la Bandera",
+  "estado": "fija",
+  "idea": "Papás que trabajan 14x14: mensajes de sus hijos",
+  "anticipo": 14
+ },
+ {
+  "fecha": "2027-06-21",
+  "que": "Feriado por Güemes, si se confirma el traslado",
+  "estado": "a confirmar",
+  "idea": "Fin de semana largo: ¿se trabaja?",
+  "anticipo": 7
+ },
+ {
+  "fecha": "2027-07-09",
+  "que": "Día de la Independencia (feriado)",
+  "estado": "fija",
+  "idea": "Cómo se paga el feriado",
+  "anticipo": 5
+ },
+ {
+  "fecha": "2027-07-05",
+  "hasta": "2027-07-30",
+  "que": "Vacaciones de invierno en San Juan",
+  "estado": "a confirmar",
+  "idea": "Planes gratis con chicos",
+  "anticipo": 10
+ },
+ {
+  "fecha": "2027-08-10",
+  "que": "Día del Minero en Chile (San Lorenzo)",
+  "estado": "a confirmar",
+  "idea": "Saludo a los mineros chilenos",
+  "anticipo": 12
+ },
+ {
+  "fecha": "2027-08-15",
+  "que": "Día del Niño",
+  "estado": "fija",
+  "idea": "Pepita enseña a armar un volcán",
+  "anticipo": 10
+ },
+ {
+  "fecha": "2027-08-16",
+  "que": "Feriado por San Martín, si se confirma el traslado",
+  "estado": "a confirmar",
+  "idea": "El Cruce de los Andes pasó por San Juan",
+  "anticipo": 10
+ },
+ {
+  "fecha": "2027-10-11",
+  "que": "Feriado de octubre, si se confirma el traslado",
+  "estado": "a confirmar",
+  "idea": "Escapadas cortas",
+  "anticipo": 7
+ },
+ {
+  "fecha": "2027-10-17",
+  "que": "Día de la Madre",
+  "estado": "fija",
+  "idea": "Mamás mineras y mamás que esperan",
+  "anticipo": 14
+ },
+ {
+  "fecha": "2027-10-28",
+  "que": "Día del Trabajador Minero",
+  "estado": "fija",
+  "idea": "Homenaje con historias reales y permiso de cada persona",
+  "anticipo": 21,
+  "fuente": "Gobierno de Río Negro; recuerda la fundación de AOMA"
+ },
+ {
+  "fecha": "2027-11-10",
+  "que": "Día de la Tradición y fiesta de Jáchal",
+  "estado": "a confirmar",
+  "idea": "Agenda de Jáchal y trabajo de temporada",
+  "anticipo": 14
+ },
+ {
+  "fecha": "2027-11-18",
+  "hasta": "2027-11-28",
+  "que": "Fiesta Nacional del Sol (en 2025 fue del 20 al 22)",
+  "estado": "a confirmar",
+  "idea": "Entradas, transporte y trabajos temporales",
+  "anticipo": 21
+ },
+ {
+  "fecha": "2027-11-23",
+  "que": "Terremoto de Caucete de 1977",
+  "estado": "fija",
+  "idea": "Mochila de emergencia. Tono serio",
+  "anticipo": 10
+ },
+ {
+  "fecha": "2027-12-04",
+  "que": "Santa Bárbara, patrona de los mineros",
+  "estado": "a confirmar",
+  "idea": "La historia de la santa y el casco",
+  "anticipo": 10
+ },
+ {
+  "fecha": "2027-12-08",
+  "que": "Inmaculada Concepción (feriado)",
+  "estado": "fija",
+  "idea": "¿Se trabaja?",
+  "anticipo": 5
+ },
+ {
+  "fecha": "2027-12-25",
+  "que": "Navidad",
+  "estado": "fija",
+  "idea": "Navidad arriba de la montaña",
+  "anticipo": 15
+ }
+]
