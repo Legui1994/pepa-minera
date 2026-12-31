@@ -1,0 +1,187 @@
+{
+ "id": "2026-12-31-horarios",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_reloj",
+   "pose_height": 560,
+   "pose_dx": 170,
+   "kicker": "SAN JUAN · HOY 31/12",
+   "title": [
+    "Hoy cierra",
+    "*temprano*"
+   ],
+   "title_size": 140,
+   "sub": "Nafta, compras y colectivos",
+   "background": "nafta_cerrado"
+  },
+  {
+   "type": "timeline",
+   "kicker": "NAFTA",
+   "title": "Cargá antes de las 22",
+   "events": [
+    {
+     "year": "HASTA 22",
+     "title": "Podés cargar",
+     "sub": "No lo dejes para último momento"
+    },
+    {
+     "year": "22 A 6",
+     "title": "No hay nafta",
+     "sub": "Solo ambulancias, patrulleros y bomberos",
+     "highlight": true
+    },
+    {
+     "year": "DESDE 6",
+     "title": "Vuelven a atender",
+     "sub": "El viernes a la mañana"
+    }
+   ],
+   "pose": "est_mecanica",
+   "pose_height": 390,
+   "source": "Fuentes: Tiempo de San Juan y 0264 Noticias (31/12)",
+   "bg": "nafta_noche"
+  },
+  {
+   "type": "versus",
+   "kicker": "COMPRAS",
+   "title": "¿Te falta algo para la mesa?",
+   "left": {
+    "title": "Hoy, jueves",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Comercios: de 9 a 17",
+     "Shoppings: hasta 15:30 o 16",
+     "Súper: cada uno pone su horario"
+    ]
+   },
+   "right": {
+    "title": "Mañana, viernes",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "Comercios: cerrados",
+     "Súper: la mayoría, cerrados",
+     "Farmacias: solo las de turno"
+    ]
+   },
+   "pose": "est_almacen",
+   "pose_height": 380,
+   "source": "Fuentes: Tiempo de San Juan y 0264 Noticias (31/12)",
+   "verdict": "Hoy es el día para comprar",
+   "bg": "gondola_super"
+  },
+  {
+   "type": "timeline",
+   "kicker": "COLECTIVOS",
+   "title": "¿Volvés en la RedTulum?",
+   "events": [
+    {
+     "year": "HOY",
+     "title": "Andan como un sábado",
+     "sub": "Fijate a qué hora sale el último"
+    },
+    {
+     "year": "MADRUGADA",
+     "title": "No hay colectivos",
+     "sub": "Arreglá la vuelta antes de salir",
+     "highlight": true
+    },
+    {
+     "year": "MAÑANA",
+     "title": "De 8 a 23",
+     "sub": "Con menos frecuencia"
+    }
+   ],
+   "pose": "est_camina",
+   "pose_height": 400,
+   "source": "Fuentes: Diario Huarpe y Diario El Zonda",
+   "bg": "colectivo_tarde"
+  },
+  {
+   "type": "points",
+   "kicker": "BANCOS Y TRÁMITES",
+   "title": "Qué abre y qué no",
+   "bullets": [
+    {
+     "text": "Bancos: cerrados hoy y mañana"
+    },
+    {
+     "text": "Cajeros, home banking y billeteras: funcionan"
+    },
+    {
+     "text": "Oficinas públicas: sin atención"
+    },
+    {
+     "text": "Hospitales: atienden las guardias"
+    },
+    {
+     "text": "Luz y agua: siguen los reclamos urgentes"
+    }
+   ],
+   "pose": "est_jefa",
+   "pose_height": 410,
+   "bullet_size": 40,
+   "source": "Fuentes: Tiempo de San Juan y 0264 Noticias (31/12)",
+   "bg": "navidad_calle"
+  },
+  {
+   "type": "cta",
+   "pose": "est_festeja",
+   "pose_height": 440,
+   "bubble": "¡Dale que llegás!",
+   "bubble_dy": 60,
+   "kicker": "PASALO YA",
+   "title": "Mandáselo a quien deja todo para el final",
+   "wrap": 860,
+   "bullets": [
+    "¿Vas a brindar? No manejes: dejá resuelta la vuelta",
+    "¿Qué te falta comprar? Contame"
+   ],
+   "bg": "noche_cohetes"
+  }
+ ],
+ "caption": "⏰ ¡Hoy cierra todo temprano! Mirá los horarios de Año Nuevo en San Juan.\n\n⛽ NAFTA\nNo se carga desde las 22 de hoy hasta las 6 de mañana.\n\n🛒 COMPRAS\n• Comercios: hoy de 9 a 17. Mañana, cerrados\n• Shoppings: hoy cierran entre las 15:30 y las 16\n• Supermercados: cada uno pone su horario. Mañana, la mayoría no abre\n\n🚌 COLECTIVOS\n• Hoy: como un sábado\n• Esta madrugada: no hay\n• Mañana: de 8 a 23\n\n🏦 BANCOS Y OFICINAS PÚBLICAS\nCerrados hoy y mañana. Los cajeros y las billeteras virtuales funcionan.\n\n🏥 Los hospitales atienden las guardias. Las farmacias, por turno.\n\n🥂 Si vas a brindar, no manejes. Como de madrugada no hay colectivos, arreglá la vuelta antes de salir.\n\nMandáselo a esa persona que deja todo para el final 😅\n\n¡Felices fiestas! 💛\n\nFuentes: Tiempo de San Juan, 0264 Noticias, Diario Huarpe y Diario El Zonda. Revisado el 31/12.\n\n#SanJuan #AñoNuevo #RedTulum #Nafta #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Hoy cierra temprano. Nafta, compras y colectivos.",
+  "Pepa Minera. Cargá antes de las 22. HASTA 22: Podés cargar. No lo dejes para último momento 22 A 6: No hay nafta. Solo ambulancias, patrulleros y bomberos DESDE 6: Vuelven a atender. El viernes a la mañana",
+  "Pepa Minera. ¿Te falta algo para la mesa? Hoy, jueves: Comercios: de 9 a 17, Shoppings: hasta 15:30 o 16, Súper: cada uno pone su horario. Mañana, viernes: Comercios: cerrados, Súper: la mayoría, cerrados, Farmacias: solo las de turno.",
+  "Pepa Minera. ¿Volvés en la RedTulum? HOY: Andan como un sábado. Fijate a qué hora sale el último MADRUGADA: No hay colectivos. Arreglá la vuelta antes de salir MAÑANA: De 8 a 23. Con menos frecuencia",
+  "Pepa Minera. Qué abre y qué no. Bancos: cerrados hoy y mañana. Cajeros, home banking y billeteras: funcionan. Oficinas públicas: sin atención. Hospitales: atienden las guardias. Luz y agua: siguen los reclamos urgentes.",
+  "Pepa Minera. Mandáselo a quien deja todo para el final. ¿Vas a brindar? No manejes: dejá resuelta la vuelta. ¿Qué te falta comprar? Contame."
+ ],
+ "fact_check": [
+  {
+   "claim": "Nafta 22 a 6, comercios, bancos",
+   "status": "ok, dos medios",
+   "sources": [
+    "https://www.tiempodesanjuan.com/san-juan/ano-nuevo-en-san-juan-el-cronograma-completo-de-servicios-colectivos-y-comercios-para-despedir-el-2026_1798720261",
+    "https://www.0264noticias.com.ar/noticias/2026/12/31/122808-ano-nuevo-en-san-juan-como-funcionaran-los-servicios-y-que-pasara-con-el-transporte-y-los-comercios"
+   ]
+  },
+  {
+   "claim": "Colectivos",
+   "status": "ok, tres medios",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/asi-funcionaran-los-colectivos-este-31-de-diciembre-y-1-de-enero-en-san-juan-20261231083300",
+    "https://www.tiempodesanjuan.com/san-juan/ano-nuevo-en-san-juan-el-cronograma-completo-de-servicios-colectivos-y-comercios-para-despedir-el-2026_1798720261",
+    "https://www.diarioelzondasj.com.ar/locales/red-tulum-fijo-horarios-especiales-para-el-31-y-el-1-de-enero"
+   ]
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-31-silla-vacia",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_espera",
+   "pose_height": 410,
+   "pose_dx": 318,
+   "kicker": "ESTA NOCHE, A LAS 12",
+   "title": [
+    "Una silla",
+    "*vacía*"
+   ],
+   "title_size": 150,
+   "sub": "Por quienes están lejos",
+   "background": "mesa_ano_nuevo"
+  },
+  {
+   "type": "points",
+   "kicker": "EN CASA",
+   "title": "Se nota quién falta",
+   "bullets": [
+    {
+     "text": "El plato está puesto igual"
+    },
+    {
+     "text": "Alguien mira el celular a cada rato"
+    },
+    {
+     "text": "Los chicos preguntan cuántos días faltan"
+    },
+    {
+     "text": "Y a las 12, el primer brindis es para quien no está"
+    }
+   ],
+   "pose": "est_espaldas",
+   "pose_height": 420,
+   "bullet_size": 42,
+   "source": "Escenas de Pepa, inspiradas en familias que viven con turnos",
+   "bg": "mesa_casa"
+  },
+  {
+   "type": "points",
+   "kicker": "ARRIBA",
+   "title": "También es Año Nuevo",
+   "bullets": [
+    {
+     "text": "La mesa se comparte con el turno"
+    },
+    {
+     "text": "Alguien cocina para todos"
+    },
+    {
+     "text": "Cada uno busca señal para llamar a su casa"
+    },
+    {
+     "text": "Mañana hay que trabajar, pero hoy se abrazan igual"
+    }
+   ],
+   "pose": "est_radio",
+   "pose_height": 420,
+   "bullet_size": 42,
+   "source": "Escenas de Pepa, inspiradas en familias que viven con turnos",
+   "bg": "comedor_navidad"
+  },
+  {
+   "type": "points",
+   "kicker": "NO SOLO EN LA MINA",
+   "title": "Esta noche también trabajan",
+   "bullets": [
+    {
+     "text": "Quienes cuidan en hospitales y geriátricos"
+    },
+    {
+     "text": "Bomberos, policías y rescatistas"
+    },
+    {
+     "text": "Choferes que pasan las 12 en la ruta"
+    },
+    {
+     "text": "Serenos, mozos y quienes cocinan para otros"
+    }
+   ],
+   "pose": "est_camina",
+   "pose_height": 410,
+   "bullet_size": 42,
+   "source": "A cada persona que hoy trabaja: gracias",
+   "bg": "noche_cohetes"
+  },
+  {
+   "type": "points",
+   "kicker": "HAY OTRAS SILLAS",
+   "title": "Y si esa persona ya no vuelve",
+   "bullets": [
+    {
+     "text": "No hace falta estar bien porque es fiesta"
+    },
+    {
+     "text": "Nombrala, contá una historia, poné su canción"
+    },
+    {
+     "text": "Si te pesa, avisale a alguien de confianza"
+    },
+    {
+     "text": "Esta noche también brindamos por ella"
+    }
+   ],
+   "pose": "est_espera",
+   "pose_height": 410,
+   "bullet_size": 41,
+   "source": "Un abrazo de Pepa",
+   "bg": "campamento_noche"
+  },
+  {
+   "type": "points",
+   "kicker": "PARA HACER HOY",
+   "title": "Tres gestos que llegan lejos",
+   "bullets": [
+    {
+     "text": "Mandale un audio antes de las 12: después cuesta la señal"
+    },
+    {
+     "text": "Sacale una foto a la mesa, con su lugar puesto"
+    },
+    {
+     "text": "Guardale algo rico para cuando baje"
+    }
+   ],
+   "pose": "est_mochilera",
+   "pose_height": 440,
+   "bullet_size": 42,
+   "source": "Consejos de Pepa",
+   "bg": "mina_noche"
+  },
+  {
+   "type": "cta",
+   "pose": "est_brinda",
+   "pose_height": 440,
+   "bubble": "¡Feliz 2027!",
+   "bubble_dy": 60,
+   "kicker": "TE LEO",
+   "title": "¿A quién le mandás un abrazo?",
+   "wrap": 860,
+   "bullets": [
+    "Escribilo acá abajo",
+    "Y pasáselo, para que lo lea antes de las 12"
+   ],
+   "bg": "noche_cohetes"
+  }
+ ],
+ "caption": "🥂 Esta noche, en muchas casas de San Juan va a haber una silla vacía.\n\nEs la de quien está arriba, en la mina, a tantos kilómetros de su mesa. La de quien hoy cuida a otros en un hospital. La de quien maneja, cocina o vigila mientras los demás brindan.\n\nY también está la silla de quienes ya no vuelven. Por ellos también levantamos la copa 💛\n\n📱 Si tenés a alguien lejos, mandale un audio antes de las 12. Sacale una foto a la mesa con su lugar puesto. Y guardale algo rico para cuando baje.\n\nA cada persona que hoy trabaja: gracias. Y a quienes esperan en casa: fuerza, que falta menos.\n\n¿A quién le mandás un abrazo esta noche? Escribilo acá 👇\n\n¡Feliz 2027, familia minera! ⛏️✨\n\n#AñoNuevo #FamiliaMinera #SanJuan #Mineria #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Una silla vacía. Por quienes están lejos.",
+  "Pepa Minera. Se nota quién falta. El plato está puesto igual. Alguien mira el celular a cada rato. Los chicos preguntan cuántos días faltan. Y a las 12, el primer brindis es para quien no está.",
+  "Pepa Minera. También es Año Nuevo. La mesa se comparte con el turno. Alguien cocina para todos. Cada uno busca señal para llamar a su casa. Mañana hay que trabajar, pero hoy se abrazan igual.",
+  "Pepa Minera. Esta noche también trabajan. Quienes cuidan en hospitales y geriátricos. Bomberos, policías y rescatistas. Choferes que pasan las 12 en la ruta. Serenos, mozos y quienes cocinan para otros.",
+  "Pepa Minera. Y si esa persona ya no vuelve. No hace falta estar bien porque es fiesta. Nombrala, contá una historia, poné su canción. Si te pesa, avisale a alguien de confianza. Esta noche también brindamos por ella.",
+  "Pepa Minera. Tres gestos que llegan lejos. Mandale un audio antes de las 12: después cuesta la señal. Sacale una foto a la mesa, con su lugar puesto. Guardale algo rico para cuando baje.",
+  "Pepa Minera. ¿A quién le mandás un abrazo? Escribilo acá abajo. Y pasáselo, para que lo lea antes de las 12."
+ ],
+ "fact_check": [
+  {
+   "claim": "Escenas",
+   "status": "relato propio, sin datos ni personas reales",
+   "sources": []
+  }
+ ],
+ "dropped": []
+}
