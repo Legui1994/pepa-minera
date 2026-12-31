@@ -106,6 +106,10 @@ def libreta():
     e = vacio('libreta'); im = Image.new('RGB', (720, 940), TEAL); d = ImageDraw.Draw(im); d.rounded_rectangle((44, 40, 676, 900), 30, outline=CREMA, width=12); d.text((360, 150), 'LIBRETA', font=ft(128), fill=CREMA, anchor='mm'); d.text((360, 280), 'AUH', font=ft(150), fill=ORO, anchor='mm')
     d.ellipse((190, 400, 530, 740), fill=CREMA, outline=INK, width=12); d.rounded_rectangle((322, 450, 398, 690), 10, fill=ROJO_M); d.rounded_rectangle((240, 532, 480, 608), 10, fill=ROJO_M); [d.rounded_rectangle((150, y, 570, y + 24), 10, fill=CREMA) for y in (782, 830)]
     caja(e, 1.12, 1.46, .16, (252, 242, 214), (.03, 0, -.02), None, .035, 'hojas'); caja(e, 1.14, 1.50, .05, TEAL, (0, 0, .09), im, .03, 'libreta'); return e
+def guia():   # la guía en PDF «Tu primer CV minero», como librito
+    e = vacio('guia'); im = Image.new('RGB', (720, 940), (38, 88, 128)); d = ImageDraw.Draw(im); d.polygon([(0, 700), (170, 520), (290, 640), (470, 450), (720, 690), (720, 940), (0, 940)], fill=(186, 104, 60)); d.polygon([(400, 524), (470, 450), (548, 524), (500, 512), (462, 540)], fill=CREMA)
+    d.text((360, 130), 'TU PRIMER', font=ft(116), fill=CREMA, anchor='mm', stroke_width=9, stroke_fill=INK); d.text((360, 330), 'CV', font=ft(300), fill=ORO, anchor='mm', stroke_width=14, stroke_fill=INK)
+    caja(e, 1.12, 1.46, .16, (252, 242, 214), (.03, 0, -.02), None, .035, 'hojas'); caja(e, 1.14, 1.50, .05, (38, 88, 128), (0, 0, .09), im, .03, 'guia'); return e
 def celu():
     e = vacio('celu'); im = Image.new('RGB', (560, 1040), (246, 240, 222)); d = ImageDraw.Draw(im); d.rectangle((0, 0, 560, 190), fill=(34, 92, 150)); d.text((280, 100), 'HIJOS', font=ft(128), fill=CREMA, anchor='mm')
     for i, y in enumerate((290, 470, 650)): d.rounded_rectangle((44, y - 66, 516, y + 66), 26, fill=(255, 255, 248), outline=INK, width=9); d.ellipse((70, y - 40, 150, y + 40), fill=TEAL, outline=INK, width=8); d.line([(90, y), (106, y + 18), (134, y - 18)], fill=CREMA, width=13, joint='curve'); d.rounded_rectangle((180, y - 14, 470 - i * 44, y + 14), 10, fill=(120, 132, 140))
@@ -128,7 +132,7 @@ def robot():   # robotito amigo, saluda con pinza
     for P, s in (([(-.54, 1.26, 0), (-.84, 1.10, .06), (-.92, .78, .16)], -1), ([(.54, 1.26, 0), (.88, 1.32, .06), (1.04, 1.74, .10)], 1)):
         tubo(e, P, .085, PLATA, 'brazo'); x, y, z = P[-1]; k = s; o = bola(NOCHE, .13, e); o.location = P3.Bl((x, y, z)); [tubo(e, [(x, y + k * .06, z), (x + u * .17, y + k * .18, z), (x + u * .13, y + k * .36, z)], .06, ORO, 'pinza', .026) for u in (-1, 1)]
     return e
-MANO = dict(diploma=diploma, handy=handy, tablet=tablet, calendario=calendario, lupa=lupa, rollo=rollo, diario=diario, cajon=cajon, cuchara=cuchara, llave=llave, notebook=notebook, planilla=planilla, marzo=marzo, lib_auh=libreta, celu=celu, avion=avion, joystick=joystick); SUELO = dict(teodolito=teodolito, robot=robot); CUERPO = dict(mochila=mochila, birrete=birrete)
+MANO = dict(diploma=diploma, handy=handy, tablet=tablet, calendario=calendario, lupa=lupa, rollo=rollo, diario=diario, cajon=cajon, cuchara=cuchara, llave=llave, notebook=notebook, planilla=planilla, marzo=marzo, lib_auh=libreta, celu=celu, guia=guia, avion=avion, joystick=joystick); SUELO = dict(teodolito=teodolito, robot=robot); CUERPO = dict(mochila=mochila, birrete=birrete)
 
 # ---------- poses ----------
 def se(i=None, d=None, **x):
@@ -158,6 +162,7 @@ def POSES():
         jefa=se(((-1.20, 1.56, 1.15), (.1, .9, .1), (.7, 0, -.6), 'agarra', (-1, -.6, .3), 1), 'cintura', giro=-22, boca=F['i'], ceja=(.4, 1.1), mira=(-.5, -.1), planilla=('i', (-.08, 1, -.12), (-.05, .12, 1), .55, 1.0, (-.24, 0, .04))),
         plazo=se(((-1.50, 1.78, .95), (.25, 1, 0), (.9, 0, .3), 'agarra', (-1, -.6, .3), 0), 'saluda', giro=12, **ALE, mira=(-.2, .1), marzo=('i', (-.05, 1, -.05), (.14, .02, 1), .76, 1.12, (-.22, 0, .02))),
         carnet=se(((-1.24, 1.66, 1.10), (.1, .9, .1), (.7, 0, -.6), 'agarra', (-1, -.6, .3), 1), 'presenta', giro=-24, boca=F['a'], ceja=(.6, .9), mira=(-.4, 0), lib_auh=('i', (-.10, 1, -.08), (-.05, .08, 1), .58, 1.0, (-.22, 0, .04))),
+        guia=se(((-1.62, 2.10, 1.10), (.1, .9, .1), (.7, 0, -.6), 'agarra', (-1, -.6, .3), 1), 'saluda', giro=-14, **ALE, mira=(-.15, .05), guia=('i', (-.10, 1, -.08), (-.05, .08, 1), .58, 1.22, (-.24, 0, .04))),
         celular=se(((-1.46, 1.66, 1.02), (.1, .9, .1), (.7, 0, -.6), 'agarra', (-1, -.6, .3), 1), 'cintura', giro=22, boca=F['i'], ceja=(.5, .8), mira=(-.5, 0), celu=('i', (-.10, 1, -.08), (-.05, .08, 1), .78, 1.08, (-.14, 0, .06))),
         festeja=se('arriba', 'arriba', giro=-12, y=.6, boca=Bo.FELIZ, feliz=1., ceja=(1., 1.), pie_i=(-.62, .60, -.25), pie_d=(.72, .75, -.35), pt_i=-28., pt_d=-34.),
         robotito=se('saluda', 'presenta', giro=10, x=-1.05, **ALE, mira=(.45, .0), robot=((1.72, 0, .10), -12, 1.02)),
@@ -184,5 +189,5 @@ if __name__ == '__main__':
             elif q[0] == 'raiz': o.parent = p.r; o.matrix_basis = matriz(np.eye(3), v3(*q[1]), q[2])
             elif a in MANO:
                 o.parent = p.r; h, ej, fr, sube, k = q[:5]; B, M = p.B[h]; ej = nz(np.array(ej, float)); fr = np.array(fr, float); fr = nz(fr - ej * (fr @ ej)); c = M + B @ v3(.03 if h == 'i' else -.03, .40, .165) + (np.array(q[5]) if len(q) > 5 else 0)
-                R_ = rot('y', -e.get('giro', 0)) if a in ('tablet', 'calendario', 'diario', 'notebook', 'planilla', 'marzo', 'lib_auh', 'celu') else np.eye(3); o.matrix_basis = matriz(R_ @ np.stack([np.cross(ej, fr), ej, fr], 1), c + R_ @ ej * sube, k)
+                R_ = rot('y', -e.get('giro', 0)) if a in ('tablet', 'calendario', 'diario', 'notebook', 'planilla', 'marzo', 'lib_auh', 'celu', 'guia') else np.eye(3); o.matrix_basis = matriz(R_ @ np.stack([np.cross(ej, fr), ej, fr], 1), c + R_ @ ej * sube, k)
         s.render.filepath = f'{d}/est_{n}.png'; bpy.ops.render.render(write_still=True); print('ok', n, flush=True)

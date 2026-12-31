@@ -1,0 +1,213 @@
+{
+ "id": "2026-12-31-guia-cv",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_guia",
+   "pose_height": 600,
+   "pose_dx": 150,
+   "kicker": "GUÍA GRATIS DE PEPA",
+   "title": [
+    "CV minero",
+    "*desde cero*"
+   ],
+   "title_size": 138,
+   "sub": "Comentá GUÍA y te la mando",
+   "background": "mina_sanjuan"
+  },
+  {
+   "type": "versus",
+   "kicker": "EL ERROR MÁS COMÚN",
+   "title": "«No tengo experiencia»",
+   "left": {
+    "title": "Así no",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "«Busco trabajo de lo que sea»",
+     "«Hice changas»",
+     "«Soy responsable»"
+    ]
+   },
+   "right": {
+    "title": "Así sí",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "«Ayudante de obra»",
+     "«Mezcla, carga y encofrado»",
+     "«3 años sin faltar»"
+    ]
+   },
+   "pose": "est_albanil",
+   "pose_height": 390,
+   "source": "Consejos de Pepa. Poné solo lo que de verdad hiciste",
+   "verdict": "La tarea concreta dice más",
+   "bg": "casa_en_obra"
+  },
+  {
+   "type": "points",
+   "kicker": "LO QUE YA SABÉS VALE",
+   "title": "Contalo con un número",
+   "bullets": [
+    {
+     "text": "Cocina: «Preparación de 80 platos por día»"
+    },
+    {
+     "text": "Reparto: «Caminos de ripio, 3 años sin accidentes»"
+    },
+    {
+     "text": "Finca: «Trabajo al aire libre y esfuerzo físico»"
+    },
+    {
+     "text": "Limpieza: «Oficinas, baños y control de stock»"
+    }
+   ],
+   "pose": "est_mecanica",
+   "pose_height": 430,
+   "bullet_size": 40,
+   "source": "Son ejemplos: cambialos por tus datos reales",
+   "bg": "comedor_sanjuan"
+  },
+  {
+   "type": "points",
+   "kicker": "EN ESTE ORDEN",
+   "title": "Qué va en la hoja",
+   "bullets": [
+    {
+     "text": "Tu oficio, arriba de todo"
+    },
+    {
+     "text": "Teléfono, correo y departamento"
+    },
+    {
+     "text": "Disponibilidad para 14x14, si podés"
+    },
+    {
+     "text": "Tus trabajos: lugar, tarea y años"
+    },
+    {
+     "text": "Estudios, cursos y licencia con vencimiento"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 410,
+   "bullet_size": 40,
+   "source": "Consejos de Pepa. Con una hoja alcanza",
+   "bg": "living_casa"
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ SUELEN PEDIR",
+   "title": "Mirá esto antes de postularte",
+   "bullets": [
+    {
+     "text": "Secundario completo, en muchos avisos"
+    },
+    {
+     "text": "Trabajar por turnos, como 14 días por 14"
+    },
+    {
+     "text": "Apto médico: se trabaja en altura"
+    },
+    {
+     "text": "Licencia, para algunos puestos"
+    },
+    {
+     "text": "Nunca pagues por un trabajo ni por una entrevista",
+     "warn": true
+    }
+   ],
+   "pose": "est_jefa",
+   "pose_height": 410,
+   "bullet_size": 39,
+   "source": "Fuente: avisos de Randstad San Juan. Cada puesto pide lo suyo",
+   "bg": "vicuna_tarde"
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ TRAE LA GUÍA",
+   "title": "8 páginas para tu celular",
+   "bullets": [
+    {
+     "text": "Un ejemplo de CV ya armado"
+    },
+    {
+     "text": "Una plantilla para copiar y completar"
+    },
+    {
+     "text": "Un mensaje listo para acompañarlo"
+    },
+    {
+     "text": "Cinco lugares donde mandarlo, con sus enlaces"
+    },
+    {
+     "text": "Un repaso final antes de enviarlo"
+    }
+   ],
+   "pose": "est_guia",
+   "pose_height": 420,
+   "bullet_size": 40,
+   "source": "Guía gratuita de Pepa Minera",
+   "bg": "celular_cv"
+  },
+  {
+   "type": "cta",
+   "pose": "est_festeja",
+   "pose_height": 450,
+   "bubble": "¡Te la mando!",
+   "bubble_dy": 60,
+   "kicker": "PEDILA",
+   "title": "Comentá GUÍA y te la mando",
+   "wrap": 860,
+   "bullets": [
+    "Es gratis y te llega por mensaje privado",
+    "¿Conocés a alguien que busca trabajo? Etiquetalo acá"
+   ],
+   "bg": "runa_vereda"
+  }
+ ],
+ "caption": "📄 ¿Nunca trabajaste en una mina y no sabés qué poner en el CV? Te armé una guía gratis.\n\n👉 Comentá GUÍA y te la mando por privado.\n\nTrae 8 páginas para leer en el celular:\n✅ Qué suelen pedir en los avisos de San Juan\n✅ Cómo contar tus changas y trabajos anteriores\n✅ Un ejemplo de CV ya armado\n✅ Una plantilla para copiar y completar\n✅ Un mensaje para acompañarlo\n✅ Dónde mandarlo, con los enlaces\n\n💡 Mientras tanto, probá esto: donde dice «hice changas», escribí la tarea concreta. Por ejemplo: «Ayudante de albañil: mezcla, carga y armado de encofrados». Siempre con la verdad.\n\n⚠️ Pepa es una página de noticias: no contratamos ni juntamos CV. Y nunca pagues por un trabajo.\n\n¿De qué trabajaste hasta ahora? Contame y te ayudo a escribirlo 💛\n\n#TrabajoSanJuan #Mineria #CV #SanJuan #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. CV minero desde cero. Comentá GUÍA y te la mando.",
+  "Pepa Minera. «No tengo experiencia». Así no: «Busco trabajo de lo que sea», «Hice changas», «Soy responsable». Así sí: «Ayudante de obra», «Mezcla, carga y encofrado», «3 años sin faltar».",
+  "Pepa Minera. Contalo con un número. Cocina: «Preparación de 80 platos por día». Reparto: «Caminos de ripio, 3 años sin accidentes». Finca: «Trabajo al aire libre y esfuerzo físico». Limpieza: «Oficinas, baños y control de stock».",
+  "Pepa Minera. Qué va en la hoja. Tu oficio, arriba de todo. Teléfono, correo y departamento. Disponibilidad para 14x14, si podés. Tus trabajos: lugar, tarea y años. Estudios, cursos y licencia con vencimiento.",
+  "Pepa Minera. Mirá esto antes de postularte. Secundario completo, en muchos avisos. Trabajar por turnos, como 14 días por 14. Apto médico: se trabaja en altura. Licencia, para algunos puestos. Nunca pagues por un trabajo ni por una entrevista.",
+  "Pepa Minera. 8 páginas para tu celular. Un ejemplo de CV ya armado. Una plantilla para copiar y completar. Un mensaje listo para acompañarlo. Cinco lugares donde mandarlo, con sus enlaces. Un repaso final antes de enviarlo.",
+  "Pepa Minera. Comentá GUÍA y te la mando. Es gratis y te llega por mensaje privado. ¿Conocés a alguien que busca trabajo? Etiquetalo acá."
+ ],
+ "fact_check": [
+  {
+   "claim": "Requisitos frecuentes",
+   "status": "avisos de Randstad San Juan revisados el 30/12",
+   "sources": [
+    "https://www.randstad.com.ar/trabajos/san-juan"
+   ]
+  },
+  {
+   "claim": "Ejemplos de CV",
+   "status": "inventados, aclarado en la lámina",
+   "sources": []
+  },
+  {
+   "claim": "Contenido de la guia",
+   "status": "coincide con publish/guias/primer-cv-minero.pdf",
+   "sources": []
+  }
+ ],
+ "dropped": []
+}
