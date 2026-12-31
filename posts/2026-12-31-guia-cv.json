@@ -13,10 +13,10 @@
    "pose_dx": 150,
    "kicker": "GUÍA GRATIS DE PEPA",
    "title": [
-    "CV minero",
+    "Tu CV minero",
     "*desde cero*"
    ],
-   "title_size": 138,
+   "title_size": 132,
    "sub": "Comentá GUÍA y te la mando",
    "background": "mina_sanjuan"
   },
@@ -76,7 +76,7 @@
      "text": "Limpieza: «Oficinas, baños y control de stock»"
     }
    ],
-   "pose": "est_mecanica",
+   "pose": "est_diario",
    "pose_height": 430,
    "bullet_size": 40,
    "source": "Son ejemplos: cambialos por tus datos reales",
@@ -107,7 +107,7 @@
    "pose_height": 410,
    "bullet_size": 40,
    "source": "Consejos de Pepa. Con una hoja alcanza",
-   "bg": "living_casa"
+   "bg": "sobre_nubes"
   },
   {
    "type": "points",
@@ -182,7 +182,7 @@
  ],
  "caption": "📄 ¿Nunca trabajaste en una mina y no sabés qué poner en el CV? Te armé una guía gratis.\n\n👉 Comentá GUÍA y te la mando por privado.\n\nTrae 8 páginas para leer en el celular:\n✅ Qué suelen pedir en los avisos de San Juan\n✅ Cómo contar tus changas y trabajos anteriores\n✅ Un ejemplo de CV ya armado\n✅ Una plantilla para copiar y completar\n✅ Un mensaje para acompañarlo\n✅ Dónde mandarlo, con los enlaces\n\n💡 Mientras tanto, probá esto: donde dice «hice changas», escribí la tarea concreta. Por ejemplo: «Ayudante de albañil: mezcla, carga y armado de encofrados». Siempre con la verdad.\n\n⚠️ Pepa es una página de noticias: no contratamos ni juntamos CV. Y nunca pagues por un trabajo.\n\n¿De qué trabajaste hasta ahora? Contame y te ayudo a escribirlo 💛\n\n#TrabajoSanJuan #Mineria #CV #SanJuan #PepaMinera",
  "alt_text": [
-  "Pepa Minera. CV minero desde cero. Comentá GUÍA y te la mando.",
+  "Pepa Minera. Tu CV minero desde cero. Comentá GUÍA y te la mando.",
   "Pepa Minera. «No tengo experiencia». Así no: «Busco trabajo de lo que sea», «Hice changas», «Soy responsable». Así sí: «Ayudante de obra», «Mezcla, carga y encofrado», «3 años sin faltar».",
   "Pepa Minera. Contalo con un número. Cocina: «Preparación de 80 platos por día». Reparto: «Caminos de ripio, 3 años sin accidentes». Finca: «Trabajo al aire libre y esfuerzo físico». Limpieza: «Oficinas, baños y control de stock».",
   "Pepa Minera. Qué va en la hoja. Tu oficio, arriba de todo. Teléfono, correo y departamento. Disponibilidad para 14x14, si podés. Tus trabajos: lugar, tarea y años. Estudios, cursos y licencia con vencimiento.",
