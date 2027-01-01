@@ -63,10 +63,10 @@
  {
   "id": "vicuna",
   "tema": "empresa",
-  "dato": "Vicuña (Josemaría y Filo del Sol): CV por su portal. En un aviso anterior de operadores pedían 5 años de experiencia, secundario, licencia profesional y 14x14.",
-  "revisado": "2026-12-30",
+  "dato": "Vicuña (Josemaría y Filo del Sol): Única vía oficial: vicuna.com. Sección \"Trabajá con nosotros\" para puestos directos y \"Oportunidades\" para contratistas (oportunidades.vicuna.com). No reciben CV por WhatsApp. En enero empiezan a mirar perfiles de La Rioja, con General Lamadrid. En un aviso anterior de operadores pedían 5 años de experiencia, secundario, licencia profesional y 14x14.",
+  "revisado": "2027-01-01",
   "estado": "confirmar antes de usar",
-  "link": "https://vicuna.hiringroom.com/jobs"
+  "link": "https://vicuna.com"
  },
  {
   "id": "barrick",
