@@ -193,5 +193,29 @@
   "revisado": "2027-01-01",
   "estado": "confirmar antes de usar",
   "link": "https://veladero.com/oportunidades"
+ },
+ {
+  "id": "instituto-vaca-muerta",
+  "tema": "curso",
+  "dato": "Instituto Vaca Muerta, Neuquén capital: cursos gratuitos de petróleo (no minería). Operador de fractura hidráulica: 4 meses, 320 horas. Secundario o ciclo básico, +18. Parte virtual y parte presencial. Los medios no coinciden en si exigen residir en Neuquén. En 2026 abrió en febrero y en mayo; 2027 sin fecha vista.",
+  "revisado": "2027-01-01",
+  "estado": "confirmar antes de usar",
+  "link": "https://ivm.ar/formacion.html"
+ },
+ {
+  "id": "fractura-malargue",
+  "tema": "curso",
+  "dato": "Mendoza: formación en fractura hidráulica de 440 horas prevista para 2027 en el IES 9-018 de Malargüe. Diseño aprobado, apertura sin confirmar.",
+  "revisado": "2027-01-01",
+  "estado": "confirmar antes de usar",
+  "link": "https://www.mendoza.edu.ar/formaciones-vinculadas-al-petroleo/"
+ },
+ {
+  "id": "sol-del-anelo",
+  "tema": "empresa",
+  "dato": "Hotel Sol del Añelo, Neuquén: cocineros y mucamas, rrhh@soldelanelo.com.ar (su LinkedIn lo escribe rrhh@soldeanelo.com.ar). Notas de mediados de 2026.",
+  "revisado": "2027-01-01",
+  "estado": "confirmar antes de usar",
+  "link": "https://ar.linkedin.com/company/sol-del-a%C3%B1elo-hotel"
  }
 ]
