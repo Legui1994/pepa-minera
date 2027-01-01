@@ -1,0 +1,289 @@
+{
+ "id": "2027-01-01-tarjetas-prisma",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_asombro",
+   "pose_height": 450,
+   "pose_dx": 318,
+   "kicker": "ALERTA · ARGENTINA",
+   "title": [
+    "Hackearon",
+    "*tarjetas*"
+   ],
+   "title_size": 158,
+   "sub": "¿La tuya? Mirá qué hacer hoy",
+   "background": "tarjeta_cadenas"
+  },
+  {
+   "type": "timeline",
+   "kicker": "QUÉ PASÓ",
+   "title": "Entraron donde no debían",
+   "events": [
+    {
+     "year": "EL LUGAR",
+     "title": "Prisma Medios de Pago",
+     "sub": "Procesa pagos de muchos bancos"
+    },
+    {
+     "year": "MIÉ 30/12",
+     "title": "Le avisó al Banco Central",
+     "sub": "Lo detectó esa misma semana"
+    },
+    {
+     "year": "JUE 31/12",
+     "title": "Prisma lo confirmó",
+     "sub": "Y bancos frenaron compras online",
+     "highlight": true
+    },
+    {
+     "year": "AHORA",
+     "title": "Cambian las tarjetas",
+     "sub": "Solo las afectadas"
+    }
+   ],
+   "pose": "est_sistemas",
+   "pose_height": 340,
+   "source": "Fuentes: Diario de Cuyo, Diario Huarpe y El Zonda (31/12)",
+   "bg": "sala_servidores"
+  },
+  {
+   "type": "versus",
+   "kicker": "SIN MIEDO Y SIN INVENTAR",
+   "title": "Qué se sabe y qué no",
+   "left": {
+    "title": "Confirmado",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Hubo un ingreso no autorizado",
+     "Afectó a algunas tarjetas, no a todas",
+     "Son Visa, Mastercard y American Express"
+    ]
+   },
+   "right": {
+    "title": "Falta confirmar",
+    "color": [
+     176,
+     92,
+     40
+    ],
+    "item_size": 36,
+    "items": [
+     "Cuántas: los medios hablan de cerca de un millón",
+     "Qué datos se llevaron",
+     "Cuántas son de San Juan"
+    ]
+   },
+   "pose": "est_lupa",
+   "pose_height": 400,
+   "source": "Fuentes: 0264 Noticias, Diario Huarpe y El Zonda (31/12)",
+   "bg": "tarjeta_cadenas"
+  },
+  {
+   "type": "points",
+   "kicker": "¿Y MI BANCO?",
+   "title": "Nombran a Banco San Juan",
+   "bullets": [
+    {
+     "text": "Los medios mencionan a Nación, Santander, Provincia, ICBC y el Grupo Petersen, dueño de Banco San Juan"
+    },
+    {
+     "text": "Todavía no hay una lista oficial completa"
+    },
+    {
+     "text": "Que esté tu banco no quiere decir que esté tu tarjeta"
+    },
+    {
+     "text": "Para saberlo: entrá a la app de tu banco o llamalo"
+    }
+   ],
+   "pose": "est_tarjeta",
+   "pose_height": 420,
+   "bullet_size": 37,
+   "source": "Fuentes: Diario de Cuyo y El Zonda (31/12)",
+   "bg": "banco_esquina"
+  },
+  {
+   "type": "versus",
+   "kicker": "SI TU TARJETA ESTÁ AFECTADA",
+   "title": "Qué podés pagar hoy",
+   "left": {
+    "title": "Sigue andando",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "En el negocio, con el plástico",
+     "Acercando la tarjeta",
+     "Con MODO",
+     "Débitos automáticos"
+    ]
+   },
+   "right": {
+    "title": "Bloqueado",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "Compras por internet",
+     "Hasta que el banco te dé la tarjeta nueva"
+    ]
+   },
+   "pose": "est_paga",
+   "pose_height": 390,
+   "source": "Fuentes: 0264 Noticias y El Zonda (31/12)",
+   "verdict": "Puede cambiar según tu banco",
+   "bg": "mostrador_posnet"
+  },
+  {
+   "type": "points",
+   "kicker": "HACELO HOY",
+   "title": "5 minutos que cuidan tu plata",
+   "bullets": [
+    {
+     "text": "Abrí la app del banco y mirá tus consumos, también los chiquitos"
+    },
+    {
+     "text": "Activá el aviso de cada compra"
+    },
+    {
+     "text": "¿Hay uno que no es tuyo? Reclamá al banco y anotá el número de reclamo"
+    },
+    {
+     "text": "Tenés 30 días desde que te llega el resumen, pero no esperes"
+    },
+    {
+     "text": "Con la tarjeta nueva, actualizá tus servicios y suscripciones"
+    }
+   ],
+   "pose": "est_candado",
+   "pose_height": 370,
+   "bullet_size": 36,
+   "source": "Fuentes: El Zonda, 0264 Noticias y Ley 25.065 · consejos de Pepa",
+   "bg": "mesa_resumen"
+  },
+  {
+   "type": "points",
+   "kicker": "OJO CON ESTO",
+   "title": "Ahora llegan los vivos",
+   "bullets": [
+    {
+     "text": "¿Te llama «el banco»? Cortá. Llamá vos al número de atrás de tu tarjeta",
+     "warn": true
+    },
+    {
+     "text": "No abras links que digan «cambiá tu tarjeta acá»",
+     "warn": true
+    },
+    {
+     "text": "No des claves, códigos ni los 3 números de atrás",
+     "warn": true
+    },
+    {
+     "text": "No le entregues la tarjeta vieja a nadie que vaya a tu casa: cortala vos cuando llegue la nueva",
+     "warn": true
+    }
+   ],
+   "pose": "est_llamada",
+   "pose_height": 380,
+   "bullet_size": 37,
+   "source": "Consejos de Pepa y recomendaciones de los bancos (El Zonda, 31/12)",
+   "bg": "telefono_anzuelo"
+  },
+  {
+   "type": "cta",
+   "pose": "est_mochilera",
+   "pose_height": 440,
+   "bubble": "¡Cuidá tu plata!",
+   "bubble_dy": 60,
+   "kicker": "PASALO YA",
+   "title": "Mandáselo a tu mamá, a tu papá y a tus abuelos",
+   "wrap": 860,
+   "bullets": [
+    "Así no caen en una llamada falsa del banco",
+    "¿Te bloquearon la tarjeta? Contanos qué banco es, sin dar tus datos"
+   ],
+   "bg": "banco_esquina"
+  }
+ ],
+ "caption": "💳 Hackearon tarjetas de crédito en Argentina. ¿La tuya está afectada? Acá te cuento qué pasó y qué hacer hoy.\n\n🔎 Qué pasó\nPrisma, la empresa que procesa los pagos con tarjeta de muchos bancos, confirmó que entraron sin permiso a sus sistemas. Hay tarjetas Visa, Mastercard y American Express afectadas, pero no son todas. Los medios hablan de cerca de un millón, pero Prisma no confirmó la cantidad.\n\n🏦 ¿Y San Juan?\nEntre los bancos mencionados está el Grupo Petersen, dueño de Banco San Juan. Todavía no se sabe cuántas tarjetas son de acá.\n\n✅ Si la tuya está afectada, podés seguir pagando en los negocios. Lo que se bloqueó son las compras por internet.\n\n📱 Hacelo hoy\n1. Mirá tus consumos en la app del banco\n2. Activá el aviso de cada compra\n3. ¿Hay uno que no es tuyo? Reclamá enseguida y anotá el número de reclamo\n\n🚨 Ojo con las estafas\nSi te llama «el banco», cortá y llamá vos al número que está atrás de tu tarjeta. No des claves ni códigos, y no abras links para «cambiar la tarjeta».\n\nMandáselo a tus viejos y abuelos 💛\n\nFuentes: Diario de Cuyo, Diario Huarpe, 0264 Noticias y El Zonda. Revisado el 1/1. La información puede cambiar.\n\n#SanJuan #Tarjetas #BancoSanJuan #Estafas #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Hackearon tarjetas. ¿La tuya? Mirá qué hacer hoy.",
+  "Pepa Minera. Entraron donde no debían. EL LUGAR: Prisma Medios de Pago. Procesa pagos de muchos bancos MIÉ 30/12: Le avisó al Banco Central. Lo detectó esa misma semana JUE 31/12: Prisma lo confirmó. Y bancos frenaron compras online AHORA: Cambian las tarjetas. Solo las afectadas",
+  "Pepa Minera. Qué se sabe y qué no. Confirmado: Hubo un ingreso no autorizado, Afectó a algunas tarjetas, no a todas, Son Visa, Mastercard y American Express. Falta confirmar: Cuántas: los medios hablan de cerca de un millón, Qué datos se llevaron, Cuántas son de San Juan.",
+  "Pepa Minera. Nombran a Banco San Juan. Los medios mencionan a Nación, Santander, Provincia, ICBC y el Grupo Petersen, dueño de Banco San Juan. Todavía no hay una lista oficial completa. Que esté tu banco no quiere decir que esté tu tarjeta. Para saberlo: entrá a la app de tu banco o llamalo.",
+  "Pepa Minera. Qué podés pagar hoy. Sigue andando: En el negocio, con el plástico, Acercando la tarjeta, Con MODO, Débitos automáticos. Bloqueado: Compras por internet, Hasta que el banco te dé la tarjeta nueva.",
+  "Pepa Minera. 5 minutos que cuidan tu plata. Abrí la app del banco y mirá tus consumos, también los chiquitos. Activá el aviso de cada compra. ¿Hay uno que no es tuyo? Reclamá al banco y anotá el número de reclamo. Tenés 30 días desde que te llega el resumen, pero no esperes. Con la tarjeta nueva, actualizá tus servicios y suscripciones.",
+  "Pepa Minera. Ahora llegan los vivos. ¿Te llama «el banco»? Cortá. Llamá vos al número de atrás de tu tarjeta. No abras links que digan «cambiá tu tarjeta acá». No des claves, códigos ni los 3 números de atrás. No le entregues la tarjeta vieja a nadie que vaya a tu casa: cortala vos cuando llegue la nueva.",
+  "Pepa Minera. Mandáselo a tu mamá, a tu papá y a tus abuelos. Así no caen en una llamada falsa del banco. ¿Te bloquearon la tarjeta? Contanos qué banco es, sin dar tus datos."
+ ],
+ "fact_check": [
+  {
+   "claim": "Ingreso no autorizado, algunas tarjetas, tres marcas",
+   "status": "ok, cuatro medios",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/economia/alarma-un-ciberataque-argentina-hackearon-prisma-y-comprometieron-datos-miles-tarjetas-credito-n6592541",
+    "https://www.diariohuarpe.com/nota/bloquearon-tarjetas-de-credito-tras-una-filtracion-de-datos-de-prisma-20261231172800",
+    "https://www.0264noticias.com.ar/noticias/2026/12/31/122919-hackearon-a-prisma-la-empresa-que-procesa-millones-de-tarjetas-en-argentina-y-restringieron-las-compras-online",
+    "https://www.diarioelzondasj.com.ar/economia/ciberataque-a-prisma-compromete-hasta-un-millon-de-tarjetas-y-bancos-restringen-compras-online"
+   ]
+  },
+  {
+   "claim": "Cerca de un millón",
+   "status": "atribuido a medios; Prisma no confirma",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/economia/alarma-un-ciberataque-argentina-hackearon-prisma-y-comprometieron-datos-miles-tarjetas-credito-n6592541",
+    "https://www.diariohuarpe.com/nota/bloquearon-tarjetas-de-credito-tras-una-filtracion-de-datos-de-prisma-20261231172800",
+    "https://www.diarioelzondasj.com.ar/economia/ciberataque-a-prisma-compromete-hasta-un-millon-de-tarjetas-y-bancos-restringen-compras-online"
+   ]
+  },
+  {
+   "claim": "Aviso al BCRA 30/12",
+   "status": "ok",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/economia/alarma-un-ciberataque-argentina-hackearon-prisma-y-comprometieron-datos-miles-tarjetas-credito-n6592541",
+    "https://www.diarioelzondasj.com.ar/economia/ciberataque-a-prisma-compromete-hasta-un-millon-de-tarjetas-y-bancos-restringen-compras-online"
+   ]
+  },
+  {
+   "claim": "Grupo Petersen / Banco San Juan",
+   "status": "mencionado por dos medios; sin lista oficial",
+   "sources": [
+    "https://www.diariodecuyo.com.ar/economia/alarma-un-ciberataque-argentina-hackearon-prisma-y-comprometieron-datos-miles-tarjetas-credito-n6592541",
+    "https://www.diarioelzondasj.com.ar/economia/ciberataque-a-prisma-compromete-hasta-un-millon-de-tarjetas-y-bancos-restringen-compras-online"
+   ]
+  },
+  {
+   "claim": "Qué sigue habilitado",
+   "status": "presencial, contactless, MODO: dos medios; débitos automáticos: El Zonda",
+   "sources": [
+    "https://www.0264noticias.com.ar/noticias/2026/12/31/122919-hackearon-a-prisma-la-empresa-que-procesa-millones-de-tarjetas-en-argentina-y-restringieron-las-compras-online",
+    "https://www.diarioelzondasj.com.ar/economia/ciberataque-a-prisma-compromete-hasta-un-millon-de-tarjetas-y-bancos-restringen-compras-online"
+   ]
+  },
+  {
+   "claim": "30 días para impugnar",
+   "status": "Ley 25.065, por buscador",
+   "sources": [
+    "https://www.argentina.gob.ar/normativa/nacional/ley-25065-1998-55556/texto"
+   ]
+  }
+ ],
+ "dropped": []
+}
