@@ -1,0 +1,14 @@
+const {chromium}=require('playwright'),fs=require('fs');const S=process.env.TRABAJO||'.',R='/home/user/pepa-minera/assets/backgrounds/';
+const u=f=>'data:image/png;base64,'+fs.readFileSync(f).toString('base64');
+const V={historia:{h:1920,y:480,t:225,fs:158,p:600,pb:48,pl:745},post:{h:1350,y:0,t:60,fs:118,p:540,pb:-36,pl:760}};
+(async()=>{const n=process.argv[2],v=V[n],b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:v.h}});
+await p.setContent(`<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:${v.h}px;overflow:hidden;position:relative;font-family:Inter;font-weight:900;background:#1b2452;color:#28180f}
+.b{position:absolute;left:0;height:1350px;width:1080px}.m{transform:scaleY(-1)}.o{position:absolute;inset:0;background:linear-gradient(#141a44d9,#141a4400 62%)}svg{position:absolute;inset:0}
+.k{position:absolute;left:60px;right:60px;top:${v.t}px;text-align:center}.e{display:inline-block;background:#c3622d;color:#f9edd2;border:6px solid #28180f;border-radius:22px;font-size:38px;padding:10px 28px}
+h1{font-size:${v.fs}px;line-height:1.0;letter-spacing:-.03em;color:#f9edd2;-webkit-text-stroke:22px #28180f;paint-order:stroke fill;margin:20px 0 26px}h1 b{color:#ffc327}.s{display:inline-block;background:#ffc327;border:7px solid #28180f;border-radius:60px;font-size:46px;padding:14px 38px}
+.d{display:inline-block;margin-top:20px;font-size:34px;font-weight:800;color:#f9edd2;background:#28180f;border-radius:24px;padding:14px 30px;line-height:1.35}#p{position:absolute;bottom:${v.pb}px;left:${v.pl}px;transform:translateX(-22%);height:${v.p}px;filter:drop-shadow(0 12px 10px #0007)}</style>
+${v.y?`<img class="b m" style="top:${v.y-1349}px" src="${u(R+'trencito_sin_humo.png')}"><img class="b m" style="top:${v.y+1349}px" src="${u(R+'trencito_sin_humo.png')}">`:''}<img class=b style="top:${v.y}px" src="${u(R+'trencito_sin_humo.png')}"><div class=o></div><svg id=f viewBox="0 0 1080 ${v.h}"></svg><img id=p><div class=k><div class=e>PARQUE DE MAYO · SAN JUAN</div><h1>Trencito<br><b>GRATIS</b></h1><div class=s>1, 2 y 3 de enero · 19 a 23 h</div><div class=d>20 minutos de paseo · 16 personas por viaje<br>Los chicos suben con sus padres</div></div>`);
+await p.evaluate(()=>document.fonts.ready);
+const P=[...Array(48)].map((_,i)=>u(`${S}/tren/an/est_a${String(i).padStart(2,'0')}.png`));
+for(let i=0;i<48;i++){await p.evaluate(async([s,i,k])=>{const m=document.getElementById('p');m.src=s;await m.decode();let g='';for(let j=0;j<4;j++){const t=(i/48+j/4)%1,x=545-150*t+10*Math.sin(6.28*t+j),y=k+855-210*t,r=18+44*t,o=t<.1?t*10:Math.min(1,(1-t)*2.2);g+=`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*.82}" fill="#ece6ec" stroke="#28180f" stroke-width="6" opacity="${o}"/>`}document.getElementById('f').innerHTML=g},[P[i],i,v.y]);
+await p.screenshot({path:`${S}/tren/o/${n}_${String(i).padStart(2,'0')}.jpg`,type:'jpeg',quality:96})}await b.close()})()

@@ -1,0 +1,273 @@
+{
+ "id": "2027-01-01-motos-trabajo",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_reparte",
+   "pose_height": 430,
+   "pose_dx": 282,
+   "kicker": "SAN JUAN · TRABAJO",
+   "title": [
+    "¿Conviene",
+    "trabajar con",
+    "la *moto*?"
+   ],
+   "title_size": 122,
+   "sub": "Los números reales de San Juan",
+   "background": "calle_motos"
+  },
+  {
+   "type": "bars",
+   "kicker": "EL BOOM",
+   "title": "San Juan se llenó de motos",
+   "lead": "Motos 0 km patentadas por año",
+   "bars": [
+    {
+     "name": "2024",
+     "value": 6352,
+     "label": "6.352"
+    },
+    {
+     "name": "2025",
+     "value": 10474,
+     "label": "10.474"
+    },
+    {
+     "name": "2026",
+     "value": 15965,
+     "label": "15.965",
+     "note": "+52,4%",
+     "hl": true
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 200,
+   "pose": "est_asombro",
+   "pose_height": 330,
+   "source": "Fuentes: Tiempo de San Juan (1/1) y Diario Huarpe, con datos de ACARA",
+   "bg": "calle_motos"
+  },
+  {
+   "type": "points",
+   "kicker": "¿POR QUÉ PASA?",
+   "title": "Ya no es solo para pasear",
+   "bullets": [
+    {
+     "text": "Mucha gente la usa para trabajar, sobre todo en repartos"
+    },
+    {
+     "text": "Los precios se mantuvieron y algunos modelos bajaron"
+    },
+    {
+     "text": "Hay más planes en cuotas, a veces sin anticipo"
+    },
+    {
+     "text": "La más elegida es la de 110: gasta poco y se arregla fácil"
+    }
+   ],
+   "pose": "est_motera",
+   "pose_height": 400,
+   "bullet_size": 39,
+   "source": "Fuentes: Tiempo de San Juan, Diario Huarpe y Canal 13",
+   "bg": "calle_motos"
+  },
+  {
+   "type": "points",
+   "kicker": "REPARTIR CON UNA APP",
+   "title": "Cuánto queda de verdad",
+   "bullets": [
+    {
+     "text": "Unos $20.000 por día en promedio, ya descontados los gastos"
+    },
+    {
+     "text": "Trabajando 24 días, serían cerca de $480.000 al mes"
+    },
+    {
+     "text": "La meta son unos 25 pedidos por día, y no siempre se llega"
+    },
+    {
+     "text": "De noche y los domingos hay más movimiento"
+    }
+   ],
+   "pose": "est_reparte",
+   "pose_height": 390,
+   "bullet_size": 38,
+   "source": "Fuente: un referente de los repartidores de PedidosYa en 0264 Noticias (6/11/2026). La cuenta mensual es de Pepa",
+   "bg": "moto_reparto"
+  },
+  {
+   "type": "versus",
+   "kicker": "SIN VUELTAS",
+   "title": "Lo bueno y lo difícil",
+   "left": {
+    "title": "A favor",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "La moto es tuya: te queda",
+     "Podés sumarlo a otro trabajo",
+     "Sirve para tu propio reparto"
+    ]
+   },
+   "right": {
+    "title": "En contra",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "Ya hay muchos repartidores",
+     "Nafta y arreglos los pagás vos",
+     "Más riesgo de choques"
+    ]
+   },
+   "pose": "est_lupa",
+   "pose_height": 400,
+   "source": "Fuentes: 0264 Noticias (6/11/2026) y consejos de Pepa",
+   "bg": "moto_reparto"
+  },
+  {
+   "type": "points",
+   "kicker": "EL DATO QUE POCOS MIRAN",
+   "title": "Alguien las tiene que arreglar",
+   "bullets": [
+    {
+     "text": "Son casi 33.000 motos nuevas en tres años"
+    },
+    {
+     "text": "Todas necesitan service, cubiertas, frenos y repuestos"
+    },
+    {
+     "text": "En 2026 hubo cursos gratis de mecánica de motos en San Juan"
+    },
+    {
+     "text": "Para 2027, preguntá en la Oficina de Empleo de tu municipio"
+    }
+   ],
+   "pose": "est_mecanica",
+   "pose_height": 410,
+   "bullet_size": 38,
+   "source": "Fuentes: ACARA, Diario Huarpe (17/9/2026) y Tiempo de San Juan. Las fechas de 2027 no las encontramos publicadas",
+   "bg": "taller_motos"
+  },
+  {
+   "type": "points",
+   "kicker": "ANTES DE ARRANCAR",
+   "title": "Que no te falte nada",
+   "bullets": [
+    {
+     "text": "Casco abrochado y chaleco reflectivo: son obligatorios"
+    },
+    {
+     "text": "Licencia, cédula, seguro y VTV, si te corresponde"
+    },
+    {
+     "text": "Luces prendidas siempre, también de día"
+    },
+    {
+     "text": "Hasta dos personas, y nunca menores de 10 años"
+    },
+    {
+     "text": "Sumá todos los gastos antes de sacarla en cuotas"
+    }
+   ],
+   "pose": "est_motera",
+   "pose_height": 390,
+   "bullet_size": 37,
+   "source": "Fuente: Secretaría de Tránsito de San Juan, en Tiempo de San Juan · consejos de Pepa",
+   "bg": "moto_segura"
+  },
+  {
+   "type": "cta",
+   "pose": "est_mochilera",
+   "pose_height": 440,
+   "bubble": "¡Andá con casco!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Vos trabajás con la moto?",
+   "wrap": 860,
+   "bullets": [
+    "Contanos cuánto te queda por día, así ayudás a otros",
+    "Mandáselo a quien está por comprarse una"
+   ],
+   "bg": "taller_motos"
+  }
+ ],
+ "caption": "🏍️ ¿Conviene trabajar con la moto en San Juan? Te cuento los números reales, con lo bueno y lo difícil.\n\n📈 El boom\nEn 2026 se patentaron 15.965 motos en la provincia: un 52,4% más que en 2025. En el país subió un 37,3%.\n\n🛵 Repartir con una app\nSegún un referente de los repartidores de PedidosYa, a cada uno le quedan unos $20.000 por día en promedio, después de los gastos. Hay muchos más repartidores que antes, pero no más pedidos.\n\n🔧 El dato que pocos miran\nSon casi 33.000 motos nuevas en tres años. Todas necesitan service, cubiertas y repuestos. En 2026 hubo cursos gratis de mecánica de motos: para 2027, preguntá en la Oficina de Empleo de tu municipio.\n\n⛑️ Siempre con casco abrochado y chaleco reflectivo.\n\n¿Vos trabajás con la moto? Contame cuánto te queda por día 👇\n\nFuentes: Tiempo de San Juan, Diario Huarpe, 0264 Noticias y Canal 13, con datos de ACARA.\n\n#SanJuan #Motos #Trabajo #Delivery #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Conviene trabajar con la moto? Los números reales de San Juan.",
+  "Pepa Minera. San Juan se llenó de motos. Motos 0 km patentadas por año. 2024: 6.352. 2025: 10.474. 2026: 15.965.",
+  "Pepa Minera. Ya no es solo para pasear. Mucha gente la usa para trabajar, sobre todo en repartos. Los precios se mantuvieron y algunos modelos bajaron. Hay más planes en cuotas, a veces sin anticipo. La más elegida es la de 110: gasta poco y se arregla fácil.",
+  "Pepa Minera. Cuánto queda de verdad. Unos $20.000 por día en promedio, ya descontados los gastos. Trabajando 24 días, serían cerca de $480.000 al mes. La meta son unos 25 pedidos por día, y no siempre se llega. De noche y los domingos hay más movimiento.",
+  "Pepa Minera. Lo bueno y lo difícil. A favor: La moto es tuya: te queda, Podés sumarlo a otro trabajo, Sirve para tu propio reparto. En contra: Ya hay muchos repartidores, Nafta y arreglos los pagás vos, Más riesgo de choques.",
+  "Pepa Minera. Alguien las tiene que arreglar. Son casi 33.000 motos nuevas en tres años. Todas necesitan service, cubiertas, frenos y repuestos. En 2026 hubo cursos gratis de mecánica de motos en San Juan. Para 2027, preguntá en la Oficina de Empleo de tu municipio.",
+  "Pepa Minera. Que no te falte nada. Casco abrochado y chaleco reflectivo: son obligatorios. Licencia, cédula, seguro y VTV, si te corresponde. Luces prendidas siempre, también de día. Hasta dos personas, y nunca menores de 10 años. Sumá todos los gastos antes de sacarla en cuotas.",
+  "Pepa Minera. ¿Vos trabajás con la moto? Contanos cuánto te queda por día, así ayudás a otros. Mandáselo a quien está por comprarse una."
+ ],
+ "fact_check": [
+  {
+   "claim": "15.965, +52,4%, país 37,3%",
+   "status": "ok (ACARA)",
+   "sources": [
+    "https://www.tiempodesanjuan.com/economia/boom-de-motos-san-juan-cerro-2026-con-casi-16-000-patentamientos-un-salto-del-52-4-y-cuales-fueron-las-mas-vendidas_1798810521"
+   ]
+  },
+  {
+   "claim": "6.352 en 2024",
+   "status": "ok",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/san-juan-ya-patento-14-735-motos-y-supero-en-un-40-8-el-registro-de-2025-2026113021410"
+   ]
+  },
+  {
+   "claim": "2025: 10.474 (Huarpe dice 10.464)",
+   "status": "diferencia menor entre informes",
+   "sources": [
+    "https://www.tiempodesanjuan.com/economia/boom-de-motos-san-juan-cerro-2026-con-casi-16-000-patentamientos-un-salto-del-52-4-y-cuales-fueron-las-mas-vendidas_1798810521",
+    "https://www.diariohuarpe.com/nota/san-juan-ya-patento-14-735-motos-y-supero-en-un-40-8-el-registro-de-2025-2026113021410"
+   ]
+  },
+  {
+   "claim": "Causas",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/economia/los-deliverys-app-san-juan-impulsaron-la-venta-motos-los-ultimos-tres-meses-n422865",
+    "https://www.canal13sanjuan.com/san-juan/el-boom-de-las-motos-en-san-juan--las-ventas-subieron-un-50--a-comparacion-del-ano-pasado_a6a26b88bf34ed9edf233afe4",
+    "https://www.diariohuarpe.com/nota/san-juan-ya-patento-14-735-motos-y-supero-en-un-40-8-el-registro-de-2025-2026113021410"
+   ]
+  },
+  {
+   "claim": "$20.000 por día, 25 pedidos, 550 repartidores",
+   "status": "atribuido a un referente; otras fuentes calculan 350 repartidores",
+   "sources": [
+    "https://www.0264noticias.com.ar/noticias/2026/11/06/116331-se-duplicaron-los-repartidores-de-pedidosya-en-san-juan-pero-cada-uno-gana-en-promedio-20000-por-dia"
+   ]
+  },
+  {
+   "claim": "Curso de mecánica",
+   "status": "fue en septiembre de 2026",
+   "sources": [
+    "https://www.diariohuarpe.com/nota/santa-lucia-abrio-un-curso-gratuito-de-mecanica-de-motos-como-anotarse-202691721300"
+   ]
+  },
+  {
+   "claim": "Casco, chaleco, papeles",
+   "status": "ok, nota de enero de 2025",
+   "sources": [
+    "https://www.tiempodesanjuan.com/san-juan/si-andas-moto-o-monopatin-san-juan-mira-todos-los-requisitos-que-se-debe-cumplir-n392534"
+   ]
+  }
+ ],
+ "dropped": []
+}
