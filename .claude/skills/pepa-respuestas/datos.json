@@ -177,5 +177,21 @@
   "revisado": "2026-12-30",
   "estado": "confirmar antes de usar",
   "vence": "2027-02-26"
+ },
+ {
+  "id": "grupo-ceta",
+  "tema": "empresa",
+  "dato": "Grupo Ceta, catering minero en Catamarca (Antofagasta de la Sierra), cocineros 14x14. Base de datos, nota de julio de 2026 vista en el buscador: postulantes@grupoceta.com.ar, asunto \"Cocinero/a – Base de Datos\".",
+  "revisado": "2027-01-01",
+  "estado": "confirmar antes de usar",
+  "link": "https://www.elesquiu.com/contexto-minero/2026/7/12/grupo-ceta-busca-cocineros-y-cocineras-para-campamentos-mineros-en-cat-588709.html"
+ },
+ {
+  "id": "jsc-veladero",
+  "tema": "empresa",
+  "dato": "JSC Soluciones Integrales: cocina en Veladero desde 2026, reemplazó a Aramark. Sin correo de RR.HH. confirmado. Veladero recibe CV en su web.",
+  "revisado": "2027-01-01",
+  "estado": "confirmar antes de usar",
+  "link": "https://veladero.com/oportunidades"
  }
 ]
