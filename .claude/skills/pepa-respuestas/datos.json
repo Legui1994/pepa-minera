@@ -109,8 +109,8 @@
  {
   "id": "caterwest",
   "tema": "empresa",
-  "dato": "Caterwest, catering minero: rrhh@caterwest.com. Es CV espontáneo: no se vio aviso.",
-  "revisado": "2026-12-30",
+  "dato": "Caterwest, catering minero (Vicuña, 5 años; también Gualcamayo): rrhh@caterwest.com, con el puesto en el asunto. Base de datos: no se vio aviso abierto. Curso de aseo y gastronomía de 4 meses, por vicuna.com; última inscripción vista: septiembre de 2026.",
+  "revisado": "2027-01-02",
   "estado": "confirmar antes de usar"
  },
  {
@@ -241,5 +241,13 @@
   "revisado": "2027-01-02",
   "estado": "confirmar antes de usar",
   "link": "https://salud.sanjuan.gob.ar/?uid=manipulacionAlimentos"
+ },
+ {
+  "id": "planta-josemaria",
+  "tema": "empresa",
+  "dato": "Planta concentradora de Josemaría: 5 preseleccionadas, sin nombres informados. Inscripción de proveedores en vicuna.com hasta el 6/1 a las 23:59. Rondas: 11 y 12/1 en la ciudad de San Juan, 13/1 en Rodeo. Todavía sin puestos abiertos de la obra.",
+  "revisado": "2027-01-02",
+  "estado": "confirmar antes de usar",
+  "link": "https://vicuna.com"
  }
 ]

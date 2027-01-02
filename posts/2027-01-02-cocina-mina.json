@@ -1,0 +1,329 @@
+{
+ "id": "2027-01-02-cocina-mina",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_sirve",
+   "pose_height": 430,
+   "pose_dx": 285,
+   "kicker": "TRABAJO · GASTRONOMÍA",
+   "title": [
+    "¿Quién *cocina*",
+    "en la mina?"
+   ],
+   "title_size": 120,
+   "sub": "Las empresas y cómo mandar tu CV",
+   "background": "cocina_mina"
+  },
+  {
+   "type": "points",
+   "kicker": "NOS PREGUNTARON",
+   "title": "¿Cómo entro a esa cocina?",
+   "bullets": [
+    {
+     "text": "Casi siempre no te toma la mina: te toma una empresa de catering"
+    },
+    {
+     "text": "Esa empresa se ocupa de la comida, el hotel y la limpieza"
+    },
+    {
+     "text": "O sea que hay lugar para quien cocina y también para quien no"
+    },
+    {
+     "text": "Te muestro dos que trabajan en San Juan"
+    }
+   ],
+   "pose": "est_cocinera",
+   "pose_height": 390,
+   "bullet_size": 40,
+   "source": "Fuentes: Tiempo de San Juan y Panorama Jáchal",
+   "bg": "comedor_mina"
+  },
+  {
+   "type": "bars",
+   "kicker": "LO QUE SE VIENE",
+   "title": "De 6.000 a 21.000 platos",
+   "lead": "Raciones por día de una sola empresa, Caterwest",
+   "bars": [
+    {
+     "name": "Hoy",
+     "value": 6000,
+     "label": "6.000",
+     "note": "dos plantas"
+    },
+    {
+     "name": "La meta",
+     "value": 21000,
+     "label": "21.000",
+     "note": "por día",
+     "hl": true
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 210,
+   "pose": "est_asombro",
+   "pose_height": 330,
+   "source": "Fuentes: Canal 13 San Juan y Damé Noticias, con datos de la empresa",
+   "bg": "cocina_mina"
+  },
+  {
+   "type": "points",
+   "kicker": "1 · VICUÑA",
+   "title": "Cocina Caterwest",
+   "bullets": [
+    {
+     "text": "Es sanjuanina, nació en Calingasta"
+    },
+    {
+     "text": "Tiene por 5 años la comida, el hotel y la limpieza de Vicuña"
+    },
+    {
+     "text": "Correo: rrhh@caterwest.com. Poné el puesto en el asunto"
+    },
+    {
+     "text": "Queda en su base de datos: hoy no vi un aviso abierto de cocina",
+     "warn": true
+    }
+   ],
+   "pose": "est_sirve",
+   "pose_height": 400,
+   "bullet_size": 39,
+   "source": "Fuentes: Tiempo de San Juan y Canal 13 San Juan",
+   "bg": "comedor_mina"
+  },
+  {
+   "type": "points",
+   "kicker": "2 · VELADERO",
+   "title": "Cocina JSC",
+   "bullets": [
+    {
+     "text": "Entró en 2026, con un contrato de 5 años"
+    },
+    {
+     "text": "Su meta: que 9 de cada 10 trabajadores sean de Iglesia y Jáchal"
+    },
+    {
+     "text": "Página web: veladero.com/oportunidades, para dejar tu CV"
+    },
+    {
+     "text": "No encontré un correo oficial de JSC. Si te pasan uno, confirmalo",
+     "warn": true
+    }
+   ],
+   "pose": "est_radio",
+   "pose_height": 400,
+   "bullet_size": 39,
+   "source": "Fuentes: Jáchal Magazine y Panorama Jáchal (2026)",
+   "bg": "comedor_mina"
+  },
+  {
+   "type": "points",
+   "kicker": "SI NO TENÉS EXPERIENCIA",
+   "title": "Te pueden capacitar",
+   "bullets": [
+    {
+     "text": "Caterwest convocó a más de 100 personas en Angualasto, Rodeo, Huaco y Jáchal"
+    },
+    {
+     "text": "Su curso de aseo y gastronomía dura 4 meses"
+    },
+    {
+     "text": "Si aprobás, quedás en su base de talentos"
+    },
+    {
+     "text": "La última inscripción fue en septiembre. Mirá en vicuna.com si abre otra",
+     "warn": true
+    }
+   ],
+   "pose": "est_egresada",
+   "pose_height": 390,
+   "bullet_size": 39,
+   "source": "Fuentes: Canal 13 San Juan y Eco del Viento (septiembre de 2026)",
+   "bg": "cocina_manipulador"
+  },
+  {
+   "type": "versus",
+   "kicker": "LOS PUESTOS",
+   "title": "No todo es cocinar",
+   "left": {
+    "title": "En la cocina",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "Cocinero o cocinera",
+     "Ayudante de cocina",
+     "Panadería y pastelería",
+     "Lavado de vajilla"
+    ]
+   },
+   "right": {
+    "title": "En el campamento",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Servicio de comedor",
+     "Limpieza de habitaciones",
+     "Lavandería",
+     "Depósito de alimentos"
+    ]
+   },
+   "pose": "est_sirve",
+   "pose_height": 340,
+   "source": "Puestos habituales del rubro. No son vacantes abiertas",
+   "bg": "comedor_mina"
+  },
+  {
+   "type": "points",
+   "kicker": "PREPARATE",
+   "title": "Qué te pueden pedir",
+   "bullets": [
+    {
+     "text": "Carnet de manipulación de alimentos: se saca gratis en salud.sanjuan.gob.ar"
+    },
+    {
+     "text": "Vivir en San Juan"
+    },
+    {
+     "text": "Turnos largos: 14 días arriba y 14 en casa, o 15 y 15"
+    },
+    {
+     "text": "Apto médico para trabajar en la altura"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 390,
+   "bullet_size": 39,
+   "source": "Fuentes: El Federal, Tiempo de San Juan y Salud San Juan. Cambia según el puesto",
+   "bg": "cocina_manipulador"
+  },
+  {
+   "type": "points",
+   "kicker": "TU CORREO",
+   "title": "Que lo abran y lo lean",
+   "bullets": [
+    {
+     "text": "Asunto: \"Cocinera – Ana Pérez – Jáchal\""
+    },
+    {
+     "text": "Contá para cuánta gente cocinaste: allá se cocina para muchos"
+    },
+    {
+     "text": "Adjuntá el CV en PDF y una foto del carnet"
+    },
+    {
+     "text": "Si te piden plata o códigos para anotarte, no es ahí",
+     "warn": true
+    }
+   ],
+   "pose": "est_guia",
+   "pose_height": 390,
+   "bullet_size": 40,
+   "source": "Consejos de Pepa",
+   "bg": "entrevista_trabajo"
+  },
+  {
+   "type": "cta",
+   "pose": "est_cocinera",
+   "pose_height": 440,
+   "bubble": "¡Qué hambre!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Cocinarías allá arriba?",
+   "wrap": 860,
+   "bullets": [
+    "Contame qué plato te sale mejor",
+    "Mandáselo a esa persona que cocina rico"
+   ],
+   "bg": "cocina_mina"
+  }
+ ],
+ "caption": "👩‍🍳 ¿Quién cocina en la mina? Casi siempre no te toma la mina: te toma una empresa de catering. Y una sanjuanina quiere pasar de 6.000 a 21.000 platos por día.\n\n1️⃣ Vicuña: cocina Caterwest.\nCorreo: rrhh@caterwest.com, con el puesto en el asunto.\n\n2️⃣ Veladero: cocina JSC.\nPágina web: veladero.com/oportunidades\n\n🎓 ¿Sin experiencia? Caterwest hizo un curso de aseo y gastronomía de 4 meses. La última inscripción fue en septiembre: mirá en vicuna.com si abre otra.\n\n📋 Andá preparando\n• Carnet de manipulación de alimentos, gratis en salud.sanjuan.gob.ar\n• CV en PDF, y contá para cuánta gente cocinaste\n\n⚠️ Hoy no vi avisos abiertos de cocina: tu CV queda en la base de datos. Nadie te puede cobrar por anotarte.\n\n¿Qué plato te sale mejor? 😋 Mandáselo a esa persona que cocina rico.\n\n#SanJuan #Trabajo #Gastronomia #Mineria #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Quién cocina en la mina? Las empresas y cómo mandar tu CV.",
+  "Pepa Minera. ¿Cómo entro a esa cocina? Casi siempre no te toma la mina: te toma una empresa de catering. Esa empresa se ocupa de la comida, el hotel y la limpieza. O sea que hay lugar para quien cocina y también para quien no. Te muestro dos que trabajan en San Juan.",
+  "Pepa Minera. De 6.000 a 21.000 platos. Raciones por día de una sola empresa, Caterwest. Hoy: 6.000. La meta: 21.000.",
+  "Pepa Minera. Cocina Caterwest. Es sanjuanina, nació en Calingasta. Tiene por 5 años la comida, el hotel y la limpieza de Vicuña. Correo: rrhh@caterwest.com. Poné el puesto en el asunto. Queda en su base de datos: hoy no vi un aviso abierto de cocina.",
+  "Pepa Minera. Cocina JSC. Entró en 2026, con un contrato de 5 años. Su meta: que 9 de cada 10 trabajadores sean de Iglesia y Jáchal. Página web: veladero.com/oportunidades, para dejar tu CV. No encontré un correo oficial de JSC. Si te pasan uno, confirmalo.",
+  "Pepa Minera. Te pueden capacitar. Caterwest convocó a más de 100 personas en Angualasto, Rodeo, Huaco y Jáchal. Su curso de aseo y gastronomía dura 4 meses. Si aprobás, quedás en su base de talentos. La última inscripción fue en septiembre. Mirá en vicuna.com si abre otra.",
+  "Pepa Minera. No todo es cocinar. En la cocina: Cocinero o cocinera, Ayudante de cocina, Panadería y pastelería, Lavado de vajilla. En el campamento: Servicio de comedor, Limpieza de habitaciones, Lavandería, Depósito de alimentos.",
+  "Pepa Minera. Qué te pueden pedir. Carnet de manipulación de alimentos: se saca gratis en salud.sanjuan.gob.ar. Vivir en San Juan. Turnos largos: 14 días arriba y 14 en casa, o 15 y 15. Apto médico para trabajar en la altura.",
+  "Pepa Minera. Que lo abran y lo lean. Asunto: \"Cocinera – Ana Pérez – Jáchal\". Contá para cuánta gente cocinaste: allá se cocina para muchos. Adjuntá el CV en PDF y una foto del carnet. Si te piden plata o códigos para anotarte, no es ahí.",
+  "Pepa Minera. ¿Cocinarías allá arriba? Contame qué plato te sale mejor. Mandáselo a esa persona que cocina rico."
+ ],
+ "fact_check": [
+  {
+   "claim": "Caterwest: 6.000 a 21.000 raciones",
+   "status": "ok, comunicado de la empresa",
+   "sources": [
+    "https://www.canal13sanjuan.com/economia/caterwest-cierra-un-ano-de-expansion-logistica--estandares-globales-y-trabajo-junto-a-las-comunidades_a6b32750d81a76202176eb6da",
+    "https://www.damenoticias.com/nota/663576-caterwest-cierra-el-2026-con-inversiones-y-expansion-en-san-juan"
+   ]
+  },
+  {
+   "claim": "Contrato Vicuña por 5 años",
+   "status": "ok",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/en-un-guino-al-compre-local-vicuna-eligio-una-empresa-sanjuanina-un-contrato-jugoso-quien-es-y-que-hara-n418190"
+   ]
+  },
+  {
+   "claim": "rrhh@caterwest.com",
+   "status": "ok, dos medios, julio de 2026",
+   "sources": [
+    "https://www.tiempodesanjuan.com/mineria/catamarca-y-san-juan-suman-variadas-ofertas-laborales-para-la-industria-minera-con-foco-en-logistica-gastronomia-y-relaciones-comunitarias_1785338980",
+    "https://elfederalonline.com/2026/07/29/mineria-y-empleo-buscan-personal-en-catamarca-y-san-juan-para-distintos-puestos/"
+   ]
+  },
+  {
+   "claim": "JSC en Veladero, 5 años, meta 90 %",
+   "status": "ok, vía buscador",
+   "sources": [
+    "https://jachalmagazine.com.ar/veladero-cambio-proveedor-jsc-matadero-jachal-compras-locales/",
+    "https://panoramajachal.com.ar/noticias/veladero-cambio-un-proveedor-clave-60-de-compras-locales-y-usaran-el-matadero-de-jachal/"
+   ]
+  },
+  {
+   "claim": "Curso de aseo y gastronomía de 4 meses",
+   "status": "una fuente, vía buscador; con atribución",
+   "sources": [
+    "https://www.ecodelviento.com.ar/mineria/2026/09/17/caterwest-busca-nuevos-talentos-capacitacion-y-futuras-oportunidades-laborales-en-aseo-y-gastronomia/"
+   ]
+  },
+  {
+   "claim": "Cuatro sedes",
+   "status": "ok",
+   "sources": [
+    "https://www.canal13sanjuan.com/economia/caterwest-cierra-un-ano-de-expansion-logistica--estandares-globales-y-trabajo-junto-a-las-comunidades_a6b32750d81a76202176eb6da"
+   ]
+  },
+  {
+   "claim": "Carnet, residencia y 15x15",
+   "status": "aviso de supervisor de julio de 2026",
+   "sources": [
+    "https://elfederalonline.com/2026/07/29/mineria-y-empleo-buscan-personal-en-catamarca-y-san-juan-para-distintos-puestos/",
+    "https://www.tiempodesanjuan.com/mineria/catamarca-y-san-juan-suman-variadas-ofertas-laborales-para-la-industria-minera-con-foco-en-logistica-gastronomia-y-relaciones-comunitarias_1785338980"
+   ]
+  },
+  {
+   "claim": "Carnet gratis",
+   "status": "ok",
+   "sources": [
+    "https://salud.sanjuan.gob.ar/?uid=manipulacionAlimentos"
+   ]
+  }
+ ],
+ "dropped": []
+}
