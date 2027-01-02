@@ -1,0 +1,267 @@
+{
+ "id": "2027-01-02-alcancia-5-fugas",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_balde",
+   "pose_height": 430,
+   "pose_dx": 290,
+   "kicker": "LA ALCANCÍA DE PEPA · 5",
+   "title": [
+    "*5 fugas*",
+    "de plata",
+    "que no ves"
+   ],
+   "title_size": 114,
+   "sub": "Tapalas hoy, sin dejar de vivir",
+   "background": "plata_goteo"
+  },
+  {
+   "type": "points",
+   "kicker": "FUGA 1",
+   "title": "Lo que pagás y no usás",
+   "bullets": [
+    {
+     "text": "Apps, canales, gimnasio, pruebas gratis que se hicieron pagas"
+    },
+    {
+     "text": "Ejemplo: $15.000 por mes son $180.000 al año"
+    },
+    {
+     "text": "Solución: revisá el resumen y cancelá lo que no usaste este mes"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 410,
+   "bullet_size": 42,
+   "source": "Ejemplo de Pepa",
+   "bg": "plata_celular"
+  },
+  {
+   "type": "points",
+   "kicker": "EL DATO",
+   "title": "Tenés derecho al botón de baja",
+   "bullets": [
+    {
+     "text": "Internet, telefonía y suscripciones tienen que tenerlo en su web"
+    },
+    {
+     "text": "Te dan un código del trámite en 24 horas: guardalo"
+    },
+    {
+     "text": "No hace falta llamar ni explicar por qué"
+    }
+   ],
+   "pose": "est_asombro",
+   "pose_height": 420,
+   "bullet_size": 43,
+   "source": "Fuente: Disposición 954/2025, botón de baja",
+   "bg": "plata_celular"
+  },
+  {
+   "type": "points",
+   "kicker": "FUGA 2",
+   "title": "Pagar solo el mínimo",
+   "bullets": [
+    {
+     "text": "El resto queda en la tarjeta con intereses"
+    },
+    {
+     "text": "Ejemplo: $300.000 al 80% anual son $20.000 de interés en un mes, más IVA"
+    },
+    {
+     "text": "Solución: pagá todo lo que puedas por encima del mínimo"
+    }
+   ],
+   "pose": "est_tarjeta",
+   "pose_height": 400,
+   "bullet_size": 42,
+   "source": "Ejemplo de Pepa. Tu tasa figura en el resumen",
+   "bg": "plata_goteo"
+  },
+  {
+   "type": "points",
+   "kicker": "FUGA 3",
+   "title": "El gasto hormiga",
+   "bullets": [
+    {
+     "text": "$2.500 por día de kiosco son $75.000 por mes"
+    },
+    {
+     "text": "No se trata de prohibirte el gusto"
+    },
+    {
+     "text": "Solución: poné un monto por semana y disfrutalo sin culpa"
+    }
+   ],
+   "pose": "est_sirve",
+   "pose_height": 420,
+   "bullet_size": 44,
+   "source": "Cuenta de Pepa: $2.500 × 30 días",
+   "bg": "plata_goteo"
+  },
+  {
+   "type": "points",
+   "kicker": "FUGA 4",
+   "title": "Lo que cobra el banco",
+   "bullets": [
+    {
+     "text": "Mantenimiento, paquetes y seguros que nadie te explicó"
+    },
+    {
+     "text": "Solución: preguntá qué estás pagando y pedí la baja de lo que no uses"
+    },
+    {
+     "text": "Si no tenés ninguna cuenta, existe la Cuenta Gratuita Universal"
+    }
+   ],
+   "pose": "est_candado",
+   "pose_height": 400,
+   "bullet_size": 42,
+   "source": "Fuente: BCRA, Comunicación A 6876",
+   "bg": "banco_esquina"
+  },
+  {
+   "type": "points",
+   "kicker": "FUGA 5",
+   "title": "La plata quieta",
+   "bullets": [
+    {
+     "text": "El sueldo que espera en una cuenta que no rinde"
+    },
+    {
+     "text": "Ejemplo: $300.000 al 20% anual dan unos $5.000 en un mes"
+    },
+    {
+     "text": "Solución: activá el rendimiento o pasala a una cuenta que rinda"
+    }
+   ],
+   "pose": "est_ahorra",
+   "pose_height": 400,
+   "bullet_size": 42,
+   "source": "Cuenta de Pepa. Las tasas cambian: miralas en tu app",
+   "bg": "plata_duerme"
+  },
+  {
+   "type": "bars",
+   "kicker": "SUMÁ",
+   "title": "¿Cuánto se escapa por mes?",
+   "lead": "Con los ejemplos de arriba",
+   "bars": [
+    {
+     "name": "Sin usar",
+     "value": 15,
+     "label": "$15.000"
+    },
+    {
+     "name": "Mínimo",
+     "value": 20,
+     "label": "$20.000"
+    },
+    {
+     "name": "Hormiga",
+     "value": 75,
+     "label": "$75.000",
+     "hl": true
+    },
+    {
+     "name": "Quieta",
+     "value": 5,
+     "label": "$5.000"
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 130,
+   "pose": "est_balde",
+   "pose_height": 270,
+   "source": "Suma del ejemplo: $115.000 por mes. Tus números van a ser otros",
+   "bg": "plata_goteo"
+  },
+  {
+   "type": "timeline",
+   "kicker": "TU TAREA",
+   "title": "15 minutos, hoy",
+   "events": [
+    {
+     "year": "5 MIN",
+     "title": "Abrí el resumen",
+     "sub": "Marcá lo que no reconocés o no usás"
+    },
+    {
+     "year": "5 MIN",
+     "title": "Cancelá una cosa",
+     "sub": "Una sola, la más fácil",
+     "highlight": true
+    },
+    {
+     "year": "5 MIN",
+     "title": "Mové esa plata",
+     "sub": "A tu frasco de ahorro"
+    }
+   ],
+   "pose": "est_reloj",
+   "pose_height": 380,
+   "source": "Plan de Pepa",
+   "bg": "plata_pizarron"
+  },
+  {
+   "type": "cta",
+   "pose": "est_balde",
+   "pose_height": 440,
+   "bubble": "¡A taparla!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Cuál es tu fuga?",
+   "wrap": 860,
+   "bullets": [
+    "Poné el número: 1, 2, 3, 4 o 5",
+    "Guardalo para el día que llegue el resumen"
+   ],
+   "bg": "plata_goteo"
+  }
+ ],
+ "caption": "🚰 5 fugas de plata que no ves. ¿Cuál es la tuya?\n\n\"La alcancía de Pepa\", parte 5.\n\n1️⃣ Lo que pagás y no usás\n2️⃣ Pagar solo el mínimo de la tarjeta\n3️⃣ El gasto hormiga\n4️⃣ Lo que cobra el banco y nadie te explicó\n5️⃣ La plata quieta que no rinde\n\n✅ Tarea de 15 minutos: abrí el resumen, cancelá una sola cosa y pasá esa plata a tu ahorro.\n\nNo se trata de dejar de vivir. Se trata de elegir en qué se va 💛\n\nLos montos son ejemplos. Poné tu número en los comentarios 👇\n\n#FinanzasPersonales #Ahorro #Argentina #SanJuan #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. 5 fugas de plata que no ves. Tapalas hoy, sin dejar de vivir.",
+  "Pepa Minera. Lo que pagás y no usás. Apps, canales, gimnasio, pruebas gratis que se hicieron pagas. Ejemplo: $15.000 por mes son $180.000 al año. Solución: revisá el resumen y cancelá lo que no usaste este mes.",
+  "Pepa Minera. Tenés derecho al botón de baja. Internet, telefonía y suscripciones tienen que tenerlo en su web. Te dan un código del trámite en 24 horas: guardalo. No hace falta llamar ni explicar por qué.",
+  "Pepa Minera. Pagar solo el mínimo. El resto queda en la tarjeta con intereses. Ejemplo: $300.000 al 80% anual son $20.000 de interés en un mes, más IVA. Solución: pagá todo lo que puedas por encima del mínimo.",
+  "Pepa Minera. El gasto hormiga. $2.500 por día de kiosco son $75.000 por mes. No se trata de prohibirte el gusto. Solución: poné un monto por semana y disfrutalo sin culpa.",
+  "Pepa Minera. Lo que cobra el banco. Mantenimiento, paquetes y seguros que nadie te explicó. Solución: preguntá qué estás pagando y pedí la baja de lo que no uses. Si no tenés ninguna cuenta, existe la Cuenta Gratuita Universal.",
+  "Pepa Minera. La plata quieta. El sueldo que espera en una cuenta que no rinde. Ejemplo: $300.000 al 20% anual dan unos $5.000 en un mes. Solución: activá el rendimiento o pasala a una cuenta que rinda.",
+  "Pepa Minera. ¿Cuánto se escapa por mes? Con los ejemplos de arriba. Sin usar: $15.000. Mínimo: $20.000. Hormiga: $75.000. Quieta: $5.000.",
+  "Pepa Minera. 15 minutos, hoy. 5 MIN: Abrí el resumen. Marcá lo que no reconocés o no usás 5 MIN: Cancelá una cosa. Una sola, la más fácil 5 MIN: Mové esa plata. A tu frasco de ahorro",
+  "Pepa Minera. ¿Cuál es tu fuga? Poné el número: 1, 2, 3, 4 o 5. Guardalo para el día que llegue el resumen."
+ ],
+ "fact_check": [
+  {
+   "claim": "Botón de baja Disp. 954/2025",
+   "status": "ok",
+   "sources": []
+  },
+  {
+   "claim": "300.000*0,80/12=20.000",
+   "status": "cuenta; tope ene 2027 no bancarias 79,94%",
+   "sources": []
+  },
+  {
+   "claim": "CGU Com. A 6876",
+   "status": "ok",
+   "sources": [
+    "https://www.argentina.gob.ar/justicia/derechofacil/leysimple/cuenta-gratuita-universal",
+    "https://www.bancopatagonia.com.ar/personas/cuentas/cuenta-gratuita-universal.php"
+   ]
+  },
+  {
+   "claim": "300.000*0,20*30/365=4.930",
+   "status": "cuenta",
+   "sources": []
+  }
+ ],
+ "dropped": []
+}

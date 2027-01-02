@@ -1,0 +1,286 @@
+{
+ "id": "2027-01-02-alcancia-4-dividendos",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_moneda",
+   "pose_height": 430,
+   "pose_dx": 290,
+   "kicker": "LA ALCANCÍA DE PEPA · 4",
+   "title": [
+    "Ponés *US$400*",
+    "¿Cuánto",
+    "te pagan?"
+   ],
+   "title_size": 112,
+   "sub": "Dividendos, con números reales",
+   "background": "plata_arbol"
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ ES",
+   "title": "Un dividendo",
+   "bullets": [
+    {
+     "text": "Comprás un pedacito de una empresa"
+    },
+    {
+     "text": "Si gana plata, puede repartir una parte"
+    },
+    {
+     "text": "Esa parte que te toca es el dividendo"
+    }
+   ],
+   "pose": "est_moneda",
+   "pose_height": 450,
+   "bullet_size": 46,
+   "source": "Explicación de Pepa",
+   "bg": "plata_arbol"
+  },
+  {
+   "type": "logos",
+   "kicker": "EJEMPLOS CONOCIDOS",
+   "title": "Empresas que suelen pagar",
+   "rows": [
+    {
+     "logo": "cocacola.png",
+     "name": "Coca-Cola",
+     "note": "Cada 3 meses. Lo aumenta hace 64 años seguidos",
+     "value": "2,1%"
+    },
+    {
+     "logo": "mcdonalds.png",
+     "name": "McDonald's",
+     "note": "Cada 3 meses",
+     "value": "2,6%"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 400,
+   "source": "Pago anual sobre el precio, aproximado. Fuentes: Coca-Cola y Yahoo Finance. Son ejemplos, no consejos",
+   "gap": 44,
+   "tile": 150,
+   "bg": "plata_arbol"
+  },
+  {
+   "type": "points",
+   "kicker": "LA CUENTA",
+   "title": "US$400 en 4 empresas",
+   "bullets": [
+    {
+     "text": "Coca-Cola, McDonald's, Procter & Gamble y Realty Income"
+    },
+    {
+     "text": "Entre las cuatro pagarían unos US$11 por año"
+    },
+    {
+     "text": "Te descuentan 30% de impuesto en Estados Unidos"
+    },
+    {
+     "text": "Te quedan unos US$7,70"
+    }
+   ],
+   "pose": "est_ahorra",
+   "pose_height": 390,
+   "bullet_size": 42,
+   "source": "Cuenta de Pepa con los pagos de 2026. Faltan comisiones y otros impuestos",
+   "bg": "plata_pizarron"
+  },
+  {
+   "type": "points",
+   "kicker": "LA VERDAD",
+   "title": "Son 64 centavos por mes",
+   "bullets": [
+    {
+     "text": "Nadie vive de esto con US$400"
+    },
+    {
+     "text": "Sirve si juntás de a poco, durante años"
+    },
+    {
+     "text": "Si te prometen vivir de dividendos en unos meses, desconfiá",
+     "warn": true
+    }
+   ],
+   "pose": "est_asombro",
+   "pose_height": 430,
+   "bullet_size": 44,
+   "source": "US$7,70 ÷ 12 · cuenta de Pepa",
+   "bg": "plata_arbol"
+  },
+  {
+   "type": "bars",
+   "kicker": "CON PACIENCIA",
+   "title": "Si ponés US$400 por mes",
+   "lead": "Lo que cobrarías por año, según cuánto juntaste",
+   "bars": [
+    {
+     "name": "1 mes",
+     "value": 7.7,
+     "label": "US$7,70"
+    },
+    {
+     "name": "1 año",
+     "value": 92,
+     "label": "US$92"
+    },
+    {
+     "name": "3 años",
+     "value": 277,
+     "label": "US$277",
+     "hl": true
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 170,
+   "pose": "est_mochilera",
+   "pose_height": 290,
+   "source": "Cuenta de Pepa, ya sin el 30%, con los mismos pagos y precios. No es una promesa",
+   "bg": "plata_arbol"
+  },
+  {
+   "type": "points",
+   "kicker": "¿CÓMO SE HACE ACÁ?",
+   "title": "Con CEDEAR",
+   "bullets": [
+    {
+     "text": "Son certificados de empresas de afuera que se compran desde Argentina"
+    },
+    {
+     "text": "Se compran en pesos, con una app de inversión"
+    },
+    {
+     "text": "Los dividendos llegan en dólares a esa cuenta"
+    }
+   ],
+   "pose": "est_inversora",
+   "pose_height": 420,
+   "bullet_size": 43,
+   "source": "Fuente: Rankia Argentina. Un CEDEAR suele ser una fracción de la acción",
+   "bg": "plata_celular"
+  },
+  {
+   "type": "versus",
+   "kicker": "LAS DOS CARAS",
+   "title": "Lo bueno y lo malo",
+   "left": {
+    "title": "A favor",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Cobrás sin vender",
+     "Podés empezar con poco",
+     "Suele ser a largo plazo"
+    ]
+   },
+   "right": {
+    "title": "En contra",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "El precio puede caer fuerte",
+     "La empresa puede dejar de pagar",
+     "Hay comisiones e impuestos"
+    ]
+   },
+   "pose": "est_reloj",
+   "pose_height": 370,
+   "source": "Explicación general de Pepa",
+   "bg": "plata_arbol"
+  },
+  {
+   "type": "points",
+   "kicker": "ANTES DE EMPEZAR",
+   "title": "Preguntate esto",
+   "bullets": [
+    {
+     "text": "¿Ya tengo mi fondo para emergencias?"
+    },
+    {
+     "text": "¿Esta plata la puedo dejar varios años?"
+    },
+    {
+     "text": "¿Me banco ver que baje sin salir corriendo?"
+    },
+    {
+     "text": "Si alguna es NO, todavía no es el momento. Y está bien"
+    }
+   ],
+   "pose": "est_candado",
+   "pose_height": 400,
+   "bullet_size": 42,
+   "source": "Explicación general de Pepa",
+   "bg": "plata_frascos"
+  },
+  {
+   "type": "cta",
+   "pose": "est_moneda",
+   "pose_height": 440,
+   "bubble": "¡Paciencia!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Sabías qué es un dividendo?",
+   "wrap": 860,
+   "bullets": [
+    "Mandale este carrusel a quien quiere empezar",
+    "Lo próximo: cinco fugas de plata que no ves"
+   ],
+   "bg": "plata_arbol"
+  }
+ ],
+ "caption": "🥤 Ponés US$400 en empresas como Coca-Cola. ¿Cuánto te pagan?\n\n\"La alcancía de Pepa\", parte 4: los dividendos, con números reales.\n\n🧮 La cuenta\n• Unos US$11 por año entre cuatro empresas\n• Menos 30% de impuesto en Estados Unidos\n• Quedan unos US$7,70 al año: 64 centavos por mes\n\nNadie vive de esto con US$400. Es un camino de años y de a poco. Y el precio de las acciones también puede bajar.\n\nℹ️ Es información general para aprender, no una recomendación de inversión. Nadie nos paga por nombrar empresas.\n\n¿Lo conocías? 👇\n\n#Dividendos #FinanzasPersonales #Cedears #SanJuan #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Ponés US$400 ¿Cuánto te pagan? Dividendos, con números reales.",
+  "Pepa Minera. Un dividendo. Comprás un pedacito de una empresa. Si gana plata, puede repartir una parte. Esa parte que te toca es el dividendo.",
+  "Pepa Minera. Empresas que suelen pagar.",
+  "Pepa Minera. US$400 en 4 empresas. Coca-Cola, McDonald's, Procter & Gamble y Realty Income. Entre las cuatro pagarían unos US$11 por año. Te descuentan 30% de impuesto en Estados Unidos. Te quedan unos US$7,70.",
+  "Pepa Minera. Son 64 centavos por mes. Nadie vive de esto con US$400. Sirve si juntás de a poco, durante años. Si te prometen vivir de dividendos en unos meses, desconfiá.",
+  "Pepa Minera. Si ponés US$400 por mes. Lo que cobrarías por año, según cuánto juntaste. 1 mes: US$7,70. 1 año: US$92. 3 años: US$277.",
+  "Pepa Minera. Con CEDEAR. Son certificados de empresas de afuera que se compran desde Argentina. Se compran en pesos, con una app de inversión. Los dividendos llegan en dólares a esa cuenta.",
+  "Pepa Minera. Lo bueno y lo malo. A favor: Cobrás sin vender, Podés empezar con poco, Suele ser a largo plazo. En contra: El precio puede caer fuerte, La empresa puede dejar de pagar, Hay comisiones e impuestos.",
+  "Pepa Minera. Preguntate esto. ¿Ya tengo mi fondo para emergencias? ¿Esta plata la puedo dejar varios años? ¿Me banco ver que baje sin salir corriendo? Si alguna es NO, todavía no es el momento. Y está bien.",
+  "Pepa Minera. ¿Sabías qué es un dividendo? Mandale este carrusel a quien quiere empezar. Lo próximo: cinco fugas de plata que no ves."
+ ],
+ "fact_check": [
+  {
+   "claim": "KO US$0,53 trimestral, 64 aumentos",
+   "status": "ok, oficial",
+   "sources": [
+    "https://investors.coca-colacompany.com/news-events/press-releases/detail/1152"
+   ]
+  },
+  {
+   "claim": "Rendimientos KO 2,1 / MCD 2,6 / PG 2,5 / O 5,5",
+   "status": "aprox., varían con el precio",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/coca-cola-paying-more-dividends-112057097.html"
+   ]
+  },
+  {
+   "claim": "Retención 30%",
+   "status": "ok",
+   "sources": [
+    "https://www.rankia.com.ar/noticias/cedears/7587805"
+   ]
+  },
+  {
+   "claim": "11*0,7=7,7; x12=92; x36=277",
+   "status": "cuenta",
+   "sources": []
+  }
+ ],
+ "dropped": []
+}

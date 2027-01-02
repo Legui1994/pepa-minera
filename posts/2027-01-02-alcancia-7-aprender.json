@@ -1,0 +1,341 @@
+{
+ "id": "2027-01-02-alcancia-7-aprender",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_egresada",
+   "pose_height": 430,
+   "pose_dx": 285,
+   "kicker": "LA ALCANCÍA DE PEPA · 7",
+   "title": [
+    "Aprendé a",
+    "*invertir gratis*"
+   ],
+   "title_size": 118,
+   "sub": "Cursos, datos y cómo llevar cuentas",
+   "background": "plata_pizarron"
+  },
+  {
+   "type": "points",
+   "kicker": "ANTES QUE NADA",
+   "title": "No hace falta ser experto",
+   "bullets": [
+    {
+     "text": "Con lo básico ya tomás mejores decisiones"
+    },
+    {
+     "text": "No hablamos de comprar y vender todo el día"
+    },
+    {
+     "text": "Una hora por semana alcanza para arrancar"
+    }
+   ],
+   "pose": "est_egresada",
+   "pose_height": 450,
+   "bullet_size": 45,
+   "source": "Consejo de Pepa",
+   "bg": "plata_pizarron"
+  },
+  {
+   "type": "logos",
+   "kicker": "CURSOS",
+   "title": "Gratis y en español",
+   "rows": [
+    {
+     "logo": "youtube.png",
+     "name": "BYMA Educa",
+     "tags": [
+      "CELULAR",
+      "COMPU"
+     ],
+     "note": "Clases de la Bolsa argentina en YouTube, desde cero"
+    },
+    {
+     "logo": "bcra.png",
+     "name": "Campus del BCRA",
+     "tags": [
+      "COMPU",
+      "CELULAR"
+     ],
+     "note": "Banco Central. Presupuesto, crédito y estafas"
+    }
+   ],
+   "pose": "est_egresada",
+   "pose_height": 400,
+   "source": "Fuentes: BYMA y Universidad de Río Cuarto. Algunos son para docentes o estudiantes. Mirá las fechas 2027",
+   "gap": 44,
+   "tile": 150,
+   "bg": "plata_pizarron"
+  },
+  {
+   "type": "logos",
+   "kicker": "DATOS DE VERDAD",
+   "title": "Dónde informarte",
+   "rows": [
+    {
+     "logo": "indec.png",
+     "name": "INDEC",
+     "tags": [
+      "COMPU",
+      "CELULAR"
+     ],
+     "note": "Inflación y precios"
+    },
+    {
+     "logo": "bcra.png",
+     "name": "Banco Central",
+     "tags": [
+      "COMPU",
+      "CELULAR"
+     ],
+     "note": "Tasas y derechos ante los bancos"
+    },
+    {
+     "logo": "cnv.png",
+     "name": "CNV",
+     "tags": [
+      "COMPU",
+      "CELULAR"
+     ],
+     "note": "Quién está autorizado para invertir tu plata"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 370,
+   "source": "Organismos oficiales. Un video de redes puede estar viejo: confirmá ahí",
+   "gap": 36,
+   "tile": 140,
+   "bg": "plata_celular"
+  },
+  {
+   "type": "logos",
+   "kicker": "TUS CUENTAS",
+   "title": "Una planilla alcanza",
+   "rows": [
+    {
+     "logo": "googlesheets.png",
+     "name": "Google Sheets",
+     "tags": [
+      "CELULAR",
+      "COMPU"
+     ],
+     "note": "Gratis. La compartís con tu familia"
+    }
+   ],
+   "pose": "est_inversora",
+   "pose_height": 450,
+   "source": "También sirve un cuaderno. El mejor sistema es el que usás",
+   "gap": 30,
+   "tile": 170,
+   "bg": "plata_celular"
+  },
+  {
+   "type": "timeline",
+   "kicker": "ARMALA ASÍ",
+   "title": "Cuatro columnas y listo",
+   "events": [
+    {
+     "year": "FECHA",
+     "title": "Cuándo fue",
+     "sub": "El mismo día, antes de olvidarte"
+    },
+    {
+     "year": "QUÉ",
+     "title": "En qué se fue",
+     "sub": "Comida, casa, transporte, gustos"
+    },
+    {
+     "year": "CUÁNTO",
+     "title": "El monto",
+     "sub": "Aunque sea chiquito",
+     "highlight": true
+    },
+    {
+     "year": "CÓMO",
+     "title": "Con qué pagaste",
+     "sub": "Efectivo, débito o tarjeta"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 310,
+   "source": "Planilla de Pepa",
+   "bg": "plata_pizarron"
+  },
+  {
+   "type": "points",
+   "kicker": "¿PREFERÍS UNA APP?",
+   "title": "Hay versiones gratis",
+   "bullets": [
+    {
+     "text": "Monefy: muy simple, anotás en segundos"
+    },
+    {
+     "text": "Wallet: metas y gastos compartidos"
+    },
+    {
+     "text": "Spendee: para llevar cuentas en familia"
+    },
+    {
+     "text": "Todas tienen una parte paga: con la gratis alcanza para empezar"
+    }
+   ],
+   "pose": "est_inversora",
+   "pose_height": 400,
+   "bullet_size": 42,
+   "source": "Fuentes: La República y fichas de cada app",
+   "bg": "plata_celular"
+  },
+  {
+   "type": "versus",
+   "kicker": "PALABRAS CLAVE",
+   "title": "Así de simple",
+   "left": {
+    "title": "Para aprender hoy",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Acción: un pedacito de empresa",
+     "Bono: le prestás plata al Estado",
+     "ON: le prestás a una empresa"
+    ]
+   },
+   "right": {
+    "title": "Y estas también",
+    "color": [
+     38,
+     92,
+     140
+    ],
+    "item_size": 36,
+    "items": [
+     "Fondo: muchas personas invierten juntas",
+     "CEDEAR: una empresa de afuera, desde acá",
+     "Bróker: quien compra por vos"
+    ]
+   },
+   "pose": "est_egresada",
+   "pose_height": 330,
+   "source": "Explicación simple de Pepa",
+   "bg": "plata_pizarron"
+  },
+  {
+   "type": "timeline",
+   "kicker": "TU PLAN",
+   "title": "30 días para arrancar",
+   "events": [
+    {
+     "year": "SEMANA 1",
+     "title": "Anotá todos los gastos",
+     "sub": "Sin juzgarte",
+     "highlight": true
+    },
+    {
+     "year": "SEMANA 2",
+     "title": "Hacé la primera clase",
+     "sub": "Una sola"
+    },
+    {
+     "year": "SEMANA 3",
+     "title": "Abrí tu frasco",
+     "sub": "Apartá lo que puedas"
+    },
+    {
+     "year": "SEMANA 4",
+     "title": "Compará dos opciones",
+     "sub": "Con papel y lápiz, sin apuro"
+    }
+   ],
+   "pose": "est_mochilera",
+   "pose_height": 310,
+   "source": "Plan de Pepa",
+   "bg": "plata_frascos"
+  },
+  {
+   "type": "points",
+   "kicker": "CUIDADO",
+   "title": "Con los cursos milagrosos",
+   "bullets": [
+    {
+     "text": "\"Ganá dinero fácil en una semana\"",
+     "warn": true
+    },
+    {
+     "text": "\"Últimos lugares, pagá ahora\"",
+     "warn": true
+    },
+    {
+     "text": "\"Dame tu clave y yo te lo manejo\"",
+     "warn": true
+    }
+   ],
+   "pose": "est_asombro",
+   "pose_height": 430,
+   "bullet_size": 44,
+   "source": "Si te apuran o te aseguran ganancias, alejate",
+   "bg": "plata_pizarron"
+  },
+  {
+   "type": "cta",
+   "pose": "est_egresada",
+   "pose_height": 440,
+   "bubble": "¡Aprendamos!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Qué querés aprender?",
+   "wrap": 860,
+   "bullets": [
+    "Escribilo y lo sumamos a la serie",
+    "Mandáselo a quien quiere empezar este año"
+   ],
+   "bg": "plata_pizarron"
+  }
+ ],
+ "caption": "🎓 Aprendé a manejar e invertir tu plata, gratis y desde cero.\n\n\"La alcancía de Pepa\", parte 7.\n\n📚 Cursos: BYMA Educa (de la Bolsa argentina) y el Campus del Banco Central. Las fechas de 2027 miralas en cada web.\n\n🔎 Datos de verdad: INDEC, Banco Central y CNV.\n\n📝 Tus cuentas: una planilla de Google con cuatro columnas alcanza. Fecha, qué, cuánto y cómo pagaste.\n\nUn pasito por semana y en 30 días ya sabés más que ayer 💛\n\nℹ️ Es información general para aprender, no una recomendación de inversión. Nadie nos paga por nombrar empresas.\n\n¿Qué tema querés que explique? 👇\n\n#EducacionFinanciera #FinanzasPersonales #Cursos #SanJuan #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Aprendé a invertir gratis. Cursos, datos y cómo llevar cuentas.",
+  "Pepa Minera. No hace falta ser experto. Con lo básico ya tomás mejores decisiones. No hablamos de comprar y vender todo el día. Una hora por semana alcanza para arrancar.",
+  "Pepa Minera. Gratis y en español.",
+  "Pepa Minera. Dónde informarte.",
+  "Pepa Minera. Una planilla alcanza.",
+  "Pepa Minera. Cuatro columnas y listo. FECHA: Cuándo fue. El mismo día, antes de olvidarte QUÉ: En qué se fue. Comida, casa, transporte, gustos CUÁNTO: El monto. Aunque sea chiquito CÓMO: Con qué pagaste. Efectivo, débito o tarjeta",
+  "Pepa Minera. Hay versiones gratis. Monefy: muy simple, anotás en segundos. Wallet: metas y gastos compartidos. Spendee: para llevar cuentas en familia. Todas tienen una parte paga: con la gratis alcanza para empezar.",
+  "Pepa Minera. Así de simple. Para aprender hoy: Acción: un pedacito de empresa, Bono: le prestás plata al Estado, ON: le prestás a una empresa. Y estas también: Fondo: muchas personas invierten juntas, CEDEAR: una empresa de afuera, desde acá, Bróker: quien compra por vos.",
+  "Pepa Minera. 30 días para arrancar. SEMANA 1: Anotá todos los gastos. Sin juzgarte SEMANA 2: Hacé la primera clase. Una sola SEMANA 3: Abrí tu frasco. Apartá lo que puedas SEMANA 4: Compará dos opciones. Con papel y lápiz, sin apuro",
+  "Pepa Minera. Con los cursos milagrosos. \"Ganá dinero fácil en una semana\". \"Últimos lugares, pagá ahora\". \"Dame tu clave y yo te lo manejo\".",
+  "Pepa Minera. ¿Qué querés aprender? Escribilo y lo sumamos a la serie. Mandáselo a quien quiere empezar este año."
+ ],
+ "fact_check": [
+  {
+   "claim": "BYMA Educa curso gratis",
+   "status": "ok; fechas 2027 sin confirmar",
+   "sources": [
+    "https://www.byma.com.ar/newsroom/byma-presenta-una-propuesta-educativa-gratuita-para-aprender-finanzas-desde-cero",
+    "https://www.byma.com.ar/newsroom/bymaeduca-lanza-su-calendario-de-cursos-2025-en-una-nueva-plataforma"
+   ]
+  },
+  {
+   "claim": "Campus BCRA Finanzas Cerca",
+   "status": "ok 2026; 2027 sin confirmar",
+   "sources": [
+    "https://www.eco.unrc.edu.ar/curso-de-educacion-financiera-correspondiente-al-programa-finanzas-cerca-2026/"
+   ]
+  },
+  {
+   "claim": "Monefy, Wallet, Spendee",
+   "status": "ok",
+   "sources": [
+    "https://www.larepublica.co/finanzas/cuales-son-las-aplicaciones-que-ayudan-a-controlar-gastos-y-ahorrar-mejor-al-mes-4371175"
+   ]
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,393 @@
+{
+ "id": "2027-01-02-alcancia-6-apps",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_inversora",
+   "pose_height": 430,
+   "pose_dx": 290,
+   "kicker": "LA ALCANCÍA DE PEPA · 6",
+   "title": [
+    "*5 apps*",
+    "para empezar",
+    "a invertir"
+   ],
+   "title_size": 116,
+   "sub": "Con costos y dónde se usan",
+   "background": "plata_celular"
+  },
+  {
+   "type": "points",
+   "kicker": "PRIMERO",
+   "title": "¿Qué es un bróker?",
+   "bullets": [
+    {
+     "text": "Es la empresa que compra y vende por vos en la Bolsa"
+    },
+    {
+     "text": "Vos elegís desde la app y ellos hacen la operación"
+    },
+    {
+     "text": "Te cobran una comisión por cada compra o venta"
+    },
+    {
+     "text": "En Argentina los controla la CNV"
+    }
+   ],
+   "pose": "est_inversora",
+   "pose_height": 410,
+   "bullet_size": 42,
+   "source": "Explicación de Pepa",
+   "bg": "plata_celular"
+  },
+  {
+   "type": "logos",
+   "kicker": "LAS 5",
+   "title": "De las más conocidas",
+   "rows": [
+    {
+     "logo": "cocos.png",
+     "name": "Cocos",
+     "tags": [
+      "CELULAR",
+      "COMPU"
+     ]
+    },
+    {
+     "logo": "iol.jpg",
+     "name": "IOL",
+     "tags": [
+      "CELULAR",
+      "COMPU"
+     ]
+    },
+    {
+     "logo": "balanz.png",
+     "name": "Balanz",
+     "tags": [
+      "CELULAR",
+      "COMPU"
+     ]
+    },
+    {
+     "logo": "bull-market.png",
+     "name": "Bull Market",
+     "tags": [
+      "CELULAR",
+      "COMPU"
+     ]
+    },
+    {
+     "logo": "ppi.png",
+     "name": "PPI",
+     "tags": [
+      "CELULAR",
+      "COMPU"
+     ]
+    }
+   ],
+   "pose": "est_mochilera",
+   "pose_height": 330,
+   "source": "No hay un ranking oficial de usuarios. El orden no es un puesto",
+   "gap": 18,
+   "tile": 116,
+   "bg": "plata_celular"
+  },
+  {
+   "type": "logos",
+   "kicker": "LA COMISIÓN",
+   "title": "Si comprás $100.000",
+   "rows": [
+    {
+     "logo": "cocos.png",
+     "name": "Cocos",
+     "note": "0,45% más IVA",
+     "value": "$545"
+    },
+    {
+     "logo": "iol.jpg",
+     "name": "IOL",
+     "note": "0,50% más IVA",
+     "value": "$605"
+    },
+    {
+     "logo": "balanz.png",
+     "name": "Balanz",
+     "note": "Hasta 0,50% más IVA",
+     "value": "$605"
+    },
+    {
+     "logo": "bull-market.png",
+     "name": "Bull Market",
+     "note": "0,50% más IVA",
+     "value": "$605"
+    },
+    {
+     "logo": "ppi.png",
+     "name": "PPI",
+     "note": "0,60% más IVA",
+     "value": "$726"
+    }
+   ],
+   "pose": "est_moneda",
+   "pose_height": 290,
+   "source": "Fuentes: tarifarios de cada empresa (relevados por ArgentinaDatos) y Rankia. Acciones y CEDEAR, plan básico. Aparte, derechos de mercado",
+   "gap": 18,
+   "tile": 112,
+   "bg": "plata_celular"
+  },
+  {
+   "type": "points",
+   "kicker": "OJO",
+   "title": "¿Y la que no cobraba nada?",
+   "bullets": [
+    {
+     "text": "Cocos cambió: hoy el plan común cobra comisión"
+    },
+    {
+     "text": "Tiene planes con 0%, pero pagás el plan"
+    },
+    {
+     "text": "Hacé la cuenta: suele convenir si operás seguido o montos altos"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 430,
+   "bullet_size": 44,
+   "source": "Fuentes: Rankia y Guía de Trader (2026)",
+   "bg": "plata_celular"
+  },
+  {
+   "type": "logos",
+   "kicker": "QUÉ DICEN DE ELLAS",
+   "title": "Para arrancar fácil",
+   "rows": [
+    {
+     "logo": "cocos.png",
+     "name": "Cocos",
+     "tags": [
+      "CELULAR"
+     ],
+     "note": "La señalan como la más simple. Se queda corta para expertos"
+    },
+    {
+     "logo": "iol.jpg",
+     "name": "IOL",
+     "tags": [
+      "COMPU",
+      "CELULAR"
+     ],
+     "note": "Muy completa. Para algunos, se siente antigua"
+    }
+   ],
+   "pose": "est_inversora",
+   "pose_height": 400,
+   "source": "Según reseñas de AwakeTrader y Rendi (2026). Son opiniones, no mediciones",
+   "gap": 44,
+   "tile": 150,
+   "bg": "plata_celular"
+  },
+  {
+   "type": "logos",
+   "kicker": "QUÉ DICEN DE ELLAS",
+   "title": "Para ir un paso más",
+   "rows": [
+    {
+     "logo": "balanz.png",
+     "name": "Balanz",
+     "tags": [
+      "CELULAR",
+      "COMPU"
+     ],
+     "note": "Destacan sus informes"
+    },
+    {
+     "logo": "bull-market.png",
+     "name": "Bull Market",
+     "tags": [
+      "COMPU",
+      "CELULAR"
+     ],
+     "note": "Su app es básica. Los fondos no pagan comisión"
+    },
+    {
+     "logo": "ppi.png",
+     "name": "PPI",
+     "tags": [
+      "COMPU",
+      "CELULAR"
+     ],
+     "note": "Más pensada para quien quiere asesor"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 370,
+   "source": "Según reseñas de AwakeTrader y Rendi (2026) y tarifario de Bull Market",
+   "gap": 36,
+   "tile": 140,
+   "bg": "plata_celular"
+  },
+  {
+   "type": "logos",
+   "kicker": "¿MUY PRONTO?",
+   "title": "Empezá por tu billetera",
+   "rows": [
+    {
+     "logo": "mercado-pago.png",
+     "name": "Mercado Pago",
+     "tags": [
+      "CELULAR",
+      "COMPU"
+     ],
+     "note": "Tu saldo va a un fondo que rinde cada día"
+    },
+    {
+     "logo": "uala.png",
+     "name": "Ualá",
+     "tags": [
+      "CELULAR"
+     ],
+     "note": "Tu saldo rinde y suma opciones"
+    },
+    {
+     "logo": "naranja.png",
+     "name": "Naranja X",
+     "tags": [
+      "CELULAR"
+     ],
+     "note": "Cuenta que rinde, con tope"
+    }
+   ],
+   "pose": "est_ahorra",
+   "pose_height": 370,
+   "source": "No hace falta un bróker para dar el primer paso",
+   "gap": 36,
+   "tile": 140,
+   "bg": "plata_frascos"
+  },
+  {
+   "type": "timeline",
+   "kicker": "PASO A PASO",
+   "title": "Cómo arrancar",
+   "events": [
+    {
+     "year": "PASO 1",
+     "title": "Mirá si está en la CNV",
+     "sub": "En el registro público de agentes",
+     "highlight": true
+    },
+    {
+     "year": "PASO 2",
+     "title": "Abrí la cuenta",
+     "sub": "Con tu DNI y una selfie, desde tu celular"
+    },
+    {
+     "year": "PASO 3",
+     "title": "Pasá un monto chiquito",
+     "sub": "Desde una cuenta a tu nombre"
+    },
+    {
+     "year": "PASO 4",
+     "title": "Probá sacarlo",
+     "sub": "Así aprendés el camino de vuelta"
+    }
+   ],
+   "pose": "est_candado",
+   "pose_height": 300,
+   "source": "Nunca compartas tu clave ni instales apps que te pida un desconocido",
+   "bg": "plata_celular"
+  },
+  {
+   "type": "points",
+   "kicker": "CÓMO ELEGIR",
+   "title": "Mirá esto en cada app",
+   "bullets": [
+    {
+     "text": "Cuánto cobra por comprar y por vender"
+    },
+    {
+     "text": "Opiniones nuevas en tu tienda de apps: ahí se ve si anda lenta"
+    },
+    {
+     "text": "Si alguien contesta cuando tenés un problema"
+    },
+    {
+     "text": "Invertir en acciones puede dar ganancia o pérdida",
+     "warn": true
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 390,
+   "bullet_size": 41,
+   "source": "Consejo de Pepa. No es publicidad: nadie nos pagó",
+   "bg": "plata_celular"
+  },
+  {
+   "type": "cta",
+   "pose": "est_inversora",
+   "pose_height": 440,
+   "bubble": "¡Contame!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Usás alguna?",
+   "wrap": 860,
+   "bullets": [
+    "Contá cómo te fue: ayuda a quien recién empieza",
+    "Guardalo para comparar tranquilo"
+   ],
+   "bg": "plata_celular"
+  }
+ ],
+ "caption": "📱 5 apps para empezar a invertir, con lo que cobra cada una.\n\n\"La alcancía de Pepa\", parte 6.\n\n💸 Si comprás $100.000 en acciones o CEDEAR, la comisión con IVA es de unos:\n• Cocos: $545\n• IOL: $605\n• Balanz: hasta $605\n• Bull Market: $605\n• PPI: $726\nAparte están los derechos de mercado, que son chicos.\n\n👀 Ojo: Cocos era conocida por no cobrar comisión. Hoy el plan común sí cobra.\n\n✅ Antes de pasar plata, buscá la empresa en el registro de la CNV y probá con un monto chiquito.\n\nℹ️ Es información general para aprender, no una recomendación de inversión. Nadie nos paga por nombrar empresas.\n\n¿Usás alguna? Contá cómo te fue 👇\n\n#Inversiones #FinanzasPersonales #Argentina #SanJuan #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. 5 apps para empezar a invertir. Con costos y dónde se usan.",
+  "Pepa Minera. ¿Qué es un bróker? Es la empresa que compra y vende por vos en la Bolsa. Vos elegís desde la app y ellos hacen la operación. Te cobran una comisión por cada compra o venta. En Argentina los controla la CNV.",
+  "Pepa Minera. De las más conocidas.",
+  "Pepa Minera. Si comprás $100.000.",
+  "Pepa Minera. ¿Y la que no cobraba nada? Cocos cambió: hoy el plan común cobra comisión. Tiene planes con 0%, pero pagás el plan. Hacé la cuenta: suele convenir si operás seguido o montos altos.",
+  "Pepa Minera. Para arrancar fácil.",
+  "Pepa Minera. Para ir un paso más.",
+  "Pepa Minera. Empezá por tu billetera.",
+  "Pepa Minera. Cómo arrancar. PASO 1: Mirá si está en la CNV. En el registro público de agentes PASO 2: Abrí la cuenta. Con tu DNI y una selfie, desde tu celular PASO 3: Pasá un monto chiquito. Desde una cuenta a tu nombre PASO 4: Probá sacarlo. Así aprendés el camino de vuelta",
+  "Pepa Minera. Mirá esto en cada app. Cuánto cobra por comprar y por vender. Opiniones nuevas en tu tienda de apps: ahí se ve si anda lenta. Si alguien contesta cuando tenés un problema. Invertir en acciones puede dar ganancia o pérdida.",
+  "Pepa Minera. ¿Usás alguna? Contá cómo te fue: ayuda a quien recién empieza. Guardalo para comparar tranquilo."
+ ],
+ "fact_check": [
+  {
+   "claim": "Comisiones Cocos 0,45 / IOL 0,50 / Balanz hasta 0,50 / Bull 0,50 / PPI 0,60",
+   "status": "ok, tarifarios relevados 19/11/2026",
+   "sources": [
+    "https://github.com/enzonotario/argentinadatos.com",
+    "https://www.rankia.com.ar/blog/trading-argentina/7336870-tarifario-comisiones-cocos-capital",
+    "https://www.invertironline.com/tarifas"
+   ]
+  },
+  {
+   "claim": "IVA 21%: 545, 605, 605, 605, 726",
+   "status": "cuenta",
+   "sources": []
+  },
+  {
+   "claim": "Cocos cambió esquema jun 2025",
+   "status": "ok",
+   "sources": [
+    "https://www.guiadetrader.com/broker/cocos",
+    "https://diarioelnorte.com.ar/adios-al-dolar-cocos-comisiones-para-operar-mep-y-otras-inversiones/"
+   ]
+  },
+  {
+   "claim": "Facilidad de uso",
+   "status": "opinión atribuida; no hay medición",
+   "sources": [
+    "https://www.awaketrader.com/educacion/iol-vs-cocos-vs-balanz-cual-elegir-2026",
+    "https://rendi.finance/blog/comparativa-brokers-argentina"
+   ]
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,252 @@
+{
+ "id": "2027-01-02-alcancia-1-reparto",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_ahorra",
+   "pose_height": 430,
+   "pose_dx": 290,
+   "kicker": "LA ALCANCÍA DE PEPA · 1",
+   "title": [
+    "Te entra",
+    "*$1.000.000*",
+    "¿Y ahora?"
+   ],
+   "title_size": 118,
+   "sub": "Un reparto simple, paso a paso",
+   "background": "plata_frascos"
+  },
+  {
+   "type": "points",
+   "kicker": "LA IDEA",
+   "title": "Primero apartá, después gastá",
+   "bullets": [
+    {
+     "text": "Si ahorrás \"lo que sobra\", casi nunca sobra"
+    },
+    {
+     "text": "Probá al revés: apartá un poquito el día que cobrás"
+    },
+    {
+     "text": "Con lo que queda, organizás el mes"
+    }
+   ],
+   "pose": "est_moneda",
+   "pose_height": 430,
+   "bullet_size": 44,
+   "source": "Ejemplo de Pepa. Cada casa es distinta: ajustalo a la tuya",
+   "bg": "plata_pizarron"
+  },
+  {
+   "type": "bars",
+   "kicker": "EL EJEMPLO",
+   "title": "Un reparto posible",
+   "lead": "De $1.000.000 que entran",
+   "bars": [
+    {
+     "name": "Vivir",
+     "value": 900,
+     "label": "$900.000",
+     "note": "90%",
+     "hl": true
+    },
+    {
+     "name": "Auxilio",
+     "value": 70,
+     "label": "$70.000",
+     "note": "7%"
+    },
+    {
+     "name": "Meta",
+     "value": 30,
+     "label": "$30.000",
+     "note": "3%"
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 170,
+   "pose": "est_ahorra",
+   "pose_height": 300,
+   "source": "Ejemplo de Pepa. Cada casa es distinta: ajustalo a la tuya",
+   "bg": "plata_frascos"
+  },
+  {
+   "type": "points",
+   "kicker": "FRASCO 1 · VIVIR",
+   "title": "$900.000",
+   "bullets": [
+    {
+     "text": "Alquiler, comida, luz, gas y transporte"
+    },
+    {
+     "text": "Las cuotas y deudas también salen de acá"
+    },
+    {
+     "text": "Y algún gusto: un plan sin gustos no se aguanta"
+    }
+   ],
+   "pose": "est_sirve",
+   "pose_height": 430,
+   "bullet_size": 44,
+   "source": "Ejemplo de Pepa. Cada casa es distinta: ajustalo a la tuya",
+   "bg": "plata_frascos"
+  },
+  {
+   "type": "points",
+   "kicker": "FRASCO 2 · AUXILIO",
+   "title": "$70.000",
+   "bullets": [
+    {
+     "text": "Para lo que no avisa: un arreglo, un remedio, un mes sin trabajo"
+    },
+    {
+     "text": "Tiene que estar a mano"
+    },
+    {
+     "text": "No se toca para salidas ni ofertas"
+    }
+   ],
+   "pose": "est_frasco",
+   "pose_height": 430,
+   "bullet_size": 44,
+   "source": "Ejemplo de Pepa. Cada casa es distinta: ajustalo a la tuya",
+   "bg": "plata_frascos"
+  },
+  {
+   "type": "points",
+   "kicker": "FRASCO 3 · META",
+   "title": "$30.000",
+   "bullets": [
+    {
+     "text": "Para algo con nombre: un curso, una herramienta, un viaje"
+    },
+    {
+     "text": "Más adelante, para aprender a invertir de a poco"
+    }
+   ],
+   "pose": "est_mochilera",
+   "pose_height": 450,
+   "bullet_size": 44,
+   "source": "Ejemplo de Pepa. Cada casa es distinta: ajustalo a la tuya",
+   "bg": "plata_frascos"
+  },
+  {
+   "type": "timeline",
+   "kicker": "EN UN AÑO",
+   "title": "Mirá cómo crece",
+   "events": [
+    {
+     "year": "1 MES",
+     "title": "$100.000",
+     "sub": "Apartando el 10%"
+    },
+    {
+     "year": "6 MESES",
+     "title": "$600.000",
+     "sub": "Casi sin darte cuenta"
+    },
+    {
+     "year": "12 MESES",
+     "title": "$1.200.000",
+     "sub": "Sin contar intereses ni aumentos",
+     "highlight": true
+    }
+   ],
+   "pose": "est_festeja",
+   "pose_height": 360,
+   "source": "Cuenta de Pepa: $100.000 por mes. La inflación le saca valor si queda quieto",
+   "bg": "plata_arbol"
+  },
+  {
+   "type": "points",
+   "kicker": "¿NO LLEGÁS AL 10%?",
+   "title": "Arrancá con lo que puedas",
+   "bullets": [
+    {
+     "text": "5% son $50.000"
+    },
+    {
+     "text": "2% son $20.000"
+    },
+    {
+     "text": "Y si este mes es cero, no pasa nada: anotá gastos y probá el que viene"
+    }
+   ],
+   "pose": "est_camina",
+   "pose_height": 430,
+   "bullet_size": 44,
+   "source": "Cuentas sobre $1.000.000",
+   "bg": "plata_frascos"
+  },
+  {
+   "type": "points",
+   "kicker": "OJO CON ESTO",
+   "title": "Si debés la tarjeta",
+   "bullets": [
+    {
+     "text": "Suele cobrarte más interés del que ganás ahorrando"
+    },
+    {
+     "text": "Guardá un colchón chiquito y el resto usalo para bajar esa deuda"
+    },
+    {
+     "text": "Pagar solo el mínimo hace que la deuda siga creciendo",
+     "warn": true
+    }
+   ],
+   "pose": "est_tarjeta",
+   "pose_height": 400,
+   "bullet_size": 42,
+   "source": "Explicación general de Pepa. Tu tasa figura en el resumen",
+   "bg": "plata_pizarron"
+  },
+  {
+   "type": "cta",
+   "pose": "est_ahorra",
+   "pose_height": 440,
+   "bubble": "¡De a poquito!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Cuánto podés apartar este mes?",
+   "wrap": 860,
+   "bullets": [
+    "Guardá este carrusel para el día de cobro",
+    "Próximo capítulo: tu colchón para emergencias"
+   ],
+   "bg": "plata_frascos"
+  }
+ ],
+ "caption": "💰 Te entra $1.000.000. ¿Cómo lo repartís?\n\nArranca la serie \"La alcancía de Pepa\": plata explicada simple, sin promesas raras.\n\n🫙 Un reparto de ejemplo\n• $900.000 para vivir y pagar deudas\n• $70.000 para emergencias\n• $30.000 para una meta\n\nEn 12 meses, apartando $100.000 por mes, juntás $1.200.000.\n\n¿No llegás al 10%? Arrancá con 5%, con 2% o con lo que puedas. Lo importante es el hábito.\n\nℹ️ Es información general para aprender, no una recomendación de inversión. Nadie nos paga por nombrar empresas.\n\n¿Qué tema querés que expliquemos? Te leo 💛\n\n#FinanzasPersonales #Ahorro #Argentina #SanJuan #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Te entra $1.000.000 ¿Y ahora? Un reparto simple, paso a paso.",
+  "Pepa Minera. Primero apartá, después gastá. Si ahorrás \"lo que sobra\", casi nunca sobra. Probá al revés: apartá un poquito el día que cobrás. Con lo que queda, organizás el mes.",
+  "Pepa Minera. Un reparto posible. De $1.000.000 que entran. Vivir: $900.000. Auxilio: $70.000. Meta: $30.000.",
+  "Pepa Minera. $900.000. Alquiler, comida, luz, gas y transporte. Las cuotas y deudas también salen de acá. Y algún gusto: un plan sin gustos no se aguanta.",
+  "Pepa Minera. $70.000. Para lo que no avisa: un arreglo, un remedio, un mes sin trabajo. Tiene que estar a mano. No se toca para salidas ni ofertas.",
+  "Pepa Minera. $30.000. Para algo con nombre: un curso, una herramienta, un viaje. Más adelante, para aprender a invertir de a poco.",
+  "Pepa Minera. Mirá cómo crece. 1 MES: $100.000. Apartando el 10% 6 MESES: $600.000. Casi sin darte cuenta 12 MESES: $1.200.000. Sin contar intereses ni aumentos",
+  "Pepa Minera. Arrancá con lo que puedas. 5% son $50.000. 2% son $20.000. Y si este mes es cero, no pasa nada: anotá gastos y probá el que viene.",
+  "Pepa Minera. Si debés la tarjeta. Suele cobrarte más interés del que ganás ahorrando. Guardá un colchón chiquito y el resto usalo para bajar esa deuda. Pagar solo el mínimo hace que la deuda siga creciendo.",
+  "Pepa Minera. ¿Cuánto podés apartar este mes? Guardá este carrusel para el día de cobro. Próximo capítulo: tu colchón para emergencias."
+ ],
+ "fact_check": [
+  {
+   "claim": "10% de 1.000.000 x 12 = 1.200.000",
+   "status": "cuenta",
+   "sources": []
+  },
+  {
+   "claim": "Interés de tarjeta > rendimiento del ahorro",
+   "status": "ok: tope de financiación ene 2027 79,94% TNA vs 20-25% en billeteras/plazo fijo",
+   "sources": [
+    "https://github.com/enzonotario/argentinadatos.com"
+   ]
+  }
+ ],
+ "dropped": []
+}

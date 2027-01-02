@@ -1,0 +1,253 @@
+{
+ "id": "2027-01-02-alcancia-2-colchon",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_frasco",
+   "pose_height": 430,
+   "pose_dx": 290,
+   "kicker": "LA ALCANCÍA DE PEPA · 2",
+   "title": [
+    "*¿Y si mañana*",
+    "se rompe",
+    "la heladera?"
+   ],
+   "title_size": 112,
+   "sub": "Armá tu fondo para emergencias",
+   "background": "plata_frascos"
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ ES",
+   "title": "Un fondo para emergencias",
+   "bullets": [
+    {
+     "text": "Plata apartada para lo que no avisa"
+    },
+    {
+     "text": "Te evita pedir prestado o usar la tarjeta"
+    },
+    {
+     "text": "No es para invertir fuerte: es para dormir tranquilo"
+    }
+   ],
+   "pose": "est_frasco",
+   "pose_height": 430,
+   "bullet_size": 44,
+   "source": "Fuentes: guías de Finny y El Eco (2026) · ejemplo de Pepa",
+   "bg": "plata_frascos"
+  },
+  {
+   "type": "points",
+   "kicker": "SÍ O NO",
+   "title": "¿Es una emergencia?",
+   "bullets": [
+    {
+     "text": "SÍ: quedarse sin trabajo"
+    },
+    {
+     "text": "SÍ: un remedio o una urgencia de salud"
+    },
+    {
+     "text": "SÍ: el arreglo de algo que necesitás para vivir o trabajar"
+    },
+    {
+     "text": "NO: una oferta, un regalo o unas vacaciones",
+     "warn": true
+    }
+   ],
+   "pose": "est_asombro",
+   "pose_height": 400,
+   "bullet_size": 42,
+   "source": "Explicación de Pepa",
+   "bg": "plata_frascos"
+  },
+  {
+   "type": "timeline",
+   "kicker": "¿CUÁNTO?",
+   "title": "Subí por escalones",
+   "events": [
+    {
+     "year": "1° META",
+     "title": "Un mes de gastos",
+     "sub": "El primer escalón ya cambia todo",
+     "highlight": true
+    },
+    {
+     "year": "2° META",
+     "title": "Tres meses",
+     "sub": "La base que más se recomienda"
+    },
+    {
+     "year": "3° META",
+     "title": "Seis meses o más",
+     "sub": "Si tu ingreso cambia o trabajás por tu cuenta"
+    }
+   ],
+   "pose": "est_mochilera",
+   "pose_height": 380,
+   "source": "Fuentes: guías de Finny y El Eco (2026) · ejemplo de Pepa",
+   "bg": "plata_arbol"
+  },
+  {
+   "type": "points",
+   "kicker": "TU NÚMERO",
+   "title": "Contá solo lo esencial",
+   "bullets": [
+    {
+     "text": "Comida"
+    },
+    {
+     "text": "Alquiler y servicios"
+    },
+    {
+     "text": "Transporte y remedios"
+    },
+    {
+     "text": "Cuotas que sí o sí tenés que pagar"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 430,
+   "bullet_size": 46,
+   "source": "Se calcula sobre tus gastos esenciales, no sobre tu sueldo",
+   "bg": "plata_pizarron"
+  },
+  {
+   "type": "bars",
+   "kicker": "EJEMPLO",
+   "title": "Si gastás $600.000 por mes",
+   "lead": "Lo esencial de una casa",
+   "bars": [
+    {
+     "name": "1 mes",
+     "value": 600,
+     "label": "$600 mil",
+     "hl": true
+    },
+    {
+     "name": "3 meses",
+     "value": 1800,
+     "label": "$1,8 M"
+    },
+    {
+     "name": "6 meses",
+     "value": 3600,
+     "label": "$3,6 M"
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 170,
+   "pose": "est_frasco",
+   "pose_height": 300,
+   "source": "Cuenta de Pepa. Cambiá el número por el tuyo",
+   "bg": "plata_frascos"
+  },
+  {
+   "type": "points",
+   "kicker": "¿CUÁNTO TARDO?",
+   "title": "Apartando $70.000 por mes",
+   "bullets": [
+    {
+     "text": "En 9 meses pasás la primera meta: $630.000"
+    },
+    {
+     "text": "¿Parece mucho? Aguinaldo, changas y ventas de lo que no usás te adelantan"
+    },
+    {
+     "text": "Si lo usás, no fallaste: para eso estaba. Lo volvés a llenar"
+    }
+   ],
+   "pose": "est_ahorra",
+   "pose_height": 400,
+   "bullet_size": 42,
+   "source": "Cuenta de Pepa: 9 × $70.000, sin intereses",
+   "bg": "plata_frascos"
+  },
+  {
+   "type": "versus",
+   "kicker": "¿DÓNDE LO GUARDO?",
+   "title": "A mano, pero no tan a mano",
+   "left": {
+    "title": "Sí",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Cuenta o billetera que rinda y deje sacar cuando quieras",
+     "Separado de los gastos",
+     "Con nombre: \"Auxilio\""
+    ]
+   },
+   "right": {
+    "title": "Mejor no",
+    "color": [
+     196,
+     50,
+     42
+    ],
+    "item_size": 36,
+    "items": [
+     "Plata atada a un plazo largo",
+     "Cosas que suben y bajan, como acciones",
+     "Todo en efectivo en casa"
+    ]
+   },
+   "pose": "est_candado",
+   "pose_height": 340,
+   "source": "Explicación general de Pepa",
+   "bg": "plata_colchon"
+  },
+  {
+   "type": "cta",
+   "pose": "est_frasco",
+   "pose_height": 440,
+   "bubble": "¡Vos podés!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Ya tenés tu fondo?",
+   "wrap": 860,
+   "bullets": [
+    "Decime: sí, en camino o arranco hoy",
+    "Mandáselo a quien siempre dice \"el mes que viene\""
+   ],
+   "bg": "plata_frascos"
+  }
+ ],
+ "caption": "🧊 ¿Y si mañana se rompe la heladera? Para eso existe el fondo de emergencia.\n\n🫙 La serie \"La alcancía de Pepa\", parte 2.\n\n🎯 Cuánto juntar\n• Primera meta: 1 mes de gastos esenciales\n• Después: 3 meses\n• Si tu ingreso cambia mucho: 6 meses o más\n\n📍 Dónde: en una cuenta o billetera que rinda algo y te deje sacarlo cuando haga falta.\n\nY si lo usás, no fallaste. Para eso estaba 💛\n\nℹ️ Es información general para aprender, no una recomendación de inversión. Nadie nos paga por nombrar empresas.\n\n¿Ya arrancaste el tuyo?\n\n#FinanzasPersonales #Ahorro #Argentina #SanJuan #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Y si mañana se rompe la heladera? Armá tu fondo para emergencias.",
+  "Pepa Minera. Un fondo para emergencias. Plata apartada para lo que no avisa. Te evita pedir prestado o usar la tarjeta. No es para invertir fuerte: es para dormir tranquilo.",
+  "Pepa Minera. ¿Es una emergencia? SÍ: quedarse sin trabajo. SÍ: un remedio o una urgencia de salud. SÍ: el arreglo de algo que necesitás para vivir o trabajar. NO: una oferta, un regalo o unas vacaciones.",
+  "Pepa Minera. Subí por escalones. 1° META: Un mes de gastos. El primer escalón ya cambia todo 2° META: Tres meses. La base que más se recomienda 3° META: Seis meses o más. Si tu ingreso cambia o trabajás por tu cuenta",
+  "Pepa Minera. Contá solo lo esencial. Comida. Alquiler y servicios. Transporte y remedios. Cuotas que sí o sí tenés que pagar.",
+  "Pepa Minera. Si gastás $600.000 por mes. Lo esencial de una casa. 1 mes: $600 mil. 3 meses: $1,8 M. 6 meses: $3,6 M.",
+  "Pepa Minera. Apartando $70.000 por mes. En 9 meses pasás la primera meta: $630.000. ¿Parece mucho? Aguinaldo, changas y ventas de lo que no usás te adelantan. Si lo usás, no fallaste: para eso estaba. Lo volvés a llenar.",
+  "Pepa Minera. A mano, pero no tan a mano. Sí: Cuenta o billetera que rinda y deje sacar cuando quieras, Separado de los gastos, Con nombre: \"Auxilio\". Mejor no: Plata atada a un plazo largo, Cosas que suben y bajan, como acciones, Todo en efectivo en casa.",
+  "Pepa Minera. ¿Ya tenés tu fondo? Decime: sí, en camino o arranco hoy. Mandáselo a quien siempre dice \"el mes que viene\"."
+ ],
+ "fact_check": [
+  {
+   "claim": "3 a 6 meses de gastos esenciales",
+   "status": "ok, varias guías coinciden",
+   "sources": [
+    "https://finny.com.ar/guias/fondo-de-emergencia",
+    "https://www.eleco.com.ar/economia/como-crear-un-fondo-de-emergencia-para-proteger-tus-finanzas-personales"
+   ]
+  },
+  {
+   "claim": "9 x 70.000 = 630.000",
+   "status": "cuenta",
+   "sources": []
+  }
+ ],
+ "dropped": []
+}

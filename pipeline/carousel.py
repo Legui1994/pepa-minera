@@ -1154,7 +1154,37 @@ def slide_consulta(s, i, n):
     footer(ImageDraw.Draw(im), s.get('source', ''), maxw=px - M - 20)
     return im
 
-RENDER = {'consulta': slide_consulta, 'job': slide_job, 'timeline': slide_timeline, 'points': slide_points, 'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta,
+def slide_logos(s, i, n):
+    """Lista con el logo original en un cuadrito, el nombre, dónde se usa (celular / compu) y una nota corta."""
+    im = paper_bg(); d = ImageDraw.Draw(im); header(d, i, n)
+    pill(d, M, 150, s['kicker'], COPPER)
+    f = font('black', 60); y = 254
+    for l in wrap(d, s['title'], f, W - 2 * M): d.text((M, y), l, font=f, fill=INK); y += 72
+    y += 22; T = s.get('tile', 124); fn, ft, fs, fv = font('black', 44), font('black', 27), font('bold', 34), font('black', 46)
+    for r in s['rows']:
+        tx = M + T + 34; vw = d.textbbox((0, 0), r['value'], font=fv)[2] + 20 if r.get('value') else 0
+        nl = wrap(d, r['note'], fs, W - M - tx - vw) if r.get('note') else []; yy = y
+        d.rounded_rectangle([M, y, M + T, y + T], 26, fill=(255, 255, 255), outline=INK, width=6)
+        if r.get('logo'):
+            a = Image.open(P(f"assets/logos/{r['logo']}")).convert('RGBA').resize((T - 12, T - 12), Image.LANCZOS)
+            m = Image.new('L', a.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, T - 13, T - 13], 21, fill=255)
+            q = Image.new('RGBA', a.size, (255, 255, 255, 255)); q.alpha_composite(a); im.paste(q, (M + 6, y + 6), m)
+        hc = 52 + (44 if r.get('tags') else 0) + len(nl) * 41; yy = y + max(0, (T - hc) // 2)
+        d.text((tx, yy - 4), r['name'], font=fn, fill=INK); yy += 54
+        if r.get('tags'):
+            x = tx
+            for t in r['tags']:
+                w = d.textbbox((0, 0), t, font=ft)[2] + 32; d.rounded_rectangle([x, yy, x + w, yy + 40], 20, fill=(40, 116, 104) if 'CELU' in t else (38, 92, 140) if 'COMPU' in t else COPPER); d.text((x + 16, yy + 3), t, font=ft, fill=CREAM); x += w + 12
+            yy += 48
+        for l in nl: d.text((tx, yy), l, font=fs, fill=BROWN); yy += 41
+        if vw: d.text((W - M - vw + 20, y + T // 2 - 30), r['value'], font=fv, fill=COPPER)
+        y += max(T, hc) + s.get('gap', 30)
+    px, py, p = place_pepa(im, s, height=s.get('pose_height', 340))
+    if s.get('bubble'): say(im, s, px, py, p, s.get('bubble_dy', 20))
+    footer(ImageDraw.Draw(im), s['source'], maxw=px - M - 20)
+    return im
+
+RENDER = {'logos': slide_logos, 'consulta': slide_consulta, 'job': slide_job, 'timeline': slide_timeline, 'points': slide_points, 'cover': slide_cover, 'stat': slide_stat, 'compare': slide_compare, 'meter': slide_meter, 'cta': slide_cta,
           'bars': slide_bars, 'versus': slide_versus, 'calendar': slide_calendar,
           'feature': slide_feature, 'goal': slide_goal, 'ticket': slide_ticket, 'hook': slide_hook, 'chat': slide_chat,
           'podium': slide_podium, 'hbars': slide_hbars}

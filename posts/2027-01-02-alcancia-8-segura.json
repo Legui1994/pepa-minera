@@ -1,0 +1,264 @@
+{
+ "id": "2027-01-02-alcancia-8-segura",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_lupa",
+   "pose_height": 430,
+   "pose_dx": 285,
+   "kicker": "LA ALCANCÍA DE PEPA · 8",
+   "title": [
+    "¿Esa página",
+    "*es confiable?*"
+   ],
+   "title_size": 118,
+   "sub": "5 controles antes de poner plata",
+   "background": "plata_celular"
+  },
+  {
+   "type": "points",
+   "kicker": "POR QUÉ",
+   "title": "Una web linda no alcanza",
+   "bullets": [
+    {
+     "text": "Cualquiera arma una página con fotos y números"
+    },
+    {
+     "text": "Lo que importa es quién tiene tu plata y quién lo controla"
+    },
+    {
+     "text": "Estos 5 controles son gratis y llevan diez minutos"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 430,
+   "bullet_size": 44,
+   "source": "Consejo de Pepa",
+   "bg": "plata_celular"
+  },
+  {
+   "type": "logos",
+   "kicker": "CONTROL 1",
+   "title": "¿Quién la controla?",
+   "rows": [
+    {
+     "logo": "cnv.png",
+     "name": "CNV",
+     "tags": [
+      "COMPU",
+      "CELULAR"
+     ],
+     "note": "Brókers, fondos y plataformas de inversión"
+    },
+    {
+     "logo": "bcra.png",
+     "name": "Banco Central",
+     "tags": [
+      "COMPU",
+      "CELULAR"
+     ],
+     "note": "Bancos, financieras y billeteras"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 400,
+   "source": "Buscá el nombre de la empresa o el CUIT en sus registros. ¿No aparece? No transfieras",
+   "gap": 44,
+   "tile": 150,
+   "bg": "banco_esquina"
+  },
+  {
+   "type": "points",
+   "kicker": "CONTROL 2",
+   "title": "¿Qué te promete?",
+   "bullets": [
+    {
+     "text": "\"Ganancia asegurada\" o \"sin riesgo\"",
+     "warn": true
+    },
+    {
+     "text": "\"Solo por hoy\"",
+     "warn": true
+    },
+    {
+     "text": "\"Ganás más si traés gente\"",
+     "warn": true
+    }
+   ],
+   "pose": "est_asombro",
+   "pose_height": 440,
+   "bullet_size": 46,
+   "source": "Son señales de alerta que repite la CNV",
+   "bg": "plata_celular"
+  },
+  {
+   "type": "points",
+   "kicker": "CONTROL 3",
+   "title": "¿Qué dice la gente?",
+   "bullets": [
+    {
+     "text": "Buscá el nombre con la palabra \"reclamos\""
+    },
+    {
+     "text": "Ordená por las opiniones más nuevas"
+    },
+    {
+     "text": "Fijate si pudieron sacar su plata, no solo ponerla"
+    }
+   ],
+   "pose": "est_inversora",
+   "pose_height": 430,
+   "bullet_size": 44,
+   "source": "Las opiniones también pueden ser falsas: mirá varias",
+   "bg": "plata_celular"
+  },
+  {
+   "type": "points",
+   "kicker": "CONTROL 4",
+   "title": "¿Cómo salgo?",
+   "bullets": [
+    {
+     "text": "¿Puedo retirar cuando quiero o hay que esperar?"
+    },
+    {
+     "text": "¿Cobran por salir?"
+    },
+    {
+     "text": "¿Qué pasa si la empresa cierra?"
+    },
+    {
+     "text": "Si no está escrito, preguntá y guardá la respuesta"
+    }
+   ],
+   "pose": "est_candado",
+   "pose_height": 410,
+   "bullet_size": 43,
+   "source": "Consejo de Pepa",
+   "bg": "plata_celular"
+  },
+  {
+   "type": "points",
+   "kicker": "CONTROL 5",
+   "title": "Probá con poquito",
+   "bullets": [
+    {
+     "text": "Poné un monto que no te cambie la vida"
+    },
+    {
+     "text": "Esperá y probá retirarlo"
+    },
+    {
+     "text": "Recién después decidí si seguís"
+    }
+   ],
+   "pose": "est_moneda",
+   "pose_height": 440,
+   "bullet_size": 46,
+   "source": "Ojo: que el primer retiro salga bien tampoco es garantía",
+   "bg": "plata_frascos"
+  },
+  {
+   "type": "points",
+   "kicker": "UN CASO COMÚN",
+   "title": "\"Invertí en ladrillos desde poco\"",
+   "bullets": [
+    {
+     "text": "Tu plata se junta con la de otros para una obra o un alquiler"
+    },
+    {
+     "text": "La obra se puede atrasar y el inquilino puede no pagar"
+    },
+    {
+     "text": "Salir antes suele ser difícil"
+    },
+    {
+     "text": "Pedí el contrato y fijate si la plataforma figura en la CNV",
+     "warn": true
+    }
+   ],
+   "pose": "est_albanil",
+   "pose_height": 380,
+   "bullet_size": 40,
+   "source": "Explicación general de Pepa",
+   "bg": "plata_pizarron"
+  },
+  {
+   "type": "timeline",
+   "kicker": "¿YA PUSISTE PLATA?",
+   "title": "Si algo no te cierra",
+   "events": [
+    {
+     "year": "HOY",
+     "title": "No pongas más",
+     "sub": "Ni para \"destrabar\" lo que ya pusiste",
+     "highlight": true
+    },
+    {
+     "year": "GUARDÁ",
+     "title": "Todo lo que tengas",
+     "sub": "Contrato, chats y comprobantes"
+    },
+    {
+     "year": "RECLAMÁ",
+     "title": "Por escrito",
+     "sub": "Primero a la empresa. Después a la CNV, o al BCRA si es un banco"
+    }
+   ],
+   "pose": "est_reloj",
+   "pose_height": 340,
+   "source": "No te sientas mal: le pasa a mucha gente. Pedí ayuda a tiempo",
+   "bg": "plata_celular"
+  },
+  {
+   "type": "cta",
+   "pose": "est_lupa",
+   "pose_height": 440,
+   "bubble": "¡Revisá antes!",
+   "bubble_dy": 60,
+   "kicker": "CUIDÉMONOS",
+   "title": "¿Te ofrecieron algo raro?",
+   "wrap": 860,
+   "bullets": [
+    "Mandale este carrusel a tu familia antes de que ponga plata",
+    "Guardalo para la próxima oferta \"imperdible\""
+   ],
+   "bg": "plata_celular"
+  }
+ ],
+ "caption": "🔎 ¿Esa página para invertir es confiable? 5 controles antes de poner un peso.\n\n\"La alcancía de Pepa\", parte 8.\n\n1️⃣ ¿Figura en la CNV o en el Banco Central?\n2️⃣ ¿Te promete ganancia asegurada? Mala señal\n3️⃣ ¿Qué dicen las opiniones más nuevas? ¿Pudieron sacar su plata?\n4️⃣ ¿Cómo y cuándo podés salir?\n5️⃣ Probá con un monto chiquito y retiralo\n\n⚠️ Estar registrada no asegura ganancias: solo significa que alguien la controla.\n\nSi ya pusiste plata y algo no te cierra, no pongas más, guardá todo y reclamá por escrito.\n\nMandáselo a tu familia 💛\n\n#FinanzasPersonales #Estafas #Inversiones #SanJuan #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. ¿Esa página es confiable? 5 controles antes de poner plata.",
+  "Pepa Minera. Una web linda no alcanza. Cualquiera arma una página con fotos y números. Lo que importa es quién tiene tu plata y quién lo controla. Estos 5 controles son gratis y llevan diez minutos.",
+  "Pepa Minera. ¿Quién la controla?",
+  "Pepa Minera. ¿Qué te promete? \"Ganancia asegurada\" o \"sin riesgo\". \"Solo por hoy\". \"Ganás más si traés gente\".",
+  "Pepa Minera. ¿Qué dice la gente? Buscá el nombre con la palabra \"reclamos\". Ordená por las opiniones más nuevas. Fijate si pudieron sacar su plata, no solo ponerla.",
+  "Pepa Minera. ¿Cómo salgo? ¿Puedo retirar cuando quiero o hay que esperar? ¿Cobran por salir? ¿Qué pasa si la empresa cierra? Si no está escrito, preguntá y guardá la respuesta.",
+  "Pepa Minera. Probá con poquito. Poné un monto que no te cambie la vida. Esperá y probá retirarlo. Recién después decidí si seguís.",
+  "Pepa Minera. \"Invertí en ladrillos desde poco\". Tu plata se junta con la de otros para una obra o un alquiler. La obra se puede atrasar y el inquilino puede no pagar. Salir antes suele ser difícil. Pedí el contrato y fijate si la plataforma figura en la CNV.",
+  "Pepa Minera. Si algo no te cierra. HOY: No pongas más. Ni para \"destrabar\" lo que ya pusiste GUARDÁ: Todo lo que tengas. Contrato, chats y comprobantes RECLAMÁ: Por escrito. Primero a la empresa. Después a la CNV, o al BCRA si es un banco",
+  "Pepa Minera. ¿Te ofrecieron algo raro? Mandale este carrusel a tu familia antes de que ponga plata. Guardalo para la próxima oferta \"imperdible\"."
+ ],
+ "fact_check": [
+  {
+   "claim": "Registro de agentes CNV y alertas",
+   "status": "ok",
+   "sources": [
+    "https://www.naranjax.com/blog/chequea-si-una-inversion-es-confiable-con-la-comision-nacional-de-valores",
+    "https://www.iprofesional.com/finanzas/464146-guia-para-inversores-como-evitar-estafas-piramidales"
+   ]
+  },
+  {
+   "claim": "Bancos: BCRA",
+   "status": "ok",
+   "sources": [
+    "https://www.naranjax.com/blog/chequea-si-una-inversion-es-confiable-con-la-comision-nacional-de-valores"
+   ]
+  }
+ ],
+ "dropped": []
+}

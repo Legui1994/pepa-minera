@@ -187,8 +187,30 @@ def vianda():
     e = vacio('vianda'); caja(e, 1.66, .10, .96, (222, 122, 46), (0, .05, 0), None, .04, 'bandeja_v')
     def pone(P, n, c, x, z, b=.03): g = vacio(n + '_g', e); g.location = P3.Bl((x, .10, z)) if hasattr(P3, 'Bl') else (x, -z, .10); torno(P, n, c, g, b)
     pone([(.02, 0), (.20, 0), (.38, .30), (.36, .32), (.02, .26)], 'plato_v', CREMA, -.36, .10); pone([(.02, .28), (.33, .29), (.26, .38), (.02, .44)], 'guiso_v', (196, 96, 44), -.36, .10); pone([(.02, 0), (.13, 0), (.15, .46), (.02, .46)], 'vaso_v', CIELO, .22, -.05); pone([(.02, 0), (.15, .03), (.18, .14), (.13, .27), (.02, .30)], 'fruta_v', ROJO_M, .56, .14); return e
+# --- Serie «La alcancía de Pepa»: chanchito, frasco, moneda, almohada, balde y celular con gráfico ---
+ROSA = (240, 150, 158)
+def chancho():
+    e = vacio('chancho'); el_ = lambda P, c, r: np.sqrt((((P - np.array(c)) / np.array(r)) ** 2).sum(-1)) * min(r) - min(r)
+    q, t = sdf(lambda P: el_(P, (0, 0, 0), (66, 50, 48)), (-74, -58, -56), (74, 58, 56), 3.); malla(q / 100, t, 'cuerpo_ch', [color(ROSA)], .036, padre=e)
+    cil((-.56, .02, .30), (-.74, .02, .42), .19, .19, 'hocico', (226, 116, 128), e); [cil((-.755 + dx, .04, .40 + dz), (-.775 + dx, .04, .42 + dz), .035, .035, 'nariz', INK, e, 12, 0) for dx, dz in ((-.03, -.07), (.05, .06))]
+    [cil((x, -.38, z), (x, -.66, z), .13, .12, 'pata', (226, 116, 128), e, 20) for x in (-.34, .34) for z in (-.16, .22)]; [cil((x, .36, .18), (x - .10, .66, .22), .15, .02, 'oreja', (226, 116, 128), e, 16) for x in (-.40, -.12)]
+    o = bola(INK, .055, e, 0); o.location = P3.Bl((-.34, .16, .45)); torno([(.02, .46), (.30, .46), (.30, .52), (.02, .52)], 'ranura', (226, 116, 128), e, .018, 20); g = vacio('mon_g', e); g.location = P3.Bl((.06, .74, 0)); cil((0, 0, -.05), (0, 0, .05), .25, .25, 'mon_ch', ORO, g, 28); return e
+def frasco():
+    e = vacio('frasco'); torno([(.02, -.62), (.44, -.62), (.50, -.54), (.50, .06), (.02, .06)], 'monedas_f', ORO, e, .034); torno([(.02, .05), (.50, .05), (.50, .34), (.40, .48), (.02, .48)], 'vidrio_f', (206, 232, 234), e, .034); torno([(.02, .48), (.44, .48), (.44, .66), (.02, .66)], 'tapa_f', TEAL, e, .034)
+    im = Image.new('RGB', (620, 300), CREMA); d = ImageDraw.Draw(im); d.rectangle((0, 0, 619, 299), outline=INK, width=16); d.text((310, 150), 'AHORRO', font=ft(140), fill=INK, anchor='mm'); caja(e, .74, .34, .03, CREMA, (0, -.24, .50), im, .016, 'etiq_f'); [cil((x, y, .49), (x, y, .52), .085, .085, 'mf', (255, 220, 110), e, 18, .014) for x, y in ((-.26, .02), (0, .05), (.26, .01))]; return e
+def moneda():
+    e = vacio('moneda'); cil((0, 0, -.07), (0, 0, .07), .66, .66, 'canto_m', ORO, e, 44); im = Image.new('RGB', (900, 900), (255, 212, 84)); d = ImageDraw.Draw(im); d.text((450, 440), '$', font=ft(700), fill=(150, 88, 20), anchor='mm'); cil((0, 0, .07), (0, 0, .085), .54, .54, 'cara_m', (255, 212, 84), e, 44, .012)
+    caja(e, .66, .66, .012, (255, 212, 84), (0, 0, .094), im, 0, 'signo_m'); return e
+def almohada():
+    e = vacio('almohada'); im = Image.new('RGB', (1000, 680), (250, 250, 244)); d = ImageDraw.Draw(im); [d.ellipse((x - 34, y - 34, x + 34, y + 34), fill=ORO, outline=INK, width=9) for x, y in ((150, 150), (850, 150), (150, 530), (850, 530))]; d.text((500, 340), 'Zzz', font=ft(300), fill=(58, 92, 150), anchor='mm'); rbox(e, 1.50, 1.02, .36, .16, (250, 250, 244), (0, 0, 0), 'alm_c'); caja(e, 1.10, .72, .02, (250, 250, 244), (0, 0, .185), im, 0, 'alm'); return e
+def balde():
+    e = vacio('balde'); torno([(.02, -.92), (.40, -.92), (.54, -.14), (.02, -.14)], 'balde_c', (38, 92, 140), e, .034); torno([(.50, -.20), (.58, -.20), (.58, -.10), (.50, -.10)], 'aro_bl', PLATA, e, .024); tubo(e, [(-.52, -.18, 0), (-.34, .06, 0), (0, .14, 0), (.34, .06, 0), (.52, -.18, 0)], .035, PLATA, 'asa_bl', .018); [cil((x, -.10, z), (x, -.02, z + .03), .15, .15, 'mb', ORO, e, 20, .02) for x, z in ((-.24, .10), (.06, .16), (.28, .02))]; [cil((x, y, .52), (x, y, .56), .09, .09, 'fuga', ORO, e, 18, .016) for x, y in ((.02, -.50), (-.16, -.74))]; return e
+def celu_inv():
+    e = vacio('celu_inv'); im = Image.new('RGB', (560, 1040), (246, 240, 222)); d = ImageDraw.Draw(im); d.rectangle((0, 0, 560, 180), fill=TEAL); d.text((280, 96), 'MI PLAN', font=ft(106), fill=CREMA, anchor='mm'); d.line([(50, 540), (160, 440), (270, 490), (390, 340), (510, 250)], fill=INK, width=40, joint='curve'); d.line([(50, 540), (160, 440), (270, 490), (390, 340), (510, 250)], fill=(70, 160, 96), width=22, joint='curve')
+    for y, c, w in ((640, ORO, 430), (770, (214, 222, 220), 340), (900, (214, 222, 220), 400)): d.rounded_rectangle((60, y - 46, 60 + w, y + 46), 26, fill=c, outline=INK, width=9)
+    rbox(e, .84, 1.46, .13, .06, NOCHE, (0, 0, 0), 'ci_c'); caja(e, .74, 1.32, .03, NOCHE, (0, 0, .065), im, 0, 'ci'); return e
 def enero6(): return calendario('ENERO', '6', 'enero6')
-MANO = dict(enero6=enero6, linterna=linterna, maletin=maletin, vianda=vianda, compu_curso=compu_curso, cucharon=cucharon, bolso=bolso, casco_moto=casco_moto, tarjeta=tarjeta, candado=candado, llamada=llamada, diploma=diploma, handy=handy, tablet=tablet, calendario=calendario, lupa=lupa, rollo=rollo, diario=diario, cajon=cajon, cuchara=cuchara, llave=llave, notebook=notebook, planilla=planilla, marzo=marzo, lib_auh=libreta, celu=celu, guia=guia, reloj=reloj, copa=copa, avion=avion, joystick=joystick); SUELO = dict(teodolito=teodolito, robot=robot); CUERPO = dict(mochila=mochila, birrete=birrete)
+MANO = dict(chancho=chancho, frasco=frasco, moneda=moneda, almohada=almohada, balde=balde, celu_inv=celu_inv, enero6=enero6, linterna=linterna, maletin=maletin, vianda=vianda, compu_curso=compu_curso, cucharon=cucharon, bolso=bolso, casco_moto=casco_moto, tarjeta=tarjeta, candado=candado, llamada=llamada, diploma=diploma, handy=handy, tablet=tablet, calendario=calendario, lupa=lupa, rollo=rollo, diario=diario, cajon=cajon, cuchara=cuchara, llave=llave, notebook=notebook, planilla=planilla, marzo=marzo, lib_auh=libreta, celu=celu, guia=guia, reloj=reloj, copa=copa, avion=avion, joystick=joystick); SUELO = dict(teodolito=teodolito, robot=robot); CUERPO = dict(mochila=mochila, birrete=birrete)
 
 # ---------- poses ----------
 def se(i=None, d=None, **x):
@@ -201,6 +223,12 @@ F = Bo.F; ALE = dict(boca=Bo.FELIZ, ceja=(.7, .7))
 def paso(ph, a=1.): e = A.anda(ph, a); e.pop('_br'); return e
 def POSES():
     return dict(
+        ahorra=se(((-1.74, 2.00, 1.12), (.1, .9, .1), (.7, 0, -.6), 'agarra', (-1, -.6, .3), 1), 'saluda', giro=-14, **ALE, mira=(-.2, 0), chancho=('i', (.02, 1, -.02), (-.06, .06, 1), .60, .92, (-.16, 0, .02))),
+        frasco=se(((-1.74, 2.00, 1.12), (.1, .9, .1), (.7, 0, -.6), 'agarra', (-1, -.6, .3), 1), 'saluda', giro=-14, **ALE, mira=(-.2, 0), frasco=('i', (.02, 1, -.02), (-.06, .06, 1), .56, .94, (-.14, 0, .02))),
+        moneda=se(((-1.74, 2.00, 1.12), (.1, .9, .1), (.7, 0, -.6), 'agarra', (-1, -.6, .3), 1), 'saluda', giro=-14, **ALE, mira=(-.2, .05), moneda=('i', (.04, 1, -.02), (-.08, .06, 1), .62, .98, (-.12, 0, .02))),
+        almohada=se(((-1.74, 2.00, 1.12), (.1, .9, .1), (.7, 0, -.6), 'agarra', (-1, -.6, .3), 1), 'saluda', giro=-14, boca=F['o'], ceja=(.6, .9), mira=(-.4, .05), almohada=('i', (.02, 1, -.02), (-.06, .06, 1), .30, .88, (-.20, 0, .02))),
+        balde=se(((-1.74, 2.00, 1.12), (.1, .9, .1), (.7, 0, -.6), 'agarra', (-1, -.6, .3), 1), 'saluda', giro=-14, boca=F['o'], ceja=(1.2, 1.2), pupila=.9, mira=(-.4, -.25), balde=('i', (.02, 1, -.02), (-.08, .06, 1), -.14, .96, (-.06, 0, .05))),
+        inversora=se(((-1.74, 2.00, 1.12), (.1, .9, .1), (.7, 0, -.6), 'agarra', (-1, -.6, .3), 1), 'saluda', giro=-14, **ALE, mira=(-.2, .05), celu_inv=('i', (-.04, 1, -.05), (-.06, .08, 1), .56, 1.0, (-.14, 0, .04))),
         alumbra=se(((-1.72, 2.12, 1.12), (.1, .9, .1), (.7, 0, -.6), 'agarra', (-1, -.6, .3), 1), 'saluda', giro=-14, boca=F['o'], ceja=(1.2, 1.2), pupila=.9, mira=(-.5, .25), linterna=('i', (-.72, .62, .30), (.3, 0, 1), .16, 1.05)),
         negocia=se(((-1.72, 1.92, 1.05), (.1, .9, .1), (.7, 0, -.6), 'agarra', (-1, -.6, .3), 1), 'saluda', giro=-14, **ALE, mira=(-.1, .05), maletin=('i', (.02, 1, -.02), (-.10, .04, 1), 0, .84, (-.06, 0, .05))),
         sirve=se(((-1.70, 1.78, 1.12), (.1, .9, .1), (.7, 0, -.6), 'agarra', (-1, -.6, .3), 1), 'saluda', giro=-14, **ALE, mira=(-.25, 0), vianda=('i', (.03, 1, .16), (-.08, -.16, 1), .14, .92, (-.16, 0, .05))),
@@ -242,7 +270,7 @@ def POSES():
         egresada=se(((-1.78, 3.02, .30), (-.3, 1, 0), (.4, 0, -1), 'agarra', (-1, -.5, 0), .1), 'arriba', giro=14, birrete=1, y=.55, boca=Bo.FELIZ, feliz=1., ceja=(.9, .9), diploma=('i', (-.55, 1, 0), (0, 0, 1), .10, 1.12), pie_i=(-.62, .55, -.25), pie_d=(.72, .70, -.35), pt_i=-28., pt_d=-34.))
 
 def saluda(t):   # tapa animada: ciclo de 2 s (saluda, rebota apenas y pestañea); empieza y termina igual
-    e = dict(POSES()[os.environ.get('TAPA', 'mochilera')]); h = 'd' if any(e.get(q) for q in ('diario', 'marzo', 'linterna', 'maletin', 'vianda')) else 'i'; o = 'i' if h == 'd' else 'd'; w = 2 * math.pi * t; e.get('robot') and e.update(robot=(e['robot'][0], -12 + 9 * math.sin(w), e['robot'][2])); e['m' + h] = e['m' + h] + v3(.15 * math.sin(2 * w), .03 * math.cos(2 * w), 0); e['a' + h] = e['a' + h] + v3(.42 * math.sin(2 * w - .7), 0, 0); b = math.cos(w); e['aplaste'] = .012 * b; e['baja'] = e.get('baja', 0) - .03 + .03 * b; e['ladea'] = e.get('ladea', 0) + 1.6 * math.sin(w); e['m' + o] = e['m' + o] + v3(0, .03 * b, .05 * math.sin(w)); e['par'] = (A.parpado(t % 2, (1.35,)),) * 2; return e
+    e = dict(POSES()[os.environ.get('TAPA', 'mochilera')]); h = 'd' if any(e.get(q) for q in ('diario', 'marzo', 'linterna', 'maletin', 'vianda', 'chancho', 'frasco', 'moneda', 'almohada', 'balde', 'celu_inv')) else 'i'; o = 'i' if h == 'd' else 'd'; w = 2 * math.pi * t; e.get('robot') and e.update(robot=(e['robot'][0], -12 + 9 * math.sin(w), e['robot'][2])); e['m' + h] = e['m' + h] + v3(.15 * math.sin(2 * w), .03 * math.cos(2 * w), 0); e['a' + h] = e['a' + h] + v3(.42 * math.sin(2 * w - .7), 0, 0); b = math.cos(w); e['aplaste'] = .012 * b; e['baja'] = e.get('baja', 0) - .03 + .03 * b; e['ladea'] = e.get('ladea', 0) + 1.6 * math.sin(w); e['m' + o] = e['m' + o] + v3(0, .03 * b, .05 * math.sin(w)); e['par'] = (A.parpado(t % 2, (1.35,)),) * 2; return e
 if __name__ == '__main__':
     d = sys.argv[1]; os.makedirs(d, exist_ok=True); alto = int(sys.argv[3]) if len(sys.argv) > 3 else 1500; Q = POSES(); L = [x for x in (sys.argv[2].split(',') if len(sys.argv) > 2 and sys.argv[2] != 'todas' else Q)]
     if L[0].startswith('anima'): i = int(L[0][5:]); Q = {f'a{f:02d}': saluda(f / 24) for f in range(i, 48, 4)}; L = list(Q)   # anima0 … anima3: un cuarto cada uno
@@ -261,5 +289,5 @@ if __name__ == '__main__':
             elif q[0] == 'raiz': o.parent = p.r; o.matrix_basis = matriz(np.eye(3), v3(*q[1]), q[2])
             elif a in MANO:
                 o.parent = p.r; h, ej, fr, sube, k = q[:5]; B, M = p.B[h]; ej = nz(np.array(ej, float)); fr = np.array(fr, float); fr = nz(fr - ej * (fr @ ej)); c = M + B @ v3(.03 if h == 'i' else -.03, .40, .165) + (np.array(q[5]) if len(q) > 5 else 0)
-                R_ = rot('y', -e.get('giro', 0)) if a in ('tablet', 'calendario', 'diario', 'notebook', 'planilla', 'marzo', 'lib_auh', 'celu', 'guia', 'reloj', 'copa', 'tarjeta', 'candado', 'llamada', 'bolso', 'casco_moto', 'compu_curso', 'maletin', 'vianda') else np.eye(3); o.matrix_basis = matriz(R_ @ np.stack([np.cross(ej, fr), ej, fr], 1), c + R_ @ ej * sube, k)
+                R_ = rot('y', -e.get('giro', 0)) if a in ('tablet', 'calendario', 'diario', 'notebook', 'planilla', 'marzo', 'lib_auh', 'celu', 'guia', 'reloj', 'copa', 'tarjeta', 'candado', 'llamada', 'bolso', 'casco_moto', 'compu_curso', 'maletin', 'vianda', 'chancho', 'frasco', 'moneda', 'almohada', 'balde', 'celu_inv', 'enero6') else np.eye(3); o.matrix_basis = matriz(R_ @ np.stack([np.cross(ej, fr), ej, fr], 1), c + R_ @ ej * sube, k)
         s.render.filepath = f'{d}/est_{n}.png'; bpy.ops.render.render(write_still=True); print('ok', n, flush=True)

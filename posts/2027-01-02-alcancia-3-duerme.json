@@ -1,0 +1,354 @@
+{
+ "id": "2027-01-02-alcancia-3-duerme",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_almohada",
+   "pose_height": 430,
+   "pose_dx": 290,
+   "kicker": "LA ALCANCÍA DE PEPA · 3",
+   "title": [
+    "Tu plata",
+    "*duerme...*",
+    "¿y pierde?"
+   ],
+   "title_size": 114,
+   "sub": "Colchón, billetera o plazo fijo",
+   "background": "plata_duerme"
+  },
+  {
+   "type": "points",
+   "kicker": "QUÉ PASA",
+   "title": "La plata quieta se achica",
+   "bullets": [
+    {
+     "text": "Los billetes son los mismos"
+    },
+    {
+     "text": "Pero con el tiempo compran menos cosas"
+    },
+    {
+     "text": "Eso es la inflación"
+    }
+   ],
+   "pose": "est_asombro",
+   "pose_height": 450,
+   "bullet_size": 46,
+   "source": "Explicación de Pepa",
+   "bg": "plata_colchon"
+  },
+  {
+   "type": "bars",
+   "kicker": "EL DATO",
+   "title": "$1.000.000 bajo el colchón",
+   "lead": "Lo que compra un año después",
+   "bars": [
+    {
+     "name": "Antes",
+     "value": 1000,
+     "label": "$1.000.000"
+    },
+    {
+     "name": "Un año después",
+     "value": 758,
+     "label": "$758.000",
+     "hl": true
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 210,
+   "pose": "est_almohada",
+   "pose_height": 330,
+   "source": "Fuente: INDEC, inflación de 12 meses a noviembre de 2026: 31,9% · cuenta de Pepa",
+   "bg": "plata_colchon"
+  },
+  {
+   "type": "bars",
+   "kicker": "¿Y SI RENDÍA?",
+   "title": "El mismo millón, en un fondo de billetera",
+   "lead": "Después de 12 meses",
+   "bars": [
+    {
+     "name": "Guardado",
+     "value": 1000,
+     "label": "$1 M"
+    },
+    {
+     "name": "Billetera",
+     "value": 1223,
+     "label": "$1,22 M",
+     "hl": true
+    },
+    {
+     "name": "Para empatar",
+     "value": 1319,
+     "label": "$1,32 M"
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 170,
+   "pose": "est_lupa",
+   "pose_height": 270,
+   "source": "Fuentes: fondo de Mercado Pago, año 2026 (ArgentinaDatos) e INDEC, 12 meses a noviembre",
+   "bg": "plata_duerme"
+  },
+  {
+   "type": "points",
+   "kicker": "EN CRIOLLO",
+   "title": "Rindió, pero no alcanzó",
+   "bullets": [
+    {
+     "text": "El fondo sumó 22,3% en el año"
+    },
+    {
+     "text": "Los precios subieron 31,9%"
+    },
+    {
+     "text": "Perdiste mucho menos que con la plata quieta. Pero igual perdiste un poco"
+    }
+   ],
+   "pose": "est_moneda",
+   "pose_height": 420,
+   "bullet_size": 44,
+   "source": "Fuentes: ArgentinaDatos e INDEC. Lo que pasó no asegura lo que va a pasar",
+   "bg": "plata_duerme"
+  },
+  {
+   "type": "logos",
+   "kicker": "BILLETERAS · TASA POR AÑO",
+   "title": "Rinden y sacás cuando querés",
+   "rows": [
+    {
+     "logo": "mercado-pago.png",
+     "name": "Mercado Pago",
+     "tags": [
+      "CELULAR",
+      "COMPU"
+     ],
+     "note": "Su fondo cambia todos los días",
+     "value": "19,8%"
+    },
+    {
+     "logo": "uala.png",
+     "name": "Ualá",
+     "tags": [
+      "CELULAR"
+     ],
+     "note": "Hasta ese valor, con condiciones",
+     "value": "24%"
+    },
+    {
+     "logo": "naranja.png",
+     "name": "Naranja X",
+     "tags": [
+      "CELULAR"
+     ],
+     "note": "Hasta $1.000.000",
+     "value": "20%"
+    },
+    {
+     "logo": "carrefour-banco.png",
+     "name": "Carrefour Banco",
+     "tags": [
+      "CELULAR"
+     ],
+     "note": "Sin límite de monto",
+     "value": "20%"
+    }
+   ],
+   "pose": "est_inversora",
+   "pose_height": 300,
+   "source": "Tasa nominal anual a fin de diciembre: ArgentinaDatos, Comparatasas y Examedia. Cambia seguido",
+   "gap": 26,
+   "tile": 124,
+   "bg": "plata_celular"
+  },
+  {
+   "type": "logos",
+   "kicker": "PLAZO FIJO · TASA POR AÑO",
+   "title": "Sabés cuánto cobrás",
+   "rows": [
+    {
+     "logo": "banco-nacion.png",
+     "name": "Banco Nación",
+     "tags": [
+      "COMPU",
+      "CELULAR"
+     ],
+     "note": "30 días, desde la app o la web",
+     "value": "20,25%"
+    }
+   ],
+   "pose": "est_reloj",
+   "pose_height": 430,
+   "source": "Tasa nominal anual: ArgentinaDatos, con datos del BCRA (2/1)",
+   "gap": 30,
+   "tile": 124,
+   "bg": "plata_pizarron"
+  },
+  {
+   "type": "points",
+   "kicker": "LA CUENTA",
+   "title": "$1.000.000 a 30 días",
+   "bullets": [
+    {
+     "text": "Con una tasa anual de 20,25%, cobrás unos $16.600"
+    },
+    {
+     "text": "La inflación de noviembre fue 1,5%: hubiera sido $15.000"
+    },
+    {
+     "text": "Hasta que vence no lo podés tocar. Mirá la tasa de tu banco: cambian mucho",
+     "warn": true
+    }
+   ],
+   "pose": "est_ahorra",
+   "pose_height": 390,
+   "bullet_size": 42,
+   "source": "Cuenta de Pepa con la tasa del Banco Nación e inflación del INDEC",
+   "bg": "plata_pizarron"
+  },
+  {
+   "type": "versus",
+   "kicker": "¿CUÁL USO?",
+   "title": "Según para qué es",
+   "left": {
+    "title": "Billetera",
+    "color": [
+     40,
+     116,
+     104
+    ],
+    "item_size": 36,
+    "items": [
+     "Emergencias",
+     "Gastos del mes",
+     "Plata que se mueve"
+    ]
+   },
+   "right": {
+    "title": "Plazo fijo",
+    "color": [
+     38,
+     92,
+     140
+    ],
+    "item_size": 36,
+    "items": [
+     "Algo que pagás en un mes",
+     "Si te tienta gastarla",
+     "Ya sabés cuánto cobrás"
+    ]
+   },
+   "pose": "est_almohada",
+   "pose_height": 380,
+   "source": "Explicación general de Pepa. Compará siempre antes",
+   "bg": "plata_duerme"
+  },
+  {
+   "type": "points",
+   "kicker": "ANTES DE ELEGIR",
+   "title": "Mirá estas 3 cosas",
+   "bullets": [
+    {
+     "text": "¿Hay tope de plata o condiciones para esa tasa?"
+    },
+    {
+     "text": "¿La puedo sacar hoy mismo?"
+    },
+    {
+     "text": "¿Está respaldada? Los depósitos en bancos tienen garantía hasta $50 millones. Los fondos, no"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 390,
+   "bullet_size": 41,
+   "source": "Fuente: BCRA, Comunicación A 8407. En los fondos la plata va a tu nombre, pero sin esa garantía",
+   "bg": "plata_celular"
+  },
+  {
+   "type": "cta",
+   "pose": "est_almohada",
+   "pose_height": 440,
+   "bubble": "¡Despertala!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Dónde duerme la tuya?",
+   "wrap": 860,
+   "bullets": [
+    "Colchón, billetera, plazo fijo o dólares",
+    "Guardalo para compararlo este finde"
+   ],
+   "bg": "plata_duerme"
+  }
+ ],
+ "caption": "😴 Tu plata duerme... ¿y pierde?\n\n\"La alcancía de Pepa\", parte 3.\n\n🛏️ $1.000.000 guardado un año bajo el colchón compra lo que antes comprabas con $758.000. Los precios subieron 31,9% en 12 meses, según el INDEC.\n\n📲 En un fondo de billetera rindió 22,3% en 2026. No le ganó a la inflación, pero perdió mucho menos.\n\nLas tasas cambian seguido: miralas el mismo día en tu app.\n\nℹ️ Es información general para aprender, no una recomendación de inversión. Nadie nos paga por nombrar empresas.\n\n¿Dónde duerme la tuya? 👇\n\n#FinanzasPersonales #Ahorro #Argentina #SanJuan #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. Tu plata duerme.. ¿y pierde? Colchón, billetera o plazo fijo.",
+  "Pepa Minera. La plata quieta se achica. Los billetes son los mismos. Pero con el tiempo compran menos cosas. Eso es la inflación.",
+  "Pepa Minera. $1.000.000 bajo el colchón. Lo que compra un año después. Antes: $1.000.000. Un año después: $758.000.",
+  "Pepa Minera. El mismo millón, en un fondo de billetera. Después de 12 meses. Guardado: $1 M. Billetera: $1,22 M. Para empatar: $1,32 M.",
+  "Pepa Minera. Rindió, pero no alcanzó. El fondo sumó 22,3% en el año. Los precios subieron 31,9%. Perdiste mucho menos que con la plata quieta. Pero igual perdiste un poco.",
+  "Pepa Minera. Rinden y sacás cuando querés.",
+  "Pepa Minera. Sabés cuánto cobrás.",
+  "Pepa Minera. $1.000.000 a 30 días. Con una tasa anual de 20,25%, cobrás unos $16.600. La inflación de noviembre fue 1,5%: hubiera sido $15.000. Hasta que vence no lo podés tocar. Mirá la tasa de tu banco: cambian mucho.",
+  "Pepa Minera. Según para qué es. Billetera: Emergencias, Gastos del mes, Plata que se mueve. Plazo fijo: Algo que pagás en un mes, Si te tienta gastarla, Ya sabés cuánto cobrás.",
+  "Pepa Minera. Mirá estas 3 cosas. ¿Hay tope de plata o condiciones para esa tasa? ¿La puedo sacar hoy mismo? ¿Está respaldada? Los depósitos en bancos tienen garantía hasta $50 millones. Los fondos, no.",
+  "Pepa Minera. ¿Dónde duerme la tuya? Colchón, billetera, plazo fijo o dólares. Guardalo para compararlo este finde."
+ ],
+ "fact_check": [
+  {
+   "claim": "Inflación 31,9% 12 meses a nov-26; 1,5% mensual",
+   "status": "ok INDEC",
+   "sources": [
+    "https://www.indec.gob.ar",
+    "https://github.com/enzonotario/argentinadatos.com"
+   ]
+  },
+  {
+   "claim": "1/1,319=0,758",
+   "status": "cuenta",
+   "sources": []
+  },
+  {
+   "claim": "Mercado Fondo clase A +22,25% 12 meses al 30/12/26",
+   "status": "ok",
+   "sources": [
+    "https://github.com/enzonotario/argentinadatos.com"
+   ]
+  },
+  {
+   "claim": "BNA plazo fijo 20,25% TNA",
+   "status": "ok; otra fuente 19,25-20,25",
+   "sources": [
+    "https://github.com/enzonotario/argentinadatos.com"
+   ]
+  },
+  {
+   "claim": "1.000.000*0,2025*30/365=16.644",
+   "status": "cuenta",
+   "sources": []
+  },
+  {
+   "claim": "Ualá 24% condiciones, Naranja X 20% a $1M, Carrefour 20%",
+   "status": "ok",
+   "sources": [
+    "https://www.examedia.com.ar/portada/post/88400707",
+    "https://comparatasas.ar/"
+   ]
+  },
+  {
+   "claim": "Garantía $50M",
+   "status": "ok",
+   "sources": [
+    "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8407.pdf"
+   ]
+  }
+ ],
+ "dropped": []
+}
