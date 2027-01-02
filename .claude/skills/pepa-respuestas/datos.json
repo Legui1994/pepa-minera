@@ -217,5 +217,29 @@
   "revisado": "2027-01-01",
   "estado": "confirmar antes de usar",
   "link": "https://ar.linkedin.com/company/sol-del-a%C3%B1elo-hotel"
+ },
+ {
+  "id": "cursos-verano-nacion",
+  "tema": "curso",
+  "dato": "Nueve cursos virtuales gratis de Nación con certificado, hasta el 05/04/2027, con cuenta de Mi Argentina: digital básica 10 h, IA 10 h, ciberseguridad 10 h, oratoria 12 h, trabajo en equipo 12 h, CV 16 h, fotografía 20 h, marketing digital 20 h y diseño gráfico.",
+  "revisado": "2027-01-02",
+  "estado": "confirmar antes de usar",
+  "link": "https://cursos.argentina.gob.ar"
+ },
+ {
+  "id": "cursos-verano-capital",
+  "tema": "curso",
+  "dato": "San Juan Capital, Punto Digital (MHU): nueve cursos gratis, inscripción virtual desde el 04/01/2027, con domicilio en Capital.",
+  "revisado": "2027-01-02",
+  "estado": "confirmar antes de usar",
+  "link": "https://municipiosanjuan.gob.ar/servicios/punto-digital"
+ },
+ {
+  "id": "manipulacion-alimentos",
+  "tema": "curso",
+  "dato": "Manipulación de alimentos, Salud San Juan: gratis, virtual, 5 módulos, +18, examen por Zoom. Carnet de 3 años en todo el país. Sin cámara: llamar al 4305549.",
+  "revisado": "2027-01-02",
+  "estado": "confirmar antes de usar",
+  "link": "https://salud.sanjuan.gob.ar/?uid=manipulacionAlimentos"
  }
 ]

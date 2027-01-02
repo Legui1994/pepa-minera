@@ -1,0 +1,289 @@
+{
+ "id": "2027-01-02-cursos-cortos",
+ "format": "instagram_carousel",
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "pose": "est_compu",
+   "pose_height": 430,
+   "pose_dx": 290,
+   "kicker": "TRABAJO · CURSOS CORTOS",
+   "title": [
+    "En *10 horas*",
+    "tu CV puede",
+    "cambiar"
+   ],
+   "title_size": 122,
+   "sub": "Cursos cortos, casi todos gratis",
+   "background": "reloj_cursos"
+  },
+  {
+   "type": "bars",
+   "kicker": "ELEGÍ EL TUYO",
+   "title": "¿Cuántas horas lleva?",
+   "lead": "Duración de cada curso",
+   "bars": [
+    {
+     "name": "IA",
+     "value": 10,
+     "label": "10 h",
+     "note": "Gratis"
+    },
+    {
+     "name": "Compu",
+     "value": 10,
+     "label": "10 h",
+     "note": "Gratis"
+    },
+    {
+     "name": "Autoelevador",
+     "value": 10,
+     "label": "10 h",
+     "note": "Se paga",
+     "hl": true
+    },
+    {
+     "name": "Oratoria",
+     "value": 12,
+     "label": "12 h",
+     "note": "Gratis"
+    },
+    {
+     "name": "CV",
+     "value": 16,
+     "label": "16 h",
+     "note": "Gratis"
+    }
+   ],
+   "base_y": 880,
+   "bar_w": 130,
+   "pose": "est_reloj",
+   "pose_height": 340,
+   "source": "Fuentes: La Gaceta, Bardeo y Resolución 960/15 de la SRT",
+   "bg": "mesa_curso"
+  },
+  {
+   "type": "points",
+   "kicker": "1 · ALIMENTOS",
+   "title": "Manipulación de alimentos",
+   "bullets": [
+    {
+     "text": "Sirve para cocinas, comedores, panaderías y supermercados"
+    },
+    {
+     "text": "Son 5 módulos por internet, gratis y a tu ritmo"
+    },
+    {
+     "text": "Te anotás cualquier día y a cualquier hora, desde los 18 años"
+    },
+    {
+     "text": "Al final rendís por Zoom. El carnet vale 3 años en todo el país"
+    }
+   ],
+   "pose": "est_cocinera",
+   "pose_height": 400,
+   "bullet_size": 38,
+   "source": "Fuente: Ministerio de Salud de San Juan · salud.sanjuan.gob.ar",
+   "bg": "cocina_manipulador"
+  },
+  {
+   "type": "points",
+   "kicker": "2 · COMPUTACIÓN E IA",
+   "title": "Perderle el miedo a la compu",
+   "bullets": [
+    {
+     "text": "Alfabetización digital básica (10 h)"
+    },
+    {
+     "text": "Inteligencia artificial, desde cero (10 h)"
+    },
+    {
+     "text": "Te sirve para oficina, ventas, depósito y trámites"
+    },
+    {
+     "text": "Gratis, por internet y con certificado"
+    }
+   ],
+   "pose": "est_compu",
+   "pose_height": 410,
+   "bullet_size": 40,
+   "source": "Fuentes: La Gaceta y Bardeo, con datos de la Plataforma de Aprendizaje Virtual (Nación)",
+   "bg": "mesa_curso"
+  },
+  {
+   "type": "points",
+   "kicker": "3 · CV Y ENTREVISTA",
+   "title": "Que te llamen y te elijan",
+   "bullets": [
+    {
+     "text": "Diseño de CV y búsqueda de empleo (16 h)"
+    },
+    {
+     "text": "El arte de hablar, para la entrevista (12 h)"
+    },
+    {
+     "text": "Inteligencia emocional y trabajo en equipo (12 h)"
+    },
+    {
+     "text": "También gratis y con certificado"
+    }
+   ],
+   "pose": "est_guia",
+   "pose_height": 410,
+   "bullet_size": 40,
+   "source": "Fuentes: La Gaceta y Bardeo, con datos de la Plataforma de Aprendizaje Virtual (Nación)",
+   "bg": "entrevista_trabajo"
+  },
+  {
+   "type": "points",
+   "kicker": "4 · AUTOELEVADOR",
+   "title": "Para depósitos y fábricas",
+   "bullets": [
+    {
+     "text": "El curso lleva al menos 10 horas, con teoría, práctica y examen"
+    },
+    {
+     "text": "Cada año se renueva con 2 horas más"
+    },
+    {
+     "text": "Casi siempre se paga. Preguntá si tu empresa lo cubre"
+    },
+    {
+     "text": "La credencial la da cada empresa: el curso solo no alcanza",
+     "warn": true
+    }
+   ],
+   "pose": "est_mecanica",
+   "pose_height": 390,
+   "bullet_size": 38,
+   "source": "Fuente: Resolución 960/15 de la Superintendencia de Riesgos del Trabajo",
+   "bg": "autoelevador"
+  },
+  {
+   "type": "points",
+   "kicker": "5 · SIN NINGÚN CURSO",
+   "title": "Lo que más piden los avisos",
+   "bullets": [
+    {
+     "text": "Responsabilidad: apareció en 6.732 avisos, más que ninguna otra"
+    },
+    {
+     "text": "Poné ejemplos en tu CV: \"3 años sin faltar\" dice más que \"responsable\""
+    },
+    {
+     "text": "Contestá los mensajes rápido y con buen trato"
+    },
+    {
+     "text": "Llegá 10 minutos antes a la entrevista"
+    }
+   ],
+   "pose": "est_lupa",
+   "pose_height": 390,
+   "bullet_size": 38,
+   "source": "Fuente: Cámara Argentina para la Formación Profesional, sobre avisos de ZonaJobs (2026) · consejos de Pepa",
+   "bg": "entrevista_trabajo"
+  },
+  {
+   "type": "points",
+   "kicker": "ANOTATE",
+   "title": "Dónde se hacen",
+   "bullets": [
+    {
+     "text": "Todo el país: cursos.argentina.gob.ar, con tu cuenta de Mi Argentina. Hasta el 5 de abril"
+    },
+    {
+     "text": "Si vivís en Capital: municipiosanjuan.gob.ar, en Punto Digital. Desde el lunes 4 de enero"
+    },
+    {
+     "text": "Alimentos: salud.sanjuan.gob.ar"
+    },
+    {
+     "text": "Son gratis: si te piden plata, no es ahí",
+     "warn": true
+    }
+   ],
+   "pose": "est_mochilera",
+   "pose_height": 390,
+   "bullet_size": 38,
+   "source": "Fuentes: La Gaceta, Diario El Zonda y Ministerio de Salud de San Juan",
+   "bg": "mesa_curso"
+  },
+  {
+   "type": "cta",
+   "pose": "est_egresada",
+   "pose_height": 440,
+   "bubble": "¡Vos podés!",
+   "bubble_dy": 60,
+   "kicker": "CONTANOS",
+   "title": "¿Con cuál arrancás?",
+   "wrap": 860,
+   "bullets": [
+    "Comentá el número: 1, 2, 3, 4 o 5",
+    "Mandáselo a alguien que esté buscando trabajo"
+   ],
+   "bg": "reloj_cursos"
+  }
+ ],
+ "caption": "⏰ En 10 horas tu CV puede cambiar. Estos cursos son cortos, casi todos gratis, y los podés empezar este fin de semana.\n\n1️⃣ Manipulación de alimentos: por internet, gratis. El carnet vale 3 años en todo el país.\n2️⃣ Computación e inteligencia artificial: 10 horas cada uno, gratis.\n3️⃣ CV, oratoria y trabajo en equipo: de 12 a 16 horas, gratis.\n4️⃣ Autoelevador: 10 horas como mínimo. Casi siempre se paga.\n5️⃣ Responsabilidad: la habilidad que más apareció en los avisos. Mostrala con ejemplos.\n\n📍 Dónde anotarte\n• Todo el país: cursos.argentina.gob.ar, con Mi Argentina, hasta el 5 de abril.\n• San Juan Capital: municipiosanjuan.gob.ar, desde el lunes 4 de enero.\n• Alimentos: salud.sanjuan.gob.ar\n\nUn curso no asegura un puesto, pero suma. 💛\n\n¿Con cuál arrancás? Comentá el número 👇\n\n#SanJuan #CursosGratis #Trabajo #Empleo #PepaMinera",
+ "alt_text": [
+  "Pepa Minera. En 10 horas tu CV puede cambiar. Cursos cortos, casi todos gratis.",
+  "Pepa Minera. ¿Cuántas horas lleva? Duración de cada curso. IA: 10 h. Compu: 10 h. Autoelevador: 10 h. Oratoria: 12 h. CV: 16 h.",
+  "Pepa Minera. Manipulación de alimentos. Sirve para cocinas, comedores, panaderías y supermercados. Son 5 módulos por internet, gratis y a tu ritmo. Te anotás cualquier día y a cualquier hora, desde los 18 años. Al final rendís por Zoom. El carnet vale 3 años en todo el país.",
+  "Pepa Minera. Perderle el miedo a la compu. Alfabetización digital básica (10 h). Inteligencia artificial, desde cero (10 h). Te sirve para oficina, ventas, depósito y trámites. Gratis, por internet y con certificado.",
+  "Pepa Minera. Que te llamen y te elijan. Diseño de CV y búsqueda de empleo (16 h). El arte de hablar, para la entrevista (12 h). Inteligencia emocional y trabajo en equipo (12 h). También gratis y con certificado.",
+  "Pepa Minera. Para depósitos y fábricas. El curso lleva al menos 10 horas, con teoría, práctica y examen. Cada año se renueva con 2 horas más. Casi siempre se paga. Preguntá si tu empresa lo cubre. La credencial la da cada empresa: el curso solo no alcanza.",
+  "Pepa Minera. Lo que más piden los avisos. Responsabilidad: apareció en 6.732 avisos, más que ninguna otra. Poné ejemplos en tu CV: \"3 años sin faltar\" dice más que \"responsable\". Contestá los mensajes rápido y con buen trato. Llegá 10 minutos antes a la entrevista.",
+  "Pepa Minera. Dónde se hacen. Todo el país: cursos.argentina.gob.ar, con tu cuenta de Mi Argentina. Hasta el 5 de abril. Si vivís en Capital: municipiosanjuan.gob.ar, en Punto Digital. Desde el lunes 4 de enero. Alimentos: salud.sanjuan.gob.ar. Son gratis: si te piden plata, no es ahí.",
+  "Pepa Minera. ¿Con cuál arrancás? Comentá el número: 1, 2, 3, 4 o 5. Mandáselo a alguien que esté buscando trabajo."
+ ],
+ "fact_check": [
+  {
+   "claim": "Horas de los cursos nacionales, hasta el 5/4",
+   "status": "ok, vía medios; página oficial no abierta",
+   "sources": [
+    "https://bardeo.news/sociedad/abrieron-los-cursos-gratuitos-de-verano-del-estado--que-se-puede-estudiar_a6b22f353d642ae6fefde7475",
+    "https://www.lagaceta.com.ar/nota/1169131/sociedad/gobierno-ofrece-nueve-cursos-gratis-verano-como-anotarte-mi-argentina.html"
+   ]
+  },
+  {
+   "claim": "Capital: 9 cursos, desde el 4/1, domicilio en Capital",
+   "status": "ok",
+   "sources": [
+    "https://www.diarioelzondasj.com.ar/locales/capital-abre-inscripciones-para-nueve-cursos-de-verano-gratuitos"
+   ]
+  },
+  {
+   "claim": "Manipulación: 5 módulos, +18, Zoom",
+   "status": "ok, abril de 2026",
+   "sources": [
+    "https://www.canal13sanjuan.com/san-juan/abrieron-la-modalidad-virtual-del-curso-de-manipulacion-de-alimentos_a69f889f0c49c281f40980aac"
+   ]
+  },
+  {
+   "claim": "Carnet 3 años, todo el país",
+   "status": "ok",
+   "sources": [
+    "https://salud.sanjuan.gob.ar/?uid=manipulacionAlimentos"
+   ]
+  },
+  {
+   "claim": "Autoelevador: 10 h y 2 h anuales",
+   "status": "ok, textos de la norma",
+   "sources": [
+    "https://infoley.consultoramartinez.com.ar/?page=srt%2Fsrt960.html"
+   ]
+  },
+  {
+   "claim": "Responsabilidad en 6.732 avisos",
+   "status": "ok, informe CAFP/ZonaJobs 2026",
+   "sources": [
+    "https://www.forbesargentina.com/liderazgo/que-trabajos-buscan-hoy-empresas-argentinas-cuales-son-habilidades-mas-requeridas-n95419/amp"
+   ]
+  }
+ ],
+ "dropped": []
+}
